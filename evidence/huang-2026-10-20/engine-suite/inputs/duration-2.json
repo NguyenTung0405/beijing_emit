@@ -1,0 +1,1525 @@
+{
+  "id": "huang-duration-2",
+  "name": "S06 · Huang · 2 kỳ · 31 chuyến/kỳ",
+  "tau": 60,
+  "start_hour": 20,
+  "normal_capacity": 48,
+  "corridors": [
+    {
+      "id": "COR1",
+      "normal": 16
+    },
+    {
+      "id": "COR2",
+      "normal": 12
+    },
+    {
+      "id": "COR3",
+      "normal": 15
+    },
+    {
+      "id": "COR4",
+      "normal": 5
+    }
+  ],
+  "capacities": [
+    31,
+    31
+  ],
+  "data_periods": 6,
+  "alpha": 1,
+  "beta": 1,
+  "flights": [
+    {
+      "id": "BJ1101",
+      "corridor": "COR1",
+      "etot": 0.0,
+      "type": "H",
+      "ordinary": 180,
+      "important": 5
+    },
+    {
+      "id": "BJ1102",
+      "corridor": "COR1",
+      "etot": 3.75,
+      "type": "M",
+      "ordinary": 100,
+      "important": 0
+    },
+    {
+      "id": "BJ1103",
+      "corridor": "COR1",
+      "etot": 7.5,
+      "type": "L",
+      "ordinary": 30,
+      "important": 0
+    },
+    {
+      "id": "BJ1104",
+      "corridor": "COR1",
+      "etot": 11.25,
+      "type": "H",
+      "ordinary": 180,
+      "important": 0
+    },
+    {
+      "id": "BJ1105",
+      "corridor": "COR1",
+      "etot": 15.0,
+      "type": "M",
+      "ordinary": 100,
+      "important": 0
+    },
+    {
+      "id": "BJ1106",
+      "corridor": "COR1",
+      "etot": 18.75,
+      "type": "L",
+      "ordinary": 30,
+      "important": 5
+    },
+    {
+      "id": "BJ1107",
+      "corridor": "COR1",
+      "etot": 22.5,
+      "type": "H",
+      "ordinary": 180,
+      "important": 0
+    },
+    {
+      "id": "BJ1108",
+      "corridor": "COR1",
+      "etot": 26.25,
+      "type": "M",
+      "ordinary": 100,
+      "important": 0
+    },
+    {
+      "id": "BJ1109",
+      "corridor": "COR1",
+      "etot": 30.0,
+      "type": "L",
+      "ordinary": 30,
+      "important": 0
+    },
+    {
+      "id": "BJ1110",
+      "corridor": "COR1",
+      "etot": 33.75,
+      "type": "H",
+      "ordinary": 180,
+      "important": 0
+    },
+    {
+      "id": "BJ1111",
+      "corridor": "COR1",
+      "etot": 37.5,
+      "type": "M",
+      "ordinary": 100,
+      "important": 5
+    },
+    {
+      "id": "BJ1112",
+      "corridor": "COR1",
+      "etot": 41.25,
+      "type": "L",
+      "ordinary": 30,
+      "important": 0
+    },
+    {
+      "id": "BJ1113",
+      "corridor": "COR1",
+      "etot": 45.0,
+      "type": "H",
+      "ordinary": 180,
+      "important": 0
+    },
+    {
+      "id": "BJ1114",
+      "corridor": "COR1",
+      "etot": 48.75,
+      "type": "M",
+      "ordinary": 100,
+      "important": 0
+    },
+    {
+      "id": "BJ1115",
+      "corridor": "COR1",
+      "etot": 52.5,
+      "type": "L",
+      "ordinary": 30,
+      "important": 0
+    },
+    {
+      "id": "BJ1116",
+      "corridor": "COR1",
+      "etot": 56.25,
+      "type": "H",
+      "ordinary": 180,
+      "important": 5
+    },
+    {
+      "id": "BJ1201",
+      "corridor": "COR2",
+      "etot": 0.0,
+      "type": "M",
+      "ordinary": 100,
+      "important": 5
+    },
+    {
+      "id": "BJ1202",
+      "corridor": "COR2",
+      "etot": 4.285714285714286,
+      "type": "L",
+      "ordinary": 30,
+      "important": 0
+    },
+    {
+      "id": "BJ1203",
+      "corridor": "COR2",
+      "etot": 8.571428571428571,
+      "type": "H",
+      "ordinary": 180,
+      "important": 0
+    },
+    {
+      "id": "BJ1204",
+      "corridor": "COR2",
+      "etot": 12.857142857142858,
+      "type": "M",
+      "ordinary": 100,
+      "important": 0
+    },
+    {
+      "id": "BJ1205",
+      "corridor": "COR2",
+      "etot": 17.142857142857142,
+      "type": "L",
+      "ordinary": 30,
+      "important": 0
+    },
+    {
+      "id": "BJ1206",
+      "corridor": "COR2",
+      "etot": 21.428571428571427,
+      "type": "H",
+      "ordinary": 180,
+      "important": 5
+    },
+    {
+      "id": "BJ1207",
+      "corridor": "COR2",
+      "etot": 25.714285714285715,
+      "type": "M",
+      "ordinary": 100,
+      "important": 0
+    },
+    {
+      "id": "BJ1208",
+      "corridor": "COR2",
+      "etot": 30.0,
+      "type": "L",
+      "ordinary": 30,
+      "important": 0
+    },
+    {
+      "id": "BJ1209",
+      "corridor": "COR2",
+      "etot": 34.285714285714285,
+      "type": "H",
+      "ordinary": 180,
+      "important": 0
+    },
+    {
+      "id": "BJ1210",
+      "corridor": "COR2",
+      "etot": 38.57142857142857,
+      "type": "M",
+      "ordinary": 100,
+      "important": 0
+    },
+    {
+      "id": "BJ1211",
+      "corridor": "COR2",
+      "etot": 42.857142857142854,
+      "type": "L",
+      "ordinary": 30,
+      "important": 5
+    },
+    {
+      "id": "BJ1212",
+      "corridor": "COR2",
+      "etot": 47.142857142857146,
+      "type": "H",
+      "ordinary": 180,
+      "important": 0
+    },
+    {
+      "id": "BJ1213",
+      "corridor": "COR2",
+      "etot": 51.42857142857143,
+      "type": "M",
+      "ordinary": 100,
+      "important": 0
+    },
+    {
+      "id": "BJ1214",
+      "corridor": "COR2",
+      "etot": 55.714285714285715,
+      "type": "L",
+      "ordinary": 30,
+      "important": 0
+    },
+    {
+      "id": "BJ1301",
+      "corridor": "COR3",
+      "etot": 0.0,
+      "type": "L",
+      "ordinary": 30,
+      "important": 5
+    },
+    {
+      "id": "BJ1302",
+      "corridor": "COR3",
+      "etot": 3.0,
+      "type": "H",
+      "ordinary": 180,
+      "important": 0
+    },
+    {
+      "id": "BJ1303",
+      "corridor": "COR3",
+      "etot": 6.0,
+      "type": "M",
+      "ordinary": 100,
+      "important": 0
+    },
+    {
+      "id": "BJ1304",
+      "corridor": "COR3",
+      "etot": 9.0,
+      "type": "L",
+      "ordinary": 30,
+      "important": 0
+    },
+    {
+      "id": "BJ1305",
+      "corridor": "COR3",
+      "etot": 12.0,
+      "type": "H",
+      "ordinary": 180,
+      "important": 0
+    },
+    {
+      "id": "BJ1306",
+      "corridor": "COR3",
+      "etot": 15.0,
+      "type": "M",
+      "ordinary": 100,
+      "important": 5
+    },
+    {
+      "id": "BJ1307",
+      "corridor": "COR3",
+      "etot": 18.0,
+      "type": "L",
+      "ordinary": 30,
+      "important": 0
+    },
+    {
+      "id": "BJ1308",
+      "corridor": "COR3",
+      "etot": 21.0,
+      "type": "H",
+      "ordinary": 180,
+      "important": 0
+    },
+    {
+      "id": "BJ1309",
+      "corridor": "COR3",
+      "etot": 24.0,
+      "type": "M",
+      "ordinary": 100,
+      "important": 0
+    },
+    {
+      "id": "BJ1310",
+      "corridor": "COR3",
+      "etot": 27.0,
+      "type": "L",
+      "ordinary": 30,
+      "important": 0
+    },
+    {
+      "id": "BJ1311",
+      "corridor": "COR3",
+      "etot": 30.0,
+      "type": "H",
+      "ordinary": 180,
+      "important": 5
+    },
+    {
+      "id": "BJ1312",
+      "corridor": "COR3",
+      "etot": 33.0,
+      "type": "M",
+      "ordinary": 100,
+      "important": 0
+    },
+    {
+      "id": "BJ1313",
+      "corridor": "COR3",
+      "etot": 36.0,
+      "type": "L",
+      "ordinary": 30,
+      "important": 0
+    },
+    {
+      "id": "BJ1314",
+      "corridor": "COR3",
+      "etot": 39.0,
+      "type": "H",
+      "ordinary": 180,
+      "important": 0
+    },
+    {
+      "id": "BJ1315",
+      "corridor": "COR3",
+      "etot": 42.0,
+      "type": "M",
+      "ordinary": 100,
+      "important": 0
+    },
+    {
+      "id": "BJ1316",
+      "corridor": "COR3",
+      "etot": 45.0,
+      "type": "L",
+      "ordinary": 30,
+      "important": 5
+    },
+    {
+      "id": "BJ1317",
+      "corridor": "COR3",
+      "etot": 48.0,
+      "type": "H",
+      "ordinary": 180,
+      "important": 0
+    },
+    {
+      "id": "BJ1318",
+      "corridor": "COR3",
+      "etot": 51.0,
+      "type": "M",
+      "ordinary": 100,
+      "important": 0
+    },
+    {
+      "id": "BJ1319",
+      "corridor": "COR3",
+      "etot": 54.0,
+      "type": "L",
+      "ordinary": 30,
+      "important": 0
+    },
+    {
+      "id": "BJ1320",
+      "corridor": "COR3",
+      "etot": 57.0,
+      "type": "H",
+      "ordinary": 180,
+      "important": 0
+    },
+    {
+      "id": "BJ1401",
+      "corridor": "COR4",
+      "etot": 0.0,
+      "type": "H",
+      "ordinary": 180,
+      "important": 5
+    },
+    {
+      "id": "BJ1402",
+      "corridor": "COR4",
+      "etot": 10.0,
+      "type": "M",
+      "ordinary": 100,
+      "important": 0
+    },
+    {
+      "id": "BJ1403",
+      "corridor": "COR4",
+      "etot": 20.0,
+      "type": "L",
+      "ordinary": 30,
+      "important": 0
+    },
+    {
+      "id": "BJ1404",
+      "corridor": "COR4",
+      "etot": 30.0,
+      "type": "H",
+      "ordinary": 180,
+      "important": 0
+    },
+    {
+      "id": "BJ1405",
+      "corridor": "COR4",
+      "etot": 40.0,
+      "type": "M",
+      "ordinary": 100,
+      "important": 0
+    },
+    {
+      "id": "BJ1406",
+      "corridor": "COR4",
+      "etot": 50.0,
+      "type": "L",
+      "ordinary": 30,
+      "important": 5
+    },
+    {
+      "id": "BJ2101",
+      "corridor": "COR1",
+      "etot": 60.0,
+      "type": "M",
+      "ordinary": 100,
+      "important": 5
+    },
+    {
+      "id": "BJ2102",
+      "corridor": "COR1",
+      "etot": 63.529411764705884,
+      "type": "L",
+      "ordinary": 30,
+      "important": 0
+    },
+    {
+      "id": "BJ2103",
+      "corridor": "COR1",
+      "etot": 67.05882352941177,
+      "type": "H",
+      "ordinary": 180,
+      "important": 0
+    },
+    {
+      "id": "BJ2104",
+      "corridor": "COR1",
+      "etot": 70.58823529411765,
+      "type": "M",
+      "ordinary": 100,
+      "important": 0
+    },
+    {
+      "id": "BJ2105",
+      "corridor": "COR1",
+      "etot": 74.11764705882354,
+      "type": "L",
+      "ordinary": 30,
+      "important": 0
+    },
+    {
+      "id": "BJ2106",
+      "corridor": "COR1",
+      "etot": 77.64705882352942,
+      "type": "H",
+      "ordinary": 180,
+      "important": 5
+    },
+    {
+      "id": "BJ2107",
+      "corridor": "COR1",
+      "etot": 81.17647058823529,
+      "type": "M",
+      "ordinary": 100,
+      "important": 0
+    },
+    {
+      "id": "BJ2108",
+      "corridor": "COR1",
+      "etot": 84.70588235294117,
+      "type": "L",
+      "ordinary": 30,
+      "important": 0
+    },
+    {
+      "id": "BJ2109",
+      "corridor": "COR1",
+      "etot": 88.23529411764706,
+      "type": "H",
+      "ordinary": 180,
+      "important": 0
+    },
+    {
+      "id": "BJ2110",
+      "corridor": "COR1",
+      "etot": 91.76470588235294,
+      "type": "M",
+      "ordinary": 100,
+      "important": 0
+    },
+    {
+      "id": "BJ2111",
+      "corridor": "COR1",
+      "etot": 95.29411764705883,
+      "type": "L",
+      "ordinary": 30,
+      "important": 5
+    },
+    {
+      "id": "BJ2112",
+      "corridor": "COR1",
+      "etot": 98.8235294117647,
+      "type": "H",
+      "ordinary": 180,
+      "important": 0
+    },
+    {
+      "id": "BJ2113",
+      "corridor": "COR1",
+      "etot": 102.35294117647058,
+      "type": "M",
+      "ordinary": 100,
+      "important": 0
+    },
+    {
+      "id": "BJ2114",
+      "corridor": "COR1",
+      "etot": 105.88235294117646,
+      "type": "L",
+      "ordinary": 30,
+      "important": 0
+    },
+    {
+      "id": "BJ2115",
+      "corridor": "COR1",
+      "etot": 109.41176470588235,
+      "type": "H",
+      "ordinary": 180,
+      "important": 0
+    },
+    {
+      "id": "BJ2116",
+      "corridor": "COR1",
+      "etot": 112.94117647058823,
+      "type": "M",
+      "ordinary": 100,
+      "important": 5
+    },
+    {
+      "id": "BJ2117",
+      "corridor": "COR1",
+      "etot": 116.47058823529412,
+      "type": "L",
+      "ordinary": 30,
+      "important": 0
+    },
+    {
+      "id": "BJ2201",
+      "corridor": "COR2",
+      "etot": 60.0,
+      "type": "L",
+      "ordinary": 30,
+      "important": 5
+    },
+    {
+      "id": "BJ2202",
+      "corridor": "COR2",
+      "etot": 64.61538461538461,
+      "type": "H",
+      "ordinary": 180,
+      "important": 0
+    },
+    {
+      "id": "BJ2203",
+      "corridor": "COR2",
+      "etot": 69.23076923076923,
+      "type": "M",
+      "ordinary": 100,
+      "important": 0
+    },
+    {
+      "id": "BJ2204",
+      "corridor": "COR2",
+      "etot": 73.84615384615384,
+      "type": "L",
+      "ordinary": 30,
+      "important": 0
+    },
+    {
+      "id": "BJ2205",
+      "corridor": "COR2",
+      "etot": 78.46153846153845,
+      "type": "H",
+      "ordinary": 180,
+      "important": 0
+    },
+    {
+      "id": "BJ2206",
+      "corridor": "COR2",
+      "etot": 83.07692307692308,
+      "type": "M",
+      "ordinary": 100,
+      "important": 5
+    },
+    {
+      "id": "BJ2207",
+      "corridor": "COR2",
+      "etot": 87.6923076923077,
+      "type": "L",
+      "ordinary": 30,
+      "important": 0
+    },
+    {
+      "id": "BJ2208",
+      "corridor": "COR2",
+      "etot": 92.3076923076923,
+      "type": "H",
+      "ordinary": 180,
+      "important": 0
+    },
+    {
+      "id": "BJ2209",
+      "corridor": "COR2",
+      "etot": 96.92307692307692,
+      "type": "M",
+      "ordinary": 100,
+      "important": 0
+    },
+    {
+      "id": "BJ2210",
+      "corridor": "COR2",
+      "etot": 101.53846153846155,
+      "type": "L",
+      "ordinary": 30,
+      "important": 0
+    },
+    {
+      "id": "BJ2211",
+      "corridor": "COR2",
+      "etot": 106.15384615384616,
+      "type": "H",
+      "ordinary": 180,
+      "important": 5
+    },
+    {
+      "id": "BJ2212",
+      "corridor": "COR2",
+      "etot": 110.76923076923077,
+      "type": "M",
+      "ordinary": 100,
+      "important": 0
+    },
+    {
+      "id": "BJ2213",
+      "corridor": "COR2",
+      "etot": 115.38461538461539,
+      "type": "L",
+      "ordinary": 30,
+      "important": 0
+    },
+    {
+      "id": "BJ2301",
+      "corridor": "COR3",
+      "etot": 60.0,
+      "type": "H",
+      "ordinary": 180,
+      "important": 5
+    },
+    {
+      "id": "BJ2302",
+      "corridor": "COR3",
+      "etot": 63.75,
+      "type": "M",
+      "ordinary": 100,
+      "important": 0
+    },
+    {
+      "id": "BJ2303",
+      "corridor": "COR3",
+      "etot": 67.5,
+      "type": "L",
+      "ordinary": 30,
+      "important": 0
+    },
+    {
+      "id": "BJ2304",
+      "corridor": "COR3",
+      "etot": 71.25,
+      "type": "H",
+      "ordinary": 180,
+      "important": 0
+    },
+    {
+      "id": "BJ2305",
+      "corridor": "COR3",
+      "etot": 75.0,
+      "type": "M",
+      "ordinary": 100,
+      "important": 0
+    },
+    {
+      "id": "BJ2306",
+      "corridor": "COR3",
+      "etot": 78.75,
+      "type": "L",
+      "ordinary": 30,
+      "important": 5
+    },
+    {
+      "id": "BJ2307",
+      "corridor": "COR3",
+      "etot": 82.5,
+      "type": "H",
+      "ordinary": 180,
+      "important": 0
+    },
+    {
+      "id": "BJ2308",
+      "corridor": "COR3",
+      "etot": 86.25,
+      "type": "M",
+      "ordinary": 100,
+      "important": 0
+    },
+    {
+      "id": "BJ2309",
+      "corridor": "COR3",
+      "etot": 90.0,
+      "type": "L",
+      "ordinary": 30,
+      "important": 0
+    },
+    {
+      "id": "BJ2310",
+      "corridor": "COR3",
+      "etot": 93.75,
+      "type": "H",
+      "ordinary": 180,
+      "important": 0
+    },
+    {
+      "id": "BJ2311",
+      "corridor": "COR3",
+      "etot": 97.5,
+      "type": "M",
+      "ordinary": 100,
+      "important": 5
+    },
+    {
+      "id": "BJ2312",
+      "corridor": "COR3",
+      "etot": 101.25,
+      "type": "L",
+      "ordinary": 30,
+      "important": 0
+    },
+    {
+      "id": "BJ2313",
+      "corridor": "COR3",
+      "etot": 105.0,
+      "type": "H",
+      "ordinary": 180,
+      "important": 0
+    },
+    {
+      "id": "BJ2314",
+      "corridor": "COR3",
+      "etot": 108.75,
+      "type": "M",
+      "ordinary": 100,
+      "important": 0
+    },
+    {
+      "id": "BJ2315",
+      "corridor": "COR3",
+      "etot": 112.5,
+      "type": "L",
+      "ordinary": 30,
+      "important": 0
+    },
+    {
+      "id": "BJ2316",
+      "corridor": "COR3",
+      "etot": 116.25,
+      "type": "H",
+      "ordinary": 180,
+      "important": 5
+    },
+    {
+      "id": "BJ2401",
+      "corridor": "COR4",
+      "etot": 60.0,
+      "type": "M",
+      "ordinary": 100,
+      "important": 5
+    },
+    {
+      "id": "BJ2402",
+      "corridor": "COR4",
+      "etot": 70.0,
+      "type": "L",
+      "ordinary": 30,
+      "important": 0
+    },
+    {
+      "id": "BJ2403",
+      "corridor": "COR4",
+      "etot": 80.0,
+      "type": "H",
+      "ordinary": 180,
+      "important": 0
+    },
+    {
+      "id": "BJ2404",
+      "corridor": "COR4",
+      "etot": 90.0,
+      "type": "M",
+      "ordinary": 100,
+      "important": 0
+    },
+    {
+      "id": "BJ2405",
+      "corridor": "COR4",
+      "etot": 100.0,
+      "type": "L",
+      "ordinary": 30,
+      "important": 0
+    },
+    {
+      "id": "BJ2406",
+      "corridor": "COR4",
+      "etot": 110.0,
+      "type": "H",
+      "ordinary": 180,
+      "important": 5
+    },
+    {
+      "id": "BJ3101",
+      "corridor": "COR1",
+      "etot": 120.0,
+      "type": "L",
+      "ordinary": 30,
+      "important": 5
+    },
+    {
+      "id": "BJ3102",
+      "corridor": "COR1",
+      "etot": 126.0,
+      "type": "H",
+      "ordinary": 180,
+      "important": 0
+    },
+    {
+      "id": "BJ3103",
+      "corridor": "COR1",
+      "etot": 132.0,
+      "type": "M",
+      "ordinary": 100,
+      "important": 0
+    },
+    {
+      "id": "BJ3104",
+      "corridor": "COR1",
+      "etot": 138.0,
+      "type": "L",
+      "ordinary": 30,
+      "important": 0
+    },
+    {
+      "id": "BJ3105",
+      "corridor": "COR1",
+      "etot": 144.0,
+      "type": "H",
+      "ordinary": 180,
+      "important": 0
+    },
+    {
+      "id": "BJ3106",
+      "corridor": "COR1",
+      "etot": 150.0,
+      "type": "M",
+      "ordinary": 100,
+      "important": 5
+    },
+    {
+      "id": "BJ3107",
+      "corridor": "COR1",
+      "etot": 156.0,
+      "type": "L",
+      "ordinary": 30,
+      "important": 0
+    },
+    {
+      "id": "BJ3108",
+      "corridor": "COR1",
+      "etot": 162.0,
+      "type": "H",
+      "ordinary": 180,
+      "important": 0
+    },
+    {
+      "id": "BJ3109",
+      "corridor": "COR1",
+      "etot": 168.0,
+      "type": "M",
+      "ordinary": 100,
+      "important": 0
+    },
+    {
+      "id": "BJ3110",
+      "corridor": "COR1",
+      "etot": 174.0,
+      "type": "L",
+      "ordinary": 30,
+      "important": 0
+    },
+    {
+      "id": "BJ3201",
+      "corridor": "COR2",
+      "etot": 120.0,
+      "type": "H",
+      "ordinary": 180,
+      "important": 5
+    },
+    {
+      "id": "BJ3202",
+      "corridor": "COR2",
+      "etot": 132.0,
+      "type": "M",
+      "ordinary": 100,
+      "important": 0
+    },
+    {
+      "id": "BJ3203",
+      "corridor": "COR2",
+      "etot": 144.0,
+      "type": "L",
+      "ordinary": 30,
+      "important": 0
+    },
+    {
+      "id": "BJ3204",
+      "corridor": "COR2",
+      "etot": 156.0,
+      "type": "H",
+      "ordinary": 180,
+      "important": 0
+    },
+    {
+      "id": "BJ3205",
+      "corridor": "COR2",
+      "etot": 168.0,
+      "type": "M",
+      "ordinary": 100,
+      "important": 0
+    },
+    {
+      "id": "BJ3301",
+      "corridor": "COR3",
+      "etot": 120.0,
+      "type": "M",
+      "ordinary": 100,
+      "important": 5
+    },
+    {
+      "id": "BJ3302",
+      "corridor": "COR3",
+      "etot": 128.57142857142858,
+      "type": "L",
+      "ordinary": 30,
+      "important": 0
+    },
+    {
+      "id": "BJ3303",
+      "corridor": "COR3",
+      "etot": 137.14285714285714,
+      "type": "H",
+      "ordinary": 180,
+      "important": 0
+    },
+    {
+      "id": "BJ3304",
+      "corridor": "COR3",
+      "etot": 145.71428571428572,
+      "type": "M",
+      "ordinary": 100,
+      "important": 0
+    },
+    {
+      "id": "BJ3305",
+      "corridor": "COR3",
+      "etot": 154.28571428571428,
+      "type": "L",
+      "ordinary": 30,
+      "important": 0
+    },
+    {
+      "id": "BJ3306",
+      "corridor": "COR3",
+      "etot": 162.85714285714286,
+      "type": "H",
+      "ordinary": 180,
+      "important": 5
+    },
+    {
+      "id": "BJ3307",
+      "corridor": "COR3",
+      "etot": 171.42857142857144,
+      "type": "M",
+      "ordinary": 100,
+      "important": 0
+    },
+    {
+      "id": "BJ3401",
+      "corridor": "COR4",
+      "etot": 120.0,
+      "type": "L",
+      "ordinary": 30,
+      "important": 5
+    },
+    {
+      "id": "BJ3402",
+      "corridor": "COR4",
+      "etot": 150.0,
+      "type": "H",
+      "ordinary": 180,
+      "important": 0
+    },
+    {
+      "id": "BJ4101",
+      "corridor": "COR1",
+      "etot": 180.0,
+      "type": "H",
+      "ordinary": 180,
+      "important": 5
+    },
+    {
+      "id": "BJ4102",
+      "corridor": "COR1",
+      "etot": 186.66666666666666,
+      "type": "M",
+      "ordinary": 100,
+      "important": 0
+    },
+    {
+      "id": "BJ4103",
+      "corridor": "COR1",
+      "etot": 193.33333333333334,
+      "type": "L",
+      "ordinary": 30,
+      "important": 0
+    },
+    {
+      "id": "BJ4104",
+      "corridor": "COR1",
+      "etot": 200.0,
+      "type": "H",
+      "ordinary": 180,
+      "important": 0
+    },
+    {
+      "id": "BJ4105",
+      "corridor": "COR1",
+      "etot": 206.66666666666666,
+      "type": "M",
+      "ordinary": 100,
+      "important": 0
+    },
+    {
+      "id": "BJ4106",
+      "corridor": "COR1",
+      "etot": 213.33333333333334,
+      "type": "L",
+      "ordinary": 30,
+      "important": 5
+    },
+    {
+      "id": "BJ4107",
+      "corridor": "COR1",
+      "etot": 220.0,
+      "type": "H",
+      "ordinary": 180,
+      "important": 0
+    },
+    {
+      "id": "BJ4108",
+      "corridor": "COR1",
+      "etot": 226.66666666666666,
+      "type": "M",
+      "ordinary": 100,
+      "important": 0
+    },
+    {
+      "id": "BJ4109",
+      "corridor": "COR1",
+      "etot": 233.33333333333334,
+      "type": "L",
+      "ordinary": 30,
+      "important": 0
+    },
+    {
+      "id": "BJ4201",
+      "corridor": "COR2",
+      "etot": 180.0,
+      "type": "M",
+      "ordinary": 100,
+      "important": 5
+    },
+    {
+      "id": "BJ4202",
+      "corridor": "COR2",
+      "etot": 200.0,
+      "type": "L",
+      "ordinary": 30,
+      "important": 0
+    },
+    {
+      "id": "BJ4203",
+      "corridor": "COR2",
+      "etot": 220.0,
+      "type": "H",
+      "ordinary": 180,
+      "important": 0
+    },
+    {
+      "id": "BJ4301",
+      "corridor": "COR3",
+      "etot": 180.0,
+      "type": "L",
+      "ordinary": 30,
+      "important": 5
+    },
+    {
+      "id": "BJ4302",
+      "corridor": "COR3",
+      "etot": 192.0,
+      "type": "H",
+      "ordinary": 180,
+      "important": 0
+    },
+    {
+      "id": "BJ4303",
+      "corridor": "COR3",
+      "etot": 204.0,
+      "type": "M",
+      "ordinary": 100,
+      "important": 0
+    },
+    {
+      "id": "BJ4304",
+      "corridor": "COR3",
+      "etot": 216.0,
+      "type": "L",
+      "ordinary": 30,
+      "important": 0
+    },
+    {
+      "id": "BJ4305",
+      "corridor": "COR3",
+      "etot": 228.0,
+      "type": "H",
+      "ordinary": 180,
+      "important": 0
+    },
+    {
+      "id": "BJ4401",
+      "corridor": "COR4",
+      "etot": 180.0,
+      "type": "H",
+      "ordinary": 180,
+      "important": 5
+    },
+    {
+      "id": "BJ4402",
+      "corridor": "COR4",
+      "etot": 210.0,
+      "type": "M",
+      "ordinary": 100,
+      "important": 0
+    },
+    {
+      "id": "BJ5101",
+      "corridor": "COR1",
+      "etot": 240.0,
+      "type": "M",
+      "ordinary": 100,
+      "important": 5
+    },
+    {
+      "id": "BJ5102",
+      "corridor": "COR1",
+      "etot": 252.0,
+      "type": "L",
+      "ordinary": 30,
+      "important": 0
+    },
+    {
+      "id": "BJ5103",
+      "corridor": "COR1",
+      "etot": 264.0,
+      "type": "H",
+      "ordinary": 180,
+      "important": 0
+    },
+    {
+      "id": "BJ5104",
+      "corridor": "COR1",
+      "etot": 276.0,
+      "type": "M",
+      "ordinary": 100,
+      "important": 0
+    },
+    {
+      "id": "BJ5105",
+      "corridor": "COR1",
+      "etot": 288.0,
+      "type": "L",
+      "ordinary": 30,
+      "important": 0
+    },
+    {
+      "id": "BJ5201",
+      "corridor": "COR2",
+      "etot": 240.0,
+      "type": "L",
+      "ordinary": 30,
+      "important": 5
+    },
+    {
+      "id": "BJ5202",
+      "corridor": "COR2",
+      "etot": 255.0,
+      "type": "H",
+      "ordinary": 180,
+      "important": 0
+    },
+    {
+      "id": "BJ5203",
+      "corridor": "COR2",
+      "etot": 270.0,
+      "type": "M",
+      "ordinary": 100,
+      "important": 0
+    },
+    {
+      "id": "BJ5204",
+      "corridor": "COR2",
+      "etot": 285.0,
+      "type": "L",
+      "ordinary": 30,
+      "important": 0
+    },
+    {
+      "id": "BJ5301",
+      "corridor": "COR3",
+      "etot": 240.0,
+      "type": "H",
+      "ordinary": 180,
+      "important": 5
+    },
+    {
+      "id": "BJ5302",
+      "corridor": "COR3",
+      "etot": 250.0,
+      "type": "M",
+      "ordinary": 100,
+      "important": 0
+    },
+    {
+      "id": "BJ5303",
+      "corridor": "COR3",
+      "etot": 260.0,
+      "type": "L",
+      "ordinary": 30,
+      "important": 0
+    },
+    {
+      "id": "BJ5304",
+      "corridor": "COR3",
+      "etot": 270.0,
+      "type": "H",
+      "ordinary": 180,
+      "important": 0
+    },
+    {
+      "id": "BJ5305",
+      "corridor": "COR3",
+      "etot": 280.0,
+      "type": "M",
+      "ordinary": 100,
+      "important": 0
+    },
+    {
+      "id": "BJ5306",
+      "corridor": "COR3",
+      "etot": 290.0,
+      "type": "L",
+      "ordinary": 30,
+      "important": 5
+    },
+    {
+      "id": "BJ5401",
+      "corridor": "COR4",
+      "etot": 240.0,
+      "type": "M",
+      "ordinary": 100,
+      "important": 5
+    },
+    {
+      "id": "BJ5402",
+      "corridor": "COR4",
+      "etot": 270.0,
+      "type": "L",
+      "ordinary": 30,
+      "important": 0
+    },
+    {
+      "id": "BJ6101",
+      "corridor": "COR1",
+      "etot": 300.0,
+      "type": "L",
+      "ordinary": 30,
+      "important": 5
+    },
+    {
+      "id": "BJ6102",
+      "corridor": "COR1",
+      "etot": 312.0,
+      "type": "H",
+      "ordinary": 180,
+      "important": 0
+    },
+    {
+      "id": "BJ6103",
+      "corridor": "COR1",
+      "etot": 324.0,
+      "type": "M",
+      "ordinary": 100,
+      "important": 0
+    },
+    {
+      "id": "BJ6104",
+      "corridor": "COR1",
+      "etot": 336.0,
+      "type": "L",
+      "ordinary": 30,
+      "important": 0
+    },
+    {
+      "id": "BJ6105",
+      "corridor": "COR1",
+      "etot": 348.0,
+      "type": "H",
+      "ordinary": 180,
+      "important": 0
+    },
+    {
+      "id": "BJ6201",
+      "corridor": "COR2",
+      "etot": 300.0,
+      "type": "H",
+      "ordinary": 180,
+      "important": 5
+    },
+    {
+      "id": "BJ6202",
+      "corridor": "COR2",
+      "etot": 315.0,
+      "type": "M",
+      "ordinary": 100,
+      "important": 0
+    },
+    {
+      "id": "BJ6203",
+      "corridor": "COR2",
+      "etot": 330.0,
+      "type": "L",
+      "ordinary": 30,
+      "important": 0
+    },
+    {
+      "id": "BJ6204",
+      "corridor": "COR2",
+      "etot": 345.0,
+      "type": "H",
+      "ordinary": 180,
+      "important": 0
+    },
+    {
+      "id": "BJ6301",
+      "corridor": "COR3",
+      "etot": 300.0,
+      "type": "M",
+      "ordinary": 100,
+      "important": 5
+    },
+    {
+      "id": "BJ6302",
+      "corridor": "COR3",
+      "etot": 310.0,
+      "type": "L",
+      "ordinary": 30,
+      "important": 0
+    },
+    {
+      "id": "BJ6303",
+      "corridor": "COR3",
+      "etot": 320.0,
+      "type": "H",
+      "ordinary": 180,
+      "important": 0
+    },
+    {
+      "id": "BJ6304",
+      "corridor": "COR3",
+      "etot": 330.0,
+      "type": "M",
+      "ordinary": 100,
+      "important": 0
+    },
+    {
+      "id": "BJ6305",
+      "corridor": "COR3",
+      "etot": 340.0,
+      "type": "L",
+      "ordinary": 30,
+      "important": 0
+    },
+    {
+      "id": "BJ6306",
+      "corridor": "COR3",
+      "etot": 350.0,
+      "type": "H",
+      "ordinary": 180,
+      "important": 5
+    },
+    {
+      "id": "BJ6401",
+      "corridor": "COR4",
+      "etot": 300.0,
+      "type": "L",
+      "ordinary": 30,
+      "important": 5
+    }
+  ],
+  "source": "Bảng 4 Huang: số đếm công bố; ETOT, loại tàu bay và hành khách tổng hợp. Cấu hình thí nghiệm §6.4 (Hình 10).",
+  "note": "ETOT đều trong giờ; H/M/L luân phiên; khách 180/100/30 và 5 khách quan trọng mỗi chuyến thứ 5. Không phải dữ liệu từng chuyến của tác giả.",
+  "profile": "equations-v1",
+  "derivation": {
+    "from_fixture": "huang",
+    "from_input_sha256": "b43ecdedc8adaedf13c153b0ba41422278cc05c8497e4fa756fc1675457cba76",
+    "suite": "duration",
+    "case_id": "duration-2",
+    "policy": "capacity_only_same_all_184_flight_records",
+    "capacities_before": [
+      24,
+      28
+    ],
+    "capacities_after": [
+      31,
+      31
+    ],
+    "flight_records_unchanged": true
+  }
+}

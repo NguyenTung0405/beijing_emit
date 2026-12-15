@@ -1,0 +1,164 @@
+MathematicalProblemsinEngineering
+Sector boundary
+The capacity of sector
+decreased to 31 flights
+8 flights/h Corridor 1
+C
+Corridor 2
+3 minutes 8 flights/h 12
+3 minutes
+3 min
+3 min
+Figure2: Exampleofthe E-MI
+Table 2: Aircraft types and minimum separation time ti,j (in
+sep
+seconds).
+Leadingaircrafttype
+Small Large Heavy
+Small 59 88 109
+Trailingaircrafttype
+Large 59 61 109
+Heavy 59 61 90
+T T
+imb rec
+C w 1 C w 2 C w 3 C n ... C n
+COR 1 K W 1,1 K W 1,2 K W 1,3 K n 1 ... K n 1 Cost1
+COR 2 K W 2,1 K W 2,2 K W 2,3 K n 2 ... K n 2 Cost2
+COR 3 K W 3,1 K W 3,2 K W 3,3 K n 3 ... K n 3 Cost3
+COR 4 K W 4,1 K W 4,2 K W 4,3 K n 4 ... K n 4 Cost4
+Figure3: Exampleof thestrategygeneration problem.
+(a) Determinethenumberoftimeslotsn andthetime
+slot
+span of each slot t
+slot
+(b) SorttheflightsFctlaccordingtotheirestimatedtime
+of takeoff ti
+e
+(c) Allocatethetimeslotsforthesortedflightsinorder,
+and the allocated slot is at or later than the flight’s
+estimated time of takeoff ti
+e
+(d) 'e beginning time of slot is taken as ti
+c
+'eprocedureisrepeateduntileachflightisallocatedatime
+slot. At last, the delay time ti of flight fi can be determined.
+d
+InStep(a),thenumberoftimeslotsn isthemaximum
+slot
+allowednumberofflightsacrossCOR inonetimeperiod,
+1
+andthetimespanofeachslott canbedefinedasfollows:
+slot
+τ
+t � , (8)
+slot n
+slot
+where τ is the time span of a time period.
+5
+r is
+3 flights/h
+s/h
+Corridor 4
+Corridor 3
+10 minutes 10 minutes
+2 flights/h
+2 minutes
+nutes 2 minutes
+nutes
+IT controlstrategyforasector.
+Figure4givesanexampleofcalculatingti forflightfi,
+c
+where K1,1 �4, K1,2 �3, K1,3 �4, and K1 �8 flights per
+w w w n
+hour.Becausethetimespanofonetimeperiodisonehour,
+the time span of each slot are 60/4�15 minutes, 60/3�20
+minutes, 60/4�15 minutes, and 60/8�7 minutes, respec-
+tively.Basedonthefirst-scheduled-first-servedprinciple,we
+allocate these slot times to the flights according to their
+estimated time of takeoff ti (which is given as input) as
+e
+shown in Steps (b) and (c).
+As shown in Figure 4, for flight f2, whose estimated
+takeoff time ti is 20:07 and through the procedure of al-
+e
+locatingtimeslots,itscalculatedtakeofftimeti is20:15;thus,
+c
+the delay time ti is 8 minutes.
+d
+Once the delay time ti of flights fi are obtained, the
+d
+delay cost Costk for corridor COR can be calculated as
+k
+follows:
+Cost k �C +C , (9)
+f p
+where C represents the delay cost of flights and C is the
+f p
+delay cost of passengers.
+'edelaycostofflightsC dependsonthedelaytimeof
+f
+flights ti, which can be calculated as follows:
+d
+Fctl
+C �􏽘α i·ti, (10)
+f d
+i�1
+where Fctl is the set of affected flights, which can be de-
+termined according to the flow control time T . αi repre-
+fc
+sentsthedelaycostperhourforflightfi,whichdependson
+thetypeofaircraftasshowninTable3,wherethreetypesof
+aircraft are given.
+And,thedelaycostofpassengersC canbecalculatedas
+p
+follows:
+Fctl
+C �􏽘β i·ni ·ti, (11)
+p p d
+i�1
+where ni represents the number of passengers of flight fi
+p
+andβirepresentsthedelaycostofonepeopleofflightfi.In
+this work, we take the cost analysis model [29] to estimate
+thedelaycostofpassengers,wheretheunitdelaycostβi of
+ordinary passengers is set 50 per hour and the important
+passenger is 100 per hour.
+2629,
+2019,
+1,
+Downloaded
+from
+https://onlinelibrary.wiley.com/doi/10.1155/2019/6059608
+by
+Readcube
+(Labtiva
+Inc.),
+Wiley
+Online
+Library
+on
+[10/09/2026].
+See
+the
+Terms
+and
+Conditions
+(https://onlinelibrary.wiley.com/terms-and-conditions)
+on
+Wiley
+Online
+Library
+for
+rules
+of
+use;
+OA
+articles
+are
+governed
+by
+the
+applicable
+Creative
+Commons
+License

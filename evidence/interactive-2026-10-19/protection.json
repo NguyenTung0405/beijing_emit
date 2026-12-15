@@ -1,0 +1,36 @@
+{
+  "archives": [
+    {
+      "path": "BAN_LUU\\v0.1.2-ui\\beijing_emit-0.1.2-ui.zip",
+      "sha256": "11422ad5fcab8b2258ae95ca8ccc0e30000a349f5b3987c5bf82307aa5b38448",
+      "matches_original_sidecar": true
+    },
+    {
+      "path": "BAN_LUU\\v0.1.3-GVHD\\beijing_emit-0.1.3-GVHD.zip",
+      "sha256": "fe6e80fe55a9bba8e4ffe3cde1cd87a6eb5fc03e35b23d5d301555e7411e0804",
+      "matches_original_sidecar": true
+    }
+  ],
+  "snapshot": {
+    "path": "BAN_LUU\\v0.1.3-GVHD-before-interactive-2026-10-19\\beijing_emit-original.zip",
+    "sha256": "6e0603ecfe4b84e27b53aa5f2cf1ed70d25d10b289b58b7acc89697ae0766272",
+    "all_original_source_manifest_entries_match": true,
+    "entries_checked": 63
+  },
+  "scientific_core_sha256": {
+    "model.py": "9e82e4f473de3fcf721d4e1d6666e9c96dc0d9aac408dc80dc8812762778b6de",
+    "solver.py": "b6d810f914b9aa1943b4fc54a9cc463acb2d8ca08e30f4d271a29d4f70709b1e",
+    "verifier.py": "ee80db968a1f872cc558e6f7a613c6a94322a1ffaf8ba9a9029774880b1d305a",
+    "scenarios.py": "60917c7aedafdd324004656ae4edcdff5cdbaf4245cda2cc2437452c511812c0"
+  },
+  "git_read_only_verification": {
+    "head": "cd0df639292d5d7508f59caeee2b0e1a92ac852b",
+    "tags": [
+      "cc20710a35cf4734e283f7eac71d4d3b40526c87 refs/tags/v0.1.1",
+      "947257edf81bbf82cf705c6779681aff9c074c36 refs/tags/v0.1.2",
+      "0386eb140c0bf8ccfd9697a4349a7ab160f7e069 refs/tags/v0.1.2-ui",
+      "cd0df639292d5d7508f59caeee2b0e1a92ac852b refs/tags/v0.1.3-GVHD"
+    ],
+    "git_mutations_by_this_task": false
+  }
+}

@@ -1,0 +1,145 @@
+14
+management,” Technical report, NASA, Washington, DC,
+USA,1997.
+[8] F.A.Administration,TrafficFlowManagementintheNational
+Airspace System, FAA National Headquarters, Washington,
+DC,USA,2009.
+[9] T.Bolic´,L.Castelli,L.Corolli,andD.Rigonat,“Reducingatfm
+delays through strategic flight planning,” Transportation
+ResearchPartE:LogisticsandTransportationReview,vol.98,
+pp.42–59, 2017.
+[10] M. O. Ball, R. Hoffman, and A. Mukherjee, “Ground delay
+programplanningunderuncertaintybasedontheration-by-
+distance principle,” Transportation Science, vol. 44, no. 1,
+pp.1–14,2010.
+[11] Y. Wang, “Analysis and prediction of weather impacted
+ground stop operations,” in Proceedings of the 2014 IEEE/
+AIAA 33rd Digital Avionics Systems Conference (DASC),
+p. 7A2–1,October2014.
+[12] J. Krozel, R. Jakobovits, and S. Penny, “An algorithmic ap-
+proach for airspace flow programs,” Air Traffic Control
+Quarterly,vol.14,no.3, pp. 203–229,2006.
+[13] P.T.Wang,C.R.Wanke,andF.P.Wieland,“Modelingtime
+andspacemeteringofflightsinthenationalairspacesystem,”
+inProceedingsofthe36thConferenceonWinterSimulation,
+pp.1299–1304,Washington, DC,USA,December2004.
+[14] O. Rodionova, H. Arneson, B. Sridhar, and A. Evans, “Effi-
+cient trajectory options allocation for the collaborative tra-
+jectory options program,” in Proceedings of the 2017 IEEE/
+AIAA 36th Digital Avionics Systems Conference (DASC),
+pp.1–10, IEEE,St.Petersburg,FL, USA,September2017.
+[15] X.DiaoandC.-H.Chen,“Asequencemodelforairtrafficflow
+management rerouting problem,” Transportation Research
+Part E: Logistics and Transportation Review, vol. 110,
+pp.15–30, 2018.
+[16] Y.Xu,R.Dalmau,andX.Prats,“Maximizingairbornedelayat
+noextrafuelcostbymeansoflinearholding,”Transportation
+ResearchPartC:EmergingTechnologies,vol.81,pp.137–152,
+2017.
+[17] P.Kopardekar,S.Green,T.Roherty,andJ.Aston,“Miles-in-
+trailoperations:aperspective,”inProceedingsoftheAIAA3rd
+Annual Aviation Technology, Integration, and Operations
+(ATIO)Conference, Denver,CO,USA,November2003.
+[18] P.Ostwald,T.Topiwala,andJ.DeArmon,“'emiles-in-trail
+impactassessmentcapability,”inProceedingsofthe6thAIAA
+Aviation Technology, Integration and Operations Conference
+(ATIO),pp. 77–80,Wichita,KS, USA,September2006.
+[19] K.Sheth,S.Gutierrez-Nolasco,andJ.Petersen,“Analysisand
+modelingofmiles-in-trailrestrictionsinthenationalairspace
+system,” in Proceedings of the 2013 Aviation Technology, In-
+tegration,andOperationsConference,pp.42–47,LosAngeles,
+CA,USA, August2013.
+[20] K.ShethandS.Gutierrez-Nolasco,“Developmentofmiles-in-
+trail passback restrictions for air traffic management,” in
+Proceedings of the 2014 IEEE/AIAA 33rd Digital Avionics
+SystemsConference (DASC),p.1D3–1, December2014.
+[21] H.Sun,M.-H.Hu,andY.Zhang,“Researchofmiles-in-trail
+strategy in sector boundary based on genetic algorithm,”
+Journal of Transportation Systems Engineering and Informa-
+tionTechnology, vol. 6,2010.
+[22] G.YuanhuaandW.Zhang,“Modelingtoareaairtrafficflow
+control,” in Proceedings of the International Conference on
+TransportationEngineering,pp.2602–2607,Chengdu,China,
+July2009.
+[23] M. Bloem, D. Hattaway, and N. Bambos, “Evaluation of al-
+gorithms for a miles-in-trail decision support tool,” in
+MathematicalProblemsinEngineering
+ProceedingsoftheInternationalConferenceonResearchinAir
+Transportation,Berkeley,CA,USA, May2012.
+[24] Y.WangandS.Grabbe,“Modelingweatherimpactonairport
+arrival miles-in-trail restrictions,” SAEInternational Journal
+ofAerospace, vol.6, no.1, pp.247–259, 2013.
+[25] Y.Y.WenandF.Q.Dai,“Terminalareacapacityassessment
+basedontaam,”JournalofCivilAviationFlightUniversityof
+China,vol. 24,no.6, pp. 9–14, 2013.
+[26] F.Sun,S.Han,G.Qian,andZ.Shen,“Anovelmulti-objective
+optimization model for minute-in-trail strategy based on
+sector workload restriction,” in Proceedings of the 2015 3rd
+International Conference on Artificial Intelligence, Modelling
+and Simulation (AIMS), pp. 65–70, IEEE, Kota Kinabalu,
+Malaysia,December2015.
+[27] G. Gupta, W. Malik, and Y. Jung, “A mixed integer linear
+programforairportdeparturescheduling,”inProceedingsof
+the 9th AIAA Aviation Technology, Integration, and Opera-
+tions Conference (ATIO) and Aircraft Noise and Emissions
+Reduction Symposium (ANERS), p. 6933, Hilton Head, SC,
+USA, September2009.
+[28] K.Chang,K.Howard,R.Oiesen,L.Shisler,M.Tanino,and
+M.C.Wambsganss,“Enhancementstothefaaground-delay
+program under collaborative decision making,” Interfaces,
+vol. 31,no.1, pp.57–76, 2001.
+[29] X.XuandX.Li,“Costanalysisofflightdelaysandsimulation
+in ground-holding model,” Journal of Nanjing University of
+Aeronautics&Astronautics,vol.38,no.1,pp.115–120,2006.
+[30] J. Huang, W. Zhong, Z. Li, and S. Chen, “Lagrangian re-
+laxationbasedroutingpathallocationforapplication-specific
+network-on-chips,” Integration, vol.61, pp.20–28, 2018.
+[31] I. Gurobi Optimization, “Gurobi optimizer reference man-
+ual,” 2015, http://www.gurobi.com.
+[32] J. Huang, Q. Xu, J. Tian, and Y. Yan, “A dynamical pro-
+gramming-basedmethodtogeneratecontrolstrategyforair
+traffic flow,” in Proceedings of the 31th Chinese Control and
+Decision Conference, pp.1–6,Nanchang,China, June2019.
+[33] J. Huang, Q. Xu, J. Tian, and Y. Yan, “A two-phase opti-
+mizationmethodofgeneratingcontrolstrategyforairtraffic
+flow,”inProceedingsofthe38thChineseControlConference
+(CCC2019),pp.1–5,Guangzhou,China, July2019.
+2629,
+2019,
+1,
+Downloaded
+from
+https://onlinelibrary.wiley.com/doi/10.1155/2019/6059608
+by
+Readcube
+(Labtiva
+Inc.),
+Wiley
+Online
+Library
+on
+[10/09/2026].
+See
+the
+Terms
+and
+Conditions
+(https://onlinelibrary.wiley.com/terms-and-conditions)
+on
+Wiley
+Online
+Library
+for
+rules
+of
+use;
+OA
+articles
+are
+governed
+by
+the
+applicable
+Creative
+Commons
+License

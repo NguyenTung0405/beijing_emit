@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>E-MIT · Ba chương báo cáo</title>
+<meta name="description" content="Câu chuyện điều tiết luồng không lưu E-MIT: vấn đề năng lực, ba pha thuật toán, kết quả và đánh đổi.">
+<link rel="stylesheet" href="/story/story.css">
+</head>
+<body>
+<a class="skip" href="#ch1">Bỏ qua thanh điều hướng</a>
+
+<header class="topbar">
+  <a class="brand" href="/story" aria-label="E-MIT, trang báo cáo">
+    <span class="brand-mark" aria-hidden="true">✈</span>
+    <span class="brand-text">E-MIT<small>ĐIỀU TIẾT LUỒNG KHÔNG LƯU</small></span>
+  </a>
+
+  <div class="picker">
+    <label for="scenario-select">Kịch bản</label>
+    <select id="scenario-select" aria-describedby="scenario-meta"></select>
+    <span id="scenario-meta" class="picker-meta"></span>
+  </div>
+
+  <nav class="steps" aria-label="Ba chương">
+    <a href="#ch1" data-step="ch1" class="active"><b>1</b><span>Vấn đề</span></a>
+    <a href="#ch2" data-step="ch2"><b>2</b><span>Quy trình</span></a>
+    <a href="#ch3" data-step="ch3"><b>3</b><span>Kết quả</span></a>
+    <a href="#ch4" data-step="ch4"><b>4</b><span>Bằng chứng</span></a>
+  </nav>
+
+  <a class="lab-link" href="/" title="Mở bản kỹ thuật đầy đủ: ba pha, kiểm chứng, đối chiếu Huang">Bản kỹ thuật ↗</a>
+</header>
+
+<p id="run-status" class="run-status" role="status" aria-live="polite">Đang tải kịch bản…</p>
+
+<main id="story-main">
+
+  <!-- ============ CHƯƠNG 1: VẤN ĐỀ ============ -->
+  <section id="ch1" class="chapter chapter-problem" aria-labelledby="ch1-headline">
+    <div class="chapter-head">
+      <p class="kicker"><span class="kicker-num">01</span> Vấn đề</p>
+      <h1 id="ch1-headline">Đang đọc đầu vào…</h1>
+      <p id="ch1-sub" class="lede"></p>
+    </div>
+
+    <div class="problem-grid">
+      <figure class="figure-card">
+        <figcaption class="figure-title">Mỗi ô là một chuyến cất cánh trong kỳ</figcaption>
+        <div id="ch1-pips" class="pips"></div>
+        <div id="ch1-strip" class="capacity-strip"></div>
+      </figure>
+
+      <div id="ch1-stats" class="stat-stack" aria-label="Ba con số của bài toán"></div>
+    </div>
+
+    <p id="ch1-note" class="fineprint"></p>
+  </section>
+
+  <!-- ============ CHƯƠNG 2: QUY TRÌNH ============ -->
+  <section id="ch2" class="chapter chapter-process" aria-labelledby="ch2-headline">
+    <div class="chapter-head">
+      <p class="kicker"><span class="kicker-num">02</span> Quy trình</p>
+      <h2 id="ch2-headline">Ba pha biến năng lực ít ỏi thành lịch cất cánh</h2>
+      <p id="ch2-sub" class="lede"></p>
+    </div>
+
+    <div id="ch2-steps" class="steps-grid"></div>
+
+    <div id="ch2-verify" class="verify-strip" role="status"></div>
+
+    <details class="drill">
+      <summary>Vì sao không phải “tối ưu CTOT bằng DP”?</summary>
+      <div class="drill-body">
+        <p>Trong mô hình của Huang (2019), quy hoạch động (pha 1) chọn <b>phân bổ năng lực cho từng hành lang</b>, không chọn giờ cất cánh. Giờ cất cánh (CTOT) chỉ xuất hiện ở bước cuối, khi quota từng kỳ đã chốt và lịch được lập theo khe thời gian cố định (RBS).</p>
+        <p>Vì vậy ba pha ở trên được đặt tên theo đúng việc chúng làm: chia năng lực → chia theo kỳ → chọn tổ hợp và lập CTOT. Nói “DP tối ưu CTOT” sẽ khiến hội đồng hỏi đúng chỗ không có câu trả lời.</p>
+      </div>
+    </details>
+  </section>
+
+  <!-- ============ CHƯƠNG 3: KẾT QUẢ & ĐÁNH ĐỔI ============ -->
+  <section id="ch3" class="chapter chapter-result" aria-labelledby="ch3-headline">
+    <div class="chapter-head">
+      <p class="kicker"><span class="kicker-num">03</span> Kết quả &amp; đánh đổi</p>
+      <h2 id="ch3-headline">Đang tính…</h2>
+      <p id="ch3-sub" class="lede"></p>
+    </div>
+
+    <div id="ch3-hero" class="delta-hero"></div>
+
+    <div class="result-grid">
+      <div id="ch3-table" class="delta-table"></div>
+      <figure class="figure-card scatter-card">
+        <figcaption class="figure-title">Mỗi điểm là một phương án: càng về góc dưới–trái càng tốt</figcaption>
+        <div id="ch3-scatter"></div>
+      </figure>
+    </div>
+
+    <div id="ch3-mech" class="mechanism"></div>
+    <div id="ch3-caveat" class="caveat"></div>
+  </section>
+
+  <!-- ============ CHƯƠNG 4: BẰNG CHỨNG ============ -->
+  <section id="ch4" class="chapter chapter-evidence" aria-labelledby="ch4-headline">
+    <div class="chapter-head">
+      <p class="kicker"><span class="kicker-num">04</span> Bằng chứng</p>
+      <h2 id="ch4-headline">Số nào cũng truy được về một dòng trong hồ sơ</h2>
+      <p id="ch4-summary" class="lede"></p>
+    </div>
+
+    <div class="evidence-grid">
+      <figure class="figure-card">
+        <figcaption class="figure-title">Nhu cầu, năng lực và tồn đọng theo kỳ</figcaption>
+        <div id="ch4-chart"></div>
+      </figure>
+      <div id="ch4-actions" class="evidence-actions"></div>
+    </div>
+
+    <details class="drill" id="ch4-table-wrap">
+      <summary>Lịch chuyến &amp; chi phí từng chuyến</summary>
+      <div id="ch4-table" class="table-wrap"></div>
+    </details>
+  </section>
+</main>
+
+<footer class="footer">
+  <p id="provenance" class="provenance"></p>
+  <p class="footer-links">
+    <a href="/">Bản kỹ thuật (6 tab)</a>
+    <a href="/references/checklist.md" download>Checklist kiểm tra</a>
+    <a href="/references/huang.pdf" target="_blank" rel="noreferrer">PDF Huang (2019)</a>
+  </p>
+</footer>
+
+<script type="module" src="/story/main.js"></script>
+</body>
+</html>

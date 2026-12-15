@@ -1,0 +1,13 @@
+{
+  "all_five_user_protected_points_unchanged": true,
+  "field_checks": {
+    "server_story_routes": true,
+    "server_story_branch": true,
+    "launch_ASSETS": true,
+    "launch_story_open": true,
+    "index_story_link": true,
+    "README_step_3": true,
+    "CHANGELOG_story": true
+  },
+  "protected_content_sha256": "16347187376981f37ac5cb0ead1c6f83ea49c370ab6407b44439bf17338c70c9"
+}

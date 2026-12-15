@@ -1,0 +1,159 @@
+MathematicalProblemsinEngineering
+(1) Inputthe totalsector capacityS
+(2) Initialize thevalues V0, ∀i∈[1,
+i
+(3) form⟵1 to min(SC,T ·K
+imb
+(4) Vm �vm;
+1 1
+(5) endfor
+(6) total_cap�0;
+(7) fori⟵2 toNC do
+(8) total_cap+�T ·Ki−1;
+imb n
+(9) forj⟵1 toSCdo
+(10) MIN_COST�INF;
+(11) m max�min(j,total_ca
+(12) form⟵0 tom max d
+(13) if(j− m)>T ·Ki t
+imb n
+(14) Continue;
+(15) endif
+(16) ifMIN_COST>Vm +
+i−1
+(17) MIN_COST�Vm +
+(18) Road
+j�m;
+i−1
+i
+(19) endif
+(20) endfor
+(21)
+Vj�MIN_COST;
+i
+(22) endfor
+(23) endfor
+(24) //backtrackoutput results
+(25) j�SC;
+(26) fori⟵NCto1 do
+(27) Ai �j− Road j ;
+w i
+(28) j�Road j ;
+i
+(29) endfor
+ALGORITHM 1: Sector
+representsthemaximumallowednumberofflightsentering
+into sector from COR in one time period.
+i
+To simplify the discussion, the total allocated capacity
+resource Ai of corridor COR is relabeled as N; thus, the
+w i
+corridor capacity resource allocation problem can be for-
+mulatedastheproblemofplacingT − 1bafflesbetweenN
+imb
+numbers,whichisthecombinationoptimizationproblemof
+selectingT − 1fromN+1,and,therehasCT imb −1solutions.
+imb N+1
+In this work, we take the 0-1 combination algorithm to
+search those solutions, and Algorithm 2 shows the overall
+flow of the 0-1 combination algorithm.
+Inline2inAlgorithm2,weinitializethearrayindex[]
+with the size of N+1, and index[i] is the flag that rep-
+resentswhetherthecorrespondingbaffleisplacedornot.
+If index[i]�1, there is a baffle between the i-th number
+andthe(i+1)-thnumber.Otherwise,thei-thnumberand
+the (i+1)-th number are allocated to the same time
+period.
+'ecombinationoptimizationproblemissolvedinlines
+8–26,andthemainstepsof0-1combinationalgorithmare
+listed as follows:
+(1) SetthefirstT − 1numbersofarrayindex[]to1as
+imb
+showninlines4–6,whichcorrespondstoasolution
+(2) Findthefirst1-0combinationofarrayindex[]and
+changeitto0-1combinationasshowninline11–13
+7
+SCandthe numberofcorridorsNC;
+,NC];
+Ki)do
+n
+ap);
+do
+then
++vj−m
+then i
++vj−m
+;
+i
+r_capacity_allocation.
+(3) Moveall1oftheleftof0-1combinationtotheleftof
+array
+Repeat Steps 2 and 3 until the last T − 1 numbers of
+imb
+array index[] are 1.
+Once the 0-1 combination algorithm is finished, we
+can get the candidate strategies set CSi for each corridor
+COR (i�1,...,NC) according to the values of array
+i
+index[].
+Figure 6 shows an example of determining candidate
+strategies CS1 for corridor COR using the 0-1 combi-
+1
+nation algorithm, where A1 �3 and T �3. Firstly, we
+w imb
+define an array index[] with size of 4, and according to
+Steps 4–25 of Algorithm 2, we can find |CS1|�6possible
+solutionsforthecombinationproblemofselectingT − 1
+imb
+from A1 +1, as shown in Figure 6(a). Secondly, for each
+w
+solution,accordingtothevaluesofarrayindex[],wecan
+getthepositionsofbafflesplacedbetweennumbers.Here,
+we take the third solution (“0110”), for example, because
+index[1]�1, and we place a baffle between the first
+number and the second number. Similarly, a baffle is
+placedbetweenthesecondnumberandthethirdnumber
+asshowninFigure6(b).Atlast,wecalculatethenumbers
+betweenadjacentbaffles,andeachnumberrepresentsthe
+maximum allowed number of flights entering into sector
+from COR in one time period.
+i
+2629,
+2019,
+1,
+Downloaded
+from
+https://onlinelibrary.wiley.com/doi/10.1155/2019/6059608
+by
+Readcube
+(Labtiva
+Inc.),
+Wiley
+Online
+Library
+on
+[10/09/2026].
+See
+the
+Terms
+and
+Conditions
+(https://onlinelibrary.wiley.com/terms-and-conditions)
+on
+Wiley
+Online
+Library
+for
+rules
+of
+use;
+OA
+articles
+are
+governed
+by
+the
+applicable
+Creative
+Commons
+License

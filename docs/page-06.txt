@@ -1,0 +1,184 @@
+20:00 20:00 20:00
+f1 20:00 00–15 20:00
+f2 20:07 15–30 20:15
+f3 20:14 30–45 20:30
+20:21 45–60 20:45
+21:00 21:00
+20:28 00–20 21:00
+20:35 20–40 21:20
+20:42 40–60 21:40
+22:00 22:00
+20:49 00–15 22:00
+20:56 15–30 22:15
+21:00
+21:00 30–45 22:30
+21:10 45–60 22:45
+23:00 23:00
+21:20 00–07 23:00
+... ... 23:07
+...
+Table 3:Flight delaycost model.
+Aircrafttype H M L
+Unitdelay costαi (h− 1) 4167 2916 208
+3.2.ComputationofAirTrafficControlLoad. Inthiswork,a
+method similar to [26] is taken to calculate the air traffic
+controlloadLgforcorridorCOR ,whichisdefinedasfollows:
+g
+T
+Lg � 􏽘 imb 􏼐Kg,j+1− Kg,j􏼑 2 . (12)
+w w
+j�1
+What is more, the air traffic control load Lg can also
+representthestrategystability,wherethebiggervalueofLg
+will cause the less strategy stability.
+4.E-MIT
+Given the sector capacity Ct of time period TP (t�1,
+w t
+...,T ) under the convection weather, a three-phase
+imb
+methodisproposedtogeneratetheE-MITstrategyforflights
+with minimization of delay cost and air traffic control load.
+4.1.AllocationofSectorCapacity. Inthiswork,wefirsttake
+the sector capacity of T time periods under convection
+imb
+weatherasawhole,thatis,SC�􏽐T imbCt ;thus,thestrategy
+t�1 w
+generation problem can be regarded as a classic resource
+allocation problem that allocates SC for NC corridors with
+minimization of total delay cost. And, in this work, a dy-
+namical programming-based method is proposed to solve
+this resource allocation problem such that the capacity re-
+sources Ai of each corridor COR, i�1,...,NC, can be
+w i
+determined.
+Figure5showsanexampleofallocatingsectorcapacity,
+wherethesectorhasfourcorridorsandSC�C1 +C2 +C3.
+w w w
+OurgoalistodeterminethecapacityresourcesA1,A2,A3,
+w w w
+and A4.
+w
+If corridor COR is allocated to j resources, we can
+i
+calculate the delay cost
+vj
+for corridor COR as follows:
+i i
+(i) Firstly,accordingtotheequation(8),thetimespan
+of each slot under convection weather and normal
+.....
+6
+t e i Time slots t c i
+K w 1,1 = 4 flights/h
+K w 1,2 = 3 flights/h
+Kw1,3 = 4 flights/h
+Kn1 = 8 flights/h
+Figure4: Exampleofcalculating ti forflight fi.
+c
+MathematicalProblemsinEngineering
+T T
+imb rec
+C W 1 +C W 2 +C W 3 C n ... C n
+COR 1 A W 1 =j K n 1 ... K n 1 V1 j
+COR 2 A W 2 K n 2 ... K n 2 V2 j
+COR 3 A W 3 K n 3 ... K n 3 V3 j
+COR 4 A W 4 K n 4 ... K n 4 V4 j
+Figure5: Exampleof allocatingsectorcapacity.
+condition can be calculated as T ∗τ/j and τ/Ki,
+imb n
+respectively
+(ii) 'en, through the procedures of allocating time
+slotsinSection3.1,thedelaytimeti ofeachflightfi
+d
+can be calculated
+(iii) At last, the delay cost
+vj
+for corridor COR can be
+i i
+calculated according to equation (9)
+LetVj
+betheminimumtotaldelaycostwhenthefirsti
+i
+(1≤i≤NC)corridors,COR ,...,COR,areallocatedtothe
+1 i
+total j resources, which can be calculated according to the
+following two steps:
+(1) 'e first i-1 corridors, COR ,...,COR , are allo-
+1 i−1
+cated to the total m (m≤j) resources
+(2) 'e remaining j− m resources are allocated to
+corridor COR
+i
+'us, the recursive relation formula of dynamical pro-
+gramming can be formulated as follows:
+Vj �min􏼐Vj,Vm +vj−m􏼑. (13)
+i i i−1 i
+Algorithm1givesadetaileddescriptionofthedynamical
+programming-based method to allocate the total sector
+capacity SC for NC corridors.
+Inlines2–5inAlgorithm1,weinitializethevaluesofV0,
+i
+i�1,...,NC, and Vm. From lines 13 to line 15, we check
+1
+whether allocating (j− m) flights of T time periods to
+imb
+corridorCOR willviolatetheconstraint(3).Iftheallocated
+i
+(j− m)flightsmeettheconstraintsandhavelessdelaycost
+than the current cost recorded by MIN_COST, we will
+update the minimum delay cost and record the allocated
+capacity resource for COR in lines 17-18.
+i
+OnceAlgorithm1isfinished,thetotalallocatedcapacity
+resources Ai of T time periods for each corridor COR,
+w imb i
+i�1,...,NC, can be determined as shown in line 27.
+4.2.CandidateStrategiesforaCorridor. Once the total ca-
+pacity resource Ai of T time periods for each corridor
+w imb
+COR(i�1,...,NC) is determined, we will use 0-1 com- i
+binationalgorithmtoallocateAi intoT timeperiodsfor
+w imb
+eachcorridorCOR suchthatthecandidatestrategiessetCSi
+i
+of each corridor can be determined, where a strategy
+soli ∈CSi isanarraywithT numbers,andeachnumber
+j imb
+2629,
+2019,
+1,
+Downloaded
+from
+https://onlinelibrary.wiley.com/doi/10.1155/2019/6059608
+by
+Readcube
+(Labtiva
+Inc.),
+Wiley
+Online
+Library
+on
+[10/09/2026].
+See
+the
+Terms
+and
+Conditions
+(https://onlinelibrary.wiley.com/terms-and-conditions)
+on
+Wiley
+Online
+Library
+for
+rules
+of
+use;
+OA
+articles
+are
+governed
+by the
+applicable
+Creative
+Commons
+License

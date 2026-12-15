@@ -1,0 +1,149 @@
+MathematicalProblemsinEngineering
+1100000
+1000000
+900000
+800000
+700000
+600000
+500000
+25 26 27 28 29 30 31 32 33 34 35
+Three-phase method
+Rate-based method
+Need-based method
+(a)
+250
+200
+150
+100
+50
+0
+25 26 27 28 29 30 31 32 33 34 35
+Three-phase method
+Rate-based method
+Need-based method
+(c)
+Figure9:'ecomparisonresultsof(a)delaycost,(b)thenumberof
+underthe differentsector capacity,where K1 isset to30 andK2 is
+w w
+6.3. Impacts of Sector Capacity on E-MIT. Further to
+demonstrate the effectiveness of the proposed three-phase
+optimization method, we perform the comparison experi-
+ments on different sector capacities of these two time pe-
+riods,whereC1 issetto30andC2 israngedfrom25to35.
+w w
+Figure 9 shows the changing trend of the delay cost, the
+number of affected flights, air traffic control load, and av-
+eragedelaytimewithchangingC2 underthesameC1.Form
+w w
+Figure 9, it can be seen that the proposed three-phase
+methodcangeneratethecontrolstrategywiththeleastdelay
+costandtheleastairtrafficloadwhencomparedtotherate-
+based method and need-based method. And, as shown in
+Figures9(b)and9(d),theproposedthree-phasemethodcan
+achieve the least average delay time with a little more of
+affected flights.
+6.4. Impacts of T on E-MIT. To evaluate the impact of
+imb
+T on the generated strategy E-MIT, we perform the
+imb
+experiments on the test benchmark as shown in Figure 10,
+wherethedurationtimeperiodsofconvectionweatherT
+imb
+ranged from 2 to 5, and in each time period, the sector
+capacity Ct , t�1,...,T , is set to 31.
+w imb
+As shown in Figure 10, with the increasing T , the
+imb
+delay cost and average delay time are increased, which is
+11
+110
+108
+106
+104
+102
+100
+98
+96
+25 26 27 28 29 30 31 32 33 34 35
+Three-phase method
+Rate-based method
+Need-based method
+(b)
+41
+39
+37
+35
+33
+31
+29
+27
+25
+25 26 27 28 29 30 31 32 33 34 35
+Three-phase method
+Rate-based method
+Need-based method
+(d)
+faffectedflights,(c)airtrafficcontrolload,and(d)averagedelaytime
+s rangedfrom25 to35.
+consistentwiththeactualsituation.Whatismore,compared
+with the rate-based method and need-based method, the
+proposedthree-phaseoptimizationmethodcanachievethe
+least delay cost and delay time.
+6.5. Results of the Special Case. In this section, to demon-
+strate the effectiveness of the proposed dynamical pro-
+gramming-based method for the special case, we perform
+experiments with the rate-based method and need-based
+methodasshowninTable6,wherethesectorsin20:00-21:00
+and21:00-22:00areaffectedbytheconvectiveweather,and
+thecorrespondingsectorcapacityofthesetwotimeperiods
+are both set to be 31 flights per hour.
+From Table 6, it can be seen that, compared with the
+proposed DP-based method, the rate-based method and
+need-basedmethodwillspendmore10.2%and7.5%ofdelay
+cost, respectively, which shows the effectiveness of the
+proposed method for the special case. In addition, the
+proposedDP-basedmethodcansavetheaveragedelayAD
+of2.0minutesand1.6minutesonaveragewhencompared
+to the rate-based method and need-based method,
+respectively.
+Inaddition,wealsocomparetheDP-basedmethodwith
+the proposed three-phase method as shown in Table 7. In
+2629,
+2019,
+1,
+Downloaded
+from
+https://onlinelibrary.wiley.com/doi/10.1155/2019/6059608
+by
+Readcube
+(Labtiva
+Inc.),
+Wiley
+Online
+Library
+on
+[10/09/2026].
+See
+the
+Terms
+and
+Conditions
+(https://onlinelibrary.wiley.com/terms-and-conditions)
+on
+Wiley
+Online
+Library
+for
+rules
+of
+use;
+OA
+articles
+are
+governed
+by
+the
+applicable
+Creative
+Commons
+License

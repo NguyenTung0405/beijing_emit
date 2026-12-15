@@ -1,0 +1,6 @@
+{
+  "http_status": 429,
+  "response": {
+    "error": "Bộ giải đang tính; hãy đợi lần chạy hiện tại."
+  }
+}

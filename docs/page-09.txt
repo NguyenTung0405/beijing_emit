@@ -1,0 +1,179 @@
+MathematicalProblemsinEngineering
+whereCostg andLg arethedelaycostandairtrafficcontrol
+loadifcorridorCOR usesthestrategythatnodeurepresents.
+g
+Figure 7 shows an example of a directed search graph
+G (V,E).
+s
+'us, the optimal strategies for each corridor can be
+determined by finding the shortest path from s to t on
+G (V,E), and each node represents a strategy.
+s
+Tospeedupthesearchprocedureofthestrategiesforall
+corridors with minimization of the total delay cost and air
+traffic control load, we propose a modified shortest path
+algorithm based on the backtracking method [30] to select
+the allocation solution for each corridor while meeting the
+constraint that the corridor capacity of each time period
+cannot exceed the corresponding normal level, Ki,j<Ki.
+w n
+Once the modified shortest path algorithm [30] is fin-
+ished,eachnodeinthereturnedshortestpathrepresentsthe
+best solution, that is, Ki,j, 1≤i≤NC, 1≤j≤T . And,
+w imb
+according to formula (5), we can determine the minimal
+timeintervalti,j
+betweeneverytwoadjacentflightsfromthe
+int
+same corridor COR and time period TP .
+i j
+5.A Special Case
+Inthissection,weconsiderasituationthattheinputsector
+capacities of the T time periods are the same, that is,
+imb
+C1
+w
+�C2
+w
+�···�CT wimb, and the generated strategies of dif-
+ferenttimeperiodsforacorridorarealsosame(thatis,fora
+corridor COR
+i
+, Ki
+w
+,1 �Ki
+w
+,2 �,···,�Ki
+w
+,T imb).
+Figure8showsanexampleofaspecialcase.Forthiscase,
+ifthestrategyofatimeperiodTP foreachcorridor,thatis,
+t
+Ki,t,i�1,...,NC,isgiven,thedelaycostCostiforcorridor
+w
+COR, i�1,...,NC, can be determined.
+i
+'us, this special case can be solved by allocating the
+sector capacity resource C1 into NC corridors with mini-
+w
+mization of total delay cost. And, a dynamical program-
+ming-based method similar to Section 4.1 is used to solve
+this special case.
+6.Experiments
+6.1. Experimental Setup. 'e proposed method has been
+implemented in C language on a Linux 64bit workstation
+(Intel 2.4GHz, 256GB RAM).
+To explore the effectiveness of the proposed algorithm,
+we construct a case benchmark by referring to the typical
+operatingdayofsector06intheterminalareaofBeijingas
+shown in Table 4, which has four corridors, COR , COR ,
+1 2
+COR , and COR , and the sector capacity C is 48 in one
+3 4 n
+time period under normal condition.
+InTable4,thefirstrowNOCrepresentsthemaximum
+allowednumberofflightsKi acrossthecorridorCOR ina
+n i
+time period under normal conditions. 'e other rows list
+the traffic flows from each direction across a corridor in
+different time periods, where the used corridors of flights
+are predetermined and the sequence of flights are kept
+unchanged. In addition, the aircraft type, the estimated
+arrival time of aircraft and the type of passengers are also
+given.
+9
+s
+sol 1,1 sol 1,2 .... sol 1,|CS1| T se h t e C c S a 1 n o d f i d C a O te R strategies
+1
+sol 2,1 sol 2,2 .... sol 2,|CS2| T se h t e C c S a 2 n o d f i d C a O te R strategies
+2
+sol 3,1 .... sol 3,|CS3| T se h t e C c S a 3 n o d f i d C a O te R strategies
+3
+t
+Figure7: Exampleofadirected searchgraphG(V,E). s
+T T
+imb rec
+C w 1 C w 2 C w 3 C n ... C n
+COR 1 K W 1,1 K W 1,2 K W 1,3 K n 1 ... K n 1 Cost1
+COR 2 K W 2,1 K W 2,2 K W 2,3 K n 2 ... K n 2 Cost2
+COR 3 K3,1 K3,2 K3,3 K3 ... K3 Cost3
+W W W n n
+COR 4 K W 4,1 K W 4,2 K W 4,3 K n 4 ... K n 4 Cost4
+Figure8: An exampleofthe special case.
+6.2.ResultsandAnalysis. Toexploretheeffectivenessofthe
+proposed generalized method, we perform two other
+methods,rate-basedmethodandneed-basedmethod,which
+are often used in the actual control practice:
+(i) Rate-basedmethod:basedonthedescendingratioof
+capacity in time period TP (j�1,...,T ), λ �
+j imb j
+Cj/C (λ <1), the maximum allowed number of
+w n j
+flightsKi,jofcorridorCOR intimeperiodTP isset
+w i j
+λ ·Ki.
+j n
+(ii) Need-basedmethod:letβ betheratethatthetraffic
+i,j
+flows of corridor COR to the total flows of NC i
+corridors in time period TP . 'at is, for each time
+j
+period TP , 􏽐NCβ �1, the capacity Ki,j is set
+j i�1 i,j w
+β ·Ki.
+i,j n
+Asabaselinesituation,wesolvetheresourceallocation
+problem using an integer linear programming (“ILP”), and
+the manual in the study of Gurobi [31] is used as the ILP
+solver to find the optimal solution.
+Inexperiments,wesetT �2;thatis,thesectorin20:
+imb
+00-21:00 and 21:00-22:00 are affected by the convective
+weather.And,thesectorcapacitiesofthesetwotimeperiods,
+C1 and C2, are assumed to be 24 and 28 flights per hour,
+w w
+respectively.
+Table5showstheexperimentalresults.AFrepresentsthe
+numberofaffectedflights,whoseestimatedtimeoftakeoffti
+e
+is not equal to the calculated time of takeoff ti. 'e total
+c
+delay time TD is defined as follows:
+2629,
+2019,
+1,
+Downloaded
+from
+https://onlinelibrary.wiley.com/doi/10.1155/2019/6059608
+by
+Readcube
+(Labtiva
+Inc.),
+Wiley
+Online
+Library
+on
+[10/09/2026].
+See the
+Terms
+and
+Conditions
+(https://onlinelibrary.wiley.com/terms-and-conditions)
+on
+Wiley
+Online
+Library
+for
+rules
+of
+use;
+OA
+articles
+are
+governed
+by
+the
+applicable
+Creative
+Commons
+License

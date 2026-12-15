@@ -1,0 +1,11 @@
+{
+  "data": [],
+  "meta": {
+    "total": 0,
+    "totalPages": 0,
+    "page": 1
+  },
+  "links": {
+    "self": "https://api.datacite.org/dois?query=%22Generalized%20Method%20of%20Modeling%20Minute%22&page%5Bsize%5D=25"
+  }
+}

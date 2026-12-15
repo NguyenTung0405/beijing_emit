@@ -1,0 +1,298 @@
+{
+  "schema": "tsn-public-source-audit-v1",
+  "research_date_local": "2026-10-22",
+  "timezone": "Asia/Saigon",
+  "created_at_utc": "2026-10-22T12:50:43.861765+00:00",
+  "scope": "Official public-source review, not an implemented TSN scenario or validated operational model",
+  "status": "public_structure_sourced_operational_inputs_not_established",
+  "current_aip": {
+    "effective": "2026-10-01",
+    "published": "2026-09-03",
+    "next_effective": "2026-10-29",
+    "next_not_yet_effective_on_research_date": true
+  },
+  "supplement_chain": [
+    {
+      "id": "26/25",
+      "effective": "2025-11-27",
+      "listed_in_current_gen0_3_as": "26/2025",
+      "validity": "PERM",
+      "role": "TMA sectorization; replaces base ENR pages; runway-dependent volumes"
+    },
+    {
+      "id": "27/25",
+      "effective": "2025-11-27",
+      "listed_in_current_gen0_3_as": "27/2025",
+      "validity": "PERM",
+      "role": "Withdraws old STAR and RNAV1 Point Merge coordinate pages; replacement procedures"
+    },
+    {
+      "id": "11/26",
+      "effective": "2026-02-12",
+      "listed_in_current_gen0_3_as": "11/2026",
+      "validity": "PERM",
+      "role": "Amends selected SUP27/25 charts and descriptions; other contents unchanged"
+    }
+  ],
+  "data_status": {
+    "dated_airspace_structure": "official_sources_found",
+    "star_and_waypoint_publications": "official_sources_found_pending_study_scope_mapping",
+    "tmc_entry_transfer_mapping": "not_established",
+    "normal_tmc_capacity": "not_established",
+    "corridor_capacities": "not_established",
+    "reduced_tmc_capacity_time_series": "not_established",
+    "per_corridor_period_demand": "not_established",
+    "per_flight_times_routes_types_passengers": "not_established",
+    "historical_airport_hourly_slots": "public_table_archived_not_tmc_demand",
+    "operational_validation": "not_established",
+    "tsn_specific_cost_calibration": "not_established_Huang_coefficients_remain_research_reference"
+  },
+  "operational_model_values": {
+    "normal_capacity": null,
+    "corridor_normal_capacities": null,
+    "reduced_capacities": null,
+    "flight_input": null
+  },
+  "distinctions": [
+    "Airport runway/slot capacity is not TMC sector capacity or entry-flow capacity.",
+    "STAR origin/end or merge point is not automatically a TMC boundary or handoff point.",
+    "Airport slot counts are not observed per-flight sector demand.",
+    "Published geometry does not prove actual Long Thanh operational status.",
+    "No ETOT/EOBT/landing/sector-entry time conversion has been invented.",
+    "No full current NOTAM review; no claim of universal source absence.",
+    "Combining2025airportslots with2026airspace is a declared synthetic case, not replay of a historical operational day."
+  ],
+  "boundary_conditions": {
+    "no_product_changes": true,
+    "no_login_or_external_correspondence": true,
+    "synthetic_values_generated": false,
+    "s06_core_unchanged": true
+  },
+  "core_checks": {
+    "model.py": {
+      "sha256": "9e82e4f473de3fcf721d4e1d6666e9c96dc0d9aac408dc80dc8812762778b6de",
+      "unchanged": true
+    },
+    "solver.py": {
+      "sha256": "b6d810f914b9aa1943b4fc54a9cc463acb2d8ca08e30f4d271a29d4f70709b1e",
+      "unchanged": true
+    },
+    "verifier.py": {
+      "sha256": "ee80db968a1f872cc558e6f7a613c6a94322a1ffaf8ba9a9029774880b1d305a",
+      "unchanged": true
+    },
+    "scenarios.py": {
+      "sha256": "60917c7aedafdd324004656ae4edcdff5cdbaf4245cda2cc2437452c511812c0",
+      "unchanged": true
+    }
+  },
+  "archive_checks": [
+    {
+      "id": "history",
+      "file": "beijing_emit/evidence/tsn-public-2026-10-22/history-en-GB.html",
+      "exists": true,
+      "sha_matches": true,
+      "bytes_match": true
+    },
+    {
+      "id": "cover-2026-10-01",
+      "file": "beijing_emit/evidence/tsn-public-2026-10-22/cover-2026-10-01.html",
+      "exists": true,
+      "sha_matches": true,
+      "bytes_match": true
+    },
+    {
+      "id": "enr2-1-2026-10-01",
+      "file": "beijing_emit/evidence/tsn-public-2026-10-22/enr2-1-2026-10-01.html",
+      "exists": true,
+      "sha_matches": true,
+      "bytes_match": true
+    },
+    {
+      "id": "enr1-9-2026-10-01",
+      "file": "beijing_emit/evidence/tsn-public-2026-10-22/enr1-9-2026-10-01.html",
+      "exists": true,
+      "sha_matches": true,
+      "bytes_match": true
+    },
+    {
+      "id": "vvts-2026-10-01-vi",
+      "file": "beijing_emit/evidence/tsn-public-2026-10-22/vvts-2026-10-01-vi.html",
+      "exists": true,
+      "sha_matches": true,
+      "bytes_match": true
+    },
+    {
+      "id": "sup26-25",
+      "file": "beijing_emit/evidence/tsn-public-2026-10-22/SUP_26-25_effective_2025-11-27.pdf",
+      "exists": true,
+      "sha_matches": true,
+      "bytes_match": true
+    },
+    {
+      "id": "aim-home",
+      "file": "beijing_emit/evidence/tsn-public-2026-10-22/aim-home.html",
+      "exists": true,
+      "sha_matches": true,
+      "bytes_match": true
+    },
+    {
+      "id": "gen0-3-oct",
+      "file": "beijing_emit/evidence/tsn-public-2026-10-22/gen0-3-2026-10-01.html",
+      "exists": true,
+      "sha_matches": true,
+      "bytes_match": true
+    },
+    {
+      "id": "sup26-html",
+      "file": "beijing_emit/evidence/tsn-public-2026-10-22/sup26-25-vi.html",
+      "exists": true,
+      "sha_matches": true,
+      "bytes_match": true
+    },
+    {
+      "id": "sup27-html",
+      "file": "beijing_emit/evidence/tsn-public-2026-10-22/sup27-25-en.html",
+      "exists": true,
+      "sha_matches": true,
+      "bytes_match": true
+    },
+    {
+      "id": "sup11-html",
+      "file": "beijing_emit/evidence/tsn-public-2026-10-22/sup11-26-en.html",
+      "exists": true,
+      "sha_matches": true,
+      "bytes_match": true
+    },
+    {
+      "id": "sup-catalog",
+      "file": "beijing_emit/evidence/tsn-public-2026-10-22/sup-catalog.html",
+      "exists": true,
+      "sha_matches": true,
+      "bytes_match": true
+    },
+    {
+      "id": "caav-capacity-2026-07-15",
+      "file": "beijing_emit/evidence/tsn-public-2026-10-22/caav-capacity-2026-07-15.html",
+      "exists": true,
+      "sha_matches": true,
+      "bytes_match": true
+    },
+    {
+      "id": "caav-slot-release-2025-11-06",
+      "file": "beijing_emit/evidence/tsn-public-2026-10-22/caav-slot-release-2025-11-06.html",
+      "exists": true,
+      "sha_matches": true,
+      "bytes_match": true
+    },
+    {
+      "id": "caav-slot-w25-sgn",
+      "file": "beijing_emit/evidence/tsn-public-2026-10-22/CAAV_SGN_confirmed_slots_W25_2025-10-27.pdf",
+      "exists": true,
+      "sha_matches": true,
+      "bytes_match": true
+    },
+    {
+      "id": "sup27-pdf",
+      "file": "beijing_emit/evidence/tsn-public-2026-10-22/SUP_27-25_effective_2025-11-27.pdf",
+      "exists": true,
+      "sha_matches": true,
+      "bytes_match": true
+    },
+    {
+      "id": "sup11-pdf",
+      "file": "beijing_emit/evidence/tsn-public-2026-10-22/SUP_11-26_effective_2026-02-12.pdf",
+      "exists": true,
+      "sha_matches": true,
+      "bytes_match": true
+    }
+  ],
+  "all_archive_checks_pass": true,
+  "manifest": "retrieval-manifest.json",
+  "report": "../../docs/NGUON_TSN_TMC_2026-10-22.md",
+  "visual_evidence": [
+    {
+      "file": "beijing_emit/evidence/tsn-public-2026-10-22/visual/slot-page-1.png",
+      "sha256": "66a364388e1cf2a6e9d9761723cb8b394d3f3da5bac6cdcfdebdf129801e24d5"
+    },
+    {
+      "file": "beijing_emit/evidence/tsn-public-2026-10-22/visual/sup-page-1-1.png",
+      "sha256": "3ea222a5220c897047c61d5873f67e9b2a0466db0d9f05b4e9b0a46545e8ad63"
+    },
+    {
+      "file": "beijing_emit/evidence/tsn-public-2026-10-22/visual/sup-page-5-5.png",
+      "sha256": "92623dad583628750bd95d4e4e4de559bfac392c354653e5b6300cdc68305301"
+    },
+    {
+      "file": "beijing_emit/evidence/tsn-public-2026-10-22/visual/sup-page-7-7.png",
+      "sha256": "602a92ef0452aa8ffb23df20f555c42db3a3af96c979955b4423abaee6ef2f51"
+    },
+    {
+      "file": "beijing_emit/evidence/tsn-public-2026-10-22/visual/sup-page-8-8.png",
+      "sha256": "06ae7b02ab5f8cc47e5cf2b79e73c8f729ac46951b091db0e808acc8e2623378"
+    },
+    {
+      "file": "beijing_emit/evidence/tsn-public-2026-10-22/visual/SUP_11-26_page_10.png",
+      "sha256": "b618e1964298b75be604e4e4509cf52a5cea82a680cf73c9c03aee4299e41048"
+    },
+    {
+      "file": "beijing_emit/evidence/tsn-public-2026-10-22/visual/SUP_11-26_page_7.png",
+      "sha256": "55c74f1d65ec41a235bb56b98ab421d6827a834136387cfcc6daed145c2c6701"
+    },
+    {
+      "file": "beijing_emit/evidence/tsn-public-2026-10-22/visual/SUP_11-26_page_8.png",
+      "sha256": "719750318c9b46c9c9ab0f8e11e3881ee5676924010141329e67a8552eea1bc5"
+    },
+    {
+      "file": "beijing_emit/evidence/tsn-public-2026-10-22/visual/SUP_11-26_page_9.png",
+      "sha256": "2ecc7afd0ffd3939bc64fcd17873847e3938edbc8c9a4de6aabc76c5a7671ef9"
+    },
+    {
+      "file": "beijing_emit/evidence/tsn-public-2026-10-22/visual/SUP_27-25_page_70.png",
+      "sha256": "1233b99fd791c9f4b5311440d2f9a22c0533eba4b73a1fad426f59545e629e45"
+    },
+    {
+      "file": "beijing_emit/evidence/tsn-public-2026-10-22/visual/SUP_27-25_page_71.png",
+      "sha256": "a23f4e2a50641d41f6d8c400940224ef63600feb4aa5199f1b17594ad8051ede"
+    },
+    {
+      "file": "beijing_emit/evidence/tsn-public-2026-10-22/visual/SUP_27-25_page_72.png",
+      "sha256": "ccccdd167764a99ff3f0d7db9f60db98902e256032bb2eaebf229998b1157e87"
+    },
+    {
+      "file": "beijing_emit/evidence/tsn-public-2026-10-22/visual/SUP_27-25_page_73.png",
+      "sha256": "4cd63b407bd685a1b28e909ecf98124d273e4b17c800e1faf9b4b6d0ab99c553"
+    },
+    {
+      "file": "beijing_emit/evidence/tsn-public-2026-10-22/visual/SUP_27-25_page_77.png",
+      "sha256": "d80d5bf2b9ae1435274ddfc7e4beb0e8818d8232fb677cdda546f63f92f93d4f"
+    },
+    {
+      "file": "beijing_emit/evidence/tsn-public-2026-10-22/visual/SUP_27-25_page_78.png",
+      "sha256": "1bf7504d1ddc9fa19533df9c4d67309438dd3a69d4c573cecf696775fe3d6768"
+    },
+    {
+      "file": "beijing_emit/evidence/tsn-public-2026-10-22/visual/SUP_27-25_page_81.png",
+      "sha256": "67e45344e9943ff50821c6c44aca2b036b8acac26676f94445c9e43dd88b9e3a"
+    },
+    {
+      "file": "beijing_emit/evidence/tsn-public-2026-10-22/visual/SUP_27-25_page_84.png",
+      "sha256": "96839f7f4adeb8f53a28ad1deed69bb8713c5594ce350cc0fc1b1aaf124fddd0"
+    },
+    {
+      "file": "beijing_emit/evidence/tsn-public-2026-10-22/visual/SUP_27-25_page_88.png",
+      "sha256": "82c390d232825ee6e1cdc1cd8c4c3ff91763bc4e79976b88db97c7c4be599735"
+    },
+    {
+      "file": "beijing_emit/evidence/tsn-public-2026-10-22/visual/SUP_27-25_page_91.png",
+      "sha256": "565810743b9314c35660647a5fba9335b87cdd579af993cc1a36b9657164d6a1"
+    }
+  ],
+  "report_sha256": "6dc745f3b1782c56519a7a3c6e7474c102fa5822e3e1969c9fea5cc54ad221ad",
+  "final_checks": {
+    "archive_hashes_pass": true,
+    "archive_count": 17,
+    "report_local_links_pass": true,
+    "no_placeholders": true
+  }
+}

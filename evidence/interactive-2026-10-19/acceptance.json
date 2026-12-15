@@ -1,0 +1,129 @@
+{
+  "status": "pass_automated_api_and_real_edge_headless",
+  "app_version": "0.1.3-GVHD",
+  "scientific_core_unchanged": true,
+  "protected_core_sha256": {
+    "model.py": "9e82e4f473de3fcf721d4e1d6666e9c96dc0d9aac408dc80dc8812762778b6de",
+    "solver.py": "b6d810f914b9aa1943b4fc54a9cc463acb2d8ca08e30f4d271a29d4f70709b1e",
+    "verifier.py": "ee80db968a1f872cc558e6f7a613c6a94322a1ffaf8ba9a9029774880b1d305a",
+    "scenarios.py": "60917c7aedafdd324004656ae4edcdff5cdbaf4245cda2cc2437452c511812c0"
+  },
+  "all_six_full_results_equal_accepted_v012_ui": true,
+  "tests": {
+    "command": "python -m unittest discover -s beijing_emit/tests -v",
+    "python": "3.14.7",
+    "run": 83,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "elapsed_seconds": 15.196,
+    "original_existing": 55,
+    "new_auto_run": 3,
+    "new_api_audit": 3,
+    "concurrent_external_story": 22,
+    "log": "unittest-final.txt"
+  },
+  "direct_http_audit": {
+    "fresh_successful_runs": 13,
+    "production_phase_calls_per_success": 1,
+    "manual_S02_exact_check": true,
+    "invalid_http_status": 422,
+    "busy_http_status": 429,
+    "details": "api/summary.json"
+  },
+  "launcher": {
+    "exact_bundled_python_live_server_checked": true,
+    "details": "launcher.json"
+  },
+  "browser": {
+    "name": "Microsoft Edge (headless)",
+    "version": "155.0.4283.45",
+    "checks": 19,
+    "passed_checks": 19,
+    "genuine_api_runs": 19,
+    "all_http_statuses_200": true,
+    "max_run_requests_in_flight": 1,
+    "max_open_http_transports": 1,
+    "page_errors": 0,
+    "console_errors": 0,
+    "external_page_request_attempts": 0,
+    "viewports": [
+      [
+        1920,
+        1080
+      ],
+      [
+        1366,
+        768
+      ]
+    ],
+    "screenshot_count": 11,
+    "details": "browser/browser-report.json",
+    "limitations": [
+      "Headless Microsoft Edge uses the installed rendering engine; no visible desktop window or human visual approval is implied.",
+      "Page resource requests are restricted to the loopback server. This verifies operation without external web assets; it does not disable or audit operating-system or browser background network traffic.",
+      "The deliberate race delays delivery of one real request. The backend response and all displayed schedules are computed by the production Python API."
+    ],
+    "source_unchanged_during_test": true,
+    "source_sha256": {
+      "web/academy.js": "84a24368dd0ecdc95d3cd6406a417936108c8e794f4604e876a9ee2f8f594f0a",
+      "web/app.js": "8edbbade0652ae5f5f3c7d0041d2e06338ddc83868cc0a7ade02e99090d13002",
+      "web/controls.js": "9047e8b134a0ea4550aec0ee0edb022d7e2235df5782fd4a348e827a3f1b9877",
+      "web/index.html": "5deab68b0142de1117a2fa0c94f41a147994264b31d8a61ed40d3153e4797ba7",
+      "web/playback.js": "afd3afc2e6b74315b3b316f97c9c77dc351a2d9cf37d5850e6a73fb4761697f5",
+      "web/problem.js": "e2bfdcbf1ce9ff8e6ed9e48cab3416494f3e2e692d0b90223e37e525b366c36e",
+      "web/simulation-view.js": "b827f06980520311f81c0bbd1030f3895b77aea29c3869552284e233729834b8",
+      "web/story.html": "2f58c01387155b7f742b044b7c8dd609ca6fb35fb9fbb7786954120dbaead59b",
+      "web/styles.css": "71131526c44ea4be225eec5d4dfd0f6ad1034f90153d42a018f59d1797198340",
+      "server.py": "cd0e9981e46bf5ff2ce1c91ef89e6869e0cf7301ccb6e0718b54690e808977ae",
+      "solver.py": "b6d810f914b9aa1943b4fc54a9cc463acb2d8ca08e30f4d271a29d4f70709b1e",
+      "model.py": "9e82e4f473de3fcf721d4e1d6666e9c96dc0d9aac408dc80dc8812762778b6de",
+      "verifier.py": "ee80db968a1f872cc558e6f7a613c6a94322a1ffaf8ba9a9029774880b1d305a",
+      "scenarios.py": "60917c7aedafdd324004656ae4edcdff5cdbaf4245cda2cc2437452c511812c0",
+      "teaching.py": "dfa4283c5af39f4447456dc85092755711ae8d973e9c8ffb69ecbd3b43522cd6",
+      "tests/browser_interactive.cjs": "b5259c471a22a2f82607cad4ed16e5339a63e5c7d689c61e831978d992f94b69"
+    },
+    "screenshot_sha256": {
+      "edge-1920x1080-s02-top.png": "32fbf54054bb24442d44e19b937cc8db25743fd75ca801a3564381469733ef38",
+      "edge-1920x1080-s02-full.png": "599194c876b6f4004d343daacdabe4bdeceed49162b7b9a2c8ab307946cc3d89",
+      "edge-s02-subset4-capacity2.png": "5121c7d8317dbbfa3328db999fdaefee80efd0224e4cd3abfbfad1b2b942eab5",
+      "edge-invalid-json.png": "29fd7cb185baed52bcef879da2d1c12a133d51ede6cba3d304e2c35f546956e5",
+      "edge-s03-tradeoff-full.png": "16097af6ce202205305bfaacf97022916a8d58ffb2032dcc3de726adc9b9aaad",
+      "edge-s05-no-candidates-full.png": "318d53bead3ecb471285fbc6878695cd2ecc3b0ac6208076d8a0596c07be0830",
+      "edge-s06-recovery-full.png": "2414df9f95ec35af2877a4672d57a1bfca63ae82e67f3ede9a7a01d2bffb0ce8",
+      "edge-1920x1080-final-top.png": "32fbf54054bb24442d44e19b937cc8db25743fd75ca801a3564381469733ef38",
+      "edge-1920x1080-final-full.png": "3bf246795b6475030722eeb3899bc1cdc6a15496f2e2e2bfee62c88c75ed5884",
+      "edge-1366x768-final-top.png": "1cab36222898e10d16018bf8f0b37dd66bf8cf09ae37b966ce89d57c93277792",
+      "edge-1366x768-final-full.png": "47ad2e816cd5ceddbb43d868ecfc6dd04df416876498fe21a17d108ac380df69"
+    }
+  },
+  "preservation": {
+    "archives": [
+      {
+        "path": "BAN_LUU\\v0.1.2-ui\\beijing_emit-0.1.2-ui.zip",
+        "sha256": "11422ad5fcab8b2258ae95ca8ccc0e30000a349f5b3987c5bf82307aa5b38448",
+        "matches_original_sidecar": true
+      },
+      {
+        "path": "BAN_LUU\\v0.1.3-GVHD\\beijing_emit-0.1.3-GVHD.zip",
+        "sha256": "fe6e80fe55a9bba8e4ffe3cde1cd87a6eb5fc03e35b23d5d301555e7411e0804",
+        "matches_original_sidecar": true
+      }
+    ],
+    "snapshot": {
+      "path": "BAN_LUU\\v0.1.3-GVHD-before-interactive-2026-10-19\\beijing_emit-original.zip",
+      "sha256": "6e0603ecfe4b84e27b53aa5f2cf1ed70d25d10b289b58b7acc89697ae0766272",
+      "all_original_source_manifest_entries_match": true,
+      "entries_checked": 63
+    },
+    "scientific_core_sha256": {
+      "model.py": "9e82e4f473de3fcf721d4e1d6666e9c96dc0d9aac408dc80dc8812762778b6de",
+      "solver.py": "b6d810f914b9aa1943b4fc54a9cc463acb2d8ca08e30f4d271a29d4f70709b1e",
+      "verifier.py": "ee80db968a1f872cc558e6f7a613c6a94322a1ffaf8ba9a9029774880b1d305a",
+      "scenarios.py": "60917c7aedafdd324004656ae4edcdff5cdbaf4245cda2cc2437452c511812c0"
+    }
+  },
+  "manual_acceptance": "Visible Edge and physical keyboard/mouse/projector/export workflows remain in CHECKLIST_EDGE_TUONG_TAC_2026-10-19.md. Headless engine and screenshot acceptance have been performed.",
+  "concurrent_workspace_changes": "Lớp /story do DeepSeek được giữ nguyên theo 5 điểm người dùng khóa; không thay route story, nhánh static story, story assets/default destination, header link, README bước 3 hoặc mục CHANGELOG 0.1.4-story.",
+  "generated_at_unix": 1792421825.6125424
+}

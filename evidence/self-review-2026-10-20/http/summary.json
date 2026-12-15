@@ -1,0 +1,28 @@
+{
+  "status": "pass",
+  "scope": "Real HTTP API, not visual/browser acceptance.",
+  "base_url": "http://127.0.0.1:50475",
+  "server_stopped_after_audit": true,
+  "python": "3.14.7",
+  "call_counter_method": "unittest.mock wraps delegate unchanged production functions; no stored responses or solver substitution.",
+  "production_call_counts": {
+    "run": 14,
+    "phase1": 13,
+    "phase2": 13,
+    "phase3": 13,
+    "verifier": 13
+  },
+  "successful_fresh_runs": 13,
+  "invalid_http_status": 422,
+  "busy_http_status": 429,
+  "all_six_results_equal_accepted_baseline": true,
+  "same_input_recomputed_with_identical_results": true,
+  "independent_hand_reference_matches": true,
+  "protected_core_sha256": {
+    "model.py": "9e82e4f473de3fcf721d4e1d6666e9c96dc0d9aac408dc80dc8812762778b6de",
+    "solver.py": "b6d810f914b9aa1943b4fc54a9cc463acb2d8ca08e30f4d271a29d4f70709b1e",
+    "verifier.py": "ee80db968a1f872cc558e6f7a613c6a94322a1ffaf8ba9a9029774880b1d305a",
+    "scenarios.py": "60917c7aedafdd324004656ae4edcdff5cdbaf4245cda2cc2437452c511812c0"
+  },
+  "generated_at_unix": 1792509477.090914
+}

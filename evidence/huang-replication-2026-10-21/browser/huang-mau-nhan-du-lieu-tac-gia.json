@@ -1,0 +1,51 @@
+{
+  "schema_version": "huang-replication-v1",
+  "scenario": {
+    "id": "huang-original-intake",
+    "name": "Hồ sơ Huang chưa đủ dữ liệu",
+    "tau": 60,
+    "start_hour": 20,
+    "normal_capacity": 48,
+    "corridors": [
+      {
+        "id": "COR1",
+        "normal": 16
+      },
+      {
+        "id": "COR2",
+        "normal": 12
+      },
+      {
+        "id": "COR3",
+        "normal": 15
+      },
+      {
+        "id": "COR4",
+        "normal": 5
+      }
+    ],
+    "capacities": [
+      24,
+      28
+    ],
+    "data_periods": 6,
+    "alpha": null,
+    "beta": null,
+    "flights": [],
+    "source": "Chưa có dữ liệu cấp chuyến được xác thực",
+    "note": "Điền từ nguồn có bằng chứng; không tự tạo ETOT, loại tàu bay hoặc hành khách.",
+    "profile": "equations-v1"
+  },
+  "provenance": {
+    "kind": "unknown",
+    "source_reference": "",
+    "author_data_confirmed": false,
+    "evidence": [],
+    "conventions": {}
+  },
+  "notes": [
+    "Mẫu tiếp nhận cố ý chưa hoàn chỉnh: flights rỗng, alpha/beta chưa biết.",
+    "Các giá trị cấu hình đã điền lấy từ Bảng 4–5; profile là mô hình hiện tại.",
+    "Khai báo nguồn hoặc đổi author_data_confirmed không tự xác thực dữ liệu tác giả."
+  ]
+}

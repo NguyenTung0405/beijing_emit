@@ -1,0 +1,69 @@
+{
+  "kind": "source-level DOM shim + live HTTP; no browser/layout engine",
+  "checks": [
+    "S02 preview 7/5/3/+2",
+    "subset edit invalidates result/comparison/trace",
+    "same-input recompute repopulates cleared inspector",
+    "playback one real second at 1x = one simulated second",
+    "manual quota computed by API; edit clears output; invalid sum rejected",
+    "S03 DP cell uses real pooled API exact cost",
+    "baffle stepping and path inspection use backend trace",
+    "S03 losing metrics/oracle; selection and method switch preserve clock",
+    "S05 empty E-MIT still exposes valid baselines and explanatory trace",
+    "S06 recovery ledger matches backend",
+    "capacity edit invalidates results; learn/research mode switches",
+    "invalid JSON clears preview and results",
+    "in-flight result discarded after input revision"
+  ],
+  "requests": [
+    {
+      "path": "/api/scenarios",
+      "status": 200
+    },
+    {
+      "path": "/api/research-notes",
+      "status": 200
+    },
+    {
+      "path": "/api/run",
+      "status": 200
+    },
+    {
+      "path": "/api/run",
+      "status": 200
+    },
+    {
+      "path": "/api/run",
+      "status": 200
+    },
+    {
+      "path": "/api/evaluate-quota",
+      "status": 200
+    },
+    {
+      "path": "/api/evaluate-quota",
+      "status": 422
+    },
+    {
+      "path": "/api/run",
+      "status": 200
+    },
+    {
+      "path": "/api/value-probe",
+      "status": 200
+    },
+    {
+      "path": "/api/run",
+      "status": 200
+    },
+    {
+      "path": "/api/run",
+      "status": 200
+    },
+    {
+      "path": "/api/run",
+      "status": 200
+    }
+  ],
+  "visual_acceptance": false
+}

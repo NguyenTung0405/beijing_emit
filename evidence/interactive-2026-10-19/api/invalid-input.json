@@ -1,0 +1,7 @@
+{
+  "http_status": 422,
+  "response": {
+    "error": "Chỉ hỗ trợ hồ sơ đã chốt equations-v1.",
+    "status": "invalid_or_infeasible_input"
+  }
+}

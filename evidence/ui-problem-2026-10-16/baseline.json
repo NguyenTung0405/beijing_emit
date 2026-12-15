@@ -1,0 +1,15 @@
+{
+  "tag": "v0.1.2",
+  "commit": "947257edf81bbf82cf705c6779681aff9c074c36",
+  "zip_sha256": "997edc9e44fa2c90f31c03216af6ad943ad6ee960a69099e7d60e8413619b1ed",
+  "core_sha256": {
+    "model.py": "9e82e4f473de3fcf721d4e1d6666e9c96dc0d9aac408dc80dc8812762778b6de",
+    "solver.py": "b6d810f914b9aa1943b4fc54a9cc463acb2d8ca08e30f4d271a29d4f70709b1e",
+    "verifier.py": "ee80db968a1f872cc558e6f7a613c6a94322a1ffaf8ba9a9029774880b1d305a",
+    "scenarios.py": "60917c7aedafdd324004656ae4edcdff5cdbaf4245cda2cc2437452c511812c0"
+  },
+  "source_notes": {
+    "NOTE_CODEX_LAM_RO_BAI_TOAN_MO_PHONG_V012.md": "e982beb21b541b9e9e60aea64831c7a0f3aa0cc22d3c90fd718cbc7080924846",
+    "NOTE_CODEX_THEM_KHOI_TOM_TAT_BAI_TOAN_UI.md": "28ed1a77496d988a943bbcfc7ac3f301d218d892d9d96d0c5de7b68a17568c20"
+  }
+}

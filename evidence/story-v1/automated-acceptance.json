@@ -1,0 +1,22 @@
+{
+  "generated_at": "2026-10-19T22:16:26",
+  "surface": "/story (ba chương) · / vẫn là bản lab sáu tab",
+  "kind": "source-level DOM shim + live HTTP; no browser/layout engine",
+  "checks": [
+    "chương 1 đọc đúng 5/3/+2 từ problemSnapshot",
+    "chương 2 dựng đủ ba pha và dải kiểm chứng",
+    "chương 3 nêu đúng đánh đổi S03 và khoảng cách oracle",
+    "chương 4 có bảng chuyến, biểu đồ kỳ và dấu SHA",
+    "S05 hiển thị trạng thái không có nghiệm, không tô hồng",
+    "S06 184 chuyến dựng đủ bảng"
+  ],
+  "http_requests": 5,
+  "elapsed_seconds": 0.95,
+  "visual_acceptance": false,
+  "pending": [
+    "Ảnh Edge 1920×1080",
+    "Ảnh Edge 1366×768",
+    "Đọc thử toàn trang ở chế độ trình chiếu"
+  ],
+  "note": "Máy chạy kiểm thử không mở được trình duyệt headless (sandbox chặn mojo pipe). Bằng chứng này chỉ chứng minh nội dung render đúng từ hồ sơ, không phải bố cục thị giác."
+}

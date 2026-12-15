@@ -1,0 +1,205 @@
+{
+  "schema_version": "huang-replication-v1",
+  "status": "blocked_configuration",
+  "summary": "Chưa đủ điều kiện đối chiếu Bảng 5.",
+  "requirements": [
+    {
+      "id": "source",
+      "label": "Dữ liệu cấp chuyến có nguồn kiểm tra được",
+      "detail": "ETOT, hành lang, loại tàu bay, số/loại hành khách; file gốc và SHA"
+    },
+    {
+      "id": "counts",
+      "label": "Khớp cấu hình và từng ô Bảng 4",
+      "detail": "COR1..COR4 đúng thứ tự; 6 kỳ từ 20h; 184 chuyến; năng lực 24/28"
+    },
+    {
+      "id": "conventions",
+      "label": "Xác nhận quy ước tác giả",
+      "detail": "Fctl, trọng số, L, miền quota, baffles, đồng hạng và đối chứng"
+    },
+    {
+      "id": "numeric",
+      "label": "Tính mới và đối chiếu Bảng 5",
+      "detail": "Quota cùng Cost/TD/AF/AD; lịch và chỉ số phải qua kiểm chứng độc lập"
+    }
+  ],
+  "source_url": "https://onlinelibrary.wiley.com/doi/10.1155/2019/6059608",
+  "input_sha256": null,
+  "dataset_sha256": null,
+  "dataset_hash_note": "SHA ngữ nghĩa bản ghi chuyến: bỏ ảnh hưởng thứ tự danh sách và cách viết số JSON của ETOT bằng Fraction(str(ETOT)); không làm tròn hoặc đổi đầu vào.",
+  "declared_raw_file_sha256": null,
+  "raw_hash_note": "SHA tự khai không xác thực nguồn. Hash văn bản nhập, nếu có, do lớp HTTP tính riêng.",
+  "source_hashes": {
+    "model.py": "9e82e4f473de3fcf721d4e1d6666e9c96dc0d9aac408dc80dc8812762778b6de",
+    "solver.py": "b6d810f914b9aa1943b4fc54a9cc463acb2d8ca08e30f4d271a29d4f70709b1e",
+    "verifier.py": "ee80db968a1f872cc558e6f7a613c6a94322a1ffaf8ba9a9029774880b1d305a",
+    "scenarios.py": "60917c7aedafdd324004656ae4edcdff5cdbaf4245cda2cc2437452c511812c0"
+  },
+  "bundle": null,
+  "provenance_declared": {
+    "kind": "synthetic",
+    "source_reference": "Bảng 4 Huang: số đếm; ETOT, loại tàu bay và hành khách do nhóm tạo",
+    "author_data_confirmed": false,
+    "evidence": []
+  },
+  "gates": {
+    "input": {
+      "status": "fail",
+      "detail": "Đầu vào bị từ chối; không tự điền trường: ordinary: cần số nguyên từ 0 đến 1000."
+    },
+    "table4": {
+      "status": "blocked",
+      "detail": "Cần đầu vào hợp lệ để đếm."
+    },
+    "source": {
+      "status": "unknown",
+      "detail": "Chưa có nguồn dữ liệu tác giả được xác thực độc lập."
+    },
+    "conventions": {
+      "status": "unknown",
+      "detail": "Chưa xác nhận tương đương quy ước tác giả.",
+      "items": [
+        {
+          "id": "fctl",
+          "label": "Tập chuyến Fctl và chân trời tính chi phí",
+          "current": "Mọi chuyến nhập; đuôi nhu cầu 0"
+        },
+        {
+          "id": "weights",
+          "label": "Trọng số alpha/beta",
+          "current": "Dùng đúng giá trị khai báo trong scenario"
+        },
+        {
+          "id": "load",
+          "label": "L và bước hồi phục",
+          "current": "Có chuyển từ quota cuối về năng lực bình thường"
+        },
+        {
+          "id": "quota",
+          "label": "Miền quota",
+          "current": "Số nguyên 0 <= K_w < K_n"
+        },
+        {
+          "id": "baffles",
+          "label": "Baffles, bound và khởi tạo DP",
+          "current": "Giữ thuật toán đã chốt; không mở miền"
+        },
+        {
+          "id": "tie_break",
+          "label": "Đồng hạng và thứ tự chuyến",
+          "current": "ETOT rồi ID; tie solver giữ quy tắc hiện hữu"
+        },
+        {
+          "id": "baselines",
+          "label": "Đối chứng và làm tròn",
+          "current": "Need-based* bổ sung; ILP nguyên bản chưa chạy"
+        }
+      ]
+    },
+    "internal": {
+      "status": "blocked",
+      "detail": "Chưa chạy solver."
+    }
+  },
+  "numeric": {
+    "status": "not_run",
+    "rows": [
+      {
+        "key": "cost",
+        "label": "Chi phí chậm",
+        "published": 1069118,
+        "computed": null,
+        "computed_exact": null,
+        "computed_reported": null,
+        "computed_delta_exact": null,
+        "match_at_reported_precision": null,
+        "replay": null,
+        "replay_exact": null,
+        "replay_reported": null,
+        "replay_delta_exact": null,
+        "replay_match_at_reported_precision": null
+      },
+      {
+        "key": "td",
+        "label": "Tổng chậm TD",
+        "published": 4852,
+        "computed": null,
+        "computed_exact": null,
+        "computed_reported": null,
+        "computed_delta_exact": null,
+        "match_at_reported_precision": null,
+        "replay": null,
+        "replay_exact": null,
+        "replay_reported": null,
+        "replay_delta_exact": null,
+        "replay_match_at_reported_precision": null
+      },
+      {
+        "key": "af",
+        "label": "Chuyến bị chậm AF",
+        "published": 118,
+        "computed": null,
+        "computed_exact": null,
+        "computed_reported": null,
+        "computed_delta_exact": null,
+        "match_at_reported_precision": null,
+        "replay": null,
+        "replay_exact": null,
+        "replay_reported": null,
+        "replay_delta_exact": null,
+        "replay_match_at_reported_precision": null
+      },
+      {
+        "key": "ad",
+        "label": "Chậm trung bình AD",
+        "published": 41.1,
+        "computed": null,
+        "computed_exact": null,
+        "computed_reported": null,
+        "computed_delta_exact": null,
+        "match_at_reported_precision": null,
+        "replay": null,
+        "replay_exact": null,
+        "replay_reported": null,
+        "replay_delta_exact": null,
+        "replay_match_at_reported_precision": null
+      }
+    ],
+    "quotas_published": [
+      [
+        8,
+        5
+      ],
+      [
+        4,
+        9
+      ],
+      [
+        9,
+        11
+      ],
+      [
+        3,
+        3
+      ]
+    ],
+    "quotas_computed": null,
+    "quotas_match": null,
+    "all_metrics_match_at_reported_precision": null,
+    "rule_note": "So ở độ chính xác Bảng 5: Cost/TD 0 chữ số thập phân, AD 1, AF nguyên chính xác. Phép hiển thị dùng half-up hữu tỷ; tác giả chưa xác nhận quy tắc làm tròn. Không dùng ngưỡng phần trăm; khớp hiển thị không xác nhận dữ liệu gốc hoặc quy ước tương đương.",
+    "ties_note": "Quota khác chưa được coi là đồng hạng. Cần bằng chứng cùng dữ liệu, quy ước và mục tiêu; không tự đổi quota hoặc nhận đồng hạng chỉ vì Cost/TD/AF/AD khớp."
+  },
+  "paper_quota_replay": {
+    "status": "not_run",
+    "label": "Đánh giá quota E-MIT công bố trên dữ liệu nhập; không phải nghiệm solver"
+  },
+  "comparisons": [],
+  "author_replication_established": false,
+  "submitted_document": {
+    "sha256": "ec6c101a4fce86e7ea1c02751083c3977205c61c5c302c93a5e606016dda7731",
+    "byte_length": 17318,
+    "kind": "submitted_json_text",
+    "note": "SHA văn bản JSON đã nộp; không chứng minh nguồn tác giả."
+  }
+}

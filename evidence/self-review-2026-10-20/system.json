@@ -1,0 +1,123 @@
+{
+  "recorded_at_utc": "2026-10-20T15:21:31.165331+00:00",
+  "mode": "Independent technical audit; no production source edits",
+  "base": "http://127.0.0.1:8892",
+  "launcher_current_server_capability_pass": true,
+  "core_hashes": [
+    {
+      "file": "model.py",
+      "sha256": "9e82e4f473de3fcf721d4e1d6666e9c96dc0d9aac408dc80dc8812762778b6de",
+      "unchanged": true
+    },
+    {
+      "file": "solver.py",
+      "sha256": "b6d810f914b9aa1943b4fc54a9cc463acb2d8ca08e30f4d271a29d4f70709b1e",
+      "unchanged": true
+    },
+    {
+      "file": "verifier.py",
+      "sha256": "ee80db968a1f872cc558e6f7a613c6a94322a1ffaf8ba9a9029774880b1d305a",
+      "unchanged": true
+    },
+    {
+      "file": "scenarios.py",
+      "sha256": "60917c7aedafdd324004656ae4edcdff5cdbaf4245cda2cc2437452c511812c0",
+      "unchanged": true
+    }
+  ],
+  "protected_five": [
+    {
+      "point": 1,
+      "name": "server story route keys",
+      "unchanged": true
+    },
+    {
+      "point": 2,
+      "name": "server story static branch",
+      "unchanged": true
+    },
+    {
+      "point": 3,
+      "name": "launcher ASSETS and story open lines",
+      "unchanged": true
+    },
+    {
+      "point": 4,
+      "name": "header story link",
+      "unchanged": true
+    },
+    {
+      "point": 5,
+      "name": "README step3 and CHANGELOG story entry",
+      "unchanged": true
+    }
+  ],
+  "retention_test": {
+    "isolated_manager": true,
+    "mocked_solver": true,
+    "created_jobs": 4,
+    "retention_limit": 3,
+    "oldest_evicted": true,
+    "newest_three_retained": true,
+    "newest_case_available": true
+  },
+  "targeted_tests": {
+    "command": "python -m unittest beijing_emit.tests.test_huang_api.HuangJobLifecycleTests beijing_emit.tests.test_huang_experiments.HuangRunTests.test_late_failure_checkpoints_completed_cases_and_propagates beijing_emit.tests.test_huang_experiments.HuangRunTests.test_export_refuses_to_mix_with_previous_output -v",
+    "tests": 4,
+    "seconds": 0.728,
+    "exit_code": 0,
+    "result": "OK",
+    "covered": [
+      "active research caller conflict",
+      "old backend rejected despite serving new disk assets",
+      "late CLI failure checkpoints complete cases and re-raises",
+      "nonempty output directory refused without overwriting"
+    ]
+  },
+  "http_story_traversal_probe": [
+    {
+      "path": "/story/../app.js",
+      "status": 200,
+      "content_type": "text/javascript; charset=utf-8",
+      "bytes": 40341,
+      "sha256": "908351d7a56234baa582680101ef12529d735901b64eea98446f6482f9381388",
+      "request_client": "stdlib http.client; raw path preserved"
+    },
+    {
+      "path": "/story/../index.html",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 16186,
+      "sha256": "ba4a0048a3f9c16cc7267eaac9655a87dbada0d7a86e7ba38dbdea4f7de69269",
+      "request_client": "stdlib http.client; raw path preserved"
+    },
+    {
+      "path": "/story/../../model.py",
+      "status": 404,
+      "content_type": "application/json; charset=utf-8",
+      "bytes": 32,
+      "sha256": "adf00f75d33f8748326612cb0491dfc3c6a8f1b64e336b27f114d34257a9f74f",
+      "request_client": "stdlib http.client; raw path preserved"
+    }
+  ],
+  "findings": [
+    {
+      "priority": "P3",
+      "pre_existing": true,
+      "protected_region": true,
+      "file": "C:\\Users\\Tung Nguyen\\Documents\\VAA\\VAA DOC\\Học kỳ 10 2627\\Chuyên đề quản lý hoạt động bay\\code\\beijing_emit\\server.py",
+      "line": 58,
+      "title": "Story static containment is WEB-wide rather than story-only",
+      "observed": "Raw /story/../app.js and /story/../index.html return200; /story/../../model.py returns404.",
+      "risk": "Confined to already-public WEB assets in these probes; no private file escape shown. The literal requirement to block ../ is not fully met.",
+      "action": "Report to user; do not modify the explicitly locked route silently."
+    }
+  ],
+  "evidence_references": [
+    "beijing_emit/evidence/huang-2026-10-20/preservation.json",
+    "beijing_emit/evidence/huang-2026-10-20/acceptance.json",
+    "beijing_emit/tests/test_huang_api.py",
+    "beijing_emit/tests/test_huang_experiments.py"
+  ],
+  "overall": "No critical defect found in new Huang backend, job lifecycle, launcher capability, or CLI failure handling."
+}

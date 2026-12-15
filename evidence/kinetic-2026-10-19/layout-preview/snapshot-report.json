@@ -1,0 +1,102 @@
+{
+  "phase": "layout-preview",
+  "started_at": "2026-10-19T16:22:33.122Z",
+  "url": "http://127.0.0.1:8880/lab",
+  "protected_sha256": {
+    "model.py": "9e82e4f473de3fcf721d4e1d6666e9c96dc0d9aac408dc80dc8812762778b6de",
+    "solver.py": "b6d810f914b9aa1943b4fc54a9cc463acb2d8ca08e30f4d271a29d4f70709b1e",
+    "verifier.py": "ee80db968a1f872cc558e6f7a613c6a94322a1ffaf8ba9a9029774880b1d305a",
+    "scenarios.py": "60917c7aedafdd324004656ae4edcdff5cdbaf4245cda2cc2437452c511812c0",
+    "teaching.py": "dfa4283c5af39f4447456dc85092755711ae8d973e9c8ffb69ecbd3b43522cd6",
+    "server.py": "cd0e9981e46bf5ff2ce1c91ef89e6869e0cf7301ccb6e0718b54690e808977ae",
+    "launch.py": "d322e1438ecf6d46d4a6932c341e648199197ff130cd82d7491540b2ad50b79b",
+    "web/story.html": "2f58c01387155b7f742b044b7c8dd609ca6fb35fb9fbb7786954120dbaead59b",
+    "web/story/main.js": "8b0e127f7912a64d3ca94602eb7b04b7c66c210d0132f1d65cf97d7f8d59377a",
+    "web/story/copy.js": "f05955ad995cce30e60f777e2a8aa1bab34b3b3aca721d612f640225e65a81e6",
+    "web/story/charts.js": "9687e610ba4c4ff2f752542f82b3cc87a637612876f4370882b2f44d47dad748",
+    "web/story/story.css": "675754aca802c83b033ccb60d036c93f6f6c2264f9e89f938fb3bbfb8cf2dc9f"
+  },
+  "lockedPointChecks": {
+    "server_story_routes": true,
+    "server_story_branch": true,
+    "launch_ASSETS": true,
+    "launch_story_open": true,
+    "index_story_link": true,
+    "README_step_3": true,
+    "CHANGELOG_story": true
+  },
+  "prior_protected_content": {
+    "server_story_routes": [
+      "'/story':'story.html'",
+      "'/story.html':'story.html'"
+    ],
+    "server_story_branch": "        elif path.startswith('/story/'):\n            # Trang báo cáo tách riêng: chỉ phục vụ tệp nằm trong web/story.\n            candidate=(WEB/path.lstrip('/')).resolve()\n            if WEB in candidate.parents and candidate.is_file(): p=candidate\n",
+    "launch_ASSETS": [
+      "index.html",
+      "app.js",
+      "problem.js",
+      "styles.css",
+      "academy.js",
+      "controls.js",
+      "playback.js",
+      "simulation-view.js",
+      "story.html",
+      "story/story.css",
+      "story/main.js",
+      "story/copy.js",
+      "story/charts.js"
+    ],
+    "launch_story_open": [
+      "                webbrowser.open(url + '/story')",
+      "    print('Open this address in your browser: ' + url + '/story', flush=True)",
+      "            webbrowser.open(url + '/story')"
+    ],
+    "index_story_link": "<a class=\"story-link\" href=\"/story\" title=\"Mở bản báo cáo ba chương dành cho hội đồng\" style=\"font-size:12px;color:#baffef;border:1px solid rgba(73,214,187,.4);background:rgba(73,214,187,.1);border-radius:7px;padding:7px 11px;white-space:nowrap;text-decoration:none\">Ba chương ↗</a>",
+    "README_step_3": "3. Trình duyệt mở URL localhost in trong cửa sổ lệnh. Giữ cửa sổ đó khi dùng, Ctrl+C để dừng. Launcher mở thẳng **`/story`** — trang báo cáo ba chương; bản kỹ thuật sáu tab vẫn ở `/` (xem [hướng dẫn trang báo cáo](docs/STORY_3CHUONG.md)).",
+    "CHANGELOG_story": "## 0.1.4-story — 19/10/2026, lớp trình bày ba chương (chưa cắt bản)\n\nThêm `/story`: trang báo cáo ba chương cho hội đồng — vấn đề (nhu cầu và slot), quy trình (ba pha), kết quả và đánh đổi (so với Rate/Need*), rồi bằng chứng. Cả trang đọc từ đúng một response `/api/run`; không có phép tính nào trong trình duyệt.\n\nKhông đổi `model.py`, `solver.py`, `verifier.py`, `scenarios.py`, kết quả sáu fixture, `app_version` hay trang `/` (bản lab). Vì vậy 55 test cũ giữ nguyên; thêm 25 test cho lớp trình bày (id, câu chữ sinh từ hồ sơ, chặn số hard-code, render bằng DOM shim với HTTP thật). Tổng 80 test đạt.\n\nBa điểm nội dung được chốt trong lần này: nhãn ba pha theo đúng việc chúng làm (DP chia năng lực, không phải tối ưu CTOT); chương 1 kể chuyện **năng lực suy giảm** chứ không phải “nhu cầu vượt năng lực bình thường”; chương 3 lấy **phần trăm thay đổi** làm số chính, chi phí tuyệt đối để cỡ nhỏ vì paper không quy định tiền tệ.\n\nẢnh chụp Edge headless 1920×1080 và 1366×768 nằm ở `evidence/story-v1/`; đã sửa các lỗi chỉ ảnh mới thấy: chữ “undefined phút”, tiêu đề treo chữ cuối, thanh phân bổ không vẽ (span inline), nhãn Rate/Need* chồng nhau, và chương 1 tràn màn hình 768px.\n"
+  },
+  "screenshots": [
+    {
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "top": "edge-1920x1080-s02-top.png",
+      "full": "edge-1920x1080-s02-full.png",
+      "dimensions": {
+        "viewport": 1920,
+        "document": 1920
+      }
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "top": "edge-1366x768-s02-top.png",
+      "full": "edge-1366x768-s02-full.png",
+      "dimensions": {
+        "viewport": 1366,
+        "document": 1366
+      }
+    }
+  ],
+  "runs": [
+    {
+      "id": "hand",
+      "sha": "e59e27fa659be40c2cd2ff70df4ac6b7be5a8d959dd0b8dbb7f8ed46cc7fff9e",
+      "input_file": "api-1-hand-input.json",
+      "response_file": "api-1-hand-response.json",
+      "status": 200
+    }
+  ],
+  "page_errors": [],
+  "external_requests": [],
+  "notes": [
+    "Real installed Edge headless, localhost only.",
+    "API results originate from the unchanged Python server."
+  ],
+  "browser_version": "155.0.4283.45",
+  "passed": true,
+  "finished_at": "2026-10-19T16:22:34.944Z"
+}

@@ -1,0 +1,935 @@
+{
+  "baseline_snapshot": "BAN_LUU\\v0.1.3-GVHD-before-interactive-2026-10-19\\beijing_emit-original.zip",
+  "baseline_snapshot_sha256": "6e0603ecfe4b84e27b53aa5f2cf1ed70d25d10b289b58b7acc89697ae0766272",
+  "git": "repository in beijing_emit; no Git mutations in this task",
+  "scope": "source and evidence; excluded .git and Python caches; this manifest excludes its own generated entry",
+  "outside_project_updated": [
+    "BAT_DAU_O_DAY.txt"
+  ],
+  "changes": [
+    {
+      "path": "README.md",
+      "status": "modified",
+      "before_sha256": "1e5a6c6a0a5dcfd3c07212126db7113465a1e2b5ce72ca5aed1c355276dfb756",
+      "after_sha256": "b9aa2d28ecbf4a8a1531e9a197514e238ad74b3a745465778699151838227dca",
+      "attribution": "shared_file_interactive_and_preserved_story"
+    },
+    {
+      "path": "docs/CHANGELOG.md",
+      "status": "modified",
+      "before_sha256": "fc310d13ee15d98812b4950cdcbcd379f715c55d8ec420df472f321847af8a58",
+      "after_sha256": "1831d601693d7e02ac3258135158334977b4053453f0075422d3766884cd741b",
+      "attribution": "preserved_concurrent_story_change"
+    },
+    {
+      "path": "docs/CHECKLIST_EDGE_TUONG_TAC_2026-10-19.md",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "b7a080e539b867ee385796aed366359b3655709745f92f5e7da2b1308210d485",
+      "attribution": "interactive_task"
+    },
+    {
+      "path": "docs/KIEM_CHUNG_KHOA_HOC_2026-10-19.md",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "ff41b43b09b24d4b98df4674dcf8b5f9c723d123d4b612c288b5b89cc22ee48e",
+      "attribution": "interactive_task"
+    },
+    {
+      "path": "docs/NGHIEM_THU_TUONG_TAC_2026-10-19.md",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "401fd1b473791b823260096f227fc5824353545464ac0451e9e34e8a797b6db6",
+      "attribution": "interactive_task"
+    },
+    {
+      "path": "docs/STORY_3CHUONG.md",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "a44fbeeb085d90a0d9f16f90dddd09d445fad122ed386f3d5d0f68f28ce50bfb",
+      "attribution": "preserved_concurrent_story_change"
+    },
+    {
+      "path": "docs/STORY_BAN_GIAO.md",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "6851677c4c98f1577ef7a13f0ed7262a3b42d2870f5d341d5c3812e2d48c0f4c",
+      "attribution": "preserved_concurrent_story_change"
+    },
+    {
+      "path": "docs/THAY_DOI_TUONG_TAC_2026-10-19.md",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "14c611144a067a27ac6def399e70fd2b77ce6ae2cd88caefdbffea675ed335d2",
+      "attribution": "interactive_task"
+    },
+    {
+      "path": "evidence/interactive-2026-10-19/acceptance.json",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "f837fd6600fec207932373157a47ecb996417de5a4d35dcae23bbc60a1835b87",
+      "attribution": "interactive_task"
+    },
+    {
+      "path": "evidence/interactive-2026-10-19/api/busy-gate.json",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "53d47e6fe794e5803b9bd0299b565763550b04c485e63b00787fce7f885d8b7f",
+      "attribution": "interactive_task"
+    },
+    {
+      "path": "evidence/interactive-2026-10-19/api/input-baffle-empty.json",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "7797c528ea63ca8d4e3de039e0fff2c9892450703474fda1a001d11584ff2aae",
+      "attribution": "interactive_task"
+    },
+    {
+      "path": "evidence/interactive-2026-10-19/api/input-balanced.json",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "79b00fe757dc77c04ccfe85126d42b22fdd0b830f313680fca03173f2a3c86a6",
+      "attribution": "interactive_task"
+    },
+    {
+      "path": "evidence/interactive-2026-10-19/api/input-hand-aircraft-H.json",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "b76f645c72d1813e39ad64fc67553128764f23e590bef2afa4fc47c8aa9b3d2a",
+      "attribution": "interactive_task"
+    },
+    {
+      "path": "evidence/interactive-2026-10-19/api/input-hand-capacity-2.json",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "ea84c5ea72bd25aeb54d6ab3493126b8a921cf0257aebb442cfccdcd84585687",
+      "attribution": "interactive_task"
+    },
+    {
+      "path": "evidence/interactive-2026-10-19/api/input-hand-etot-31.json",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "afbabfaaaec9fb1ee918462206091fbad552b3ba98f4ace40277fe6add100940",
+      "attribution": "interactive_task"
+    },
+    {
+      "path": "evidence/interactive-2026-10-19/api/input-hand-important-20.json",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "4f1852df0dd26cf44d059bd771f5bf8539ecba22e5eee660f169ae4b3ea4928b",
+      "attribution": "interactive_task"
+    },
+    {
+      "path": "evidence/interactive-2026-10-19/api/input-hand-ordinary-20.json",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "28f2bb5ce74ac2141b258b2cf9787205e609927c8f2607929ad33eecd6f0cdd0",
+      "attribution": "interactive_task"
+    },
+    {
+      "path": "evidence/interactive-2026-10-19/api/input-hand-repeat-identical-input.json",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "313e2470b1e7d55c26042b98b9773850d8cf09b3ea641f9a7b8f136624a17a6e",
+      "attribution": "interactive_task"
+    },
+    {
+      "path": "evidence/interactive-2026-10-19/api/input-hand-subset-4.json",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "7cfedbd39bdf1b75c86ac1877e0a6e0e8cd505e3335c9bf7b720d504da210207",
+      "attribution": "interactive_task"
+    },
+    {
+      "path": "evidence/interactive-2026-10-19/api/input-hand.json",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "313e2470b1e7d55c26042b98b9773850d8cf09b3ea641f9a7b8f136624a17a6e",
+      "attribution": "interactive_task"
+    },
+    {
+      "path": "evidence/interactive-2026-10-19/api/input-huang.json",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "a36625c34fc7867c5cc54e4b001ea31b093c3aafb2ef927dffec487a0db34006",
+      "attribution": "interactive_task"
+    },
+    {
+      "path": "evidence/interactive-2026-10-19/api/input-recovery.json",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "abd10b670e4baa2068367ba233f03f20dae6fd8f0c28e91278d59cf0627b28bf",
+      "attribution": "interactive_task"
+    },
+    {
+      "path": "evidence/interactive-2026-10-19/api/input-zero.json",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "925ce3d198932545a8f363e454b0e0a47333bc158d0fbed19d124c9c95c2ff46",
+      "attribution": "interactive_task"
+    },
+    {
+      "path": "evidence/interactive-2026-10-19/api/invalid-input.json",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "7161da5e0b83c26704e38a69ed98848413efcf3ddcaa83ffa978c1e40d01650d",
+      "attribution": "interactive_task"
+    },
+    {
+      "path": "evidence/interactive-2026-10-19/api/manual-S02.json",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "7e45d100b2dc35b36e5d311c029dbaf015bf03a65ff3af0d684a545c33ac023c",
+      "attribution": "interactive_task"
+    },
+    {
+      "path": "evidence/interactive-2026-10-19/api/requests.json",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "2e829eef496f4decc096faaf7b2f5a43b71a3172615151cba55a6d19205774e1",
+      "attribution": "interactive_task"
+    },
+    {
+      "path": "evidence/interactive-2026-10-19/api/response-baffle-empty.json",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "bade397ce0cf62d5d7489ced8c88da00ffd7517fc5bc6276eb988b3f8e17dbca",
+      "attribution": "interactive_task"
+    },
+    {
+      "path": "evidence/interactive-2026-10-19/api/response-balanced.json",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "86b0ff8a99ff4b69e94357b851acefc91458b4c9530363258f41d0e3adc52d10",
+      "attribution": "interactive_task"
+    },
+    {
+      "path": "evidence/interactive-2026-10-19/api/response-hand-aircraft-H.json",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "9494cdba7fa2b83e4a6cd06773e857d387fe7dd61df23d2742c20a61de68397e",
+      "attribution": "interactive_task"
+    },
+    {
+      "path": "evidence/interactive-2026-10-19/api/response-hand-capacity-2.json",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "b17cb6e867319b37ea6368fc1275c44bc2de9ffe7144d708f7e181144a917d53",
+      "attribution": "interactive_task"
+    },
+    {
+      "path": "evidence/interactive-2026-10-19/api/response-hand-etot-31.json",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "bf68b7adc55e86e1c123635172cca454cc6161ad9ecacc596ba495344f35b054",
+      "attribution": "interactive_task"
+    },
+    {
+      "path": "evidence/interactive-2026-10-19/api/response-hand-important-20.json",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "08bffce6fd050bb158deabf6ad3008f89e1487e24440cee34209e55a53cf9e85",
+      "attribution": "interactive_task"
+    },
+    {
+      "path": "evidence/interactive-2026-10-19/api/response-hand-ordinary-20.json",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "6f387d8cb9afc3dcb6d37874c37100741ff37fedcecbd29b8e28284041b5076e",
+      "attribution": "interactive_task"
+    },
+    {
+      "path": "evidence/interactive-2026-10-19/api/response-hand-repeat-identical-input.json",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "e5c7c837bb154c1f00fb4f92a19e1897babd794c474698bc94a1ea93896096f6",
+      "attribution": "interactive_task"
+    },
+    {
+      "path": "evidence/interactive-2026-10-19/api/response-hand-subset-4.json",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "2d721c8f3c3a248b11b6c1503354f912cf12da26e04b1cbc076a822d502ec609",
+      "attribution": "interactive_task"
+    },
+    {
+      "path": "evidence/interactive-2026-10-19/api/response-hand.json",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "ba4f2a431796c01222c6d2f50a159206ff35945b90863b954778e21d00351a6a",
+      "attribution": "interactive_task"
+    },
+    {
+      "path": "evidence/interactive-2026-10-19/api/response-huang.json",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "d03535c18346bccf2ff644fbe009959aeb3dda58373b14b8076bc82291f87e5e",
+      "attribution": "interactive_task"
+    },
+    {
+      "path": "evidence/interactive-2026-10-19/api/response-recovery.json",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "87c21322461561fa9fd1516e5f80dbfe47d583587a977b1a724a9e333cc1275b",
+      "attribution": "interactive_task"
+    },
+    {
+      "path": "evidence/interactive-2026-10-19/api/response-zero.json",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "9b816c258caf06bcafe8bec0221ddc841239b9b1f0b9465c47704cfc407b6bd0",
+      "attribution": "interactive_task"
+    },
+    {
+      "path": "evidence/interactive-2026-10-19/api/summary.json",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "7d273ca498e3ab31a5116091e208bbb4d77073ecf3c53c5162263fab371df028",
+      "attribution": "interactive_task"
+    },
+    {
+      "path": "evidence/interactive-2026-10-19/baseline-tests.json",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "bacf1ca10bdb70fdfcacd4893cce4ae8548cc47ef55d300c0a9655e10cbe8347",
+      "attribution": "interactive_task"
+    },
+    {
+      "path": "evidence/interactive-2026-10-19/browser/api-01-hand-input.json",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "b22814d79ba61eb173df4e38b34b7dd5642ad079e148875c931792a7f8f936c6",
+      "attribution": "interactive_task"
+    },
+    {
+      "path": "evidence/interactive-2026-10-19/browser/api-01-hand-response.json",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "f9701ac7181ed3847fa88b48093a56dc0ae7b4e82a593157c660b0136e56c486",
+      "attribution": "interactive_task"
+    },
+    {
+      "path": "evidence/interactive-2026-10-19/browser/api-02-hand-input.json",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "b22814d79ba61eb173df4e38b34b7dd5642ad079e148875c931792a7f8f936c6",
+      "attribution": "interactive_task"
+    },
+    {
+      "path": "evidence/interactive-2026-10-19/browser/api-02-hand-response.json",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "b5399a3bb2a04123fdf75fc5753dd949646dde221d93e6f9cf1404f72c1b12d0",
+      "attribution": "interactive_task"
+    },
+    {
+      "path": "evidence/interactive-2026-10-19/browser/api-03-hand-input.json",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "641174e66c2c860511fa50f0e069e6bf8fef73d8703c979e8f2e5c21264fdbfe",
+      "attribution": "interactive_task"
+    },
+    {
+      "path": "evidence/interactive-2026-10-19/browser/api-03-hand-response.json",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "96bba5b536f4d7a8cd80faac0d91279ccb351cfd4fb62476f4a7a5a8a8089801",
+      "attribution": "interactive_task"
+    },
+    {
+      "path": "evidence/interactive-2026-10-19/browser/api-04-hand-input.json",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "f860d94e9233caf8977ea1208872b5d9e8d0b5c4e98a5ac518d57ef29aded336",
+      "attribution": "interactive_task"
+    },
+    {
+      "path": "evidence/interactive-2026-10-19/browser/api-04-hand-response.json",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "458fa110d54d480accfde5e953465998829f38e8420df126c77f1160f6ec028e",
+      "attribution": "interactive_task"
+    },
+    {
+      "path": "evidence/interactive-2026-10-19/browser/api-05-hand-input.json",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "b22814d79ba61eb173df4e38b34b7dd5642ad079e148875c931792a7f8f936c6",
+      "attribution": "interactive_task"
+    },
+    {
+      "path": "evidence/interactive-2026-10-19/browser/api-05-hand-response.json",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "b4f9f24be244b859819c6cd8ceeca52ee4bf2678d0397ef302bb2c1e6b27e827",
+      "attribution": "interactive_task"
+    },
+    {
+      "path": "evidence/interactive-2026-10-19/browser/api-06-hand-input.json",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "0713e97bc01428950a0347bdf19aedfa04b742f31647bc3f923e80c0653e9ab2",
+      "attribution": "interactive_task"
+    },
+    {
+      "path": "evidence/interactive-2026-10-19/browser/api-06-hand-response.json",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "7261c40dadfed8e1c9cd969383eb10f6b7b55748a73a90d9528116b734e0a197",
+      "attribution": "interactive_task"
+    },
+    {
+      "path": "evidence/interactive-2026-10-19/browser/api-07-hand-input.json",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "e47850dbb81a82db0f285318428dfc2695427cd2530f143905acec838e6920f6",
+      "attribution": "interactive_task"
+    },
+    {
+      "path": "evidence/interactive-2026-10-19/browser/api-07-hand-response.json",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "1db35b3be226526537084468dc03b4abeff14ae2d52e459b301afe956112c8c7",
+      "attribution": "interactive_task"
+    },
+    {
+      "path": "evidence/interactive-2026-10-19/browser/api-08-hand-input.json",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "cc3ac49bba8a7af56e6e261a2ffa26a106f1800e473ed6c3ccb6dddad60db88f",
+      "attribution": "interactive_task"
+    },
+    {
+      "path": "evidence/interactive-2026-10-19/browser/api-08-hand-response.json",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "d3ed95b8746a64e928a4e542650e286764bd1f5a3763140be97d14dd5372cd38",
+      "attribution": "interactive_task"
+    },
+    {
+      "path": "evidence/interactive-2026-10-19/browser/api-09-hand-input.json",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "37a890b4330a830844bae7a1a68c101299d5f803025d33b758d3228cabfe17d4",
+      "attribution": "interactive_task"
+    },
+    {
+      "path": "evidence/interactive-2026-10-19/browser/api-09-hand-response.json",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "0f93993890bb0a5c0eeacdef89756492c6ab5b50099cafea17ae25481e93d4a1",
+      "attribution": "interactive_task"
+    },
+    {
+      "path": "evidence/interactive-2026-10-19/browser/api-10-hand-input.json",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "72ed8ec416969b8feb689506f59a4b5477e882b8f82f12bb47b2902cd4aa4ca4",
+      "attribution": "interactive_task"
+    },
+    {
+      "path": "evidence/interactive-2026-10-19/browser/api-10-hand-response.json",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "2ec9500ed877a37774dbed24c67b59db86e026892166da946892a90c8e954c9b",
+      "attribution": "interactive_task"
+    },
+    {
+      "path": "evidence/interactive-2026-10-19/browser/api-11-hand-input.json",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "f1e888f29d5022047099920f8ffc066e4cfa09e26a11acb53bfffa58d160c2f7",
+      "attribution": "interactive_task"
+    },
+    {
+      "path": "evidence/interactive-2026-10-19/browser/api-11-hand-response.json",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "644b1fab2c33a51277ffbc56c85bcabd69cc9c5c8ec8cb99ebe29df1b0688d9d",
+      "attribution": "interactive_task"
+    },
+    {
+      "path": "evidence/interactive-2026-10-19/browser/api-12-hand-input.json",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "b22814d79ba61eb173df4e38b34b7dd5642ad079e148875c931792a7f8f936c6",
+      "attribution": "interactive_task"
+    },
+    {
+      "path": "evidence/interactive-2026-10-19/browser/api-12-hand-response.json",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "b95767952eb62f393777b34a8f5c000844e4e96a4b0b0b259e75726781560dcc",
+      "attribution": "interactive_task"
+    },
+    {
+      "path": "evidence/interactive-2026-10-19/browser/api-13-hand-input.json",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "641174e66c2c860511fa50f0e069e6bf8fef73d8703c979e8f2e5c21264fdbfe",
+      "attribution": "interactive_task"
+    },
+    {
+      "path": "evidence/interactive-2026-10-19/browser/api-13-hand-response.json",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "560a0af4133c17f7cdabb6b93c50e36a436445b08824889e59028fd9c0f5b6f0",
+      "attribution": "interactive_task"
+    },
+    {
+      "path": "evidence/interactive-2026-10-19/browser/api-13-recovery-input.json",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "71cf53f422ed83a9cd7c57a6a221d6d3cfc820c1ec195efdeba9ab66a654561b",
+      "attribution": "interactive_task"
+    },
+    {
+      "path": "evidence/interactive-2026-10-19/browser/api-13-recovery-response.json",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "6537beda44c7dfcefa33a025f2f28d4b20c2d357b16f4e38907d5e934468bb66",
+      "attribution": "interactive_task"
+    },
+    {
+      "path": "evidence/interactive-2026-10-19/browser/api-14-balanced-input.json",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "c7f9856eebbe3902a7329339b2b215e6f021c50bcf2f210f4b3f488efabf4a71",
+      "attribution": "interactive_task"
+    },
+    {
+      "path": "evidence/interactive-2026-10-19/browser/api-14-balanced-response.json",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "2352a107071d95620d5c33199029bc7a6c974f37c0004325369e726a9c71bc3e",
+      "attribution": "interactive_task"
+    },
+    {
+      "path": "evidence/interactive-2026-10-19/browser/api-14-recovery-input.json",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "71cf53f422ed83a9cd7c57a6a221d6d3cfc820c1ec195efdeba9ab66a654561b",
+      "attribution": "interactive_task"
+    },
+    {
+      "path": "evidence/interactive-2026-10-19/browser/api-14-recovery-response.json",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "d7960c8f47f2990735f3bb7248cf20b9731a95a34f5b445b10e9eb73ccbf7071",
+      "attribution": "interactive_task"
+    },
+    {
+      "path": "evidence/interactive-2026-10-19/browser/api-15-baffle-empty-input.json",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "443f653f10cf35c9563d8465bb79be778e4ee067a45def6f8dbe5462e4b6cbe0",
+      "attribution": "interactive_task"
+    },
+    {
+      "path": "evidence/interactive-2026-10-19/browser/api-15-baffle-empty-response.json",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "77962cbec7c915a6b0352773856782e15c1b504b306dcab0e32e1bc27db4adb4",
+      "attribution": "interactive_task"
+    },
+    {
+      "path": "evidence/interactive-2026-10-19/browser/api-15-balanced-input.json",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "c7f9856eebbe3902a7329339b2b215e6f021c50bcf2f210f4b3f488efabf4a71",
+      "attribution": "interactive_task"
+    },
+    {
+      "path": "evidence/interactive-2026-10-19/browser/api-15-balanced-response.json",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "eb995645b4f63854251193e1ae77370bdf4d67fa9ac7d83c419554090cfa7038",
+      "attribution": "interactive_task"
+    },
+    {
+      "path": "evidence/interactive-2026-10-19/browser/api-16-baffle-empty-input.json",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "443f653f10cf35c9563d8465bb79be778e4ee067a45def6f8dbe5462e4b6cbe0",
+      "attribution": "interactive_task"
+    },
+    {
+      "path": "evidence/interactive-2026-10-19/browser/api-16-baffle-empty-response.json",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "26ec81dd4a54f36408bc2f5de094fc642240674eca63eeb15988c371c9f8aeb7",
+      "attribution": "interactive_task"
+    },
+    {
+      "path": "evidence/interactive-2026-10-19/browser/api-16-huang-input.json",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "1c17d7d7763e75419fac69ee6501446623088d44fd0fd62e60227e1ba9a38440",
+      "attribution": "interactive_task"
+    },
+    {
+      "path": "evidence/interactive-2026-10-19/browser/api-16-huang-response.json",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "ee25f93f9c1e435c5362e9163292247ec06978002f9e302145a709c2468afad3",
+      "attribution": "interactive_task"
+    },
+    {
+      "path": "evidence/interactive-2026-10-19/browser/api-17-hand-input.json",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "b22814d79ba61eb173df4e38b34b7dd5642ad079e148875c931792a7f8f936c6",
+      "attribution": "interactive_task"
+    },
+    {
+      "path": "evidence/interactive-2026-10-19/browser/api-17-hand-response.json",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "41ffddc6aba7e101a819114f12534b6cf1aa988f073875970a7a35533756e4f4",
+      "attribution": "interactive_task"
+    },
+    {
+      "path": "evidence/interactive-2026-10-19/browser/api-17-huang-input.json",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "1c17d7d7763e75419fac69ee6501446623088d44fd0fd62e60227e1ba9a38440",
+      "attribution": "interactive_task"
+    },
+    {
+      "path": "evidence/interactive-2026-10-19/browser/api-17-huang-response.json",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "aa541dcc17b4286fd9a2127aab134a983fcccecc3c5b0dc1a5460f64be8b8bf7",
+      "attribution": "interactive_task"
+    },
+    {
+      "path": "evidence/interactive-2026-10-19/browser/api-18-hand-input.json",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "b22814d79ba61eb173df4e38b34b7dd5642ad079e148875c931792a7f8f936c6",
+      "attribution": "interactive_task"
+    },
+    {
+      "path": "evidence/interactive-2026-10-19/browser/api-18-hand-response.json",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "156427e86630cbb3fb714192ccd523e48fee333615c48952b991e819293c30a6",
+      "attribution": "interactive_task"
+    },
+    {
+      "path": "evidence/interactive-2026-10-19/browser/api-19-hand-input.json",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "b22814d79ba61eb173df4e38b34b7dd5642ad079e148875c931792a7f8f936c6",
+      "attribution": "interactive_task"
+    },
+    {
+      "path": "evidence/interactive-2026-10-19/browser/api-19-hand-response.json",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "f24bd0f8375828c78d8739b78f1ef411d81556a74297299307b2f1fcf6007b06",
+      "attribution": "interactive_task"
+    },
+    {
+      "path": "evidence/interactive-2026-10-19/browser/browser-checks.log",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "fb66e3e64da5acc0de79effe9182672bb6bd40d21bea9b1bd5a83677962bae1e",
+      "attribution": "interactive_task"
+    },
+    {
+      "path": "evidence/interactive-2026-10-19/browser/browser-report.json",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "4ecb8987f725c9a70a4e2caf5fdc12549d928b8d6aa4daed23602a815afeaa3a",
+      "attribution": "interactive_task"
+    },
+    {
+      "path": "evidence/interactive-2026-10-19/browser/edge-1366x768-final-full.png",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "47ad2e816cd5ceddbb43d868ecfc6dd04df416876498fe21a17d108ac380df69",
+      "attribution": "interactive_task"
+    },
+    {
+      "path": "evidence/interactive-2026-10-19/browser/edge-1366x768-final-top.png",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "1cab36222898e10d16018bf8f0b37dd66bf8cf09ae37b966ce89d57c93277792",
+      "attribution": "interactive_task"
+    },
+    {
+      "path": "evidence/interactive-2026-10-19/browser/edge-1920x1080-final-full.png",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "3bf246795b6475030722eeb3899bc1cdc6a15496f2e2e2bfee62c88c75ed5884",
+      "attribution": "interactive_task"
+    },
+    {
+      "path": "evidence/interactive-2026-10-19/browser/edge-1920x1080-final-top.png",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "32fbf54054bb24442d44e19b937cc8db25743fd75ca801a3564381469733ef38",
+      "attribution": "interactive_task"
+    },
+    {
+      "path": "evidence/interactive-2026-10-19/browser/edge-1920x1080-s02-full.png",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "599194c876b6f4004d343daacdabe4bdeceed49162b7b9a2c8ab307946cc3d89",
+      "attribution": "interactive_task"
+    },
+    {
+      "path": "evidence/interactive-2026-10-19/browser/edge-1920x1080-s02-top.png",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "32fbf54054bb24442d44e19b937cc8db25743fd75ca801a3564381469733ef38",
+      "attribution": "interactive_task"
+    },
+    {
+      "path": "evidence/interactive-2026-10-19/browser/edge-invalid-json.png",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "29fd7cb185baed52bcef879da2d1c12a133d51ede6cba3d304e2c35f546956e5",
+      "attribution": "interactive_task"
+    },
+    {
+      "path": "evidence/interactive-2026-10-19/browser/edge-s02-subset4-capacity2.png",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "5121c7d8317dbbfa3328db999fdaefee80efd0224e4cd3abfbfad1b2b942eab5",
+      "attribution": "interactive_task"
+    },
+    {
+      "path": "evidence/interactive-2026-10-19/browser/edge-s03-tradeoff-full.png",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "16097af6ce202205305bfaacf97022916a8d58ffb2032dcc3de726adc9b9aaad",
+      "attribution": "interactive_task"
+    },
+    {
+      "path": "evidence/interactive-2026-10-19/browser/edge-s05-no-candidates-full.png",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "318d53bead3ecb471285fbc6878695cd2ecc3b0ac6208076d8a0596c07be0830",
+      "attribution": "interactive_task"
+    },
+    {
+      "path": "evidence/interactive-2026-10-19/browser/edge-s06-recovery-full.png",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "2414df9f95ec35af2877a4672d57a1bfca63ae82e67f3ede9a7a01d2bffb0ce8",
+      "attribution": "interactive_task"
+    },
+    {
+      "path": "evidence/interactive-2026-10-19/browser/manual-1-response.json",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "043d3847d8d99f4d87a5ed567263ac27208fdf7a6aba86ca9abea57f73427205",
+      "attribution": "interactive_task"
+    },
+    {
+      "path": "evidence/interactive-2026-10-19/launcher.json",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "02299acad0450a7407d6f47e9e3963fd7d07e6164beb67572e19952ed2dd4ac1",
+      "attribution": "interactive_task"
+    },
+    {
+      "path": "evidence/interactive-2026-10-19/protection.json",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "e863cbe30e14ae964aa31a12d9016127a69b226def4959786c2e2fc080d00818",
+      "attribution": "interactive_task"
+    },
+    {
+      "path": "evidence/interactive-2026-10-19/story-preserved.json",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "f4e93e28158203d5b853ce37cb59222bf15340e599683d87cef3bfffeff1e7ec",
+      "attribution": "interactive_task"
+    },
+    {
+      "path": "evidence/interactive-2026-10-19/unittest-final.txt",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "ea20240b197cbf16a79d6c7e2cc9a73e385378d683cc4d3f3e2c79f07bd1cf4a",
+      "attribution": "interactive_task"
+    },
+    {
+      "path": "evidence/story-v1/automated-acceptance.json",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "e31c0d8136daaa8d1cc85f66be6cf4fe4c88a62402fee095365948188a2e88f8",
+      "attribution": "preserved_concurrent_story_change"
+    },
+    {
+      "path": "evidence/story-v1/ch1-1366.png",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "a5cea830f126692040abaa3ea2a579338635467a3f7dda85f608c0e25526a4ee",
+      "attribution": "preserved_concurrent_story_change"
+    },
+    {
+      "path": "evidence/story-v1/ch1-1920.png",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "99e384449a57121959c4e6bb38fc6a71b2e9cecd777e87d882ee0b7ad47800ba",
+      "attribution": "preserved_concurrent_story_change"
+    },
+    {
+      "path": "evidence/story-v1/ch2-1920.png",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "b5e5cc3571e83ecc8beec3d4036b0fd98bed0bd121dd8b4aacd805cc24da423f",
+      "attribution": "preserved_concurrent_story_change"
+    },
+    {
+      "path": "evidence/story-v1/ch3-1920.png",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "faebe93fdea419e2e0fa4814d653d18c5b8f0b3d2a2442f6510675718b131454",
+      "attribution": "preserved_concurrent_story_change"
+    },
+    {
+      "path": "evidence/story-v1/story-tall.png",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "f4ba3dd172f72f1af788ad5ab8ef56a40f50252b55da2ba13c08d4cd3ae09b5a",
+      "attribution": "preserved_concurrent_story_change"
+    },
+    {
+      "path": "interactive_audit.py",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "12ba2e96eb5f866627b10bf98938ad1b11387a405fe16b78e4d5302badad7fda",
+      "attribution": "interactive_task"
+    },
+    {
+      "path": "launch.py",
+      "status": "modified",
+      "before_sha256": "5243a39a8ade36609fe780cfd28f7e0c5f6dcd5b26380800d394394d745eb8d8",
+      "after_sha256": "d322e1438ecf6d46d4a6932c341e648199197ff130cd82d7491540b2ad50b79b",
+      "attribution": "shared_file_interactive_and_preserved_story"
+    },
+    {
+      "path": "server.py",
+      "status": "modified",
+      "before_sha256": "12a04969178b896003772b52d027d94b45fe013dff5eb552f2c8ab6eb8e70d35",
+      "after_sha256": "cd0e9981e46bf5ff2ce1c91ef89e6869e0cf7301ccb6e0718b54690e808977ae",
+      "attribution": "shared_file_interactive_and_preserved_story"
+    },
+    {
+      "path": "tests/browser_interactive.cjs",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "b5259c471a22a2f82607cad4ed16e5339a63e5c7d689c61e831978d992f94b69",
+      "attribution": "interactive_task"
+    },
+    {
+      "path": "tests/story_harness.mjs",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "5eb61db97e85c3b64f584c2e2c8421d7a7bdc40de3fbf8840f2076b4dfe7d7fe",
+      "attribution": "preserved_concurrent_story_change"
+    },
+    {
+      "path": "tests/test_auto_run.py",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "e46237fd677d8d36d028fc6daa20a5654ad3d0ada8b3bb1119ef819a18e78a0b",
+      "attribution": "interactive_task"
+    },
+    {
+      "path": "tests/test_interactive_audit.py",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "a6ee6c1380d99a2ecd8222401fbd4257a3d475199db6eafdc3492988444c81f7",
+      "attribution": "interactive_task"
+    },
+    {
+      "path": "tests/test_story_page.py",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "f0dd047f54f702939942f2421cd1b0ad6a68a527dc045edaaff03e70d61426b3",
+      "attribution": "preserved_concurrent_story_change"
+    },
+    {
+      "path": "web/academy.js",
+      "status": "modified",
+      "before_sha256": "5693be9e1b15ba6b49a269bec1e91c1e18d0299a2c30b1452233a2c5faa4e065",
+      "after_sha256": "84a24368dd0ecdc95d3cd6406a417936108c8e794f4604e876a9ee2f8f594f0a",
+      "attribution": "interactive_task"
+    },
+    {
+      "path": "web/app.js",
+      "status": "modified",
+      "before_sha256": "f451342659444e91918b3796e84454adbc6bd493ed1d6ae3eb0e3d86e1af1814",
+      "after_sha256": "8edbbade0652ae5f5f3c7d0041d2e06338ddc83868cc0a7ade02e99090d13002",
+      "attribution": "interactive_task"
+    },
+    {
+      "path": "web/controls.js",
+      "status": "modified",
+      "before_sha256": "93a5b2fac9a10c955e4a8d9107e42f762fcc6b697939c3ef1b878ccbebf79b05",
+      "after_sha256": "9047e8b134a0ea4550aec0ee0edb022d7e2235df5782fd4a348e827a3f1b9877",
+      "attribution": "interactive_task"
+    },
+    {
+      "path": "web/index.html",
+      "status": "modified",
+      "before_sha256": "01241b3d01349e3d4f48e8ccf2a7f327b3d09bedc9ae23fffe1fe2e388f0ac3b",
+      "after_sha256": "5deab68b0142de1117a2fa0c94f41a147994264b31d8a61ed40d3153e4797ba7",
+      "attribution": "shared_file_interactive_and_preserved_story"
+    },
+    {
+      "path": "web/simulation-view.js",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "b827f06980520311f81c0bbd1030f3895b77aea29c3869552284e233729834b8",
+      "attribution": "interactive_task"
+    },
+    {
+      "path": "web/story.html",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "2f58c01387155b7f742b044b7c8dd609ca6fb35fb9fbb7786954120dbaead59b",
+      "attribution": "preserved_concurrent_story_change"
+    },
+    {
+      "path": "web/story/charts.js",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "9687e610ba4c4ff2f752542f82b3cc87a637612876f4370882b2f44d47dad748",
+      "attribution": "preserved_concurrent_story_change"
+    },
+    {
+      "path": "web/story/copy.js",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "f05955ad995cce30e60f777e2a8aa1bab34b3b3aca721d612f640225e65a81e6",
+      "attribution": "preserved_concurrent_story_change"
+    },
+    {
+      "path": "web/story/main.js",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "8b0e127f7912a64d3ca94602eb7b04b7c66c210d0132f1d65cf97d7f8d59377a",
+      "attribution": "preserved_concurrent_story_change"
+    },
+    {
+      "path": "web/story/story.css",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "675754aca802c83b033ccb60d036c93f6f6c2264f9e89f938fb3bbfb8cf2dc9f",
+      "attribution": "preserved_concurrent_story_change"
+    },
+    {
+      "path": "web/styles.css",
+      "status": "modified",
+      "before_sha256": "c5a78eaecf8c18d2c5401e567580e0e8c8abd7d17b9ffae1dd8e6f94e08d95ca",
+      "after_sha256": "71131526c44ea4be225eec5d4dfd0f6ad1034f90153d42a018f59d1797198340",
+      "attribution": "interactive_task"
+    }
+  ]
+}

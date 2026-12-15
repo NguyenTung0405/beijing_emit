@@ -1,0 +1,1551 @@
+{
+  "scenario": {
+    "id": "hand",
+    "name": "02 · Một kỳ, kiểm tra bằng tay",
+    "tau": 60,
+    "start_hour": 20,
+    "normal_capacity": 7,
+    "corridors": [
+      {
+        "id": "COR1",
+        "normal": 4
+      },
+      {
+        "id": "COR2",
+        "normal": 3
+      }
+    ],
+    "capacities": [
+      3
+    ],
+    "data_periods": 1,
+    "alpha": 1,
+    "beta": 1,
+    "flights": [
+      {
+        "id": "A01",
+        "corridor": "COR1",
+        "etot": 0,
+        "type": "L",
+        "ordinary": 0,
+        "important": 0
+      },
+      {
+        "id": "A02",
+        "corridor": "COR1",
+        "etot": 1,
+        "type": "L",
+        "ordinary": 0,
+        "important": 0
+      },
+      {
+        "id": "A03",
+        "corridor": "COR1",
+        "etot": 2,
+        "type": "L",
+        "ordinary": 0,
+        "important": 0
+      },
+      {
+        "id": "B01",
+        "corridor": "COR2",
+        "etot": 0,
+        "type": "L",
+        "ordinary": 0,
+        "important": 0
+      },
+      {
+        "id": "B02",
+        "corridor": "COR2",
+        "etot": 1,
+        "type": "L",
+        "ordinary": 0,
+        "important": 0
+      }
+    ],
+    "source": "Dữ liệu kiểm thử tổng hợp do nhóm tạo",
+    "note": "5 chuyến, 3 quota; chi phí chỉ gồm tàu bay L, 208 đơn vị/giờ.",
+    "profile": "equations-v1"
+  },
+  "results": [
+    {
+      "name": "E-MIT",
+      "quotas": [
+        [
+          2
+        ],
+        [
+          1
+        ]
+      ],
+      "flights": [
+        {
+          "id": "A01",
+          "corridor": "COR1",
+          "etot": 0,
+          "type": "L",
+          "ordinary": 0,
+          "important": 0,
+          "ctot": 0,
+          "delay": 0,
+          "cost": 0,
+          "period": 0,
+          "slot_index": 0,
+          "quota": 2,
+          "slot_span": 30,
+          "ctot_exact": "0",
+          "delay_exact": "0",
+          "cost_exact": "0"
+        },
+        {
+          "id": "B01",
+          "corridor": "COR2",
+          "etot": 0,
+          "type": "L",
+          "ordinary": 0,
+          "important": 0,
+          "ctot": 0,
+          "delay": 0,
+          "cost": 0,
+          "period": 0,
+          "slot_index": 0,
+          "quota": 1,
+          "slot_span": 60,
+          "ctot_exact": "0",
+          "delay_exact": "0",
+          "cost_exact": "0"
+        },
+        {
+          "id": "A02",
+          "corridor": "COR1",
+          "etot": 1,
+          "type": "L",
+          "ordinary": 0,
+          "important": 0,
+          "ctot": 30,
+          "delay": 29,
+          "cost": 100.53333333333333,
+          "period": 0,
+          "slot_index": 1,
+          "quota": 2,
+          "slot_span": 30,
+          "ctot_exact": "30",
+          "delay_exact": "29",
+          "cost_exact": "1508/15"
+        },
+        {
+          "id": "A03",
+          "corridor": "COR1",
+          "etot": 2,
+          "type": "L",
+          "ordinary": 0,
+          "important": 0,
+          "ctot": 60,
+          "delay": 58,
+          "cost": 201.06666666666666,
+          "period": 1,
+          "slot_index": 0,
+          "quota": 4,
+          "slot_span": 15,
+          "ctot_exact": "60",
+          "delay_exact": "58",
+          "cost_exact": "3016/15"
+        },
+        {
+          "id": "B02",
+          "corridor": "COR2",
+          "etot": 1,
+          "type": "L",
+          "ordinary": 0,
+          "important": 0,
+          "ctot": 60,
+          "delay": 59,
+          "cost": 204.53333333333333,
+          "period": 1,
+          "slot_index": 0,
+          "quota": 3,
+          "slot_span": 20,
+          "ctot_exact": "60",
+          "delay_exact": "59",
+          "cost_exact": "3068/15"
+        }
+      ],
+      "periods": [
+        {
+          "period": 0,
+          "capacity": 3,
+          "quota": 3,
+          "demand": 5,
+          "scheduled": 3,
+          "backlog": 2,
+          "corridors": [
+            {
+              "id": "COR1",
+              "quota": 2,
+              "slot_span": 30,
+              "mit": 15,
+              "demand": 3,
+              "scheduled": 2,
+              "backlog": 1
+            },
+            {
+              "id": "COR2",
+              "quota": 1,
+              "slot_span": 60,
+              "mit": 30,
+              "demand": 2,
+              "scheduled": 1,
+              "backlog": 1
+            }
+          ]
+        },
+        {
+          "period": 1,
+          "capacity": 7,
+          "quota": 7,
+          "demand": 0,
+          "scheduled": 2,
+          "backlog": 0,
+          "corridors": [
+            {
+              "id": "COR1",
+              "quota": 4,
+              "slot_span": 15,
+              "mit": 8,
+              "demand": 0,
+              "scheduled": 1,
+              "backlog": 0
+            },
+            {
+              "id": "COR2",
+              "quota": 3,
+              "slot_span": 20,
+              "mit": 10,
+              "demand": 0,
+              "scheduled": 1,
+              "backlog": 0
+            }
+          ]
+        }
+      ],
+      "metrics": {
+        "cost": 506.1333333333333,
+        "td": 146,
+        "af": 3,
+        "ad": 48.666666666666664,
+        "load": 8,
+        "objective": 514.1333333333333,
+        "cost_exact": "7592/15",
+        "objective_exact": "7712/15",
+        "served": 5,
+        "backlog_end": 0,
+        "recovery_schedule": [
+          1,
+          1
+        ],
+        "recovery_count": [
+          1,
+          1
+        ],
+        "t_rec": 1,
+        "t_fc": 2
+      },
+      "status": "ok",
+      "trace": [
+        {
+          "phase": 1,
+          "method": "Dynamic Programming · (13), Algorithm 1 / §4.1",
+          "SC": 3,
+          "allocations": [
+            2,
+            1
+          ],
+          "surrogate_cost": 506.1333333333333,
+          "surrogate_cost_exact": "7592/15",
+          "value_tables": [
+            {
+              "corridor": "COR1",
+              "values": [
+                769.6,
+                457.6,
+                301.6,
+                197.6
+              ]
+            },
+            {
+              "corridor": "COR2",
+              "values": [
+                481.8666666666667,
+                204.53333333333333,
+                100.53333333333333
+              ]
+            }
+          ],
+          "dp": [
+            {
+              "0": 0
+            },
+            {
+              "0": 769.6,
+              "1": 457.6,
+              "2": 301.6,
+              "3": 197.6
+            },
+            {
+              "0": 1251.4666666666667,
+              "1": 939.4666666666667,
+              "2": 662.1333333333333,
+              "3": 506.1333333333333
+            }
+          ],
+          "parents": [
+            {
+              "0": 0,
+              "1": 0,
+              "2": 0,
+              "3": 0
+            },
+            {
+              "0": 0,
+              "1": 1,
+              "2": 1,
+              "3": 2
+            }
+          ],
+          "backtrack": [
+            {
+              "corridor": "COR1",
+              "j": 2,
+              "m": 0,
+              "allocated": 2
+            },
+            {
+              "corridor": "COR2",
+              "j": 3,
+              "m": 2,
+              "allocated": 1
+            }
+          ],
+          "note": "DP dùng slot T_imb × τ / A_w trên cả khối suy giảm; không dùng L và không tối ưu trực tiếp lịch theo từng kỳ."
+        },
+        {
+          "phase": 2,
+          "method": "0–1 Combination · Algorithm 2 / Hình 6",
+          "corridors": [
+            {
+              "corridor": "COR1",
+              "A_w": 2,
+              "raw_combinations": 1,
+              "feasible_candidates": 1,
+              "candidates": [
+                {
+                  "index": 0,
+                  "bits": [],
+                  "quota": [
+                    2
+                  ],
+                  "cost": 301.6,
+                  "cost_exact": "1508/5",
+                  "load": 4,
+                  "weight": 305.6
+                }
+              ]
+            },
+            {
+              "corridor": "COR2",
+              "A_w": 1,
+              "raw_combinations": 1,
+              "feasible_candidates": 1,
+              "candidates": [
+                {
+                  "index": 0,
+                  "bits": [],
+                  "quota": [
+                    1
+                  ],
+                  "cost": 204.53333333333333,
+                  "cost_exact": "3068/15",
+                  "load": 4,
+                  "weight": 208.53333333333333
+                }
+              ]
+            }
+          ],
+          "note": "Baffles khác vị trí; không mở rộng thành toàn bộ weak compositions. T=1 dùng trực tiếp [N]."
+        },
+        {
+          "phase": 3,
+          "method": "Modified shortest path + backtracking · §4.3 / Hình 7",
+          "stats": {
+            "visited": 3,
+            "capacity_prunes": 0,
+            "bound_prunes": 0,
+            "state_prunes": 0,
+            "complete_paths": 1
+          },
+          "improvements": [
+            {
+              "objective": 514.1333333333333,
+              "path": [
+                0,
+                0
+              ]
+            }
+          ],
+          "chosen_path": [
+            {
+              "layer": 1,
+              "corridor": "COR1",
+              "candidate_index": 0,
+              "quota": [
+                2
+              ],
+              "cumulative_quota": [
+                2
+              ],
+              "edge_weight": 305.6
+            },
+            {
+              "layer": 2,
+              "corridor": "COR2",
+              "candidate_index": 0,
+              "quota": [
+                1
+              ],
+              "cumulative_quota": [
+                3
+              ],
+              "edge_weight": 208.53333333333333
+            }
+          ],
+          "objective": 514.1333333333333,
+          "scope": "Tối ưu trong tập ứng viên cố định sau pha 1, không phải tuyên bố tối ưu toàn cục.",
+          "detail": "Đồ thị phân lớp; trạng thái mang tổng quota đã dùng. Backtracking với cận dưới chi phí suffix và cận quota; nhớ prefix tốt nhất mỗi trạng thái. Paper không cung cấp pseudocode pha 3."
+        }
+      ]
+    },
+    {
+      "name": "Rate-based",
+      "quotas": [
+        [
+          2
+        ],
+        [
+          1
+        ]
+      ],
+      "flights": [
+        {
+          "id": "A01",
+          "corridor": "COR1",
+          "etot": 0,
+          "type": "L",
+          "ordinary": 0,
+          "important": 0,
+          "ctot": 0,
+          "delay": 0,
+          "cost": 0,
+          "period": 0,
+          "slot_index": 0,
+          "quota": 2,
+          "slot_span": 30,
+          "ctot_exact": "0",
+          "delay_exact": "0",
+          "cost_exact": "0"
+        },
+        {
+          "id": "B01",
+          "corridor": "COR2",
+          "etot": 0,
+          "type": "L",
+          "ordinary": 0,
+          "important": 0,
+          "ctot": 0,
+          "delay": 0,
+          "cost": 0,
+          "period": 0,
+          "slot_index": 0,
+          "quota": 1,
+          "slot_span": 60,
+          "ctot_exact": "0",
+          "delay_exact": "0",
+          "cost_exact": "0"
+        },
+        {
+          "id": "A02",
+          "corridor": "COR1",
+          "etot": 1,
+          "type": "L",
+          "ordinary": 0,
+          "important": 0,
+          "ctot": 30,
+          "delay": 29,
+          "cost": 100.53333333333333,
+          "period": 0,
+          "slot_index": 1,
+          "quota": 2,
+          "slot_span": 30,
+          "ctot_exact": "30",
+          "delay_exact": "29",
+          "cost_exact": "1508/15"
+        },
+        {
+          "id": "A03",
+          "corridor": "COR1",
+          "etot": 2,
+          "type": "L",
+          "ordinary": 0,
+          "important": 0,
+          "ctot": 60,
+          "delay": 58,
+          "cost": 201.06666666666666,
+          "period": 1,
+          "slot_index": 0,
+          "quota": 4,
+          "slot_span": 15,
+          "ctot_exact": "60",
+          "delay_exact": "58",
+          "cost_exact": "3016/15"
+        },
+        {
+          "id": "B02",
+          "corridor": "COR2",
+          "etot": 1,
+          "type": "L",
+          "ordinary": 0,
+          "important": 0,
+          "ctot": 60,
+          "delay": 59,
+          "cost": 204.53333333333333,
+          "period": 1,
+          "slot_index": 0,
+          "quota": 3,
+          "slot_span": 20,
+          "ctot_exact": "60",
+          "delay_exact": "59",
+          "cost_exact": "3068/15"
+        }
+      ],
+      "periods": [
+        {
+          "period": 0,
+          "capacity": 3,
+          "quota": 3,
+          "demand": 5,
+          "scheduled": 3,
+          "backlog": 2,
+          "corridors": [
+            {
+              "id": "COR1",
+              "quota": 2,
+              "slot_span": 30,
+              "mit": 15,
+              "demand": 3,
+              "scheduled": 2,
+              "backlog": 1
+            },
+            {
+              "id": "COR2",
+              "quota": 1,
+              "slot_span": 60,
+              "mit": 30,
+              "demand": 2,
+              "scheduled": 1,
+              "backlog": 1
+            }
+          ]
+        },
+        {
+          "period": 1,
+          "capacity": 7,
+          "quota": 7,
+          "demand": 0,
+          "scheduled": 2,
+          "backlog": 0,
+          "corridors": [
+            {
+              "id": "COR1",
+              "quota": 4,
+              "slot_span": 15,
+              "mit": 8,
+              "demand": 0,
+              "scheduled": 1,
+              "backlog": 0
+            },
+            {
+              "id": "COR2",
+              "quota": 3,
+              "slot_span": 20,
+              "mit": 10,
+              "demand": 0,
+              "scheduled": 1,
+              "backlog": 0
+            }
+          ]
+        }
+      ],
+      "metrics": {
+        "cost": 506.1333333333333,
+        "td": 146,
+        "af": 3,
+        "ad": 48.666666666666664,
+        "load": 8,
+        "objective": 514.1333333333333,
+        "cost_exact": "7592/15",
+        "objective_exact": "7712/15",
+        "served": 5,
+        "backlog_end": 0,
+        "recovery_schedule": [
+          1,
+          1
+        ],
+        "recovery_count": [
+          1,
+          1
+        ],
+        "t_rec": 1,
+        "t_fc": 2
+      },
+      "status": "ok",
+      "trace": [
+        {
+          "period": 0,
+          "raw": [
+            1.7142857142857142,
+            1.2857142857142858
+          ],
+          "rounded": [
+            2,
+            1
+          ],
+          "printed_need": [
+            2.4,
+            1.2
+          ],
+          "printed_need_sum": 3.6,
+          "zero_demand_fallback": false
+        }
+      ],
+      "convention": "Rate: C_w K_n / C_n; Need bổ sung: C_w × tỷ lệ nhu cầu mới (không cộng backlog). Largest remainder có chặn K_n−1; nhu cầu 0 dùng tỷ lệ K_n. Cùng RBS/Fctl/chi phí với E-MIT."
+    },
+    {
+      "name": "Need-based",
+      "quotas": [
+        [
+          2
+        ],
+        [
+          1
+        ]
+      ],
+      "flights": [
+        {
+          "id": "A01",
+          "corridor": "COR1",
+          "etot": 0,
+          "type": "L",
+          "ordinary": 0,
+          "important": 0,
+          "ctot": 0,
+          "delay": 0,
+          "cost": 0,
+          "period": 0,
+          "slot_index": 0,
+          "quota": 2,
+          "slot_span": 30,
+          "ctot_exact": "0",
+          "delay_exact": "0",
+          "cost_exact": "0"
+        },
+        {
+          "id": "B01",
+          "corridor": "COR2",
+          "etot": 0,
+          "type": "L",
+          "ordinary": 0,
+          "important": 0,
+          "ctot": 0,
+          "delay": 0,
+          "cost": 0,
+          "period": 0,
+          "slot_index": 0,
+          "quota": 1,
+          "slot_span": 60,
+          "ctot_exact": "0",
+          "delay_exact": "0",
+          "cost_exact": "0"
+        },
+        {
+          "id": "A02",
+          "corridor": "COR1",
+          "etot": 1,
+          "type": "L",
+          "ordinary": 0,
+          "important": 0,
+          "ctot": 30,
+          "delay": 29,
+          "cost": 100.53333333333333,
+          "period": 0,
+          "slot_index": 1,
+          "quota": 2,
+          "slot_span": 30,
+          "ctot_exact": "30",
+          "delay_exact": "29",
+          "cost_exact": "1508/15"
+        },
+        {
+          "id": "A03",
+          "corridor": "COR1",
+          "etot": 2,
+          "type": "L",
+          "ordinary": 0,
+          "important": 0,
+          "ctot": 60,
+          "delay": 58,
+          "cost": 201.06666666666666,
+          "period": 1,
+          "slot_index": 0,
+          "quota": 4,
+          "slot_span": 15,
+          "ctot_exact": "60",
+          "delay_exact": "58",
+          "cost_exact": "3016/15"
+        },
+        {
+          "id": "B02",
+          "corridor": "COR2",
+          "etot": 1,
+          "type": "L",
+          "ordinary": 0,
+          "important": 0,
+          "ctot": 60,
+          "delay": 59,
+          "cost": 204.53333333333333,
+          "period": 1,
+          "slot_index": 0,
+          "quota": 3,
+          "slot_span": 20,
+          "ctot_exact": "60",
+          "delay_exact": "59",
+          "cost_exact": "3068/15"
+        }
+      ],
+      "periods": [
+        {
+          "period": 0,
+          "capacity": 3,
+          "quota": 3,
+          "demand": 5,
+          "scheduled": 3,
+          "backlog": 2,
+          "corridors": [
+            {
+              "id": "COR1",
+              "quota": 2,
+              "slot_span": 30,
+              "mit": 15,
+              "demand": 3,
+              "scheduled": 2,
+              "backlog": 1
+            },
+            {
+              "id": "COR2",
+              "quota": 1,
+              "slot_span": 60,
+              "mit": 30,
+              "demand": 2,
+              "scheduled": 1,
+              "backlog": 1
+            }
+          ]
+        },
+        {
+          "period": 1,
+          "capacity": 7,
+          "quota": 7,
+          "demand": 0,
+          "scheduled": 2,
+          "backlog": 0,
+          "corridors": [
+            {
+              "id": "COR1",
+              "quota": 4,
+              "slot_span": 15,
+              "mit": 8,
+              "demand": 0,
+              "scheduled": 1,
+              "backlog": 0
+            },
+            {
+              "id": "COR2",
+              "quota": 3,
+              "slot_span": 20,
+              "mit": 10,
+              "demand": 0,
+              "scheduled": 1,
+              "backlog": 0
+            }
+          ]
+        }
+      ],
+      "metrics": {
+        "cost": 506.1333333333333,
+        "td": 146,
+        "af": 3,
+        "ad": 48.666666666666664,
+        "load": 8,
+        "objective": 514.1333333333333,
+        "cost_exact": "7592/15",
+        "objective_exact": "7712/15",
+        "served": 5,
+        "backlog_end": 0,
+        "recovery_schedule": [
+          1,
+          1
+        ],
+        "recovery_count": [
+          1,
+          1
+        ],
+        "t_rec": 1,
+        "t_fc": 2
+      },
+      "status": "ok",
+      "trace": [
+        {
+          "period": 0,
+          "raw": [
+            1.8,
+            1.2
+          ],
+          "rounded": [
+            2,
+            1
+          ],
+          "printed_need": [
+            2.4,
+            1.2
+          ],
+          "printed_need_sum": 3.6,
+          "zero_demand_fallback": false
+        }
+      ],
+      "convention": "Rate: C_w K_n / C_n; Need bổ sung: C_w × tỷ lệ nhu cầu mới (không cộng backlog). Largest remainder có chặn K_n−1; nhu cầu 0 dùng tỷ lệ K_n. Cùng RBS/Fctl/chi phí với E-MIT."
+    }
+  ],
+  "verification": {
+    "independence": "verifier.py không import model.py/solver.py; dựng slot, hệ số và phép liệt kê độc lập.",
+    "numeric_policy": "Oracle dùng Fraction; số float phải bằng phép chiếu binary64 chuẩn, phân số _exact phải bằng chính xác. Phát hiện mọi thay đổi biểu diễn được; thay đổi nhỏ hơn ULP cần trường _exact để quan sát.",
+    "methods": [
+      {
+        "name": "E-MIT",
+        "status": "pass",
+        "checks": [
+          {
+            "key": "Bảo toàn danh tính chuyến",
+            "status": "pass",
+            "detail": "Mỗi chuyến nhập được cấp đúng một CTOT; không mất/trùng chuyến."
+          },
+          {
+            "key": "Số học hữu tỷ / binary64 / lịch từng chuyến",
+            "status": "pass",
+            "detail": "59 giá trị được đối chiếu; 0 sai khác. Không dùng dung sai tương đối theo độ lớn Cost/CTOT.",
+            "mismatches": [],
+            "mismatch_count": 0
+          },
+          {
+            "key": "Quota (7)",
+            "status": "pass",
+            "detail": "Σ quota từng kỳ = C_w; 0 ≤ K_w < K_n."
+          },
+          {
+            "key": "CTOT / RBS / slot (8)",
+            "status": "pass",
+            "detail": "Oracle tự dựng lịch slot và chọn slot đầu tiên chưa dùng ≥ ETOT; không làm tròn thời gian."
+          },
+          {
+            "key": "Delay / đơn vị / chi phí (9–11)",
+            "status": "pass",
+            "detail": "Chi phí = (CTOT−ETOT)/60 × (hệ số H/M/L + 50 khách thường + 100 khách quan trọng)."
+          },
+          {
+            "key": "Chỉ tiêu (6), (12), (15)",
+            "status": "pass",
+            "detail": "Tính độc lập Cost, TD, AF, AD, L có bước hồi phục và objective. AD=0 khi AF=0."
+          },
+          {
+            "key": "MIT (5) / Table 2",
+            "status": "pass",
+            "detail": "Ceiling chỉ áp dụng τ/(2K); trailing là hàng, leading là cột; MIT trong kỳ và wake cả qua biên."
+          },
+          {
+            "key": "Năng lực / phục vụ",
+            "status": "pass",
+            "detail": "Lượt CTOT trong kỳ không vượt quota hành lang và năng lực sector."
+          },
+          {
+            "key": "Sổ kỳ / tồn đọng / MIT hiển thị",
+            "status": "pass",
+            "detail": "Oracle tính từ từng ETOT/CTOT; backlog cuối kỳ là chuyến ETOT trước biên và CTOT chưa trước biên."
+          },
+          {
+            "key": "Hồi phục (1–4) và lịch",
+            "status": "pass",
+            "detail": "Kiểm tra riêng r nhỏ nhất theo tổng số đếm và kỳ đầu sạch backlog theo lịch slot."
+          },
+          {
+            "key": "DP: chi phí và lựa chọn độc lập",
+            "status": "pass",
+            "detail": "Liệt kê 3 phân bổ scalar; min=506.133333. Đây là mục tiêu surrogate §4.1."
+          },
+          {
+            "key": "0–1: tập ứng viên độc lập",
+            "status": "pass",
+            "detail": "Tạo quota trực tiếp bằng số nguyên có tổng A_w; kỳ giữa ≥1; so toàn bộ tập, không gọi Algorithm 2."
+          },
+          {
+            "key": "Đường chọn / A_w / trace",
+            "status": "pass",
+            "detail": "Quota đầu ra thuộc đúng tập node và A_w đã chọn; đường backtracking có cùng quota và chỉ số node."
+          },
+          {
+            "key": "Pha 3: tối ưu tập ứng viên độc lập",
+            "status": "pass",
+            "detail": "Liệt kê 1 đường, 1 khả thi; objective nhỏ nhất 514.133333."
+          },
+          {
+            "key": "Số học trace DP / node / đường",
+            "status": "pass",
+            "detail": "29 giá trị được đối chiếu; 0 sai khác. Không dùng dung sai tương đối theo độ lớn Cost/CTOT.",
+            "mismatches": [],
+            "mismatch_count": 0
+          }
+        ],
+        "candidate_oracle": {
+          "paths": 1,
+          "feasible_paths": 1,
+          "best": 514.1333333333333
+        }
+      },
+      {
+        "name": "Rate-based",
+        "status": "pass",
+        "checks": [
+          {
+            "key": "Bảo toàn danh tính chuyến",
+            "status": "pass",
+            "detail": "Mỗi chuyến nhập được cấp đúng một CTOT; không mất/trùng chuyến."
+          },
+          {
+            "key": "Số học hữu tỷ / binary64 / lịch từng chuyến",
+            "status": "pass",
+            "detail": "59 giá trị được đối chiếu; 0 sai khác. Không dùng dung sai tương đối theo độ lớn Cost/CTOT.",
+            "mismatches": [],
+            "mismatch_count": 0
+          },
+          {
+            "key": "Quota (7)",
+            "status": "pass",
+            "detail": "Σ quota từng kỳ = C_w; 0 ≤ K_w < K_n."
+          },
+          {
+            "key": "Quy tắc đối chứng / làm tròn độc lập",
+            "status": "pass",
+            "detail": "Oracle xếp thứ tự toàn bộ residual seats từ tỷ lệ raw, có chặn K_n−1; kiểm tra lựa chọn Rate/Need, không chỉ kiểm tra tính khả thi."
+          },
+          {
+            "key": "CTOT / RBS / slot (8)",
+            "status": "pass",
+            "detail": "Oracle tự dựng lịch slot và chọn slot đầu tiên chưa dùng ≥ ETOT; không làm tròn thời gian."
+          },
+          {
+            "key": "Delay / đơn vị / chi phí (9–11)",
+            "status": "pass",
+            "detail": "Chi phí = (CTOT−ETOT)/60 × (hệ số H/M/L + 50 khách thường + 100 khách quan trọng)."
+          },
+          {
+            "key": "Chỉ tiêu (6), (12), (15)",
+            "status": "pass",
+            "detail": "Tính độc lập Cost, TD, AF, AD, L có bước hồi phục và objective. AD=0 khi AF=0."
+          },
+          {
+            "key": "MIT (5) / Table 2",
+            "status": "pass",
+            "detail": "Ceiling chỉ áp dụng τ/(2K); trailing là hàng, leading là cột; MIT trong kỳ và wake cả qua biên."
+          },
+          {
+            "key": "Năng lực / phục vụ",
+            "status": "pass",
+            "detail": "Lượt CTOT trong kỳ không vượt quota hành lang và năng lực sector."
+          },
+          {
+            "key": "Sổ kỳ / tồn đọng / MIT hiển thị",
+            "status": "pass",
+            "detail": "Oracle tính từ từng ETOT/CTOT; backlog cuối kỳ là chuyến ETOT trước biên và CTOT chưa trước biên."
+          },
+          {
+            "key": "Hồi phục (1–4) và lịch",
+            "status": "pass",
+            "detail": "Kiểm tra riêng r nhỏ nhất theo tổng số đếm và kỳ đầu sạch backlog theo lịch slot."
+          }
+        ],
+        "candidate_oracle": null
+      },
+      {
+        "name": "Need-based",
+        "status": "pass",
+        "checks": [
+          {
+            "key": "Bảo toàn danh tính chuyến",
+            "status": "pass",
+            "detail": "Mỗi chuyến nhập được cấp đúng một CTOT; không mất/trùng chuyến."
+          },
+          {
+            "key": "Số học hữu tỷ / binary64 / lịch từng chuyến",
+            "status": "pass",
+            "detail": "59 giá trị được đối chiếu; 0 sai khác. Không dùng dung sai tương đối theo độ lớn Cost/CTOT.",
+            "mismatches": [],
+            "mismatch_count": 0
+          },
+          {
+            "key": "Quota (7)",
+            "status": "pass",
+            "detail": "Σ quota từng kỳ = C_w; 0 ≤ K_w < K_n."
+          },
+          {
+            "key": "Quy tắc đối chứng / làm tròn độc lập",
+            "status": "pass",
+            "detail": "Oracle xếp thứ tự toàn bộ residual seats từ tỷ lệ raw, có chặn K_n−1; kiểm tra lựa chọn Rate/Need, không chỉ kiểm tra tính khả thi."
+          },
+          {
+            "key": "CTOT / RBS / slot (8)",
+            "status": "pass",
+            "detail": "Oracle tự dựng lịch slot và chọn slot đầu tiên chưa dùng ≥ ETOT; không làm tròn thời gian."
+          },
+          {
+            "key": "Delay / đơn vị / chi phí (9–11)",
+            "status": "pass",
+            "detail": "Chi phí = (CTOT−ETOT)/60 × (hệ số H/M/L + 50 khách thường + 100 khách quan trọng)."
+          },
+          {
+            "key": "Chỉ tiêu (6), (12), (15)",
+            "status": "pass",
+            "detail": "Tính độc lập Cost, TD, AF, AD, L có bước hồi phục và objective. AD=0 khi AF=0."
+          },
+          {
+            "key": "MIT (5) / Table 2",
+            "status": "pass",
+            "detail": "Ceiling chỉ áp dụng τ/(2K); trailing là hàng, leading là cột; MIT trong kỳ và wake cả qua biên."
+          },
+          {
+            "key": "Năng lực / phục vụ",
+            "status": "pass",
+            "detail": "Lượt CTOT trong kỳ không vượt quota hành lang và năng lực sector."
+          },
+          {
+            "key": "Sổ kỳ / tồn đọng / MIT hiển thị",
+            "status": "pass",
+            "detail": "Oracle tính từ từng ETOT/CTOT; backlog cuối kỳ là chuyến ETOT trước biên và CTOT chưa trước biên."
+          },
+          {
+            "key": "Hồi phục (1–4) và lịch",
+            "status": "pass",
+            "detail": "Kiểm tra riêng r nhỏ nhất theo tổng số đếm và kỳ đầu sạch backlog theo lịch slot."
+          }
+        ],
+        "candidate_oracle": null
+      }
+    ],
+    "global": {
+      "status": "pass",
+      "matrices": 3,
+      "best": 514.1333333333333,
+      "best_quotas": [
+        [
+          2
+        ],
+        [
+          1
+        ]
+      ],
+      "gap": 0,
+      "gap_exact": "0",
+      "emit_globally_optimal": true,
+      "detail": "Liệt kê đủ 3 ma trận quota nguyên theo (7), cùng Fctl/RBS/chi phí. E-MIT bằng optimum chính xác trên kịch bản này."
+    },
+    "oracle_limit": 50000
+  },
+  "model_version": "equations-v1 / 0.1.2",
+  "provenance": {
+    "kind": "fixture_unchanged",
+    "note": "Đầu vào fixture giữ nguyên."
+  },
+  "conventions": [
+    "(7): K_w < K_n, quotas nguyên không âm; Σ quota = C_w. K_n hồi phục đúng mức bình thường.",
+    "(12): gồm chuyển từ quota kỳ suy giảm cuối sang K_n; L chỉ là proxy, không đo workload thực.",
+    "(8): slot τ/K chính xác; MIT (5) = max(ceil(τ/(2K)), phân cách Table 2), hiển thị bảo thủ 109 giây.",
+    "Mọi chuyến nhập thuộc Fctl; ngoài chân trời dữ liệu chỉ thêm nhu cầu 0, năng lực bình thường. Chi phí cả Fctl.",
+    "Hồi phục số đếm (4) dùng tổng chênh lệch; hồi phục lịch dùng backlog sau RBS. Khác nhau khi slot bỏ trống.",
+    "Đồng hạng ETOT dùng mã chuyến; không tối ưu lại thứ tự. H/M/L ánh xạ heavy/large/small cho Table 2.",
+    "Đơn vị chi phí của paper không chỉ định tiền tệ. α=β=1 là giá trị nghiên cứu công khai, cho phép sửa.",
+    "Pha 3 là hiện thực chính xác đồ thị §4.3 với backtracking; không khẳng định giống code C chưa công bố."
+  ],
+  "run": {
+    "input_sha256": "e59e27fa659be40c2cd2ff70df4ac6b7be5a8d959dd0b8dbb7f8ed46cc7fff9e",
+    "elapsed_seconds": 0.0051,
+    "computed_at_unix": 1792427206.3413312
+  },
+  "app_version": "0.1.3-GVHD",
+  "teaching": {
+    "source": "backend Python; kết quả lõi không đổi",
+    "app_version": "0.1.3-GVHD",
+    "comparison": {
+      "cost": [
+        {
+          "method": "E-MIT",
+          "value": 506.1333333333333,
+          "best": true,
+          "difference_from_rate": 0,
+          "percent_from_rate": 0
+        },
+        {
+          "method": "Rate-based",
+          "value": 506.1333333333333,
+          "best": true,
+          "difference_from_rate": 0,
+          "percent_from_rate": 0
+        },
+        {
+          "method": "Need-based",
+          "value": 506.1333333333333,
+          "best": true,
+          "difference_from_rate": 0,
+          "percent_from_rate": 0
+        }
+      ],
+      "td": [
+        {
+          "method": "E-MIT",
+          "value": 146,
+          "best": true,
+          "difference_from_rate": 0,
+          "percent_from_rate": 0
+        },
+        {
+          "method": "Rate-based",
+          "value": 146,
+          "best": true,
+          "difference_from_rate": 0,
+          "percent_from_rate": 0
+        },
+        {
+          "method": "Need-based",
+          "value": 146,
+          "best": true,
+          "difference_from_rate": 0,
+          "percent_from_rate": 0
+        }
+      ],
+      "af": [
+        {
+          "method": "E-MIT",
+          "value": 3,
+          "best": true,
+          "difference_from_rate": 0,
+          "percent_from_rate": 0
+        },
+        {
+          "method": "Rate-based",
+          "value": 3,
+          "best": true,
+          "difference_from_rate": 0,
+          "percent_from_rate": 0
+        },
+        {
+          "method": "Need-based",
+          "value": 3,
+          "best": true,
+          "difference_from_rate": 0,
+          "percent_from_rate": 0
+        }
+      ],
+      "ad": [
+        {
+          "method": "E-MIT",
+          "value": 48.666666666666664,
+          "best": true,
+          "difference_from_rate": 0,
+          "percent_from_rate": 0
+        },
+        {
+          "method": "Rate-based",
+          "value": 48.666666666666664,
+          "best": true,
+          "difference_from_rate": 0,
+          "percent_from_rate": 0
+        },
+        {
+          "method": "Need-based",
+          "value": 48.666666666666664,
+          "best": true,
+          "difference_from_rate": 0,
+          "percent_from_rate": 0
+        }
+      ],
+      "load": [
+        {
+          "method": "E-MIT",
+          "value": 8,
+          "best": true,
+          "difference_from_rate": 0,
+          "percent_from_rate": 0
+        },
+        {
+          "method": "Rate-based",
+          "value": 8,
+          "best": true,
+          "difference_from_rate": 0,
+          "percent_from_rate": 0
+        },
+        {
+          "method": "Need-based",
+          "value": 8,
+          "best": true,
+          "difference_from_rate": 0,
+          "percent_from_rate": 0
+        }
+      ],
+      "objective": [
+        {
+          "method": "E-MIT",
+          "value": 514.1333333333333,
+          "best": true,
+          "difference_from_rate": 0,
+          "percent_from_rate": 0
+        },
+        {
+          "method": "Rate-based",
+          "value": 514.1333333333333,
+          "best": true,
+          "difference_from_rate": 0,
+          "percent_from_rate": 0
+        },
+        {
+          "method": "Need-based",
+          "value": 514.1333333333333,
+          "best": true,
+          "difference_from_rate": 0,
+          "percent_from_rate": 0
+        }
+      ]
+    },
+    "period_ledgers": {
+      "E-MIT": [
+        {
+          "period": 0,
+          "capacity": 3,
+          "quota": 3,
+          "demand": 5,
+          "scheduled": 3,
+          "backlog": 2,
+          "corridors": [
+            {
+              "id": "COR1",
+              "quota": 2,
+              "slot_span": 30,
+              "mit": 15,
+              "demand": 3,
+              "scheduled": 2,
+              "backlog": 1
+            },
+            {
+              "id": "COR2",
+              "quota": 1,
+              "slot_span": 60,
+              "mit": 30,
+              "demand": 2,
+              "scheduled": 1,
+              "backlog": 1
+            }
+          ],
+          "backlog_in": 0,
+          "available_demand": 5
+        },
+        {
+          "period": 1,
+          "capacity": 7,
+          "quota": 7,
+          "demand": 0,
+          "scheduled": 2,
+          "backlog": 0,
+          "corridors": [
+            {
+              "id": "COR1",
+              "quota": 4,
+              "slot_span": 15,
+              "mit": 8,
+              "demand": 0,
+              "scheduled": 1,
+              "backlog": 0
+            },
+            {
+              "id": "COR2",
+              "quota": 3,
+              "slot_span": 20,
+              "mit": 10,
+              "demand": 0,
+              "scheduled": 1,
+              "backlog": 0
+            }
+          ],
+          "backlog_in": 2,
+          "available_demand": 2
+        }
+      ],
+      "Rate-based": [
+        {
+          "period": 0,
+          "capacity": 3,
+          "quota": 3,
+          "demand": 5,
+          "scheduled": 3,
+          "backlog": 2,
+          "corridors": [
+            {
+              "id": "COR1",
+              "quota": 2,
+              "slot_span": 30,
+              "mit": 15,
+              "demand": 3,
+              "scheduled": 2,
+              "backlog": 1
+            },
+            {
+              "id": "COR2",
+              "quota": 1,
+              "slot_span": 60,
+              "mit": 30,
+              "demand": 2,
+              "scheduled": 1,
+              "backlog": 1
+            }
+          ],
+          "backlog_in": 0,
+          "available_demand": 5
+        },
+        {
+          "period": 1,
+          "capacity": 7,
+          "quota": 7,
+          "demand": 0,
+          "scheduled": 2,
+          "backlog": 0,
+          "corridors": [
+            {
+              "id": "COR1",
+              "quota": 4,
+              "slot_span": 15,
+              "mit": 8,
+              "demand": 0,
+              "scheduled": 1,
+              "backlog": 0
+            },
+            {
+              "id": "COR2",
+              "quota": 3,
+              "slot_span": 20,
+              "mit": 10,
+              "demand": 0,
+              "scheduled": 1,
+              "backlog": 0
+            }
+          ],
+          "backlog_in": 2,
+          "available_demand": 2
+        }
+      ],
+      "Need-based": [
+        {
+          "period": 0,
+          "capacity": 3,
+          "quota": 3,
+          "demand": 5,
+          "scheduled": 3,
+          "backlog": 2,
+          "corridors": [
+            {
+              "id": "COR1",
+              "quota": 2,
+              "slot_span": 30,
+              "mit": 15,
+              "demand": 3,
+              "scheduled": 2,
+              "backlog": 1
+            },
+            {
+              "id": "COR2",
+              "quota": 1,
+              "slot_span": 60,
+              "mit": 30,
+              "demand": 2,
+              "scheduled": 1,
+              "backlog": 1
+            }
+          ],
+          "backlog_in": 0,
+          "available_demand": 5
+        },
+        {
+          "period": 1,
+          "capacity": 7,
+          "quota": 7,
+          "demand": 0,
+          "scheduled": 2,
+          "backlog": 0,
+          "corridors": [
+            {
+              "id": "COR1",
+              "quota": 4,
+              "slot_span": 15,
+              "mit": 8,
+              "demand": 0,
+              "scheduled": 1,
+              "backlog": 0
+            },
+            {
+              "id": "COR2",
+              "quota": 3,
+              "slot_span": 20,
+              "mit": 10,
+              "demand": 0,
+              "scheduled": 1,
+              "backlog": 0
+            }
+          ],
+          "backlog_in": 2,
+          "available_demand": 2
+        }
+      ]
+    },
+    "baffles": [
+      {
+        "corridor": "COR1",
+        "A_w": 2,
+        "steps": [
+          {
+            "step": 0,
+            "bits": [],
+            "quota": [
+              2
+            ],
+            "accepted": true,
+            "reason": "Thỏa 0 ≤ quota < K_n từng kỳ."
+          }
+        ],
+        "raw_combinations": 1,
+        "display_limit": 128,
+        "truncated": false
+      },
+      {
+        "corridor": "COR2",
+        "A_w": 1,
+        "steps": [
+          {
+            "step": 0,
+            "bits": [],
+            "quota": [
+              1
+            ],
+            "accepted": true,
+            "reason": "Thỏa 0 ≤ quota < K_n từng kỳ."
+          }
+        ],
+        "raw_combinations": 1,
+        "display_limit": 128,
+        "truncated": false
+      }
+    ],
+    "paths": [
+      {
+        "indices": [
+          0,
+          0
+        ],
+        "quota_sums": [
+          3
+        ],
+        "feasible": true,
+        "cost": 506.1333333333333,
+        "load": 8,
+        "objective": 514.1333333333333,
+        "objective_exact": "7712/15",
+        "chosen": true
+      }
+    ],
+    "path_count": 1,
+    "path_display_limit": 512,
+    "graph_note": "Đồ thị ứng viên dựng lại từ trace; bảng đường liệt kê riêng khi ≤512 tổ hợp. Đường tô là solver chọn. Không phải phát lại từng trạng thái visited của code C.",
+    "load_post_evaluation": [
+      {
+        "method": "E-MIT",
+        "with_recovery": 8,
+        "imbalance_only": 0,
+        "recovery_term": 8,
+        "recovery_count": [
+          1,
+          1
+        ],
+        "recovery_schedule": [
+          1,
+          1
+        ]
+      },
+      {
+        "method": "Rate-based",
+        "with_recovery": 8,
+        "imbalance_only": 0,
+        "recovery_term": 8,
+        "recovery_count": [
+          1,
+          1
+        ],
+        "recovery_schedule": [
+          1,
+          1
+        ]
+      },
+      {
+        "method": "Need-based",
+        "with_recovery": 8,
+        "imbalance_only": 0,
+        "recovery_term": 8,
+        "recovery_count": [
+          1,
+          1
+        ],
+        "recovery_schedule": [
+          1,
+          1
+        ]
+      }
+    ],
+    "load_note": "Đánh giá trên quota đã cố định. L chỉ suy giảm không dùng để tái tối ưu; mặc định vẫn gồm bước phục hồi.",
+    "global_oracle": {
+      "status": "pass",
+      "matrices": 3,
+      "best": 514.1333333333333,
+      "best_quotas": [
+        [
+          2
+        ],
+        [
+          1
+        ]
+      ],
+      "gap": 0,
+      "gap_exact": "0",
+      "emit_globally_optimal": true,
+      "detail": "Liệt kê đủ 3 ma trận quota nguyên theo (7), cùng Fctl/RBS/chi phí. E-MIT bằng optimum chính xác trên kịch bản này."
+    }
+  }
+}

@@ -1,0 +1,157 @@
+12
+1600000
+1400000
+1200000
+1000000
+800000
+600000
+400000
+2 3 4 5
+Three-phase method
+Rate-based method
+Need-based method
+(a)
+Figure10:ImpactsofT onthegeneratedstrategyE-MIT,whereT
+imb
+delaytime.
+Table 6:Comparison withthe rate-andneed-basedmetho
+— Rate-basedmethod N
+T :10(3min/flight),T :10(3min/flight) T :10(3min
+0 1 0
+COR T :16(2min/flight),T :16(2min/flight) T :16(2min
+1 2 3 2
+T :9(4min/flight),T :9(4min/flight) T :8(4min
+0 1 0
+COR T :12(3min/flight),T :12(3min/flight) T :12(3min
+2 2 3 2
+Strategy
+T :9(4min/flight),T :9(4min/flight) T :10(3min
+0 1 0
+COR T :15(2min/flight),T :15(2min/flight) T :15(2min
+3 2 3 2
+T :3(10min/flight),T :3(10min/flight) T :3(10min
+0 1 0
+COR T :5(6min/flight),T :5(6min/flight) T :5(6min
+4 2 3 2
+Totalcost 787041(1.102)
+AF 101
+TD(min.) 3341
+AD(min.) 33.1
+Table 7: Comparisonwiththe
+DP-basedmethod
+C1 C2
+w w T.Cost A.Flight T.Delay A.Delay
+15 15 2028187 141 8907 63.2
+16 16 1931099 141 8491 60.2
+17 17 1834914 140 8074 57.7
+18 18 1739630 140 7660 54.7
+19 19 1650660 136 7318 53.8
+20 20 1561976 138 6869 49.8
+21 21 1473005 134 6527 48.7
+22 22 1385355 131 6140 46.9
+23 23 1298882 130 5759 44.3
+24 24 1216527 129 5471 42.4
+25 25 1137924 127 5143 40.5
+26 26 1061984 117 4748 40.6
+27 27 983381 115 4420 38.4
+28 28 910680 113 4102 36.3
+MathematicalProblemsinEngineering
+55
+50
+45
+40
+35
+30
+25
+2 3 4 5
+Three-phase method
+Rate-based method
+Need-based method
+(b)
+T rangesfrom2to5.(a)'eresultsofdelaycost.(b)'eresultsof
+imb
+ods underT�2forthe special case(C1 �31 andC2 �31).
+w w
+Need-basedmethod DP-basedmethod
+n/flight),T :10(3min/flight) T :8(3min/flight),T :8(3min/flight)
+1 0 1
+n/flight),T :16(2min/flight) T :16(2min/flight),T :16(2min/flight)
+3 2 3
+T :16(2min/flight)
+4
+n/flight),T :8(4min/flight) T :8(4min/flight),T :8(4min/flight)
+1 0 1 n/flight),T :12(3min/flight) T :12(3min/flight),T :12(3min/flight)
+3 2 3
+T :12(3min/flight) 4
+n/flight),T :10(3min/flight) T :12(3min/flight),T :12(3min/flight)
+1 0 1
+n/flight),T :15(2min/flight) T :15(2min/flight),T :15(2min/flight)
+3 2 3
+T :15(2min/flight)
+4
+n/flight),T :3(10min/flight) T :3(10min/flight),T :3(10min/flight)
+1 0 1
+n/flight),T :5(6min/flight) T :5(6min/flight),T :5(6min/flight)
+3 2 3
+T :5(6min/flight)
+4
+768141(1.075) 714464(1.0)
+101 104
+3307 3236
+32.7 31.1
+proposedthree-phasemethod.
+'ree-phasemethod
+Load T.Cost A.Flight T.Delay A.Delay Load
+0 1986784 141 8912 63.2 615
+0 1899271 139 8512 61.2 500
+0 1810957 139 8099 58.3 467
+0 1721609 133 7657 57.6 444
+0 1633627 130 7317 56.3 525
+0 1535481 130 6857 52.7 308
+0 1447824 126 6496 51.6 279
+0 1368293 124 6129 49.4 238
+0 1275632 122 5801 47.6 223
+0 1193387 120 5376 44.8 238
+0 1107526 118 5046 42.8 227
+0 1043709 117 4731 40.4 218
+0 970058 109 4369 40.1 159
+0 914595 108 4076 37.7 122
+2629,
+2019,
+1,
+Downloaded
+from
+https://onlinelibrary.wiley.com/doi/10.1155/2019/6059608
+by
+Readcube
+(Labtiva
+Inc.),
+Wiley
+Online
+Library
+on
+[10/09/2026].
+See
+the
+Terms
+and
+Conditions
+(https://onlinelibrary.wiley.com/terms-and-conditions)
+on
+Wiley
+Online
+Library
+for
+rules
+of
+use;
+OA
+articles
+are
+governed
+by
+the
+applicable
+Creative
+Commons
+License

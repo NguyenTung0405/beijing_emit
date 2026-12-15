@@ -1,0 +1,22 @@
+{
+  "python": "3.14.7 (tags/v3.14.7:823f032, Aug  5 2026, 10:51:32) [MSC v.1944 64 bit (AMD64)]",
+  "version": "0.1.1",
+  "profile": "equations-v1",
+  "line_endings": "LF (enforced by .gitattributes)",
+  "source_sha256": {
+    "audit.py": "04895bd3f09872430f7d3b251f36398e6679b9637c853feaea6c581a30e3a0e4",
+    "CHAY_WEB.ps1": "1a8b3eeada8eddfff4cb152619b53e1a540752f39f6b03d1c031acb8de341d4c",
+    "model.py": "9069189235dd2a21d856e8b707abdd9bc789589c1c751dbe637e0c96faae4a81",
+    "scenarios.py": "60917c7aedafdd324004656ae4edcdff5cdbaf4245cda2cc2437452c511812c0",
+    "server.py": "6284accc9eeaee6fe65b67fb1a6d53db38ae9b2ce43d9b461a0664dcddeea96f",
+    "solver.py": "ffa6af4070b7121f1c2e1a5a4407b4e428505f591ad4b1e2253978af4f7a22a6",
+    "verifier.py": "c1835a76b611bd3c28e1a527593b120461b2e9401d1d7d8bfdabcf72787db504",
+    "__init__.py": "0f47f1b576b4ae299d5537a8ef9fcaa6f3a2ec19457bb8e45002d8eba0e8807d",
+    "tests/test_api.py": "4b524aeda57df68bed0833f61958b13104017bc489d68ec70776e5d382f6b994",
+    "tests/test_research.py": "06f85cb18e5b0843244f0d9b38c87bc35aae2258e4bfceb3b695bf9e13d5bff6",
+    "tests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "web/app.js": "35df2e1e0670fb2e0c1a6f42f3f6ef4adf0836c74a8e5a457adb05bbe1c7eab1",
+    "web/index.html": "b6a1698321f4d7b85158ee8c6cf92e39f525eac8bcf36a031af21fe031911eb3",
+    "web/styles.css": "5a906a96c07ff53220efd5554e106da1f90ac9f0298c1efef4aad43fb30c7c39"
+  }
+}

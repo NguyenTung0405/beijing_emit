@@ -1,0 +1,597 @@
+{
+  "orcid-identifier": {
+    "uri": "https://orcid.org/0000-0003-4256-5643",
+    "path": "0000-0003-4256-5643",
+    "host": "orcid.org"
+  },
+  "preferences": {
+    "locale": "en"
+  },
+  "history": {
+    "creation-method": "MEMBER_REFERRED",
+    "completion-date": null,
+    "submission-date": {
+      "value": 1557320247416
+    },
+    "last-modified-date": {
+      "value": 1723237545069
+    },
+    "claimed": true,
+    "source": null,
+    "deactivation-date": null,
+    "verified-email": true,
+    "verified-primary-email": true
+  },
+  "person": {
+    "last-modified-date": null,
+    "name": {
+      "created-date": {
+        "value": 1557320247416
+      },
+      "last-modified-date": {
+        "value": 1557320247651
+      },
+      "given-names": {
+        "value": "Jinglei"
+      },
+      "family-name": {
+        "value": "Huang"
+      },
+      "credit-name": null,
+      "source": null,
+      "visibility": "public",
+      "path": "0000-0003-4256-5643"
+    },
+    "other-names": {
+      "last-modified-date": null,
+      "other-name": [],
+      "path": "/0000-0003-4256-5643/other-names"
+    },
+    "biography": null,
+    "researcher-urls": {
+      "last-modified-date": null,
+      "researcher-url": [],
+      "path": "/0000-0003-4256-5643/researcher-urls"
+    },
+    "emails": {
+      "last-modified-date": null,
+      "email": [],
+      "path": "/0000-0003-4256-5643/email"
+    },
+    "addresses": {
+      "last-modified-date": null,
+      "address": [],
+      "path": "/0000-0003-4256-5643/address"
+    },
+    "keywords": {
+      "last-modified-date": null,
+      "keyword": [],
+      "path": "/0000-0003-4256-5643/keywords"
+    },
+    "external-identifiers": {
+      "last-modified-date": null,
+      "external-identifier": [],
+      "path": "/0000-0003-4256-5643/external-identifiers"
+    },
+    "path": "/0000-0003-4256-5643/person"
+  },
+  "activities-summary": {
+    "last-modified-date": {
+      "value": 1723237545193
+    },
+    "distinctions": {
+      "last-modified-date": null,
+      "affiliation-group": [],
+      "path": "/0000-0003-4256-5643/distinctions"
+    },
+    "educations": {
+      "last-modified-date": null,
+      "affiliation-group": [],
+      "path": "/0000-0003-4256-5643/educations"
+    },
+    "employments": {
+      "last-modified-date": null,
+      "affiliation-group": [],
+      "path": "/0000-0003-4256-5643/employments"
+    },
+    "fundings": {
+      "last-modified-date": null,
+      "group": [],
+      "path": "/0000-0003-4256-5643/fundings"
+    },
+    "invited-positions": {
+      "last-modified-date": null,
+      "affiliation-group": [],
+      "path": "/0000-0003-4256-5643/invited-positions"
+    },
+    "memberships": {
+      "last-modified-date": null,
+      "affiliation-group": [],
+      "path": "/0000-0003-4256-5643/memberships"
+    },
+    "peer-reviews": {
+      "last-modified-date": null,
+      "group": [],
+      "path": "/0000-0003-4256-5643/peer-reviews"
+    },
+    "qualifications": {
+      "last-modified-date": null,
+      "affiliation-group": [],
+      "path": "/0000-0003-4256-5643/qualifications"
+    },
+    "research-resources": {
+      "last-modified-date": null,
+      "group": [],
+      "path": "/0000-0003-4256-5643/research-resources"
+    },
+    "services": {
+      "last-modified-date": null,
+      "affiliation-group": [],
+      "path": "/0000-0003-4256-5643/services"
+    },
+    "works": {
+      "last-modified-date": {
+        "value": 1723237545193
+      },
+      "group": [
+        {
+          "last-modified-date": {
+            "value": 1698489764393
+          },
+          "external-ids": {
+            "external-id": [
+              {
+                "external-id-type": "doi",
+                "external-id-value": "10.1145/3625295",
+                "external-id-normalized": {
+                  "value": "10.1145/3625295",
+                  "transient": true
+                },
+                "external-id-normalized-error": null,
+                "external-id-url": {
+                  "value": "https://doi.org/10.1145/3625295"
+                },
+                "external-id-relationship": "self"
+              }
+            ]
+          },
+          "work-summary": [
+            {
+              "put-code": 145480237,
+              "created-date": {
+                "value": 1698489764393
+              },
+              "last-modified-date": {
+                "value": 1698489764393
+              },
+              "source": {
+                "source-orcid": null,
+                "source-client-id": {
+                  "uri": "https://orcid.org/client/0000-0001-9884-1913",
+                  "path": "0000-0001-9884-1913",
+                  "host": "orcid.org"
+                },
+                "source-name": {
+                  "value": "Crossref"
+                },
+                "assertion-origin-orcid": null,
+                "assertion-origin-client-id": null,
+                "assertion-origin-name": null
+              },
+              "title": {
+                "title": {
+                  "value": "Task Modules Partitioning, Scheduling and Floorplanning for Partially Dynamically Reconfigurable Systems with Heterogeneous Resources"
+                },
+                "subtitle": null,
+                "translated-title": null
+              },
+              "external-ids": {
+                "external-id": [
+                  {
+                    "external-id-type": "doi",
+                    "external-id-value": "10.1145/3625295",
+                    "external-id-normalized": {
+                      "value": "10.1145/3625295",
+                      "transient": true
+                    },
+                    "external-id-normalized-error": null,
+                    "external-id-url": {
+                      "value": "https://doi.org/10.1145/3625295"
+                    },
+                    "external-id-relationship": "self"
+                  }
+                ]
+              },
+              "url": {
+                "value": "https://doi.org/10.1145/3625295"
+              },
+              "type": "journal-article",
+              "publication-date": {
+                "year": {
+                  "value": "2023"
+                },
+                "month": {
+                  "value": "11"
+                },
+                "day": {
+                  "value": "30"
+                }
+              },
+              "journal-title": {
+                "value": "ACM Transactions on Design Automation of Electronic Systems"
+              },
+              "visibility": "public",
+              "path": "/0000-0003-4256-5643/work/145480237",
+              "display-index": "0"
+            }
+          ]
+        },
+        {
+          "last-modified-date": {
+            "value": 1674219457565
+          },
+          "external-ids": {
+            "external-id": [
+              {
+                "external-id-type": "doi",
+                "external-id-value": "10.1145/3534968",
+                "external-id-normalized": {
+                  "value": "10.1145/3534968",
+                  "transient": true
+                },
+                "external-id-normalized-error": null,
+                "external-id-url": {
+                  "value": "https://doi.org/10.1145/3534968"
+                },
+                "external-id-relationship": "self"
+              }
+            ]
+          },
+          "work-summary": [
+            {
+              "put-code": 113430701,
+              "created-date": {
+                "value": 1653297279662
+              },
+              "last-modified-date": {
+                "value": 1674219457565
+              },
+              "source": {
+                "source-orcid": null,
+                "source-client-id": {
+                  "uri": "https://orcid.org/client/0000-0001-9884-1913",
+                  "path": "0000-0001-9884-1913",
+                  "host": "orcid.org"
+                },
+                "source-name": {
+                  "value": "Crossref"
+                },
+                "assertion-origin-orcid": null,
+                "assertion-origin-client-id": null,
+                "assertion-origin-name": null
+              },
+              "title": {
+                "title": {
+                  "value": "Memory-aware Partitioning, Scheduling, and Floorplanning for Partially Dynamically Reconfigurable Systems"
+                },
+                "subtitle": null,
+                "translated-title": null
+              },
+              "external-ids": {
+                "external-id": [
+                  {
+                    "external-id-type": "doi",
+                    "external-id-value": "10.1145/3534968",
+                    "external-id-normalized": {
+                      "value": "10.1145/3534968",
+                      "transient": true
+                    },
+                    "external-id-normalized-error": null,
+                    "external-id-url": {
+                      "value": "https://doi.org/10.1145/3534968"
+                    },
+                    "external-id-relationship": "self"
+                  }
+                ]
+              },
+              "url": {
+                "value": "https://doi.org/10.1145/3534968"
+              },
+              "type": "journal-article",
+              "publication-date": {
+                "year": {
+                  "value": "2023"
+                },
+                "month": {
+                  "value": "01"
+                },
+                "day": {
+                  "value": "31"
+                }
+              },
+              "journal-title": {
+                "value": "ACM Transactions on Design Automation of Electronic Systems"
+              },
+              "visibility": "public",
+              "path": "/0000-0003-4256-5643/work/113430701",
+              "display-index": "0"
+            }
+          ]
+        },
+        {
+          "last-modified-date": {
+            "value": 1653914030295
+          },
+          "external-ids": {
+            "external-id": [
+              {
+                "external-id-type": "doi",
+                "external-id-value": "10.1109/TCAD.2019.2952134",
+                "external-id-normalized": {
+                  "value": "10.1109/tcad.2019.2952134",
+                  "transient": true
+                },
+                "external-id-normalized-error": null,
+                "external-id-url": {
+                  "value": "https://doi.org/10.1109/TCAD.2019.2952134"
+                },
+                "external-id-relationship": "self"
+              }
+            ]
+          },
+          "work-summary": [
+            {
+              "put-code": 74381926,
+              "created-date": {
+                "value": 1590097875715
+              },
+              "last-modified-date": {
+                "value": 1653914030295
+              },
+              "source": {
+                "source-orcid": null,
+                "source-client-id": {
+                  "uri": "https://orcid.org/client/0000-0001-9884-1913",
+                  "path": "0000-0001-9884-1913",
+                  "host": "orcid.org"
+                },
+                "source-name": {
+                  "value": "Crossref"
+                },
+                "assertion-origin-orcid": null,
+                "assertion-origin-client-id": null,
+                "assertion-origin-name": null
+              },
+              "title": {
+                "title": {
+                  "value": "Generalized Fault-Tolerance Topology Generation for Application-Specific Network-on-Chips"
+                },
+                "subtitle": null,
+                "translated-title": null
+              },
+              "external-ids": {
+                "external-id": [
+                  {
+                    "external-id-type": "doi",
+                    "external-id-value": "10.1109/TCAD.2019.2952134",
+                    "external-id-normalized": {
+                      "value": "10.1109/tcad.2019.2952134",
+                      "transient": true
+                    },
+                    "external-id-normalized-error": null,
+                    "external-id-url": {
+                      "value": "https://doi.org/10.1109/TCAD.2019.2952134"
+                    },
+                    "external-id-relationship": "self"
+                  }
+                ]
+              },
+              "url": {
+                "value": "https://doi.org/10.1109/TCAD.2019.2952134"
+              },
+              "type": "journal-article",
+              "publication-date": {
+                "year": {
+                  "value": "2020"
+                },
+                "month": {
+                  "value": "06"
+                },
+                "day": null
+              },
+              "journal-title": {
+                "value": "IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems"
+              },
+              "visibility": "public",
+              "path": "/0000-0003-4256-5643/work/74381926",
+              "display-index": "0"
+            }
+          ]
+        },
+        {
+          "last-modified-date": {
+            "value": 1653909811037
+          },
+          "external-ids": {
+            "external-id": [
+              {
+                "external-id-type": "doi",
+                "external-id-value": "10.1109/TCAD.2018.2883982",
+                "external-id-normalized": {
+                  "value": "10.1109/tcad.2018.2883982",
+                  "transient": true
+                },
+                "external-id-normalized-error": null,
+                "external-id-url": {
+                  "value": "https://doi.org/10.1109/TCAD.2018.2883982"
+                },
+                "external-id-relationship": "self"
+              }
+            ]
+          },
+          "work-summary": [
+            {
+              "put-code": 73641712,
+              "created-date": {
+                "value": 1588997234248
+              },
+              "last-modified-date": {
+                "value": 1653909811037
+              },
+              "source": {
+                "source-orcid": null,
+                "source-client-id": {
+                  "uri": "https://orcid.org/client/0000-0001-9884-1913",
+                  "path": "0000-0001-9884-1913",
+                  "host": "orcid.org"
+                },
+                "source-name": {
+                  "value": "Crossref"
+                },
+                "assertion-origin-orcid": null,
+                "assertion-origin-client-id": null,
+                "assertion-origin-name": null
+              },
+              "title": {
+                "title": {
+                  "value": "Integrated Optimization of Partitioning, Scheduling, and Floorplanning for Partially Dynamically Reconfigurable Systems"
+                },
+                "subtitle": null,
+                "translated-title": null
+              },
+              "external-ids": {
+                "external-id": [
+                  {
+                    "external-id-type": "doi",
+                    "external-id-value": "10.1109/TCAD.2018.2883982",
+                    "external-id-normalized": {
+                      "value": "10.1109/tcad.2018.2883982",
+                      "transient": true
+                    },
+                    "external-id-normalized-error": null,
+                    "external-id-url": {
+                      "value": "https://doi.org/10.1109/TCAD.2018.2883982"
+                    },
+                    "external-id-relationship": "self"
+                  }
+                ]
+              },
+              "url": {
+                "value": "https://doi.org/10.1109/TCAD.2018.2883982"
+              },
+              "type": "journal-article",
+              "publication-date": {
+                "year": {
+                  "value": "2020"
+                },
+                "month": {
+                  "value": "01"
+                },
+                "day": null
+              },
+              "journal-title": {
+                "value": "IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems"
+              },
+              "visibility": "public",
+              "path": "/0000-0003-4256-5643/work/73641712",
+              "display-index": "0"
+            }
+          ]
+        },
+        {
+          "last-modified-date": {
+            "value": 1723237545193
+          },
+          "external-ids": {
+            "external-id": [
+              {
+                "external-id-type": "doi",
+                "external-id-value": "10.1155/2019/6059608",
+                "external-id-normalized": {
+                  "value": "10.1155/2019/6059608",
+                  "transient": true
+                },
+                "external-id-normalized-error": null,
+                "external-id-url": {
+                  "value": "https://doi.org/10.1155/2019/6059608"
+                },
+                "external-id-relationship": "self"
+              }
+            ]
+          },
+          "work-summary": [
+            {
+              "put-code": 73641713,
+              "created-date": {
+                "value": 1588997234864
+              },
+              "last-modified-date": {
+                "value": 1723237545193
+              },
+              "source": {
+                "source-orcid": null,
+                "source-client-id": {
+                  "uri": "https://orcid.org/client/0000-0001-9884-1913",
+                  "path": "0000-0001-9884-1913",
+                  "host": "orcid.org"
+                },
+                "source-name": {
+                  "value": "Crossref"
+                },
+                "assertion-origin-orcid": null,
+                "assertion-origin-client-id": null,
+                "assertion-origin-name": null
+              },
+              "title": {
+                "title": {
+                  "value": "Generalized Method of Modeling Minute‐in‐Trail Strategy for Air Traffic Flow Management"
+                },
+                "subtitle": null,
+                "translated-title": null
+              },
+              "external-ids": {
+                "external-id": [
+                  {
+                    "external-id-type": "doi",
+                    "external-id-value": "10.1155/2019/6059608",
+                    "external-id-normalized": {
+                      "value": "10.1155/2019/6059608",
+                      "transient": true
+                    },
+                    "external-id-normalized-error": null,
+                    "external-id-url": {
+                      "value": "https://doi.org/10.1155/2019/6059608"
+                    },
+                    "external-id-relationship": "self"
+                  }
+                ]
+              },
+              "url": {
+                "value": "https://doi.org/10.1155/2019/6059608"
+              },
+              "type": "journal-article",
+              "publication-date": {
+                "year": {
+                  "value": "2019"
+                },
+                "month": {
+                  "value": "01"
+                },
+                "day": null
+              },
+              "journal-title": {
+                "value": "Mathematical Problems in Engineering"
+              },
+              "visibility": "public",
+              "path": "/0000-0003-4256-5643/work/73641713",
+              "display-index": "0"
+            }
+          ]
+        }
+      ],
+      "path": "/0000-0003-4256-5643/works"
+    },
+    "path": "/0000-0003-4256-5643/activities"
+  },
+  "path": "/0000-0003-4256-5643"
+}

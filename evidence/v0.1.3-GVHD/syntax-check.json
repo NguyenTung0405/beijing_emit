@@ -1,0 +1,10 @@
+{
+  "all_passed": true,
+  "files": [
+    "academy.js",
+    "app.js",
+    "controls.js",
+    "playback.js",
+    "problem.js"
+  ]
+}

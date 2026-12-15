@@ -1,0 +1,48 @@
+{
+  "zip_sha256_now": "d938f4d8e7f6256435bc8bac153fcb2b4bca0afccda4c5b3f406c568a8f1f520",
+  "baseline_record": {
+    "tag": "v0.1.1",
+    "commit": "cc20710a35cf4734e283f7eac71d4d3b40526c87",
+    "zip_sha256": "d938f4d8e7f6256435bc8bac153fcb2b4bca0afccda4c5b3f406c568a8f1f520",
+    "inputs_sha256": {
+      "baffle-empty.json": "443f653f10cf35c9563d8465bb79be778e4ee067a45def6f8dbe5462e4b6cbe0",
+      "balanced.json": "c7f9856eebbe3902a7329339b2b215e6f021c50bcf2f210f4b3f488efabf4a71",
+      "hand.json": "b22814d79ba61eb173df4e38b34b7dd5642ad079e148875c931792a7f8f936c6",
+      "huang.json": "120d8a83247ffb0a246947d6a9385748f5bada03ee0de99c568cfa5566e06e1e",
+      "recovery.json": "71cf53f422ed83a9cd7c57a6a221d6d3cfc820c1ec195efdeba9ab66a654561b",
+      "zero.json": "9287c912b8375fe93a82b132e08ae3e5d94caccfe20034e16c585b62cb945202"
+    }
+  },
+  "comparisons": [
+    {
+      "scenario": "balanced",
+      "input_equal": true,
+      "full_results_equal": true
+    },
+    {
+      "scenario": "hand",
+      "input_equal": true,
+      "full_results_equal": true
+    },
+    {
+      "scenario": "recovery",
+      "input_equal": true,
+      "full_results_equal": true
+    },
+    {
+      "scenario": "zero",
+      "input_equal": true,
+      "full_results_equal": true
+    },
+    {
+      "scenario": "baffle-empty",
+      "input_equal": true,
+      "full_results_equal": true
+    },
+    {
+      "scenario": "huang",
+      "input_equal": true,
+      "full_results_equal": true
+    }
+  ]
+}

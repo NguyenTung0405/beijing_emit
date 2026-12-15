@@ -1,0 +1,145 @@
+{
+  "status": "pass",
+  "matrices": 406800,
+  "examined": 406800,
+  "limit": 1000000,
+  "calendar_limit": 20000,
+  "period_allocation_limit": 20000,
+  "complete": true,
+  "best": 930971.8790706026,
+  "best_exact": "2178474197025210092297059/2340000000000000000",
+  "best_quotas": [
+    [
+      15,
+      2
+    ],
+    [
+      1,
+      9
+    ],
+    [
+      6,
+      13
+    ],
+    [
+      2,
+      4
+    ]
+  ],
+  "gap": 252.3855769230769,
+  "gap_exact": "262481/1040",
+  "emit_globally_optimal": false,
+  "checks": [
+    {
+      "key": "Vét cạn đầy đủ",
+      "status": "pass",
+      "detail": "Đã xét 406800/406800 ma trận khả thi; không giới hạn theo A_w hoặc baffles."
+    },
+    {
+      "key": "Quota optimum",
+      "status": "pass",
+      "detail": "Tổng quota bằng năng lực từng kỳ; quota nguyên trong miền nghiêm ngặt."
+    },
+    {
+      "key": "Tính lại optimum độc lập",
+      "status": "pass",
+      "detail": "Tính lại toàn bộ lịch optimum bằng reference_metrics; khớp trọng số vét cạn."
+    },
+    {
+      "key": "Lịch E-MIT để đối chiếu",
+      "status": "pass",
+      "detail": "Lịch/quota/số học E-MIT phải khớp oracle trước khi diễn giải gap."
+    },
+    {
+      "key": "Cận dưới toàn tập",
+      "status": "pass",
+      "detail": "Objective của lịch E-MIT hợp lệ không nhỏ hơn optimum toàn tập."
+    }
+  ],
+  "scope": "Toàn bộ quota nguyên 0 ≤ K_w < K_n của mô hình đã chốt; cùng Fctl, RBS, chi phí và L có bước hồi phục. Không phải cột ILP nguyên bản Huang.",
+  "numeric_policy": "Lịch và trọng số hữu tỷ; quy đồng mẫu số để so sánh số nguyên chính xác, không dùng dung sai.",
+  "input_sha256": "b43ecdedc8adaedf13c153b0ba41422278cc05c8497e4fa756fc1675457cba76",
+  "period_allocations": [
+    720,
+    565
+  ],
+  "required_calendars": 650,
+  "cached_calendars": 650,
+  "comparison_denominator": "180180000000000000000",
+  "metrics": {
+    "cost": 930475.8790706026,
+    "td": 7354.5,
+    "af": 164,
+    "ad": 44.84451219512195,
+    "load": 496,
+    "objective": 930971.8790706026,
+    "cost_exact": "2177313557025210092297059/2340000000000000000",
+    "objective_exact": "2178474197025210092297059/2340000000000000000",
+    "served": 184
+  },
+  "emit_checks": [
+    {
+      "key": "Bảo toàn danh tính chuyến",
+      "status": "pass",
+      "detail": "Mỗi chuyến nhập được cấp đúng một CTOT; không mất/trùng chuyến."
+    },
+    {
+      "key": "Số học hữu tỷ / binary64 / lịch từng chuyến",
+      "status": "pass",
+      "detail": "1849 giá trị được đối chiếu; 0 sai khác. Không dùng dung sai tương đối theo độ lớn Cost/CTOT.",
+      "mismatches": [],
+      "mismatch_count": 0
+    },
+    {
+      "key": "Quota (7)",
+      "status": "pass",
+      "detail": "Σ quota từng kỳ = C_w; 0 ≤ K_w < K_n."
+    },
+    {
+      "key": "CTOT / RBS / slot (8)",
+      "status": "pass",
+      "detail": "Oracle tự dựng lịch slot và chọn slot đầu tiên chưa dùng ≥ ETOT; không làm tròn thời gian."
+    },
+    {
+      "key": "Delay / đơn vị / chi phí (9–11)",
+      "status": "pass",
+      "detail": "Chi phí = (CTOT−ETOT)/60 × (hệ số H/M/L + 50 khách thường + 100 khách quan trọng)."
+    },
+    {
+      "key": "Chỉ tiêu (6), (12), (15)",
+      "status": "pass",
+      "detail": "Tính độc lập Cost, TD, AF, AD, L có bước hồi phục và objective. AD=0 khi AF=0."
+    },
+    {
+      "key": "MIT (5) / Table 2",
+      "status": "pass",
+      "detail": "Ceiling chỉ áp dụng τ/(2K); trailing là hàng, leading là cột; MIT trong kỳ và wake cả qua biên."
+    },
+    {
+      "key": "Năng lực / phục vụ",
+      "status": "pass",
+      "detail": "Lượt CTOT trong kỳ không vượt quota hành lang và năng lực sector."
+    },
+    {
+      "key": "Sổ kỳ / tồn đọng / MIT hiển thị",
+      "status": "pass",
+      "detail": "Oracle tính từ từng ETOT/CTOT; backlog cuối kỳ là chuyến ETOT trước biên và CTOT chưa trước biên."
+    },
+    {
+      "key": "Hồi phục (1–4) và lịch",
+      "status": "pass",
+      "detail": "Kiểm tra riêng r nhỏ nhất theo tổng số đếm và kỳ đầu sạch backlog theo lịch slot."
+    }
+  ],
+  "relative_gap_percent": 0.027109903381296076,
+  "emit_objective_exact": "2179064779275210092297059/2340000000000000000",
+  "detail": "Đã liệt kê đủ 406800 ma trận khả thi. E-MIT có gap khác 0 với optimum toàn tập; đây là kết quả đối chiếu phương pháp, không tự động là lỗi triển khai.",
+  "elapsed_seconds": 2.389765,
+  "source_hashes": {
+    "model.py": "9e82e4f473de3fcf721d4e1d6666e9c96dc0d9aac408dc80dc8812762778b6de",
+    "solver.py": "b6d810f914b9aa1943b4fc54a9cc463acb2d8ca08e30f4d271a29d4f70709b1e",
+    "verifier.py": "ee80db968a1f872cc558e6f7a613c6a94322a1ffaf8ba9a9029774880b1d305a",
+    "scenarios.py": "60917c7aedafdd324004656ae4edcdff5cdbaf4245cda2cc2437452c511812c0",
+    "huang_benchmark.py": "b6611eb8dcd766cff0232d692fbd9cc172aca5f239530431d230c96c717cf4b3"
+  }
+}

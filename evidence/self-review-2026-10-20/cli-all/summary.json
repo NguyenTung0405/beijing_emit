@@ -1,0 +1,3553 @@
+{
+  "schema_version": "huang-research-v1",
+  "suite": "all",
+  "status": "completed_with_limits",
+  "created_at_unix": 1792509568.709682,
+  "catalog": {
+    "schema_version": "huang-research-v1",
+    "title": "S06 · Thí nghiệm Huang",
+    "app_version": "0.1.3-GVHD",
+    "model_version": "equations-v1 / 0.1.2",
+    "source_status": "synthetic_table4",
+    "note": "Bảng 4 Huang: số đếm công bố; ETOT, loại tàu bay và hành khách tổng hợp. Chưa tái lập định lượng Bảng 5 vì thiếu dữ liệu từng chuyến gốc và quy ước tác giả.",
+    "fixture": {
+      "id": "huang",
+      "flight_count": 184,
+      "tau": 60,
+      "start_hour": 20,
+      "data_periods": 6,
+      "normal_capacity": 48,
+      "normal": [
+        16,
+        12,
+        15,
+        5
+      ],
+      "capacities": [
+        24,
+        28
+      ],
+      "alpha": 1,
+      "beta": 1,
+      "table4": [
+        [
+          16,
+          14,
+          20,
+          6
+        ],
+        [
+          17,
+          13,
+          16,
+          6
+        ],
+        [
+          10,
+          5,
+          7,
+          2
+        ],
+        [
+          9,
+          3,
+          5,
+          2
+        ],
+        [
+          5,
+          4,
+          6,
+          2
+        ],
+        [
+          5,
+          4,
+          6,
+          1
+        ]
+      ],
+      "input_sha256": "b43ecdedc8adaedf13c153b0ba41422278cc05c8497e4fa756fc1675457cba76",
+      "source_hashes": {
+        "model.py": "9e82e4f473de3fcf721d4e1d6666e9c96dc0d9aac408dc80dc8812762778b6de",
+        "solver.py": "b6d810f914b9aa1943b4fc54a9cc463acb2d8ca08e30f4d271a29d4f70709b1e",
+        "verifier.py": "ee80db968a1f872cc558e6f7a613c6a94322a1ffaf8ba9a9029774880b1d305a",
+        "scenarios.py": "60917c7aedafdd324004656ae4edcdff5cdbaf4245cda2cc2437452c511812c0"
+      }
+    },
+    "suites": [
+      {
+        "id": "main",
+        "label": "Thí nghiệm chính",
+        "reference": "§6.1–6.2 · Bảng 4–5",
+        "x_label": "Thí nghiệm chính",
+        "cases": [
+          {
+            "id": "main-24-28",
+            "suite": "main",
+            "label": "Bảng 5 · 24 / 28",
+            "x": 28,
+            "capacities": [
+              24,
+              28
+            ],
+            "paper_section": "6.1–6.2",
+            "paper_figure": "Bảng 4–5"
+          }
+        ],
+        "total_cases": 1
+      },
+      {
+        "id": "capacity",
+        "label": "Thay đổi năng lực",
+        "reference": "§6.3 · Hình 9",
+        "x_label": "Năng lực kỳ 2 (chuyến/kỳ)",
+        "cases": [
+          {
+            "id": "capacity-25",
+            "suite": "capacity",
+            "label": "C₁ = 30 · C₂ = 25",
+            "x": 25,
+            "capacities": [
+              30,
+              25
+            ],
+            "paper_section": "6.3",
+            "paper_figure": "Hình 9"
+          },
+          {
+            "id": "capacity-26",
+            "suite": "capacity",
+            "label": "C₁ = 30 · C₂ = 26",
+            "x": 26,
+            "capacities": [
+              30,
+              26
+            ],
+            "paper_section": "6.3",
+            "paper_figure": "Hình 9"
+          },
+          {
+            "id": "capacity-27",
+            "suite": "capacity",
+            "label": "C₁ = 30 · C₂ = 27",
+            "x": 27,
+            "capacities": [
+              30,
+              27
+            ],
+            "paper_section": "6.3",
+            "paper_figure": "Hình 9"
+          },
+          {
+            "id": "capacity-28",
+            "suite": "capacity",
+            "label": "C₁ = 30 · C₂ = 28",
+            "x": 28,
+            "capacities": [
+              30,
+              28
+            ],
+            "paper_section": "6.3",
+            "paper_figure": "Hình 9"
+          },
+          {
+            "id": "capacity-29",
+            "suite": "capacity",
+            "label": "C₁ = 30 · C₂ = 29",
+            "x": 29,
+            "capacities": [
+              30,
+              29
+            ],
+            "paper_section": "6.3",
+            "paper_figure": "Hình 9"
+          },
+          {
+            "id": "capacity-30",
+            "suite": "capacity",
+            "label": "C₁ = 30 · C₂ = 30",
+            "x": 30,
+            "capacities": [
+              30,
+              30
+            ],
+            "paper_section": "6.3",
+            "paper_figure": "Hình 9"
+          },
+          {
+            "id": "capacity-31",
+            "suite": "capacity",
+            "label": "C₁ = 30 · C₂ = 31",
+            "x": 31,
+            "capacities": [
+              30,
+              31
+            ],
+            "paper_section": "6.3",
+            "paper_figure": "Hình 9"
+          },
+          {
+            "id": "capacity-32",
+            "suite": "capacity",
+            "label": "C₁ = 30 · C₂ = 32",
+            "x": 32,
+            "capacities": [
+              30,
+              32
+            ],
+            "paper_section": "6.3",
+            "paper_figure": "Hình 9"
+          },
+          {
+            "id": "capacity-33",
+            "suite": "capacity",
+            "label": "C₁ = 30 · C₂ = 33",
+            "x": 33,
+            "capacities": [
+              30,
+              33
+            ],
+            "paper_section": "6.3",
+            "paper_figure": "Hình 9"
+          },
+          {
+            "id": "capacity-34",
+            "suite": "capacity",
+            "label": "C₁ = 30 · C₂ = 34",
+            "x": 34,
+            "capacities": [
+              30,
+              34
+            ],
+            "paper_section": "6.3",
+            "paper_figure": "Hình 9"
+          },
+          {
+            "id": "capacity-35",
+            "suite": "capacity",
+            "label": "C₁ = 30 · C₂ = 35",
+            "x": 35,
+            "capacities": [
+              30,
+              35
+            ],
+            "paper_section": "6.3",
+            "paper_figure": "Hình 9"
+          }
+        ],
+        "total_cases": 11
+      },
+      {
+        "id": "duration",
+        "label": "Kéo dài suy giảm",
+        "reference": "§6.4 · Hình 10",
+        "x_label": "Số kỳ suy giảm",
+        "cases": [
+          {
+            "id": "duration-2",
+            "suite": "duration",
+            "label": "2 kỳ · 31 chuyến/kỳ",
+            "x": 2,
+            "capacities": [
+              31,
+              31
+            ],
+            "paper_section": "6.4",
+            "paper_figure": "Hình 10"
+          },
+          {
+            "id": "duration-3",
+            "suite": "duration",
+            "label": "3 kỳ · 31 chuyến/kỳ",
+            "x": 3,
+            "capacities": [
+              31,
+              31,
+              31
+            ],
+            "paper_section": "6.4",
+            "paper_figure": "Hình 10"
+          },
+          {
+            "id": "duration-4",
+            "suite": "duration",
+            "label": "4 kỳ · 31 chuyến/kỳ",
+            "x": 4,
+            "capacities": [
+              31,
+              31,
+              31,
+              31
+            ],
+            "paper_section": "6.4",
+            "paper_figure": "Hình 10"
+          },
+          {
+            "id": "duration-5",
+            "suite": "duration",
+            "label": "5 kỳ · 31 chuyến/kỳ",
+            "x": 5,
+            "capacities": [
+              31,
+              31,
+              31,
+              31,
+              31
+            ],
+            "paper_section": "6.4",
+            "paper_figure": "Hình 10"
+          }
+        ],
+        "total_cases": 4
+      }
+    ],
+    "paper": {
+      "doi": "10.1155/2019/6059608",
+      "normal": [
+        16,
+        12,
+        15,
+        5
+      ],
+      "capacity": [
+        24,
+        28
+      ],
+      "demand": [
+        [
+          16,
+          14,
+          20,
+          6
+        ],
+        [
+          17,
+          13,
+          16,
+          6
+        ],
+        [
+          10,
+          5,
+          7,
+          2
+        ],
+        [
+          9,
+          3,
+          5,
+          2
+        ],
+        [
+          5,
+          4,
+          6,
+          2
+        ],
+        [
+          5,
+          4,
+          6,
+          1
+        ]
+      ],
+      "table5": {
+        "Rate-based": {
+          "quotas": [
+            [
+              8,
+              9
+            ],
+            [
+              7,
+              8
+            ],
+            [
+              7,
+              9
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "cost": 1156187,
+          "af": 121,
+          "td": 4981,
+          "ad": 41.2
+        },
+        "Need-based": {
+          "quotas": [
+            [
+              6,
+              9
+            ],
+            [
+              7,
+              8
+            ],
+            [
+              8,
+              8
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "cost": 1136662,
+          "af": 121,
+          "td": 4899,
+          "ad": 40.5
+        },
+        "E-MIT": {
+          "quotas": [
+            [
+              8,
+              5
+            ],
+            [
+              4,
+              9
+            ],
+            [
+              9,
+              11
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "cost": 1069118,
+          "af": 118,
+          "td": 4852,
+          "ad": 41.1
+        },
+        "ILP": {
+          "quotas": [
+            [
+              9,
+              16
+            ],
+            [
+              4,
+              6
+            ],
+            [
+              8,
+              4
+            ],
+            [
+              3,
+              2
+            ]
+          ],
+          "cost": 1053433,
+          "af": 123,
+          "td": 4830,
+          "ad": 39.3
+        }
+      }
+    },
+    "paper_url": "https://doi.org/10.1155/2019/6059608",
+    "paper_reference_status": "not_quantitatively_reproduced",
+    "limitations": [
+      "Bảng 4 chỉ cung cấp số đếm. ETOT, H/M/L và hành khách là dữ liệu tổng hợp giữ nguyên của S06.",
+      "Mọi chuyến nhập thuộc Fctl; α=β=1 và L gồm bước hồi phục là quy ước mô hình đã chốt, chưa xác nhận tác giả.",
+      "Need-based* bảo toàn năng lực bằng C_w × tỷ lệ nhu cầu mới; làm tròn có chặn K_n−1. Khác công thức Need bản in.",
+      "ILP Bảng 5 là số tác giả công bố. Quota bằng K_n trong bảng khác miền nghiêm ngặt K_w<K_n hiện tại.",
+      "Resource limit và oracle unknown được giữ nguyên; không dùng nghiệm tìm dở hay đổi thuật toán để làm đẹp đồ thị.",
+      "Không ép dữ liệu tổng hợp khớp Bảng 5 và không đặt tiêu chí E-MIT thắng mọi chỉ số."
+    ],
+    "special_case": {
+      "status": "separate_method_pending",
+      "reference": "§5, §6.5 · Bảng 6–7",
+      "note": "DP với quota không đổi giữa các kỳ là phương pháp riêng. Chưa triển khai; cần giải quyết quy ước L trước khi đối chiếu Bảng 6–7."
+    },
+    "metrics": [
+      {
+        "key": "cost",
+        "label": "Chi phí chậm",
+        "unit": "đơn vị chi phí"
+      },
+      {
+        "key": "td",
+        "label": "Tổng chậm",
+        "unit": "phút"
+      },
+      {
+        "key": "af",
+        "label": "Chuyến bị chậm",
+        "unit": "chuyến"
+      },
+      {
+        "key": "ad",
+        "label": "Chậm trung bình",
+        "unit": "phút/chuyến chậm"
+      },
+      {
+        "key": "load",
+        "label": "Biến động quota",
+        "unit": "proxy"
+      },
+      {
+        "key": "objective",
+        "label": "Mục tiêu J",
+        "unit": "αCost + βL"
+      }
+    ]
+  },
+  "cases": [
+    {
+      "id": "main-24-28",
+      "suite": "main",
+      "label": "Bảng 5 · 24 / 28",
+      "x": 28,
+      "capacities": [
+        24,
+        28
+      ],
+      "paper_section": "6.1–6.2",
+      "paper_figure": "Bảng 4–5",
+      "input_sha256": "b43ecdedc8adaedf13c153b0ba41422278cc05c8497e4fa756fc1675457cba76",
+      "elapsed_seconds": 0.7052,
+      "computed_at_unix": 1792509569.4207745,
+      "methods": [
+        {
+          "name": "E-MIT",
+          "status": "ok",
+          "verification_status": "pass",
+          "candidate_oracle": {
+            "paths": 4719,
+            "feasible_paths": 289,
+            "best": 931224.2646475257
+          },
+          "verification_notes": [],
+          "quotas": [
+            [
+              8,
+              10
+            ],
+            [
+              1,
+              9
+            ],
+            [
+              13,
+              5
+            ],
+            [
+              2,
+              4
+            ]
+          ],
+          "metrics": {
+            "cost": 930942.2646475257,
+            "td": 7339.25,
+            "af": 164,
+            "ad": 44.7515243902439,
+            "load": 282,
+            "objective": 931224.2646475257,
+            "cost_exact": "2178404899275210092297059/2340000000000000000",
+            "objective_exact": "2179064779275210092297059/2340000000000000000",
+            "served": 184,
+            "backlog_end": 0,
+            "recovery_schedule": [
+              3,
+              3,
+              2,
+              2
+            ],
+            "recovery_count": [
+              3,
+              3,
+              2,
+              2
+            ],
+            "t_rec": 3,
+            "t_fc": 5
+          }
+        },
+        {
+          "name": "Rate-based",
+          "status": "ok",
+          "verification_status": "pass",
+          "candidate_oracle": null,
+          "verification_notes": [],
+          "quotas": [
+            [
+              8,
+              9
+            ],
+            [
+              6,
+              7
+            ],
+            [
+              8,
+              9
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          "metrics": {
+            "cost": 940406.2676847662,
+            "td": 7376.5,
+            "af": 165,
+            "ad": 44.7060606060606,
+            "load": 118,
+            "objective": 940524.2676847662,
+            "cost_exact": "1184911897282805434313801/1260000000000000000",
+            "objective_exact": "1185060577282805434313801/1260000000000000000",
+            "served": 184,
+            "backlog_end": 0,
+            "recovery_schedule": [
+              3,
+              2,
+              3,
+              3
+            ],
+            "recovery_count": [
+              3,
+              2,
+              3,
+              3
+            ],
+            "t_rec": 3,
+            "t_fc": 5
+          }
+        },
+        {
+          "name": "Need-based",
+          "status": "ok",
+          "verification_status": "pass",
+          "candidate_oracle": null,
+          "verification_notes": [],
+          "quotas": [
+            [
+              7,
+              9
+            ],
+            [
+              6,
+              7
+            ],
+            [
+              9,
+              9
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          "metrics": {
+            "cost": 940485.7670895281,
+            "td": 7391.25,
+            "af": 164,
+            "ad": 45.06859756097561,
+            "load": 120,
+            "objective": 940605.7670895281,
+            "cost_exact": "1185012066532805434313801/1260000000000000000",
+            "objective_exact": "1185163266532805434313801/1260000000000000000",
+            "served": 184,
+            "backlog_end": 0,
+            "recovery_schedule": [
+              3,
+              2,
+              2,
+              3
+            ],
+            "recovery_count": [
+              3,
+              2,
+              2,
+              3
+            ],
+            "t_rec": 3,
+            "t_fc": 5
+          }
+        }
+      ],
+      "status": "ok",
+      "verification_status": "pass",
+      "completion": "complete",
+      "global": {
+        "status": "unknown",
+        "matrices": 406800,
+        "limit": 50000,
+        "detail": "406800 ma trận trong toàn tập; vượt giới hạn oracle. Chưa đủ chứng cứ tối ưu toàn cục."
+      },
+      "source_kind": "synthetic_table4",
+      "paper_reference_status": "not_quantitatively_reproduced",
+      "source_hashes": {
+        "model.py": "9e82e4f473de3fcf721d4e1d6666e9c96dc0d9aac408dc80dc8812762778b6de",
+        "solver.py": "b6d810f914b9aa1943b4fc54a9cc463acb2d8ca08e30f4d271a29d4f70709b1e",
+        "verifier.py": "ee80db968a1f872cc558e6f7a613c6a94322a1ffaf8ba9a9029774880b1d305a",
+        "scenarios.py": "60917c7aedafdd324004656ae4edcdff5cdbaf4245cda2cc2437452c511812c0"
+      }
+    },
+    {
+      "id": "capacity-25",
+      "suite": "capacity",
+      "label": "C₁ = 30 · C₂ = 25",
+      "x": 25,
+      "capacities": [
+        30,
+        25
+      ],
+      "paper_section": "6.3",
+      "paper_figure": "Hình 9",
+      "input_sha256": "8ecaf035518c66b80ab4bdd19cbc51aef53c7193788eaadd1786dbfa4a78b0f8",
+      "elapsed_seconds": 0.6751,
+      "computed_at_unix": 1792509570.1112316,
+      "methods": [
+        {
+          "name": "E-MIT",
+          "status": "ok",
+          "verification_status": "pass",
+          "candidate_oracle": {
+            "paths": 3630,
+            "feasible_paths": 235,
+            "best": 827136.4317720678
+          },
+          "verification_notes": [],
+          "quotas": [
+            [
+              15,
+              5
+            ],
+            [
+              1,
+              9
+            ],
+            [
+              12,
+              7
+            ],
+            [
+              2,
+              4
+            ]
+          ],
+          "metrics": {
+            "cost": 826748.4317720678,
+            "td": 6522.0,
+            "af": 163,
+            "ad": 40.012269938650306,
+            "load": 388,
+            "objective": 827136.4317720678,
+            "cost_exact": "1041703024032805434313801/1260000000000000000",
+            "objective_exact": "1042191904032805434313801/1260000000000000000",
+            "served": 184,
+            "backlog_end": 0,
+            "recovery_schedule": [
+              2,
+              3,
+              2,
+              2
+            ],
+            "recovery_count": [
+              2,
+              3,
+              2,
+              2
+            ],
+            "t_rec": 3,
+            "t_fc": 5
+          }
+        },
+        {
+          "name": "Rate-based",
+          "status": "ok",
+          "verification_status": "pass",
+          "candidate_oracle": null,
+          "verification_notes": [],
+          "quotas": [
+            [
+              10,
+              8
+            ],
+            [
+              8,
+              6
+            ],
+            [
+              9,
+              8
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "metrics": {
+            "cost": 837153.084946671,
+            "td": 6558.25,
+            "af": 163,
+            "ad": 40.234662576687114,
+            "load": 162,
+            "objective": 837315.084946671,
+            "cost_exact": "150687555290400776330543/180000000000000000",
+            "objective_exact": "150716715290400776330543/180000000000000000",
+            "served": 184,
+            "backlog_end": 0,
+            "recovery_schedule": [
+              3,
+              2,
+              3,
+              2
+            ],
+            "recovery_count": [
+              3,
+              2,
+              3,
+              2
+            ],
+            "t_rec": 3,
+            "t_fc": 5
+          }
+        },
+        {
+          "name": "Need-based",
+          "status": "ok",
+          "verification_status": "pass",
+          "candidate_oracle": null,
+          "verification_notes": [],
+          "quotas": [
+            [
+              9,
+              8
+            ],
+            [
+              7,
+              6
+            ],
+            [
+              11,
+              8
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "metrics": {
+            "cost": 833996.8273168008,
+            "td": 6554.5,
+            "af": 163,
+            "ad": 40.21165644171779,
+            "load": 164,
+            "objective": 834160.8273168008,
+            "cost_exact": "11559196026610859777451811/13860000000000000000",
+            "objective_exact": "11561469066610859777451811/13860000000000000000",
+            "served": 184,
+            "backlog_end": 0,
+            "recovery_schedule": [
+              3,
+              2,
+              2,
+              2
+            ],
+            "recovery_count": [
+              3,
+              2,
+              2,
+              2
+            ],
+            "t_rec": 3,
+            "t_fc": 5
+          }
+        }
+      ],
+      "status": "ok",
+      "verification_status": "pass",
+      "completion": "complete",
+      "global": {
+        "status": "unknown",
+        "matrices": 312750,
+        "limit": 50000,
+        "detail": "312750 ma trận trong toàn tập; vượt giới hạn oracle. Chưa đủ chứng cứ tối ưu toàn cục."
+      },
+      "source_kind": "synthetic_table4",
+      "paper_reference_status": "not_quantitatively_reproduced",
+      "source_hashes": {
+        "model.py": "9e82e4f473de3fcf721d4e1d6666e9c96dc0d9aac408dc80dc8812762778b6de",
+        "solver.py": "b6d810f914b9aa1943b4fc54a9cc463acb2d8ca08e30f4d271a29d4f70709b1e",
+        "verifier.py": "ee80db968a1f872cc558e6f7a613c6a94322a1ffaf8ba9a9029774880b1d305a",
+        "scenarios.py": "60917c7aedafdd324004656ae4edcdff5cdbaf4245cda2cc2437452c511812c0"
+      }
+    },
+    {
+      "id": "capacity-26",
+      "suite": "capacity",
+      "label": "C₁ = 30 · C₂ = 26",
+      "x": 26,
+      "capacities": [
+        30,
+        26
+      ],
+      "paper_section": "6.3",
+      "paper_figure": "Hình 9",
+      "input_sha256": "51bf8107446208a09ea0c3c78142f3f372a6f3854704507a7fe35494b8f79c16",
+      "elapsed_seconds": 0.6838,
+      "computed_at_unix": 1792509570.8094752,
+      "methods": [
+        {
+          "name": "E-MIT",
+          "status": "ok",
+          "verification_status": "pass",
+          "candidate_oracle": {
+            "paths": 3267,
+            "feasible_paths": 223,
+            "best": 808214.4127244487
+          },
+          "verification_notes": [],
+          "quotas": [
+            [
+              15,
+              5
+            ],
+            [
+              1,
+              9
+            ],
+            [
+              12,
+              8
+            ],
+            [
+              2,
+              4
+            ]
+          ],
+          "metrics": {
+            "cost": 807850.4127244487,
+            "td": 6380.0,
+            "af": 162,
+            "ad": 39.382716049382715,
+            "load": 364,
+            "objective": 808214.4127244487,
+            "cost_exact": "145413074290400776330543/180000000000000000",
+            "objective_exact": "145478594290400776330543/180000000000000000",
+            "served": 184,
+            "backlog_end": 0,
+            "recovery_schedule": [
+              2,
+              3,
+              2,
+              2
+            ],
+            "recovery_count": [
+              2,
+              3,
+              2,
+              2
+            ],
+            "t_rec": 3,
+            "t_fc": 5
+          }
+        },
+        {
+          "name": "Rate-based",
+          "status": "ok",
+          "verification_status": "pass",
+          "candidate_oracle": null,
+          "verification_notes": [],
+          "quotas": [
+            [
+              10,
+              9
+            ],
+            [
+              8,
+              6
+            ],
+            [
+              9,
+              8
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "metrics": {
+            "cost": 817362.0293911154,
+            "td": 6400.75,
+            "af": 163,
+            "ad": 39.26840490797546,
+            "load": 144,
+            "objective": 817506.0293911154,
+            "cost_exact": "147125165290400776330543/180000000000000000",
+            "objective_exact": "147151085290400776330543/180000000000000000",
+            "served": 184,
+            "backlog_end": 0,
+            "recovery_schedule": [
+              3,
+              2,
+              3,
+              2
+            ],
+            "recovery_count": [
+              3,
+              2,
+              3,
+              2
+            ],
+            "t_rec": 3,
+            "t_fc": 5
+          }
+        },
+        {
+          "name": "Need-based",
+          "status": "ok",
+          "verification_status": "pass",
+          "candidate_oracle": null,
+          "verification_notes": [],
+          "quotas": [
+            [
+              9,
+              9
+            ],
+            [
+              7,
+              6
+            ],
+            [
+              11,
+              8
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "metrics": {
+            "cost": 814058.250927912,
+            "td": 6393.25,
+            "af": 163,
+            "ad": 39.22239263803681,
+            "load": 148,
+            "objective": 814206.250927912,
+            "cost_exact": "11282847357860859777451811/13860000000000000000",
+            "objective_exact": "11284898637860859777451811/13860000000000000000",
+            "served": 184,
+            "backlog_end": 0,
+            "recovery_schedule": [
+              3,
+              2,
+              2,
+              2
+            ],
+            "recovery_count": [
+              3,
+              2,
+              2,
+              2
+            ],
+            "t_rec": 3,
+            "t_fc": 5
+          }
+        }
+      ],
+      "status": "ok",
+      "verification_status": "pass",
+      "completion": "complete",
+      "global": {
+        "status": "unknown",
+        "matrices": 297000,
+        "limit": 50000,
+        "detail": "297000 ma trận trong toàn tập; vượt giới hạn oracle. Chưa đủ chứng cứ tối ưu toàn cục."
+      },
+      "source_kind": "synthetic_table4",
+      "paper_reference_status": "not_quantitatively_reproduced",
+      "source_hashes": {
+        "model.py": "9e82e4f473de3fcf721d4e1d6666e9c96dc0d9aac408dc80dc8812762778b6de",
+        "solver.py": "b6d810f914b9aa1943b4fc54a9cc463acb2d8ca08e30f4d271a29d4f70709b1e",
+        "verifier.py": "ee80db968a1f872cc558e6f7a613c6a94322a1ffaf8ba9a9029774880b1d305a",
+        "scenarios.py": "60917c7aedafdd324004656ae4edcdff5cdbaf4245cda2cc2437452c511812c0"
+      }
+    },
+    {
+      "id": "capacity-27",
+      "suite": "capacity",
+      "label": "C₁ = 30 · C₂ = 27",
+      "x": 27,
+      "capacities": [
+        30,
+        27
+      ],
+      "paper_section": "6.3",
+      "paper_figure": "Hình 9",
+      "input_sha256": "376c8a2bae1646a3cc0b414d4f31b991ada4c6adbc278df98b01c28f39fe646e",
+      "elapsed_seconds": 0.6719,
+      "computed_at_unix": 1792509571.49663,
+      "methods": [
+        {
+          "name": "E-MIT",
+          "status": "ok",
+          "verification_status": "pass",
+          "candidate_oracle": {
+            "paths": 3564,
+            "feasible_paths": 241,
+            "best": 789151.3238355599
+          },
+          "verification_notes": [],
+          "quotas": [
+            [
+              15,
+              5
+            ],
+            [
+              1,
+              10
+            ],
+            [
+              12,
+              8
+            ],
+            [
+              2,
+              4
+            ]
+          ],
+          "metrics": {
+            "cost": 788775.3238355599,
+            "td": 6225.0,
+            "af": 161,
+            "ad": 38.66459627329193,
+            "load": 376,
+            "objective": 789151.3238355599,
+            "cost_exact": "47326519430133592110181/60000000000000000",
+            "objective_exact": "47349079430133592110181/60000000000000000",
+            "served": 184,
+            "backlog_end": 0,
+            "recovery_schedule": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "recovery_count": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "t_rec": 2,
+            "t_fc": 4
+          }
+        },
+        {
+          "name": "Rate-based",
+          "status": "ok",
+          "verification_status": "pass",
+          "candidate_oracle": null,
+          "verification_notes": [],
+          "quotas": [
+            [
+              10,
+              9
+            ],
+            [
+              8,
+              7
+            ],
+            [
+              9,
+              8
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "metrics": {
+            "cost": 802633.4103434964,
+            "td": 6275.75,
+            "af": 163,
+            "ad": 38.50153374233129,
+            "load": 130,
+            "objective": 802763.4103434964,
+            "cost_exact": "1011318097032805434313801/1260000000000000000",
+            "objective_exact": "1011481897032805434313801/1260000000000000000",
+            "served": 184,
+            "backlog_end": 0,
+            "recovery_schedule": [
+              3,
+              2,
+              3,
+              2
+            ],
+            "recovery_count": [
+              3,
+              2,
+              3,
+              2
+            ],
+            "t_rec": 3,
+            "t_fc": 5
+          }
+        },
+        {
+          "name": "Need-based",
+          "status": "ok",
+          "verification_status": "pass",
+          "candidate_oracle": null,
+          "verification_notes": [],
+          "quotas": [
+            [
+              9,
+              9
+            ],
+            [
+              7,
+              7
+            ],
+            [
+              11,
+              8
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "metrics": {
+            "cost": 797266.619975531,
+            "td": 6258.25,
+            "af": 162,
+            "ad": 38.63117283950617,
+            "load": 136,
+            "objective": 797402.619975531,
+            "cost_exact": "11050115352860859777451811/13860000000000000000",
+            "objective_exact": "11052000312860859777451811/13860000000000000000",
+            "served": 184,
+            "backlog_end": 0,
+            "recovery_schedule": [
+              3,
+              2,
+              2,
+              2
+            ],
+            "recovery_count": [
+              3,
+              2,
+              2,
+              2
+            ],
+            "t_rec": 3,
+            "t_fc": 5
+          }
+        }
+      ],
+      "status": "ok",
+      "verification_status": "pass",
+      "completion": "complete",
+      "global": {
+        "status": "unknown",
+        "matrices": 277200,
+        "limit": 50000,
+        "detail": "277200 ma trận trong toàn tập; vượt giới hạn oracle. Chưa đủ chứng cứ tối ưu toàn cục."
+      },
+      "source_kind": "synthetic_table4",
+      "paper_reference_status": "not_quantitatively_reproduced",
+      "source_hashes": {
+        "model.py": "9e82e4f473de3fcf721d4e1d6666e9c96dc0d9aac408dc80dc8812762778b6de",
+        "solver.py": "b6d810f914b9aa1943b4fc54a9cc463acb2d8ca08e30f4d271a29d4f70709b1e",
+        "verifier.py": "ee80db968a1f872cc558e6f7a613c6a94322a1ffaf8ba9a9029774880b1d305a",
+        "scenarios.py": "60917c7aedafdd324004656ae4edcdff5cdbaf4245cda2cc2437452c511812c0"
+      }
+    },
+    {
+      "id": "capacity-28",
+      "suite": "capacity",
+      "label": "C₁ = 30 · C₂ = 28",
+      "x": 28,
+      "capacities": [
+        30,
+        28
+      ],
+      "paper_section": "6.3",
+      "paper_figure": "Hình 9",
+      "input_sha256": "229cef38125f9a3cae9025bd7eed66bb9e0a073ec64a743a6786b5e2f46e36a4",
+      "elapsed_seconds": 0.6658,
+      "computed_at_unix": 1792509572.1757739,
+      "methods": [
+        {
+          "name": "E-MIT",
+          "status": "ok",
+          "verification_status": "pass",
+          "candidate_oracle": {
+            "paths": 3267,
+            "feasible_paths": 232,
+            "best": 770810.8041385901
+          },
+          "verification_notes": [],
+          "quotas": [
+            [
+              15,
+              5
+            ],
+            [
+              1,
+              11
+            ],
+            [
+              12,
+              8
+            ],
+            [
+              2,
+              4
+            ]
+          ],
+          "metrics": {
+            "cost": 770418.8041385901,
+            "td": 6080.0,
+            "af": 161,
+            "ad": 37.7639751552795,
+            "load": 392,
+            "objective": 770810.8041385901,
+            "cost_exact": "508476410731469513211991/660000000000000000",
+            "objective_exact": "508735130731469513211991/660000000000000000",
+            "served": 184,
+            "backlog_end": 0,
+            "recovery_schedule": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "recovery_count": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "t_rec": 2,
+            "t_fc": 4
+          }
+        },
+        {
+          "name": "Rate-based",
+          "status": "ok",
+          "verification_status": "pass",
+          "candidate_oracle": null,
+          "verification_notes": [],
+          "quotas": [
+            [
+              10,
+              9
+            ],
+            [
+              8,
+              7
+            ],
+            [
+              9,
+              9
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "metrics": {
+            "cost": 781839.0992323853,
+            "td": 6121.75,
+            "af": 162,
+            "ad": 37.78858024691358,
+            "load": 116,
+            "objective": 781955.0992323853,
+            "cost_exact": "985117265032805434313801/1260000000000000000",
+            "objective_exact": "985263425032805434313801/1260000000000000000",
+            "served": 184,
+            "backlog_end": 0,
+            "recovery_schedule": [
+              3,
+              2,
+              2,
+              2
+            ],
+            "recovery_count": [
+              3,
+              2,
+              2,
+              2
+            ],
+            "t_rec": 3,
+            "t_fc": 5
+          }
+        },
+        {
+          "name": "Need-based",
+          "status": "ok",
+          "verification_status": "pass",
+          "candidate_oracle": null,
+          "verification_notes": [],
+          "quotas": [
+            [
+              9,
+              9
+            ],
+            [
+              7,
+              7
+            ],
+            [
+              11,
+              9
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "metrics": {
+            "cost": 778435.8171977532,
+            "td": 6116.25,
+            "af": 161,
+            "ad": 37.98913043478261,
+            "load": 118,
+            "objective": 778553.8171977532,
+            "cost_exact": "10789120426360859777451811/13860000000000000000",
+            "objective_exact": "10790755906360859777451811/13860000000000000000",
+            "served": 184,
+            "backlog_end": 0,
+            "recovery_schedule": [
+              3,
+              2,
+              2,
+              2
+            ],
+            "recovery_count": [
+              3,
+              2,
+              2,
+              2
+            ],
+            "t_rec": 3,
+            "t_fc": 5
+          }
+        }
+      ],
+      "status": "ok",
+      "verification_status": "pass",
+      "completion": "complete",
+      "global": {
+        "status": "unknown",
+        "matrices": 254250,
+        "limit": 50000,
+        "detail": "254250 ma trận trong toàn tập; vượt giới hạn oracle. Chưa đủ chứng cứ tối ưu toàn cục."
+      },
+      "source_kind": "synthetic_table4",
+      "paper_reference_status": "not_quantitatively_reproduced",
+      "source_hashes": {
+        "model.py": "9e82e4f473de3fcf721d4e1d6666e9c96dc0d9aac408dc80dc8812762778b6de",
+        "solver.py": "b6d810f914b9aa1943b4fc54a9cc463acb2d8ca08e30f4d271a29d4f70709b1e",
+        "verifier.py": "ee80db968a1f872cc558e6f7a613c6a94322a1ffaf8ba9a9029774880b1d305a",
+        "scenarios.py": "60917c7aedafdd324004656ae4edcdff5cdbaf4245cda2cc2437452c511812c0"
+      }
+    },
+    {
+      "id": "capacity-29",
+      "suite": "capacity",
+      "label": "C₁ = 30 · C₂ = 29",
+      "x": 29,
+      "capacities": [
+        30,
+        29
+      ],
+      "paper_section": "6.3",
+      "paper_figure": "Hình 9",
+      "input_sha256": "decb966935dade7de1e1b6a028245b60009032840513a322d17556526f8509b4",
+      "elapsed_seconds": 0.663,
+      "computed_at_unix": 1792509572.852575,
+      "methods": [
+        {
+          "name": "E-MIT",
+          "status": "ok",
+          "verification_status": "pass",
+          "candidate_oracle": {
+            "paths": 2178,
+            "feasible_paths": 157,
+            "best": 753560.5824214185
+          },
+          "verification_notes": [],
+          "quotas": [
+            [
+              15,
+              5
+            ],
+            [
+              1,
+              11
+            ],
+            [
+              11,
+              9
+            ],
+            [
+              3,
+              4
+            ]
+          ],
+          "metrics": {
+            "cost": 753196.5824214185,
+            "td": 5942.0,
+            "af": 161,
+            "ad": 36.90683229813665,
+            "load": 364,
+            "objective": 753560.5824214185,
+            "cost_exact": "1491329233194408539635973/1980000000000000000",
+            "objective_exact": "1492049953194408539635973/1980000000000000000",
+            "served": 184,
+            "backlog_end": 0,
+            "recovery_schedule": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "recovery_count": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "t_rec": 2,
+            "t_fc": 4
+          }
+        },
+        {
+          "name": "Rate-based",
+          "status": "ok",
+          "verification_status": "pass",
+          "candidate_oracle": null,
+          "verification_notes": [],
+          "quotas": [
+            [
+              10,
+              10
+            ],
+            [
+              8,
+              7
+            ],
+            [
+              9,
+              9
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "metrics": {
+            "cost": 762569.9297879408,
+            "td": 5968.0,
+            "af": 161,
+            "ad": 37.06832298136646,
+            "load": 102,
+            "objective": 762671.9297879408,
+            "cost_exact": "320279370510935144771267/420000000000000000",
+            "objective_exact": "320322210510935144771267/420000000000000000",
+            "served": 184,
+            "backlog_end": 0,
+            "recovery_schedule": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "recovery_count": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "t_rec": 2,
+            "t_fc": 4
+          }
+        },
+        {
+          "name": "Need-based",
+          "status": "ok",
+          "verification_status": "pass",
+          "candidate_oracle": null,
+          "verification_notes": [],
+          "quotas": [
+            [
+              9,
+              10
+            ],
+            [
+              7,
+              7
+            ],
+            [
+              11,
+              9
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "metrics": {
+            "cost": 758687.1310866422,
+            "td": 5958.75,
+            "af": 161,
+            "ad": 37.01086956521739,
+            "load": 106,
+            "objective": 758793.1310866422,
+            "cost_exact": "3505134545620286592483937/4620000000000000000",
+            "objective_exact": "3505624265620286592483937/4620000000000000000",
+            "served": 184,
+            "backlog_end": 0,
+            "recovery_schedule": [
+              3,
+              2,
+              2,
+              2
+            ],
+            "recovery_count": [
+              3,
+              2,
+              2,
+              2
+            ],
+            "t_rec": 3,
+            "t_fc": 5
+          }
+        }
+      ],
+      "status": "ok",
+      "verification_status": "pass",
+      "completion": "complete",
+      "global": {
+        "status": "unknown",
+        "matrices": 229050,
+        "limit": 50000,
+        "detail": "229050 ma trận trong toàn tập; vượt giới hạn oracle. Chưa đủ chứng cứ tối ưu toàn cục."
+      },
+      "source_kind": "synthetic_table4",
+      "paper_reference_status": "not_quantitatively_reproduced",
+      "source_hashes": {
+        "model.py": "9e82e4f473de3fcf721d4e1d6666e9c96dc0d9aac408dc80dc8812762778b6de",
+        "solver.py": "b6d810f914b9aa1943b4fc54a9cc463acb2d8ca08e30f4d271a29d4f70709b1e",
+        "verifier.py": "ee80db968a1f872cc558e6f7a613c6a94322a1ffaf8ba9a9029774880b1d305a",
+        "scenarios.py": "60917c7aedafdd324004656ae4edcdff5cdbaf4245cda2cc2437452c511812c0"
+      }
+    },
+    {
+      "id": "capacity-30",
+      "suite": "capacity",
+      "label": "C₁ = 30 · C₂ = 30",
+      "x": 30,
+      "capacities": [
+        30,
+        30
+      ],
+      "paper_section": "6.3",
+      "paper_figure": "Hình 9",
+      "input_sha256": "e100863312e45619e236a6304ff0b4e0b3c76e669396813c7e6745f4f9733e00",
+      "elapsed_seconds": 0.6659,
+      "computed_at_unix": 1792509573.5321875,
+      "methods": [
+        {
+          "name": "E-MIT",
+          "status": "ok",
+          "verification_status": "pass",
+          "candidate_oracle": {
+            "paths": 1980,
+            "feasible_paths": 148,
+            "best": 736006.2240880851
+          },
+          "verification_notes": [],
+          "quotas": [
+            [
+              15,
+              6
+            ],
+            [
+              1,
+              11
+            ],
+            [
+              11,
+              9
+            ],
+            [
+              3,
+              4
+            ]
+          ],
+          "metrics": {
+            "cost": 735682.2240880851,
+            "td": 5799.5,
+            "af": 161,
+            "ad": 36.02173913043478,
+            "load": 324,
+            "objective": 736006.2240880851,
+            "cost_exact": "1456650803694408539635973/1980000000000000000",
+            "objective_exact": "1457292323694408539635973/1980000000000000000",
+            "served": 184,
+            "backlog_end": 0,
+            "recovery_schedule": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "recovery_count": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "t_rec": 2,
+            "t_fc": 4
+          }
+        },
+        {
+          "name": "Rate-based",
+          "status": "ok",
+          "verification_status": "pass",
+          "candidate_oracle": null,
+          "verification_notes": [],
+          "quotas": [
+            [
+              10,
+              10
+            ],
+            [
+              8,
+              8
+            ],
+            [
+              9,
+              9
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "metrics": {
+            "cost": 747919.3821688932,
+            "td": 5848.0,
+            "af": 161,
+            "ad": 36.32298136645963,
+            "load": 92,
+            "objective": 748011.3821688932,
+            "cost_exact": "14958387643377864036727/20000000000000000",
+            "objective_exact": "14960227643377864036727/20000000000000000",
+            "served": 184,
+            "backlog_end": 0,
+            "recovery_schedule": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "recovery_count": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "t_rec": 2,
+            "t_fc": 4
+          }
+        },
+        {
+          "name": "Need-based",
+          "status": "ok",
+          "verification_status": "pass",
+          "candidate_oracle": null,
+          "verification_notes": [],
+          "quotas": [
+            [
+              9,
+              10
+            ],
+            [
+              7,
+              8
+            ],
+            [
+              11,
+              9
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "metrics": {
+            "cost": 743722.8870390231,
+            "td": 5833.75,
+            "af": 161,
+            "ad": 36.234472049689444,
+            "load": 98,
+            "objective": 743820.8870390231,
+            "cost_exact": "1145333246040095530827979/1540000000000000000",
+            "objective_exact": "1145484166040095530827979/1540000000000000000",
+            "served": 184,
+            "backlog_end": 0,
+            "recovery_schedule": [
+              3,
+              2,
+              2,
+              2
+            ],
+            "recovery_count": [
+              3,
+              2,
+              2,
+              2
+            ],
+            "t_rec": 3,
+            "t_fc": 5
+          }
+        }
+      ],
+      "status": "ok",
+      "verification_status": "pass",
+      "completion": "complete",
+      "global": {
+        "status": "unknown",
+        "matrices": 202500,
+        "limit": 50000,
+        "detail": "202500 ma trận trong toàn tập; vượt giới hạn oracle. Chưa đủ chứng cứ tối ưu toàn cục."
+      },
+      "source_kind": "synthetic_table4",
+      "paper_reference_status": "not_quantitatively_reproduced",
+      "source_hashes": {
+        "model.py": "9e82e4f473de3fcf721d4e1d6666e9c96dc0d9aac408dc80dc8812762778b6de",
+        "solver.py": "b6d810f914b9aa1943b4fc54a9cc463acb2d8ca08e30f4d271a29d4f70709b1e",
+        "verifier.py": "ee80db968a1f872cc558e6f7a613c6a94322a1ffaf8ba9a9029774880b1d305a",
+        "scenarios.py": "60917c7aedafdd324004656ae4edcdff5cdbaf4245cda2cc2437452c511812c0"
+      }
+    },
+    {
+      "id": "capacity-31",
+      "suite": "capacity",
+      "label": "C₁ = 30 · C₂ = 31",
+      "x": 31,
+      "capacities": [
+        30,
+        31
+      ],
+      "paper_section": "6.3",
+      "paper_figure": "Hình 9",
+      "input_sha256": "dd46b0a85c8d862c1d6160ae7355738090e4aec919b1fba3fcf4152b39f99e3c",
+      "elapsed_seconds": 0.6597,
+      "computed_at_unix": 1792509574.2060983,
+      "methods": [
+        {
+          "name": "E-MIT",
+          "status": "ok",
+          "verification_status": "pass",
+          "candidate_oracle": {
+            "paths": 1800,
+            "feasible_paths": 139,
+            "best": 718755.0965628326
+          },
+          "verification_notes": [],
+          "quotas": [
+            [
+              8,
+              13
+            ],
+            [
+              11,
+              2
+            ],
+            [
+              8,
+              12
+            ],
+            [
+              3,
+              4
+            ]
+          ],
+          "metrics": {
+            "cost": 718513.0965628326,
+            "td": 5659.5,
+            "af": 161,
+            "ad": 35.15217391304348,
+            "load": 242,
+            "objective": 718755.0965628326,
+            "cost_exact": "474218643731469513211991/660000000000000000",
+            "objective_exact": "474378363731469513211991/660000000000000000",
+            "served": 184,
+            "backlog_end": 0,
+            "recovery_schedule": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "recovery_count": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "t_rec": 2,
+            "t_fc": 4
+          }
+        },
+        {
+          "name": "Rate-based",
+          "status": "ok",
+          "verification_status": "pass",
+          "candidate_oracle": null,
+          "verification_notes": [],
+          "quotas": [
+            [
+              10,
+              10
+            ],
+            [
+              8,
+              8
+            ],
+            [
+              9,
+              10
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "metrics": {
+            "cost": 728800.4266133376,
+            "td": 5702.0,
+            "af": 161,
+            "ad": 35.41614906832298,
+            "load": 82,
+            "objective": 728882.4266133376,
+            "cost_exact": "131184076790400776330543/180000000000000000",
+            "objective_exact": "131198836790400776330543/180000000000000000",
+            "served": 184,
+            "backlog_end": 0,
+            "recovery_schedule": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "recovery_count": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "t_rec": 2,
+            "t_fc": 4
+          }
+        },
+        {
+          "name": "Need-based",
+          "status": "ok",
+          "verification_status": "pass",
+          "candidate_oracle": null,
+          "verification_notes": [],
+          "quotas": [
+            [
+              9,
+              10
+            ],
+            [
+              7,
+              8
+            ],
+            [
+              11,
+              9
+            ],
+            [
+              3,
+              4
+            ]
+          ],
+          "metrics": {
+            "cost": 725566.4203723564,
+            "td": 5695.75,
+            "af": 161,
+            "ad": 35.37732919254658,
+            "load": 96,
+            "objective": 725662.4203723564,
+            "cost_exact": "3352116862120286592483937/4620000000000000000",
+            "objective_exact": "3352560382120286592483937/4620000000000000000",
+            "served": 184,
+            "backlog_end": 0,
+            "recovery_schedule": [
+              3,
+              2,
+              2,
+              2
+            ],
+            "recovery_count": [
+              3,
+              2,
+              2,
+              2
+            ],
+            "t_rec": 3,
+            "t_fc": 5
+          }
+        }
+      ],
+      "status": "ok",
+      "verification_status": "pass",
+      "completion": "complete",
+      "global": {
+        "status": "unknown",
+        "matrices": 175950,
+        "limit": 50000,
+        "detail": "175950 ma trận trong toàn tập; vượt giới hạn oracle. Chưa đủ chứng cứ tối ưu toàn cục."
+      },
+      "source_kind": "synthetic_table4",
+      "paper_reference_status": "not_quantitatively_reproduced",
+      "source_hashes": {
+        "model.py": "9e82e4f473de3fcf721d4e1d6666e9c96dc0d9aac408dc80dc8812762778b6de",
+        "solver.py": "b6d810f914b9aa1943b4fc54a9cc463acb2d8ca08e30f4d271a29d4f70709b1e",
+        "verifier.py": "ee80db968a1f872cc558e6f7a613c6a94322a1ffaf8ba9a9029774880b1d305a",
+        "scenarios.py": "60917c7aedafdd324004656ae4edcdff5cdbaf4245cda2cc2437452c511812c0"
+      }
+    },
+    {
+      "id": "capacity-32",
+      "suite": "capacity",
+      "label": "C₁ = 30 · C₂ = 32",
+      "x": 32,
+      "capacities": [
+        30,
+        32
+      ],
+      "paper_section": "6.3",
+      "paper_figure": "Hình 9",
+      "input_sha256": "b37b94b692c9bbcbefb1a8c758cbdb545ddc79ba3a3f980440f8eebbf567ec04",
+      "elapsed_seconds": 0.6483,
+      "computed_at_unix": 1792509574.8690753,
+      "methods": [
+        {
+          "name": "E-MIT",
+          "status": "ok",
+          "verification_status": "pass",
+          "candidate_oracle": {
+            "paths": 1600,
+            "feasible_paths": 126,
+            "best": 701279.5207691818
+          },
+          "verification_notes": [],
+          "quotas": [
+            [
+              7,
+              14
+            ],
+            [
+              11,
+              2
+            ],
+            [
+              9,
+              12
+            ],
+            [
+              3,
+              4
+            ]
+          ],
+          "metrics": {
+            "cost": 701025.5207691818,
+            "td": 5525.5,
+            "af": 161,
+            "ad": 34.31987577639752,
+            "load": 254,
+            "objective": 701279.5207691818,
+            "cost_exact": "9716213717860859777451811/13860000000000000000",
+            "objective_exact": "9719734157860859777451811/13860000000000000000",
+            "served": 184,
+            "backlog_end": 0,
+            "recovery_schedule": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "recovery_count": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "t_rec": 2,
+            "t_fc": 4
+          }
+        },
+        {
+          "name": "Rate-based",
+          "status": "ok",
+          "verification_status": "pass",
+          "candidate_oracle": null,
+          "verification_notes": [],
+          "quotas": [
+            [
+              10,
+              11
+            ],
+            [
+              8,
+              8
+            ],
+            [
+              9,
+              10
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "metrics": {
+            "cost": 710854.8561587922,
+            "td": 5559.5,
+            "af": 161,
+            "ad": 34.53105590062112,
+            "load": 72,
+            "objective": 710926.8561587922,
+            "cost_exact": "1407492615194408539635973/1980000000000000000",
+            "objective_exact": "1407635175194408539635973/1980000000000000000",
+            "served": 184,
+            "backlog_end": 0,
+            "recovery_schedule": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "recovery_count": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "t_rec": 2,
+            "t_fc": 4
+          }
+        },
+        {
+          "name": "Need-based",
+          "status": "ok",
+          "verification_status": "pass",
+          "candidate_oracle": null,
+          "verification_notes": [],
+          "quotas": [
+            [
+              9,
+              10
+            ],
+            [
+              7,
+              8
+            ],
+            [
+              11,
+              10
+            ],
+            [
+              3,
+              4
+            ]
+          ],
+          "metrics": {
+            "cost": 707966.8648168008,
+            "td": 5561.75,
+            "af": 161,
+            "ad": 34.54503105590062,
+            "load": 82,
+            "objective": 708048.8648168008,
+            "cost_exact": "9812420746360859777451811/13860000000000000000",
+            "objective_exact": "9813557266360859777451811/13860000000000000000",
+            "served": 184,
+            "backlog_end": 0,
+            "recovery_schedule": [
+              3,
+              2,
+              2,
+              2
+            ],
+            "recovery_count": [
+              3,
+              2,
+              2,
+              2
+            ],
+            "t_rec": 3,
+            "t_fc": 5
+          }
+        }
+      ],
+      "status": "ok",
+      "verification_status": "pass",
+      "completion": "complete",
+      "global": {
+        "status": "unknown",
+        "matrices": 150300,
+        "limit": 50000,
+        "detail": "150300 ma trận trong toàn tập; vượt giới hạn oracle. Chưa đủ chứng cứ tối ưu toàn cục."
+      },
+      "source_kind": "synthetic_table4",
+      "paper_reference_status": "not_quantitatively_reproduced",
+      "source_hashes": {
+        "model.py": "9e82e4f473de3fcf721d4e1d6666e9c96dc0d9aac408dc80dc8812762778b6de",
+        "solver.py": "b6d810f914b9aa1943b4fc54a9cc463acb2d8ca08e30f4d271a29d4f70709b1e",
+        "verifier.py": "ee80db968a1f872cc558e6f7a613c6a94322a1ffaf8ba9a9029774880b1d305a",
+        "scenarios.py": "60917c7aedafdd324004656ae4edcdff5cdbaf4245cda2cc2437452c511812c0"
+      }
+    },
+    {
+      "id": "capacity-33",
+      "suite": "capacity",
+      "label": "C₁ = 30 · C₂ = 33",
+      "x": 33,
+      "capacities": [
+        30,
+        33
+      ],
+      "paper_section": "6.3",
+      "paper_figure": "Hình 9",
+      "input_sha256": "19d479d9fac2e427f97b01d6d308ec21dadc2946690de26ca0c3d74026add448",
+      "elapsed_seconds": 0.6439,
+      "computed_at_unix": 1792509575.52692,
+      "methods": [
+        {
+          "name": "E-MIT",
+          "status": "ok",
+          "verification_status": "pass",
+          "candidate_oracle": {
+            "paths": 1440,
+            "feasible_paths": 115,
+            "best": 684172.8570787056
+          },
+          "verification_notes": [],
+          "quotas": [
+            [
+              7,
+              15
+            ],
+            [
+              11,
+              2
+            ],
+            [
+              9,
+              12
+            ],
+            [
+              3,
+              4
+            ]
+          ],
+          "metrics": {
+            "cost": 683906.8570787056,
+            "td": 5390.5,
+            "af": 161,
+            "ad": 33.48136645962733,
+            "load": 266,
+            "objective": 684172.8570787056,
+            "cost_exact": "9478949039110859777451811/13860000000000000000",
+            "objective_exact": "9482635799110859777451811/13860000000000000000",
+            "served": 184,
+            "backlog_end": 0,
+            "recovery_schedule": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "recovery_count": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "t_rec": 2,
+            "t_fc": 4
+          }
+        },
+        {
+          "name": "Rate-based",
+          "status": "ok",
+          "verification_status": "pass",
+          "candidate_oracle": null,
+          "verification_notes": [],
+          "quotas": [
+            [
+              10,
+              11
+            ],
+            [
+              8,
+              8
+            ],
+            [
+              9,
+              10
+            ],
+            [
+              3,
+              4
+            ]
+          ],
+          "metrics": {
+            "cost": 692698.3894921255,
+            "td": 5421.5,
+            "af": 161,
+            "ad": 33.67391304347826,
+            "load": 70,
+            "objective": 692768.3894921255,
+            "cost_exact": "1371542811194408539635973/1980000000000000000",
+            "objective_exact": "1371681411194408539635973/1980000000000000000",
+            "served": 184,
+            "backlog_end": 0,
+            "recovery_schedule": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "recovery_count": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "t_rec": 2,
+            "t_fc": 4
+          }
+        },
+        {
+          "name": "Need-based",
+          "status": "ok",
+          "verification_status": "pass",
+          "candidate_oracle": null,
+          "verification_notes": [],
+          "quotas": [
+            [
+              9,
+              11
+            ],
+            [
+              7,
+              8
+            ],
+            [
+              11,
+              10
+            ],
+            [
+              3,
+              4
+            ]
+          ],
+          "metrics": {
+            "cost": 688729.8943622553,
+            "td": 5408.0,
+            "af": 160,
+            "ad": 33.8,
+            "load": 74,
+            "objective": 688803.8943622553,
+            "cost_exact": "9545796335860859777451811/13860000000000000000",
+            "objective_exact": "9546821975860859777451811/13860000000000000000",
+            "served": 184,
+            "backlog_end": 0,
+            "recovery_schedule": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "recovery_count": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "t_rec": 2,
+            "t_fc": 4
+          }
+        }
+      ],
+      "status": "ok",
+      "verification_status": "pass",
+      "completion": "complete",
+      "global": {
+        "status": "unknown",
+        "matrices": 126000,
+        "limit": 50000,
+        "detail": "126000 ma trận trong toàn tập; vượt giới hạn oracle. Chưa đủ chứng cứ tối ưu toàn cục."
+      },
+      "source_kind": "synthetic_table4",
+      "paper_reference_status": "not_quantitatively_reproduced",
+      "source_hashes": {
+        "model.py": "9e82e4f473de3fcf721d4e1d6666e9c96dc0d9aac408dc80dc8812762778b6de",
+        "solver.py": "b6d810f914b9aa1943b4fc54a9cc463acb2d8ca08e30f4d271a29d4f70709b1e",
+        "verifier.py": "ee80db968a1f872cc558e6f7a613c6a94322a1ffaf8ba9a9029774880b1d305a",
+        "scenarios.py": "60917c7aedafdd324004656ae4edcdff5cdbaf4245cda2cc2437452c511812c0"
+      }
+    },
+    {
+      "id": "capacity-34",
+      "suite": "capacity",
+      "label": "C₁ = 30 · C₂ = 34",
+      "x": 34,
+      "capacities": [
+        30,
+        34
+      ],
+      "paper_section": "6.3",
+      "paper_figure": "Hình 9",
+      "input_sha256": "478c73006283b404a6d8a53a256c20393134a9088e2c7c20ff849701effe4809",
+      "elapsed_seconds": 0.6291,
+      "computed_at_unix": 1792509576.1705327,
+      "methods": [
+        {
+          "name": "E-MIT",
+          "status": "ok",
+          "verification_status": "pass",
+          "candidate_oracle": {
+            "paths": 1260,
+            "feasible_paths": 100,
+            "best": 667295.6173351159
+          },
+          "verification_notes": [],
+          "quotas": [
+            [
+              7,
+              15
+            ],
+            [
+              11,
+              2
+            ],
+            [
+              9,
+              13
+            ],
+            [
+              3,
+              4
+            ]
+          ],
+          "metrics": {
+            "cost": 667027.6173351159,
+            "td": 5260.5,
+            "af": 160,
+            "ad": 32.878125,
+            "load": 268,
+            "objective": 667295.6173351159,
+            "cost_exact": "120185036091441177106873543/180180000000000000000",
+            "objective_exact": "120233324331441177106873543/180180000000000000000",
+            "served": 184,
+            "backlog_end": 0,
+            "recovery_schedule": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "recovery_count": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "t_rec": 2,
+            "t_fc": 4
+          }
+        },
+        {
+          "name": "Rate-based",
+          "status": "ok",
+          "verification_status": "pass",
+          "candidate_oracle": null,
+          "verification_notes": [],
+          "quotas": [
+            [
+              10,
+              11
+            ],
+            [
+              8,
+              8
+            ],
+            [
+              9,
+              11
+            ],
+            [
+              3,
+              4
+            ]
+          ],
+          "metrics": {
+            "cost": 673888.4925224285,
+            "td": 5279.5,
+            "af": 160,
+            "ad": 32.996875,
+            "load": 64,
+            "objective": 673952.4925224285,
+            "cost_exact": "1334299215194408539635973/1980000000000000000",
+            "objective_exact": "1334425935194408539635973/1980000000000000000",
+            "served": 184,
+            "backlog_end": 0,
+            "recovery_schedule": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "recovery_count": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "t_rec": 2,
+            "t_fc": 4
+          }
+        },
+        {
+          "name": "Need-based",
+          "status": "ok",
+          "verification_status": "pass",
+          "candidate_oracle": null,
+          "verification_notes": [],
+          "quotas": [
+            [
+              9,
+              11
+            ],
+            [
+              7,
+              9
+            ],
+            [
+              11,
+              10
+            ],
+            [
+              3,
+              4
+            ]
+          ],
+          "metrics": {
+            "cost": 674009.324917811,
+            "td": 5288.0,
+            "af": 160,
+            "ad": 33.05,
+            "load": 70,
+            "objective": 674079.324917811,
+            "cost_exact": "3113923081120286592483937/4620000000000000000",
+            "objective_exact": "3114246481120286592483937/4620000000000000000",
+            "served": 184,
+            "backlog_end": 0,
+            "recovery_schedule": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "recovery_count": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "t_rec": 2,
+            "t_fc": 4
+          }
+        }
+      ],
+      "status": "ok",
+      "verification_status": "pass",
+      "completion": "complete",
+      "global": {
+        "status": "unknown",
+        "matrices": 103500,
+        "limit": 50000,
+        "detail": "103500 ma trận trong toàn tập; vượt giới hạn oracle. Chưa đủ chứng cứ tối ưu toàn cục."
+      },
+      "source_kind": "synthetic_table4",
+      "paper_reference_status": "not_quantitatively_reproduced",
+      "source_hashes": {
+        "model.py": "9e82e4f473de3fcf721d4e1d6666e9c96dc0d9aac408dc80dc8812762778b6de",
+        "solver.py": "b6d810f914b9aa1943b4fc54a9cc463acb2d8ca08e30f4d271a29d4f70709b1e",
+        "verifier.py": "ee80db968a1f872cc558e6f7a613c6a94322a1ffaf8ba9a9029774880b1d305a",
+        "scenarios.py": "60917c7aedafdd324004656ae4edcdff5cdbaf4245cda2cc2437452c511812c0"
+      }
+    },
+    {
+      "id": "capacity-35",
+      "suite": "capacity",
+      "label": "C₁ = 30 · C₂ = 35",
+      "x": 35,
+      "capacities": [
+        30,
+        35
+      ],
+      "paper_section": "6.3",
+      "paper_figure": "Hình 9",
+      "input_sha256": "af7e152588d2fd6181ebe2f388da13a0b31225aa05217832ea25ac36ca2fbc56",
+      "elapsed_seconds": 0.6276,
+      "computed_at_unix": 1792509576.8123891,
+      "methods": [
+        {
+          "name": "E-MIT",
+          "status": "ok",
+          "verification_status": "pass",
+          "candidate_oracle": {
+            "paths": 1134,
+            "feasible_paths": 89,
+            "best": 650836.8135638871
+          },
+          "verification_notes": [],
+          "quotas": [
+            [
+              9,
+              13
+            ],
+            [
+              4,
+              10
+            ],
+            [
+              14,
+              8
+            ],
+            [
+              3,
+              4
+            ]
+          ],
+          "metrics": {
+            "cost": 650684.8135638871,
+            "td": 5125.5,
+            "af": 159,
+            "ad": 32.235849056603776,
+            "load": 152,
+            "objective": 650836.8135638871,
+            "cost_exact": "10658217246176470646079413/16380000000000000000",
+            "objective_exact": "10660707006176470646079413/16380000000000000000",
+            "served": 184,
+            "backlog_end": 0,
+            "recovery_schedule": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "recovery_count": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "t_rec": 2,
+            "t_fc": 4
+          }
+        },
+        {
+          "name": "Rate-based",
+          "status": "ok",
+          "verification_status": "pass",
+          "candidate_oracle": null,
+          "verification_notes": [],
+          "quotas": [
+            [
+              10,
+              12
+            ],
+            [
+              8,
+              9
+            ],
+            [
+              9,
+              11
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "metrics": {
+            "cost": 660802.9282547518,
+            "td": 5167.5,
+            "af": 159,
+            "ad": 32.5,
+            "load": 54,
+            "objective": 660856.9282547518,
+            "cost_exact": "1308389797944408539635973/1980000000000000000",
+            "objective_exact": "1308496717944408539635973/1980000000000000000",
+            "served": 184,
+            "backlog_end": 0,
+            "recovery_schedule": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "recovery_count": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "t_rec": 2,
+            "t_fc": 4
+          }
+        },
+        {
+          "name": "Need-based",
+          "status": "ok",
+          "verification_status": "pass",
+          "candidate_oracle": null,
+          "verification_notes": [],
+          "quotas": [
+            [
+              9,
+              11
+            ],
+            [
+              7,
+              9
+            ],
+            [
+              11,
+              11
+            ],
+            [
+              3,
+              4
+            ]
+          ],
+          "metrics": {
+            "cost": 657054.730978417,
+            "td": 5158.0,
+            "af": 159,
+            "ad": 32.44025157232704,
+            "load": 60,
+            "objective": 657114.730978417,
+            "cost_exact": "275962987010935144771267/420000000000000000",
+            "objective_exact": "275988187010935144771267/420000000000000000",
+            "served": 184,
+            "backlog_end": 0,
+            "recovery_schedule": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "recovery_count": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "t_rec": 2,
+            "t_fc": 4
+          }
+        }
+      ],
+      "status": "ok",
+      "verification_status": "pass",
+      "completion": "complete",
+      "global": {
+        "status": "unknown",
+        "matrices": 83250,
+        "limit": 50000,
+        "detail": "83250 ma trận trong toàn tập; vượt giới hạn oracle. Chưa đủ chứng cứ tối ưu toàn cục."
+      },
+      "source_kind": "synthetic_table4",
+      "paper_reference_status": "not_quantitatively_reproduced",
+      "source_hashes": {
+        "model.py": "9e82e4f473de3fcf721d4e1d6666e9c96dc0d9aac408dc80dc8812762778b6de",
+        "solver.py": "b6d810f914b9aa1943b4fc54a9cc463acb2d8ca08e30f4d271a29d4f70709b1e",
+        "verifier.py": "ee80db968a1f872cc558e6f7a613c6a94322a1ffaf8ba9a9029774880b1d305a",
+        "scenarios.py": "60917c7aedafdd324004656ae4edcdff5cdbaf4245cda2cc2437452c511812c0"
+      }
+    },
+    {
+      "id": "duration-2",
+      "suite": "duration",
+      "label": "2 kỳ · 31 chuyến/kỳ",
+      "x": 2,
+      "capacities": [
+        31,
+        31
+      ],
+      "paper_section": "6.4",
+      "paper_figure": "Hình 10",
+      "input_sha256": "c8ec5b96d399bd4df0bf64161e16d18ab1c62b53bf48c4ae6396f5af1a934590",
+      "elapsed_seconds": 0.645,
+      "computed_at_unix": 1792509577.4729655,
+      "methods": [
+        {
+          "name": "E-MIT",
+          "status": "ok",
+          "verification_status": "pass",
+          "candidate_oracle": {
+            "paths": 1600,
+            "feasible_paths": 128,
+            "best": 693499.8243406104
+          },
+          "verification_notes": [],
+          "quotas": [
+            [
+              8,
+              13
+            ],
+            [
+              11,
+              2
+            ],
+            [
+              9,
+              12
+            ],
+            [
+              3,
+              4
+            ]
+          ],
+          "metrics": {
+            "cost": 693264.8243406104,
+            "td": 5465.5,
+            "af": 161,
+            "ad": 33.9472049689441,
+            "load": 235,
+            "objective": 693499.8243406104,
+            "cost_exact": "1372664352194408539635973/1980000000000000000",
+            "objective_exact": "1373129652194408539635973/1980000000000000000",
+            "served": 184,
+            "backlog_end": 0,
+            "recovery_schedule": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "recovery_count": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "t_rec": 2,
+            "t_fc": 4
+          }
+        },
+        {
+          "name": "Rate-based",
+          "status": "ok",
+          "verification_status": "pass",
+          "candidate_oracle": null,
+          "verification_notes": [],
+          "quotas": [
+            [
+              10,
+              10
+            ],
+            [
+              8,
+              8
+            ],
+            [
+              10,
+              10
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "metrics": {
+            "cost": 702316.3821688932,
+            "td": 5500.0,
+            "af": 160,
+            "ad": 34.375,
+            "load": 81,
+            "objective": 702397.3821688932,
+            "cost_exact": "14046327643377864036727/20000000000000000",
+            "objective_exact": "14047947643377864036727/20000000000000000",
+            "served": 184,
+            "backlog_end": 0,
+            "recovery_schedule": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "recovery_count": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "t_rec": 2,
+            "t_fc": 4
+          }
+        },
+        {
+          "name": "Need-based",
+          "status": "ok",
+          "verification_status": "pass",
+          "candidate_oracle": null,
+          "verification_notes": [],
+          "quotas": [
+            [
+              9,
+              10
+            ],
+            [
+              8,
+              8
+            ],
+            [
+              11,
+              9
+            ],
+            [
+              3,
+              4
+            ]
+          ],
+          "metrics": {
+            "cost": 703430.9798961659,
+            "td": 5515.75,
+            "af": 161,
+            "ad": 34.25931677018634,
+            "load": 95,
+            "objective": 703525.9798961659,
+            "cost_exact": "154754815577156504403997/220000000000000000",
+            "objective_exact": "154775715577156504403997/220000000000000000",
+            "served": 184,
+            "backlog_end": 0,
+            "recovery_schedule": [
+              3,
+              2,
+              2,
+              2
+            ],
+            "recovery_count": [
+              3,
+              2,
+              2,
+              2
+            ],
+            "t_rec": 3,
+            "t_fc": 5
+          }
+        }
+      ],
+      "status": "ok",
+      "verification_status": "pass",
+      "completion": "complete",
+      "global": {
+        "status": "unknown",
+        "matrices": 152881,
+        "limit": 50000,
+        "detail": "152881 ma trận trong toàn tập; vượt giới hạn oracle. Chưa đủ chứng cứ tối ưu toàn cục."
+      },
+      "source_kind": "synthetic_table4",
+      "paper_reference_status": "not_quantitatively_reproduced",
+      "source_hashes": {
+        "model.py": "9e82e4f473de3fcf721d4e1d6666e9c96dc0d9aac408dc80dc8812762778b6de",
+        "solver.py": "b6d810f914b9aa1943b4fc54a9cc463acb2d8ca08e30f4d271a29d4f70709b1e",
+        "verifier.py": "ee80db968a1f872cc558e6f7a613c6a94322a1ffaf8ba9a9029774880b1d305a",
+        "scenarios.py": "60917c7aedafdd324004656ae4edcdff5cdbaf4245cda2cc2437452c511812c0"
+      }
+    },
+    {
+      "id": "duration-3",
+      "suite": "duration",
+      "label": "3 kỳ · 31 chuyến/kỳ",
+      "x": 3,
+      "capacities": [
+        31,
+        31,
+        31
+      ],
+      "paper_section": "6.4",
+      "paper_figure": "Hình 10",
+      "input_sha256": "ac88e35c0ecfdcbe6086d4d2e93212b214ec1a398e58b7ccdb6d2e3d225d97bb",
+      "elapsed_seconds": 1.8078,
+      "computed_at_unix": 1792509579.2957404,
+      "methods": [
+        {
+          "name": "E-MIT",
+          "status": "ok",
+          "verification_status": "unknown",
+          "candidate_oracle": null,
+          "verification_notes": [
+            {
+              "key": "Pha 3: vét cạn độc lập",
+              "status": "unknown",
+              "detail": "2611440 đường ứng viên, vượt giới hạn 50000."
+            }
+          ],
+          "quotas": [
+            [
+              13,
+              7,
+              11
+            ],
+            [
+              1,
+              8,
+              11
+            ],
+            [
+              14,
+              12,
+              5
+            ],
+            [
+              3,
+              4,
+              4
+            ]
+          ],
+          "metrics": {
+            "cost": 889707.648960435,
+            "td": 7043.75,
+            "af": 166,
+            "ad": 42.43222891566265,
+            "load": 291,
+            "objective": 889998.648960435,
+            "cost_exact": "53435841396563725702291181/60060000000000000000",
+            "objective_exact": "53453318856563725702291181/60060000000000000000",
+            "served": 184,
+            "backlog_end": 0,
+            "recovery_schedule": [
+              2,
+              2,
+              2,
+              1
+            ],
+            "recovery_count": [
+              2,
+              2,
+              2,
+              1
+            ],
+            "t_rec": 2,
+            "t_fc": 5
+          }
+        },
+        {
+          "name": "Rate-based",
+          "status": "ok",
+          "verification_status": "pass",
+          "candidate_oracle": null,
+          "verification_notes": [],
+          "quotas": [
+            [
+              10,
+              10,
+              10
+            ],
+            [
+              8,
+              8,
+              8
+            ],
+            [
+              10,
+              10,
+              10
+            ],
+            [
+              3,
+              3,
+              3
+            ]
+          ],
+          "metrics": {
+            "cost": 908416.8696688932,
+            "td": 7095.75,
+            "af": 165,
+            "ad": 43.00454545454546,
+            "load": 81,
+            "objective": 908497.8696688932,
+            "cost_exact": "18168337393377864036727/20000000000000000",
+            "objective_exact": "18169957393377864036727/20000000000000000",
+            "served": 184,
+            "backlog_end": 0,
+            "recovery_schedule": [
+              2,
+              1,
+              2,
+              2
+            ],
+            "recovery_count": [
+              2,
+              1,
+              2,
+              2
+            ],
+            "t_rec": 2,
+            "t_fc": 5
+          }
+        },
+        {
+          "name": "Need-based",
+          "status": "ok",
+          "verification_status": "pass",
+          "candidate_oracle": null,
+          "verification_notes": [],
+          "quotas": [
+            [
+              9,
+              10,
+              13
+            ],
+            [
+              8,
+              8,
+              6
+            ],
+            [
+              11,
+              9,
+              9
+            ],
+            [
+              3,
+              4,
+              3
+            ]
+          ],
+          "metrics": {
+            "cost": 902603.6871611231,
+            "td": 7043.25,
+            "af": 167,
+            "ad": 42.1751497005988,
+            "load": 105,
+            "objective": 902708.6871611231,
+            "cost_exact": "23233018907527311015267649/25740000000000000000",
+            "objective_exact": "23235721607527311015267649/25740000000000000000",
+            "served": 184,
+            "backlog_end": 0,
+            "recovery_schedule": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "recovery_count": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "t_rec": 2,
+            "t_fc": 5
+          }
+        }
+      ],
+      "status": "ok",
+      "verification_status": "unknown",
+      "completion": "partial",
+      "global": {
+        "status": "unknown",
+        "matrices": 59776471,
+        "limit": 50000,
+        "detail": "59776471 ma trận trong toàn tập; vượt giới hạn oracle. Chưa đủ chứng cứ tối ưu toàn cục."
+      },
+      "source_kind": "synthetic_table4",
+      "paper_reference_status": "not_quantitatively_reproduced",
+      "source_hashes": {
+        "model.py": "9e82e4f473de3fcf721d4e1d6666e9c96dc0d9aac408dc80dc8812762778b6de",
+        "solver.py": "b6d810f914b9aa1943b4fc54a9cc463acb2d8ca08e30f4d271a29d4f70709b1e",
+        "verifier.py": "ee80db968a1f872cc558e6f7a613c6a94322a1ffaf8ba9a9029774880b1d305a",
+        "scenarios.py": "60917c7aedafdd324004656ae4edcdff5cdbaf4245cda2cc2437452c511812c0"
+      }
+    },
+    {
+      "id": "duration-4",
+      "suite": "duration",
+      "label": "4 kỳ · 31 chuyến/kỳ",
+      "x": 4,
+      "capacities": [
+        31,
+        31,
+        31,
+        31
+      ],
+      "paper_section": "6.4",
+      "paper_figure": "Hình 10",
+      "input_sha256": "6773c51a2e552e208b4dcbc9c6232a0bc97644dd2058661e8ffb918410537ae6",
+      "elapsed_seconds": 11.8498,
+      "computed_at_unix": 1792509591.166193,
+      "methods": [
+        {
+          "name": "E-MIT",
+          "status": "resource_limit",
+          "verification_status": "unknown",
+          "candidate_oracle": null,
+          "verification_notes": [
+            {
+              "key": "Lịch/quota/chi phí",
+              "status": "unknown",
+              "detail": "Pha 3 vượt 250000 trạng thái; không trả nghiệm tìm dở như nghiệm tối ưu."
+            },
+            {
+              "key": "Pha 3: vét cạn độc lập",
+              "status": "unknown",
+              "detail": "15260559600 đường ứng viên, vượt giới hạn 50000."
+            }
+          ],
+          "error": "Pha 3 vượt 250000 trạng thái; không trả nghiệm tìm dở như nghiệm tối ưu."
+        },
+        {
+          "name": "Rate-based",
+          "status": "ok",
+          "verification_status": "pass",
+          "candidate_oracle": null,
+          "verification_notes": [],
+          "quotas": [
+            [
+              10,
+              10,
+              10,
+              10
+            ],
+            [
+              8,
+              8,
+              8,
+              8
+            ],
+            [
+              10,
+              10,
+              10,
+              10
+            ],
+            [
+              3,
+              3,
+              3,
+              3
+            ]
+          ],
+          "metrics": {
+            "cost": 1051891.4905022266,
+            "td": 8228.25,
+            "af": 171,
+            "ad": 48.11842105263158,
+            "load": 81,
+            "objective": 1051972.4905022266,
+            "cost_exact": "63113489430133592110181/60000000000000000",
+            "objective_exact": "63118349430133592110181/60000000000000000",
+            "served": 184,
+            "backlog_end": 0,
+            "recovery_schedule": [
+              2,
+              1,
+              1,
+              2
+            ],
+            "recovery_count": [
+              2,
+              1,
+              1,
+              2
+            ],
+            "t_rec": 2,
+            "t_fc": 6
+          }
+        },
+        {
+          "name": "Need-based",
+          "status": "ok",
+          "verification_status": "pass",
+          "candidate_oracle": null,
+          "verification_notes": [],
+          "quotas": [
+            [
+              9,
+              10,
+              13,
+              15
+            ],
+            [
+              8,
+              8,
+              6,
+              5
+            ],
+            [
+              11,
+              9,
+              9,
+              8
+            ],
+            [
+              3,
+              4,
+              3,
+              3
+            ]
+          ],
+          "metrics": {
+            "cost": 1059218.96632779,
+            "td": 8226.75,
+            "af": 172,
+            "ad": 47.82994186046512,
+            "load": 129,
+            "objective": 1059347.96632779,
+            "cost_exact": "27264296193277311015267649/25740000000000000000",
+            "objective_exact": "27267616653277311015267649/25740000000000000000",
+            "served": 184,
+            "backlog_end": 0,
+            "recovery_schedule": [
+              1,
+              1,
+              2,
+              1
+            ],
+            "recovery_count": [
+              1,
+              1,
+              2,
+              1
+            ],
+            "t_rec": 2,
+            "t_fc": 6
+          }
+        }
+      ],
+      "status": "resource_limit",
+      "verification_status": "unknown",
+      "completion": "partial",
+      "global": {
+        "status": "unknown",
+        "matrices": 23372600161,
+        "limit": 50000,
+        "detail": "23372600161 ma trận trong toàn tập; vượt giới hạn oracle. Chưa đủ chứng cứ tối ưu toàn cục."
+      },
+      "source_kind": "synthetic_table4",
+      "paper_reference_status": "not_quantitatively_reproduced",
+      "source_hashes": {
+        "model.py": "9e82e4f473de3fcf721d4e1d6666e9c96dc0d9aac408dc80dc8812762778b6de",
+        "solver.py": "b6d810f914b9aa1943b4fc54a9cc463acb2d8ca08e30f4d271a29d4f70709b1e",
+        "verifier.py": "ee80db968a1f872cc558e6f7a613c6a94322a1ffaf8ba9a9029774880b1d305a",
+        "scenarios.py": "60917c7aedafdd324004656ae4edcdff5cdbaf4245cda2cc2437452c511812c0"
+      }
+    },
+    {
+      "id": "duration-5",
+      "suite": "duration",
+      "label": "5 kỳ · 31 chuyến/kỳ",
+      "x": 5,
+      "capacities": [
+        31,
+        31,
+        31,
+        31,
+        31
+      ],
+      "paper_section": "6.4",
+      "paper_figure": "Hình 10",
+      "input_sha256": "5a56ac05e793d538fbd3631e936991f887d37ab0132e90c6a764f20b2b85a9af",
+      "elapsed_seconds": 1.2926,
+      "computed_at_unix": 1792509592.5032587,
+      "methods": [
+        {
+          "name": "E-MIT",
+          "status": "resource_limit",
+          "verification_status": "unknown",
+          "candidate_oracle": null,
+          "verification_notes": [
+            {
+              "key": "Lịch/quota/chi phí",
+              "status": "unknown",
+              "detail": "Pha 2: 292825 tổ hợp ở COR1, vượt giới hạn công khai 20000. Giảm quy mô; không cắt bớt rồi nhận tối ưu."
+            },
+            {
+              "key": "Pha 2/3",
+              "status": "unknown",
+              "detail": "Không có tập ứng viên để kiểm tra."
+            }
+          ],
+          "error": "Pha 2: 292825 tổ hợp ở COR1, vượt giới hạn công khai 20000. Giảm quy mô; không cắt bớt rồi nhận tối ưu."
+        },
+        {
+          "name": "Rate-based",
+          "status": "ok",
+          "verification_status": "pass",
+          "candidate_oracle": null,
+          "verification_notes": [],
+          "quotas": [
+            [
+              10,
+              10,
+              10,
+              10,
+              10
+            ],
+            [
+              8,
+              8,
+              8,
+              8,
+              8
+            ],
+            [
+              10,
+              10,
+              10,
+              10,
+              10
+            ],
+            [
+              3,
+              3,
+              3,
+              3,
+              3
+            ]
+          ],
+          "metrics": {
+            "cost": 1130092.607168893,
+            "td": 8882.5,
+            "af": 174,
+            "ad": 51.048850574712645,
+            "load": 81,
+            "objective": 1130173.607168893,
+            "cost_exact": "22601852143377864036727/20000000000000000",
+            "objective_exact": "22603472143377864036727/20000000000000000",
+            "served": 184,
+            "backlog_end": 0,
+            "recovery_schedule": [
+              1,
+              0,
+              1,
+              1
+            ],
+            "recovery_count": [
+              1,
+              0,
+              1,
+              1
+            ],
+            "t_rec": 1,
+            "t_fc": 6
+          }
+        },
+        {
+          "name": "Need-based",
+          "status": "ok",
+          "verification_status": "pass",
+          "candidate_oracle": null,
+          "verification_notes": [],
+          "quotas": [
+            [
+              9,
+              10,
+              13,
+              15,
+              9
+            ],
+            [
+              8,
+              8,
+              6,
+              5,
+              7
+            ],
+            [
+              11,
+              9,
+              9,
+              8,
+              11
+            ],
+            [
+              3,
+              4,
+              3,
+              3,
+              4
+            ]
+          ],
+          "metrics": {
+            "cost": 1135978.770891282,
+            "td": 8850.25,
+            "af": 178,
+            "ad": 49.72050561797753,
+            "load": 167,
+            "objective": 1136145.770891282,
+            "cost_exact": "204680654939191177106873543/180180000000000000000",
+            "objective_exact": "204710744999191177106873543/180180000000000000000",
+            "served": 184,
+            "backlog_end": 0,
+            "recovery_schedule": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "recovery_count": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "t_rec": 1,
+            "t_fc": 6
+          }
+        }
+      ],
+      "status": "resource_limit",
+      "verification_status": "unknown",
+      "completion": "partial",
+      "global": {
+        "status": "unknown",
+        "matrices": 9138686662951,
+        "limit": 50000,
+        "detail": "9138686662951 ma trận trong toàn tập; vượt giới hạn oracle. Chưa đủ chứng cứ tối ưu toàn cục."
+      },
+      "source_kind": "synthetic_table4",
+      "paper_reference_status": "not_quantitatively_reproduced",
+      "source_hashes": {
+        "model.py": "9e82e4f473de3fcf721d4e1d6666e9c96dc0d9aac408dc80dc8812762778b6de",
+        "solver.py": "b6d810f914b9aa1943b4fc54a9cc463acb2d8ca08e30f4d271a29d4f70709b1e",
+        "verifier.py": "ee80db968a1f872cc558e6f7a613c6a94322a1ffaf8ba9a9029774880b1d305a",
+        "scenarios.py": "60917c7aedafdd324004656ae4edcdff5cdbaf4245cda2cc2437452c511812c0"
+      }
+    }
+  ],
+  "total_cases": 16,
+  "completed_cases": 16,
+  "source_kind": "synthetic_table4",
+  "paper_reference_status": "not_quantitatively_reproduced",
+  "finished_at_unix": 1792509592.5197635
+}

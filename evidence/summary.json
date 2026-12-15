@@ -1,0 +1,1393 @@
+[
+  {
+    "scenario": "balanced",
+    "emit_status": "ok",
+    "quotas": [
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "metrics": {
+      "cost": 0.0,
+      "td": 0.0,
+      "af": 0,
+      "ad": 0,
+      "load": 10,
+      "objective": 10.0,
+      "cost_exact": "0",
+      "objective_exact": "10",
+      "served": 3,
+      "backlog_end": 0,
+      "recovery_schedule": [
+        0,
+        0
+      ],
+      "recovery_count": [
+        0,
+        0
+      ],
+      "t_rec": 0,
+      "t_fc": 1
+    },
+    "methods": [
+      {
+        "name": "E-MIT",
+        "status": "pass",
+        "checks": [
+          {
+            "key": "Bảo toàn danh tính chuyến",
+            "status": "pass",
+            "detail": "Mỗi chuyến nhập được cấp đúng một CTOT; không mất/trùng chuyến."
+          },
+          {
+            "key": "Quota (7)",
+            "status": "pass",
+            "detail": "Σ quota từng kỳ = C_w; 0 ≤ K_w < K_n."
+          },
+          {
+            "key": "CTOT / RBS / slot (8)",
+            "status": "pass",
+            "detail": "Oracle tự dựng lịch slot và chọn slot đầu tiên chưa dùng ≥ ETOT; không làm tròn thời gian."
+          },
+          {
+            "key": "Delay / đơn vị / chi phí (9–11)",
+            "status": "pass",
+            "detail": "Chi phí = (CTOT−ETOT)/60 × (hệ số H/M/L + 50 khách thường + 100 khách quan trọng)."
+          },
+          {
+            "key": "Chỉ tiêu (6), (12), (15)",
+            "status": "pass",
+            "detail": "Tính độc lập Cost, TD, AF, AD, L có bước hồi phục và objective. AD=0 khi AF=0."
+          },
+          {
+            "key": "MIT (5) / Table 2",
+            "status": "pass",
+            "detail": "Ceiling chỉ áp dụng τ/(2K); trailing là hàng, leading là cột; MIT trong kỳ và wake cả qua biên."
+          },
+          {
+            "key": "Năng lực / phục vụ",
+            "status": "pass",
+            "detail": "Lượt CTOT trong kỳ không vượt quota hành lang và năng lực sector."
+          },
+          {
+            "key": "Sổ kỳ / tồn đọng / MIT hiển thị",
+            "status": "pass",
+            "detail": "Oracle tính từ từng ETOT/CTOT; backlog cuối kỳ là chuyến ETOT trước biên và CTOT chưa trước biên."
+          },
+          {
+            "key": "Hồi phục (1–4) và lịch",
+            "status": "pass",
+            "detail": "Kiểm tra riêng r nhỏ nhất theo tổng số đếm và kỳ đầu sạch backlog theo lịch slot."
+          },
+          {
+            "key": "DP: chi phí và lựa chọn độc lập",
+            "status": "pass",
+            "detail": "Liệt kê 3 phân bổ scalar; min=0.000000. Đây là mục tiêu surrogate §4.1."
+          },
+          {
+            "key": "0–1: tập ứng viên độc lập",
+            "status": "pass",
+            "detail": "Tạo quota trực tiếp bằng số nguyên có tổng A_w; kỳ giữa ≥1; so toàn bộ tập, không gọi Algorithm 2."
+          },
+          {
+            "key": "Đường chọn / A_w / trace",
+            "status": "pass",
+            "detail": "Quota đầu ra thuộc đúng tập node và A_w đã chọn; đường backtracking có cùng quota và chỉ số node."
+          },
+          {
+            "key": "Pha 3: tối ưu tập ứng viên độc lập",
+            "status": "pass",
+            "detail": "Liệt kê 1 đường, 1 khả thi; objective nhỏ nhất 10.000000."
+          }
+        ],
+        "candidate_oracle": {
+          "paths": 1,
+          "feasible_paths": 1,
+          "best": 10.0
+        }
+      },
+      {
+        "name": "Rate-based",
+        "status": "pass",
+        "checks": [
+          {
+            "key": "Bảo toàn danh tính chuyến",
+            "status": "pass",
+            "detail": "Mỗi chuyến nhập được cấp đúng một CTOT; không mất/trùng chuyến."
+          },
+          {
+            "key": "Quota (7)",
+            "status": "pass",
+            "detail": "Σ quota từng kỳ = C_w; 0 ≤ K_w < K_n."
+          },
+          {
+            "key": "Quy tắc đối chứng / làm tròn độc lập",
+            "status": "pass",
+            "detail": "Oracle xếp thứ tự toàn bộ residual seats từ tỷ lệ raw, có chặn K_n−1; kiểm tra lựa chọn Rate/Need, không chỉ kiểm tra tính khả thi."
+          },
+          {
+            "key": "CTOT / RBS / slot (8)",
+            "status": "pass",
+            "detail": "Oracle tự dựng lịch slot và chọn slot đầu tiên chưa dùng ≥ ETOT; không làm tròn thời gian."
+          },
+          {
+            "key": "Delay / đơn vị / chi phí (9–11)",
+            "status": "pass",
+            "detail": "Chi phí = (CTOT−ETOT)/60 × (hệ số H/M/L + 50 khách thường + 100 khách quan trọng)."
+          },
+          {
+            "key": "Chỉ tiêu (6), (12), (15)",
+            "status": "pass",
+            "detail": "Tính độc lập Cost, TD, AF, AD, L có bước hồi phục và objective. AD=0 khi AF=0."
+          },
+          {
+            "key": "MIT (5) / Table 2",
+            "status": "pass",
+            "detail": "Ceiling chỉ áp dụng τ/(2K); trailing là hàng, leading là cột; MIT trong kỳ và wake cả qua biên."
+          },
+          {
+            "key": "Năng lực / phục vụ",
+            "status": "pass",
+            "detail": "Lượt CTOT trong kỳ không vượt quota hành lang và năng lực sector."
+          },
+          {
+            "key": "Sổ kỳ / tồn đọng / MIT hiển thị",
+            "status": "pass",
+            "detail": "Oracle tính từ từng ETOT/CTOT; backlog cuối kỳ là chuyến ETOT trước biên và CTOT chưa trước biên."
+          },
+          {
+            "key": "Hồi phục (1–4) và lịch",
+            "status": "pass",
+            "detail": "Kiểm tra riêng r nhỏ nhất theo tổng số đếm và kỳ đầu sạch backlog theo lịch slot."
+          }
+        ],
+        "candidate_oracle": null
+      },
+      {
+        "name": "Need-based",
+        "status": "pass",
+        "checks": [
+          {
+            "key": "Bảo toàn danh tính chuyến",
+            "status": "pass",
+            "detail": "Mỗi chuyến nhập được cấp đúng một CTOT; không mất/trùng chuyến."
+          },
+          {
+            "key": "Quota (7)",
+            "status": "pass",
+            "detail": "Σ quota từng kỳ = C_w; 0 ≤ K_w < K_n."
+          },
+          {
+            "key": "Quy tắc đối chứng / làm tròn độc lập",
+            "status": "pass",
+            "detail": "Oracle xếp thứ tự toàn bộ residual seats từ tỷ lệ raw, có chặn K_n−1; kiểm tra lựa chọn Rate/Need, không chỉ kiểm tra tính khả thi."
+          },
+          {
+            "key": "CTOT / RBS / slot (8)",
+            "status": "pass",
+            "detail": "Oracle tự dựng lịch slot và chọn slot đầu tiên chưa dùng ≥ ETOT; không làm tròn thời gian."
+          },
+          {
+            "key": "Delay / đơn vị / chi phí (9–11)",
+            "status": "pass",
+            "detail": "Chi phí = (CTOT−ETOT)/60 × (hệ số H/M/L + 50 khách thường + 100 khách quan trọng)."
+          },
+          {
+            "key": "Chỉ tiêu (6), (12), (15)",
+            "status": "pass",
+            "detail": "Tính độc lập Cost, TD, AF, AD, L có bước hồi phục và objective. AD=0 khi AF=0."
+          },
+          {
+            "key": "MIT (5) / Table 2",
+            "status": "pass",
+            "detail": "Ceiling chỉ áp dụng τ/(2K); trailing là hàng, leading là cột; MIT trong kỳ và wake cả qua biên."
+          },
+          {
+            "key": "Năng lực / phục vụ",
+            "status": "pass",
+            "detail": "Lượt CTOT trong kỳ không vượt quota hành lang và năng lực sector."
+          },
+          {
+            "key": "Sổ kỳ / tồn đọng / MIT hiển thị",
+            "status": "pass",
+            "detail": "Oracle tính từ từng ETOT/CTOT; backlog cuối kỳ là chuyến ETOT trước biên và CTOT chưa trước biên."
+          },
+          {
+            "key": "Hồi phục (1–4) và lịch",
+            "status": "pass",
+            "detail": "Kiểm tra riêng r nhỏ nhất theo tổng số đếm và kỳ đầu sạch backlog theo lịch slot."
+          }
+        ],
+        "candidate_oracle": null
+      }
+    ],
+    "global": {
+      "status": "pass",
+      "matrices": 3,
+      "best": 8.0,
+      "best_quotas": [
+        [
+          2
+        ],
+        [
+          1
+        ]
+      ],
+      "gap": 2.0,
+      "emit_globally_optimal": false,
+      "detail": "Liệt kê đủ 3 ma trận quota nguyên theo (7), cùng Fctl/RBS/chi phí. E-MIT không đạt optimum toàn tập hoặc không có đường trong tập ứng viên. Đây là giới hạn phương pháp, không tự động là lỗi triển khai."
+    }
+  },
+  {
+    "scenario": "hand",
+    "emit_status": "ok",
+    "quotas": [
+      [
+        2
+      ],
+      [
+        1
+      ]
+    ],
+    "metrics": {
+      "cost": 506.1333333333333,
+      "td": 146.0,
+      "af": 3,
+      "ad": 48.666666666666664,
+      "load": 8,
+      "objective": 514.1333333333333,
+      "cost_exact": "7592/15",
+      "objective_exact": "7712/15",
+      "served": 5,
+      "backlog_end": 0,
+      "recovery_schedule": [
+        1,
+        1
+      ],
+      "recovery_count": [
+        1,
+        1
+      ],
+      "t_rec": 1,
+      "t_fc": 2
+    },
+    "methods": [
+      {
+        "name": "E-MIT",
+        "status": "pass",
+        "checks": [
+          {
+            "key": "Bảo toàn danh tính chuyến",
+            "status": "pass",
+            "detail": "Mỗi chuyến nhập được cấp đúng một CTOT; không mất/trùng chuyến."
+          },
+          {
+            "key": "Quota (7)",
+            "status": "pass",
+            "detail": "Σ quota từng kỳ = C_w; 0 ≤ K_w < K_n."
+          },
+          {
+            "key": "CTOT / RBS / slot (8)",
+            "status": "pass",
+            "detail": "Oracle tự dựng lịch slot và chọn slot đầu tiên chưa dùng ≥ ETOT; không làm tròn thời gian."
+          },
+          {
+            "key": "Delay / đơn vị / chi phí (9–11)",
+            "status": "pass",
+            "detail": "Chi phí = (CTOT−ETOT)/60 × (hệ số H/M/L + 50 khách thường + 100 khách quan trọng)."
+          },
+          {
+            "key": "Chỉ tiêu (6), (12), (15)",
+            "status": "pass",
+            "detail": "Tính độc lập Cost, TD, AF, AD, L có bước hồi phục và objective. AD=0 khi AF=0."
+          },
+          {
+            "key": "MIT (5) / Table 2",
+            "status": "pass",
+            "detail": "Ceiling chỉ áp dụng τ/(2K); trailing là hàng, leading là cột; MIT trong kỳ và wake cả qua biên."
+          },
+          {
+            "key": "Năng lực / phục vụ",
+            "status": "pass",
+            "detail": "Lượt CTOT trong kỳ không vượt quota hành lang và năng lực sector."
+          },
+          {
+            "key": "Sổ kỳ / tồn đọng / MIT hiển thị",
+            "status": "pass",
+            "detail": "Oracle tính từ từng ETOT/CTOT; backlog cuối kỳ là chuyến ETOT trước biên và CTOT chưa trước biên."
+          },
+          {
+            "key": "Hồi phục (1–4) và lịch",
+            "status": "pass",
+            "detail": "Kiểm tra riêng r nhỏ nhất theo tổng số đếm và kỳ đầu sạch backlog theo lịch slot."
+          },
+          {
+            "key": "DP: chi phí và lựa chọn độc lập",
+            "status": "pass",
+            "detail": "Liệt kê 3 phân bổ scalar; min=506.133333. Đây là mục tiêu surrogate §4.1."
+          },
+          {
+            "key": "0–1: tập ứng viên độc lập",
+            "status": "pass",
+            "detail": "Tạo quota trực tiếp bằng số nguyên có tổng A_w; kỳ giữa ≥1; so toàn bộ tập, không gọi Algorithm 2."
+          },
+          {
+            "key": "Đường chọn / A_w / trace",
+            "status": "pass",
+            "detail": "Quota đầu ra thuộc đúng tập node và A_w đã chọn; đường backtracking có cùng quota và chỉ số node."
+          },
+          {
+            "key": "Pha 3: tối ưu tập ứng viên độc lập",
+            "status": "pass",
+            "detail": "Liệt kê 1 đường, 1 khả thi; objective nhỏ nhất 514.133333."
+          }
+        ],
+        "candidate_oracle": {
+          "paths": 1,
+          "feasible_paths": 1,
+          "best": 514.1333333333333
+        }
+      },
+      {
+        "name": "Rate-based",
+        "status": "pass",
+        "checks": [
+          {
+            "key": "Bảo toàn danh tính chuyến",
+            "status": "pass",
+            "detail": "Mỗi chuyến nhập được cấp đúng một CTOT; không mất/trùng chuyến."
+          },
+          {
+            "key": "Quota (7)",
+            "status": "pass",
+            "detail": "Σ quota từng kỳ = C_w; 0 ≤ K_w < K_n."
+          },
+          {
+            "key": "Quy tắc đối chứng / làm tròn độc lập",
+            "status": "pass",
+            "detail": "Oracle xếp thứ tự toàn bộ residual seats từ tỷ lệ raw, có chặn K_n−1; kiểm tra lựa chọn Rate/Need, không chỉ kiểm tra tính khả thi."
+          },
+          {
+            "key": "CTOT / RBS / slot (8)",
+            "status": "pass",
+            "detail": "Oracle tự dựng lịch slot và chọn slot đầu tiên chưa dùng ≥ ETOT; không làm tròn thời gian."
+          },
+          {
+            "key": "Delay / đơn vị / chi phí (9–11)",
+            "status": "pass",
+            "detail": "Chi phí = (CTOT−ETOT)/60 × (hệ số H/M/L + 50 khách thường + 100 khách quan trọng)."
+          },
+          {
+            "key": "Chỉ tiêu (6), (12), (15)",
+            "status": "pass",
+            "detail": "Tính độc lập Cost, TD, AF, AD, L có bước hồi phục và objective. AD=0 khi AF=0."
+          },
+          {
+            "key": "MIT (5) / Table 2",
+            "status": "pass",
+            "detail": "Ceiling chỉ áp dụng τ/(2K); trailing là hàng, leading là cột; MIT trong kỳ và wake cả qua biên."
+          },
+          {
+            "key": "Năng lực / phục vụ",
+            "status": "pass",
+            "detail": "Lượt CTOT trong kỳ không vượt quota hành lang và năng lực sector."
+          },
+          {
+            "key": "Sổ kỳ / tồn đọng / MIT hiển thị",
+            "status": "pass",
+            "detail": "Oracle tính từ từng ETOT/CTOT; backlog cuối kỳ là chuyến ETOT trước biên và CTOT chưa trước biên."
+          },
+          {
+            "key": "Hồi phục (1–4) và lịch",
+            "status": "pass",
+            "detail": "Kiểm tra riêng r nhỏ nhất theo tổng số đếm và kỳ đầu sạch backlog theo lịch slot."
+          }
+        ],
+        "candidate_oracle": null
+      },
+      {
+        "name": "Need-based",
+        "status": "pass",
+        "checks": [
+          {
+            "key": "Bảo toàn danh tính chuyến",
+            "status": "pass",
+            "detail": "Mỗi chuyến nhập được cấp đúng một CTOT; không mất/trùng chuyến."
+          },
+          {
+            "key": "Quota (7)",
+            "status": "pass",
+            "detail": "Σ quota từng kỳ = C_w; 0 ≤ K_w < K_n."
+          },
+          {
+            "key": "Quy tắc đối chứng / làm tròn độc lập",
+            "status": "pass",
+            "detail": "Oracle xếp thứ tự toàn bộ residual seats từ tỷ lệ raw, có chặn K_n−1; kiểm tra lựa chọn Rate/Need, không chỉ kiểm tra tính khả thi."
+          },
+          {
+            "key": "CTOT / RBS / slot (8)",
+            "status": "pass",
+            "detail": "Oracle tự dựng lịch slot và chọn slot đầu tiên chưa dùng ≥ ETOT; không làm tròn thời gian."
+          },
+          {
+            "key": "Delay / đơn vị / chi phí (9–11)",
+            "status": "pass",
+            "detail": "Chi phí = (CTOT−ETOT)/60 × (hệ số H/M/L + 50 khách thường + 100 khách quan trọng)."
+          },
+          {
+            "key": "Chỉ tiêu (6), (12), (15)",
+            "status": "pass",
+            "detail": "Tính độc lập Cost, TD, AF, AD, L có bước hồi phục và objective. AD=0 khi AF=0."
+          },
+          {
+            "key": "MIT (5) / Table 2",
+            "status": "pass",
+            "detail": "Ceiling chỉ áp dụng τ/(2K); trailing là hàng, leading là cột; MIT trong kỳ và wake cả qua biên."
+          },
+          {
+            "key": "Năng lực / phục vụ",
+            "status": "pass",
+            "detail": "Lượt CTOT trong kỳ không vượt quota hành lang và năng lực sector."
+          },
+          {
+            "key": "Sổ kỳ / tồn đọng / MIT hiển thị",
+            "status": "pass",
+            "detail": "Oracle tính từ từng ETOT/CTOT; backlog cuối kỳ là chuyến ETOT trước biên và CTOT chưa trước biên."
+          },
+          {
+            "key": "Hồi phục (1–4) và lịch",
+            "status": "pass",
+            "detail": "Kiểm tra riêng r nhỏ nhất theo tổng số đếm và kỳ đầu sạch backlog theo lịch slot."
+          }
+        ],
+        "candidate_oracle": null
+      }
+    ],
+    "global": {
+      "status": "pass",
+      "matrices": 3,
+      "best": 514.1333333333333,
+      "best_quotas": [
+        [
+          2
+        ],
+        [
+          1
+        ]
+      ],
+      "gap": 0.0,
+      "emit_globally_optimal": true,
+      "detail": "Liệt kê đủ 3 ma trận quota nguyên theo (7), cùng Fctl/RBS/chi phí. E-MIT bằng optimum trên kịch bản này."
+    }
+  },
+  {
+    "scenario": "recovery",
+    "emit_status": "ok",
+    "quotas": [
+      [
+        3,
+        3
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "metrics": {
+      "cost": 13706.2,
+      "td": 347.0,
+      "af": 7,
+      "ad": 49.57142857142857,
+      "load": 6,
+      "objective": 13712.2,
+      "cost_exact": "68531/5",
+      "objective_exact": "68561/5",
+      "served": 10,
+      "backlog_end": 0,
+      "recovery_schedule": [
+        0,
+        1
+      ],
+      "recovery_count": [
+        0,
+        1
+      ],
+      "t_rec": 1,
+      "t_fc": 3
+    },
+    "methods": [
+      {
+        "name": "E-MIT",
+        "status": "pass",
+        "checks": [
+          {
+            "key": "Bảo toàn danh tính chuyến",
+            "status": "pass",
+            "detail": "Mỗi chuyến nhập được cấp đúng một CTOT; không mất/trùng chuyến."
+          },
+          {
+            "key": "Quota (7)",
+            "status": "pass",
+            "detail": "Σ quota từng kỳ = C_w; 0 ≤ K_w < K_n."
+          },
+          {
+            "key": "CTOT / RBS / slot (8)",
+            "status": "pass",
+            "detail": "Oracle tự dựng lịch slot và chọn slot đầu tiên chưa dùng ≥ ETOT; không làm tròn thời gian."
+          },
+          {
+            "key": "Delay / đơn vị / chi phí (9–11)",
+            "status": "pass",
+            "detail": "Chi phí = (CTOT−ETOT)/60 × (hệ số H/M/L + 50 khách thường + 100 khách quan trọng)."
+          },
+          {
+            "key": "Chỉ tiêu (6), (12), (15)",
+            "status": "pass",
+            "detail": "Tính độc lập Cost, TD, AF, AD, L có bước hồi phục và objective. AD=0 khi AF=0."
+          },
+          {
+            "key": "MIT (5) / Table 2",
+            "status": "pass",
+            "detail": "Ceiling chỉ áp dụng τ/(2K); trailing là hàng, leading là cột; MIT trong kỳ và wake cả qua biên."
+          },
+          {
+            "key": "Năng lực / phục vụ",
+            "status": "pass",
+            "detail": "Lượt CTOT trong kỳ không vượt quota hành lang và năng lực sector."
+          },
+          {
+            "key": "Sổ kỳ / tồn đọng / MIT hiển thị",
+            "status": "pass",
+            "detail": "Oracle tính từ từng ETOT/CTOT; backlog cuối kỳ là chuyến ETOT trước biên và CTOT chưa trước biên."
+          },
+          {
+            "key": "Hồi phục (1–4) và lịch",
+            "status": "pass",
+            "detail": "Kiểm tra riêng r nhỏ nhất theo tổng số đếm và kỳ đầu sạch backlog theo lịch slot."
+          },
+          {
+            "key": "DP: chi phí và lựa chọn độc lập",
+            "status": "pass",
+            "detail": "Liệt kê 4 phân bổ scalar; min=11998.200000. Đây là mục tiêu surrogate §4.1."
+          },
+          {
+            "key": "0–1: tập ứng viên độc lập",
+            "status": "pass",
+            "detail": "Tạo quota trực tiếp bằng số nguyên có tổng A_w; kỳ giữa ≥1; so toàn bộ tập, không gọi Algorithm 2."
+          },
+          {
+            "key": "Đường chọn / A_w / trace",
+            "status": "pass",
+            "detail": "Quota đầu ra thuộc đúng tập node và A_w đã chọn; đường backtracking có cùng quota và chỉ số node."
+          },
+          {
+            "key": "Pha 3: tối ưu tập ứng viên độc lập",
+            "status": "pass",
+            "detail": "Liệt kê 2 đường, 1 khả thi; objective nhỏ nhất 13712.200000."
+          }
+        ],
+        "candidate_oracle": {
+          "paths": 2,
+          "feasible_paths": 1,
+          "best": 13712.2
+        }
+      },
+      {
+        "name": "Rate-based",
+        "status": "pass",
+        "checks": [
+          {
+            "key": "Bảo toàn danh tính chuyến",
+            "status": "pass",
+            "detail": "Mỗi chuyến nhập được cấp đúng một CTOT; không mất/trùng chuyến."
+          },
+          {
+            "key": "Quota (7)",
+            "status": "pass",
+            "detail": "Σ quota từng kỳ = C_w; 0 ≤ K_w < K_n."
+          },
+          {
+            "key": "Quy tắc đối chứng / làm tròn độc lập",
+            "status": "pass",
+            "detail": "Oracle xếp thứ tự toàn bộ residual seats từ tỷ lệ raw, có chặn K_n−1; kiểm tra lựa chọn Rate/Need, không chỉ kiểm tra tính khả thi."
+          },
+          {
+            "key": "CTOT / RBS / slot (8)",
+            "status": "pass",
+            "detail": "Oracle tự dựng lịch slot và chọn slot đầu tiên chưa dùng ≥ ETOT; không làm tròn thời gian."
+          },
+          {
+            "key": "Delay / đơn vị / chi phí (9–11)",
+            "status": "pass",
+            "detail": "Chi phí = (CTOT−ETOT)/60 × (hệ số H/M/L + 50 khách thường + 100 khách quan trọng)."
+          },
+          {
+            "key": "Chỉ tiêu (6), (12), (15)",
+            "status": "pass",
+            "detail": "Tính độc lập Cost, TD, AF, AD, L có bước hồi phục và objective. AD=0 khi AF=0."
+          },
+          {
+            "key": "MIT (5) / Table 2",
+            "status": "pass",
+            "detail": "Ceiling chỉ áp dụng τ/(2K); trailing là hàng, leading là cột; MIT trong kỳ và wake cả qua biên."
+          },
+          {
+            "key": "Năng lực / phục vụ",
+            "status": "pass",
+            "detail": "Lượt CTOT trong kỳ không vượt quota hành lang và năng lực sector."
+          },
+          {
+            "key": "Sổ kỳ / tồn đọng / MIT hiển thị",
+            "status": "pass",
+            "detail": "Oracle tính từ từng ETOT/CTOT; backlog cuối kỳ là chuyến ETOT trước biên và CTOT chưa trước biên."
+          },
+          {
+            "key": "Hồi phục (1–4) và lịch",
+            "status": "pass",
+            "detail": "Kiểm tra riêng r nhỏ nhất theo tổng số đếm và kỳ đầu sạch backlog theo lịch slot."
+          }
+        ],
+        "candidate_oracle": null
+      },
+      {
+        "name": "Need-based",
+        "status": "pass",
+        "checks": [
+          {
+            "key": "Bảo toàn danh tính chuyến",
+            "status": "pass",
+            "detail": "Mỗi chuyến nhập được cấp đúng một CTOT; không mất/trùng chuyến."
+          },
+          {
+            "key": "Quota (7)",
+            "status": "pass",
+            "detail": "Σ quota từng kỳ = C_w; 0 ≤ K_w < K_n."
+          },
+          {
+            "key": "Quy tắc đối chứng / làm tròn độc lập",
+            "status": "pass",
+            "detail": "Oracle xếp thứ tự toàn bộ residual seats từ tỷ lệ raw, có chặn K_n−1; kiểm tra lựa chọn Rate/Need, không chỉ kiểm tra tính khả thi."
+          },
+          {
+            "key": "CTOT / RBS / slot (8)",
+            "status": "pass",
+            "detail": "Oracle tự dựng lịch slot và chọn slot đầu tiên chưa dùng ≥ ETOT; không làm tròn thời gian."
+          },
+          {
+            "key": "Delay / đơn vị / chi phí (9–11)",
+            "status": "pass",
+            "detail": "Chi phí = (CTOT−ETOT)/60 × (hệ số H/M/L + 50 khách thường + 100 khách quan trọng)."
+          },
+          {
+            "key": "Chỉ tiêu (6), (12), (15)",
+            "status": "pass",
+            "detail": "Tính độc lập Cost, TD, AF, AD, L có bước hồi phục và objective. AD=0 khi AF=0."
+          },
+          {
+            "key": "MIT (5) / Table 2",
+            "status": "pass",
+            "detail": "Ceiling chỉ áp dụng τ/(2K); trailing là hàng, leading là cột; MIT trong kỳ và wake cả qua biên."
+          },
+          {
+            "key": "Năng lực / phục vụ",
+            "status": "pass",
+            "detail": "Lượt CTOT trong kỳ không vượt quota hành lang và năng lực sector."
+          },
+          {
+            "key": "Sổ kỳ / tồn đọng / MIT hiển thị",
+            "status": "pass",
+            "detail": "Oracle tính từ từng ETOT/CTOT; backlog cuối kỳ là chuyến ETOT trước biên và CTOT chưa trước biên."
+          },
+          {
+            "key": "Hồi phục (1–4) và lịch",
+            "status": "pass",
+            "detail": "Kiểm tra riêng r nhỏ nhất theo tổng số đếm và kỳ đầu sạch backlog theo lịch slot."
+          }
+        ],
+        "candidate_oracle": null
+      }
+    ],
+    "global": {
+      "status": "pass",
+      "matrices": 6,
+      "best": 13042.866666666667,
+      "best_quotas": [
+        [
+          3,
+          2
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "gap": 669.3333333333334,
+      "emit_globally_optimal": false,
+      "detail": "Liệt kê đủ 6 ma trận quota nguyên theo (7), cùng Fctl/RBS/chi phí. E-MIT không đạt optimum toàn tập hoặc không có đường trong tập ứng viên. Đây là giới hạn phương pháp, không tự động là lỗi triển khai."
+    }
+  },
+  {
+    "scenario": "zero",
+    "emit_status": "ok",
+    "quotas": [
+      [
+        0
+      ],
+      [
+        0
+      ]
+    ],
+    "metrics": {
+      "cost": 19104.0,
+      "td": 105.0,
+      "af": 2,
+      "ad": 52.5,
+      "load": 25,
+      "objective": 19129.0,
+      "cost_exact": "19104",
+      "objective_exact": "19129",
+      "served": 2,
+      "backlog_end": 0,
+      "recovery_schedule": [
+        1,
+        1
+      ],
+      "recovery_count": [
+        1,
+        1
+      ],
+      "t_rec": 1,
+      "t_fc": 2
+    },
+    "methods": [
+      {
+        "name": "E-MIT",
+        "status": "pass",
+        "checks": [
+          {
+            "key": "Bảo toàn danh tính chuyến",
+            "status": "pass",
+            "detail": "Mỗi chuyến nhập được cấp đúng một CTOT; không mất/trùng chuyến."
+          },
+          {
+            "key": "Quota (7)",
+            "status": "pass",
+            "detail": "Σ quota từng kỳ = C_w; 0 ≤ K_w < K_n."
+          },
+          {
+            "key": "CTOT / RBS / slot (8)",
+            "status": "pass",
+            "detail": "Oracle tự dựng lịch slot và chọn slot đầu tiên chưa dùng ≥ ETOT; không làm tròn thời gian."
+          },
+          {
+            "key": "Delay / đơn vị / chi phí (9–11)",
+            "status": "pass",
+            "detail": "Chi phí = (CTOT−ETOT)/60 × (hệ số H/M/L + 50 khách thường + 100 khách quan trọng)."
+          },
+          {
+            "key": "Chỉ tiêu (6), (12), (15)",
+            "status": "pass",
+            "detail": "Tính độc lập Cost, TD, AF, AD, L có bước hồi phục và objective. AD=0 khi AF=0."
+          },
+          {
+            "key": "MIT (5) / Table 2",
+            "status": "pass",
+            "detail": "Ceiling chỉ áp dụng τ/(2K); trailing là hàng, leading là cột; MIT trong kỳ và wake cả qua biên."
+          },
+          {
+            "key": "Năng lực / phục vụ",
+            "status": "pass",
+            "detail": "Lượt CTOT trong kỳ không vượt quota hành lang và năng lực sector."
+          },
+          {
+            "key": "Sổ kỳ / tồn đọng / MIT hiển thị",
+            "status": "pass",
+            "detail": "Oracle tính từ từng ETOT/CTOT; backlog cuối kỳ là chuyến ETOT trước biên và CTOT chưa trước biên."
+          },
+          {
+            "key": "Hồi phục (1–4) và lịch",
+            "status": "pass",
+            "detail": "Kiểm tra riêng r nhỏ nhất theo tổng số đếm và kỳ đầu sạch backlog theo lịch slot."
+          },
+          {
+            "key": "DP: chi phí và lựa chọn độc lập",
+            "status": "pass",
+            "detail": "Liệt kê 1 phân bổ scalar; min=19104.000000. Đây là mục tiêu surrogate §4.1."
+          },
+          {
+            "key": "0–1: tập ứng viên độc lập",
+            "status": "pass",
+            "detail": "Tạo quota trực tiếp bằng số nguyên có tổng A_w; kỳ giữa ≥1; so toàn bộ tập, không gọi Algorithm 2."
+          },
+          {
+            "key": "Đường chọn / A_w / trace",
+            "status": "pass",
+            "detail": "Quota đầu ra thuộc đúng tập node và A_w đã chọn; đường backtracking có cùng quota và chỉ số node."
+          },
+          {
+            "key": "Pha 3: tối ưu tập ứng viên độc lập",
+            "status": "pass",
+            "detail": "Liệt kê 1 đường, 1 khả thi; objective nhỏ nhất 19129.000000."
+          }
+        ],
+        "candidate_oracle": {
+          "paths": 1,
+          "feasible_paths": 1,
+          "best": 19129.0
+        }
+      },
+      {
+        "name": "Rate-based",
+        "status": "pass",
+        "checks": [
+          {
+            "key": "Bảo toàn danh tính chuyến",
+            "status": "pass",
+            "detail": "Mỗi chuyến nhập được cấp đúng một CTOT; không mất/trùng chuyến."
+          },
+          {
+            "key": "Quota (7)",
+            "status": "pass",
+            "detail": "Σ quota từng kỳ = C_w; 0 ≤ K_w < K_n."
+          },
+          {
+            "key": "Quy tắc đối chứng / làm tròn độc lập",
+            "status": "pass",
+            "detail": "Oracle xếp thứ tự toàn bộ residual seats từ tỷ lệ raw, có chặn K_n−1; kiểm tra lựa chọn Rate/Need, không chỉ kiểm tra tính khả thi."
+          },
+          {
+            "key": "CTOT / RBS / slot (8)",
+            "status": "pass",
+            "detail": "Oracle tự dựng lịch slot và chọn slot đầu tiên chưa dùng ≥ ETOT; không làm tròn thời gian."
+          },
+          {
+            "key": "Delay / đơn vị / chi phí (9–11)",
+            "status": "pass",
+            "detail": "Chi phí = (CTOT−ETOT)/60 × (hệ số H/M/L + 50 khách thường + 100 khách quan trọng)."
+          },
+          {
+            "key": "Chỉ tiêu (6), (12), (15)",
+            "status": "pass",
+            "detail": "Tính độc lập Cost, TD, AF, AD, L có bước hồi phục và objective. AD=0 khi AF=0."
+          },
+          {
+            "key": "MIT (5) / Table 2",
+            "status": "pass",
+            "detail": "Ceiling chỉ áp dụng τ/(2K); trailing là hàng, leading là cột; MIT trong kỳ và wake cả qua biên."
+          },
+          {
+            "key": "Năng lực / phục vụ",
+            "status": "pass",
+            "detail": "Lượt CTOT trong kỳ không vượt quota hành lang và năng lực sector."
+          },
+          {
+            "key": "Sổ kỳ / tồn đọng / MIT hiển thị",
+            "status": "pass",
+            "detail": "Oracle tính từ từng ETOT/CTOT; backlog cuối kỳ là chuyến ETOT trước biên và CTOT chưa trước biên."
+          },
+          {
+            "key": "Hồi phục (1–4) và lịch",
+            "status": "pass",
+            "detail": "Kiểm tra riêng r nhỏ nhất theo tổng số đếm và kỳ đầu sạch backlog theo lịch slot."
+          }
+        ],
+        "candidate_oracle": null
+      },
+      {
+        "name": "Need-based",
+        "status": "pass",
+        "checks": [
+          {
+            "key": "Bảo toàn danh tính chuyến",
+            "status": "pass",
+            "detail": "Mỗi chuyến nhập được cấp đúng một CTOT; không mất/trùng chuyến."
+          },
+          {
+            "key": "Quota (7)",
+            "status": "pass",
+            "detail": "Σ quota từng kỳ = C_w; 0 ≤ K_w < K_n."
+          },
+          {
+            "key": "Quy tắc đối chứng / làm tròn độc lập",
+            "status": "pass",
+            "detail": "Oracle xếp thứ tự toàn bộ residual seats từ tỷ lệ raw, có chặn K_n−1; kiểm tra lựa chọn Rate/Need, không chỉ kiểm tra tính khả thi."
+          },
+          {
+            "key": "CTOT / RBS / slot (8)",
+            "status": "pass",
+            "detail": "Oracle tự dựng lịch slot và chọn slot đầu tiên chưa dùng ≥ ETOT; không làm tròn thời gian."
+          },
+          {
+            "key": "Delay / đơn vị / chi phí (9–11)",
+            "status": "pass",
+            "detail": "Chi phí = (CTOT−ETOT)/60 × (hệ số H/M/L + 50 khách thường + 100 khách quan trọng)."
+          },
+          {
+            "key": "Chỉ tiêu (6), (12), (15)",
+            "status": "pass",
+            "detail": "Tính độc lập Cost, TD, AF, AD, L có bước hồi phục và objective. AD=0 khi AF=0."
+          },
+          {
+            "key": "MIT (5) / Table 2",
+            "status": "pass",
+            "detail": "Ceiling chỉ áp dụng τ/(2K); trailing là hàng, leading là cột; MIT trong kỳ và wake cả qua biên."
+          },
+          {
+            "key": "Năng lực / phục vụ",
+            "status": "pass",
+            "detail": "Lượt CTOT trong kỳ không vượt quota hành lang và năng lực sector."
+          },
+          {
+            "key": "Sổ kỳ / tồn đọng / MIT hiển thị",
+            "status": "pass",
+            "detail": "Oracle tính từ từng ETOT/CTOT; backlog cuối kỳ là chuyến ETOT trước biên và CTOT chưa trước biên."
+          },
+          {
+            "key": "Hồi phục (1–4) và lịch",
+            "status": "pass",
+            "detail": "Kiểm tra riêng r nhỏ nhất theo tổng số đếm và kỳ đầu sạch backlog theo lịch slot."
+          }
+        ],
+        "candidate_oracle": null
+      }
+    ],
+    "global": {
+      "status": "pass",
+      "matrices": 1,
+      "best": 19129.0,
+      "best_quotas": [
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      "gap": 0.0,
+      "emit_globally_optimal": true,
+      "detail": "Liệt kê đủ 1 ma trận quota nguyên theo (7), cùng Fctl/RBS/chi phí. E-MIT bằng optimum trên kịch bản này."
+    }
+  },
+  {
+    "scenario": "baffle-empty",
+    "emit_status": "infeasible_candidates",
+    "quotas": null,
+    "metrics": null,
+    "methods": [
+      {
+        "name": "E-MIT",
+        "status": "unknown",
+        "checks": [
+          {
+            "key": "Lịch/quota/chi phí",
+            "status": "unknown",
+            "detail": "Pha 2 có tập ứng viên rỗng; không thay đổi A_w hay mở rộng baffles tự động."
+          },
+          {
+            "key": "DP: chi phí và lựa chọn độc lập",
+            "status": "pass",
+            "detail": "Liệt kê 1 phân bổ scalar; min=624.000000. Đây là mục tiêu surrogate §4.1."
+          },
+          {
+            "key": "0–1: tập ứng viên độc lập",
+            "status": "pass",
+            "detail": "Tạo quota trực tiếp bằng số nguyên có tổng A_w; kỳ giữa ≥1; so toàn bộ tập, không gọi Algorithm 2."
+          },
+          {
+            "key": "Pha 3: bất khả thi xác minh độc lập",
+            "status": "pass",
+            "detail": "Liệt kê 0 đường; không có đường thỏa năng lực."
+          }
+        ],
+        "candidate_oracle": {
+          "paths": 0,
+          "feasible_paths": 0,
+          "best": null
+        }
+      },
+      {
+        "name": "Rate-based",
+        "status": "pass",
+        "checks": [
+          {
+            "key": "Bảo toàn danh tính chuyến",
+            "status": "pass",
+            "detail": "Mỗi chuyến nhập được cấp đúng một CTOT; không mất/trùng chuyến."
+          },
+          {
+            "key": "Quota (7)",
+            "status": "pass",
+            "detail": "Σ quota từng kỳ = C_w; 0 ≤ K_w < K_n."
+          },
+          {
+            "key": "Quy tắc đối chứng / làm tròn độc lập",
+            "status": "pass",
+            "detail": "Oracle xếp thứ tự toàn bộ residual seats từ tỷ lệ raw, có chặn K_n−1; kiểm tra lựa chọn Rate/Need, không chỉ kiểm tra tính khả thi."
+          },
+          {
+            "key": "CTOT / RBS / slot (8)",
+            "status": "pass",
+            "detail": "Oracle tự dựng lịch slot và chọn slot đầu tiên chưa dùng ≥ ETOT; không làm tròn thời gian."
+          },
+          {
+            "key": "Delay / đơn vị / chi phí (9–11)",
+            "status": "pass",
+            "detail": "Chi phí = (CTOT−ETOT)/60 × (hệ số H/M/L + 50 khách thường + 100 khách quan trọng)."
+          },
+          {
+            "key": "Chỉ tiêu (6), (12), (15)",
+            "status": "pass",
+            "detail": "Tính độc lập Cost, TD, AF, AD, L có bước hồi phục và objective. AD=0 khi AF=0."
+          },
+          {
+            "key": "MIT (5) / Table 2",
+            "status": "pass",
+            "detail": "Ceiling chỉ áp dụng τ/(2K); trailing là hàng, leading là cột; MIT trong kỳ và wake cả qua biên."
+          },
+          {
+            "key": "Năng lực / phục vụ",
+            "status": "pass",
+            "detail": "Lượt CTOT trong kỳ không vượt quota hành lang và năng lực sector."
+          },
+          {
+            "key": "Sổ kỳ / tồn đọng / MIT hiển thị",
+            "status": "pass",
+            "detail": "Oracle tính từ từng ETOT/CTOT; backlog cuối kỳ là chuyến ETOT trước biên và CTOT chưa trước biên."
+          },
+          {
+            "key": "Hồi phục (1–4) và lịch",
+            "status": "pass",
+            "detail": "Kiểm tra riêng r nhỏ nhất theo tổng số đếm và kỳ đầu sạch backlog theo lịch slot."
+          }
+        ],
+        "candidate_oracle": null
+      },
+      {
+        "name": "Need-based",
+        "status": "pass",
+        "checks": [
+          {
+            "key": "Bảo toàn danh tính chuyến",
+            "status": "pass",
+            "detail": "Mỗi chuyến nhập được cấp đúng một CTOT; không mất/trùng chuyến."
+          },
+          {
+            "key": "Quota (7)",
+            "status": "pass",
+            "detail": "Σ quota từng kỳ = C_w; 0 ≤ K_w < K_n."
+          },
+          {
+            "key": "Quy tắc đối chứng / làm tròn độc lập",
+            "status": "pass",
+            "detail": "Oracle xếp thứ tự toàn bộ residual seats từ tỷ lệ raw, có chặn K_n−1; kiểm tra lựa chọn Rate/Need, không chỉ kiểm tra tính khả thi."
+          },
+          {
+            "key": "CTOT / RBS / slot (8)",
+            "status": "pass",
+            "detail": "Oracle tự dựng lịch slot và chọn slot đầu tiên chưa dùng ≥ ETOT; không làm tròn thời gian."
+          },
+          {
+            "key": "Delay / đơn vị / chi phí (9–11)",
+            "status": "pass",
+            "detail": "Chi phí = (CTOT−ETOT)/60 × (hệ số H/M/L + 50 khách thường + 100 khách quan trọng)."
+          },
+          {
+            "key": "Chỉ tiêu (6), (12), (15)",
+            "status": "pass",
+            "detail": "Tính độc lập Cost, TD, AF, AD, L có bước hồi phục và objective. AD=0 khi AF=0."
+          },
+          {
+            "key": "MIT (5) / Table 2",
+            "status": "pass",
+            "detail": "Ceiling chỉ áp dụng τ/(2K); trailing là hàng, leading là cột; MIT trong kỳ và wake cả qua biên."
+          },
+          {
+            "key": "Năng lực / phục vụ",
+            "status": "pass",
+            "detail": "Lượt CTOT trong kỳ không vượt quota hành lang và năng lực sector."
+          },
+          {
+            "key": "Sổ kỳ / tồn đọng / MIT hiển thị",
+            "status": "pass",
+            "detail": "Oracle tính từ từng ETOT/CTOT; backlog cuối kỳ là chuyến ETOT trước biên và CTOT chưa trước biên."
+          },
+          {
+            "key": "Hồi phục (1–4) và lịch",
+            "status": "pass",
+            "detail": "Kiểm tra riêng r nhỏ nhất theo tổng số đếm và kỳ đầu sạch backlog theo lịch slot."
+          }
+        ],
+        "candidate_oracle": null
+      }
+    ],
+    "global": {
+      "status": "pass",
+      "matrices": 1,
+      "best": 642.0,
+      "best_quotas": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "gap": null,
+      "emit_globally_optimal": false,
+      "detail": "Liệt kê đủ 1 ma trận quota nguyên theo (7), cùng Fctl/RBS/chi phí. E-MIT không đạt optimum toàn tập hoặc không có đường trong tập ứng viên. Đây là giới hạn phương pháp, không tự động là lỗi triển khai."
+    }
+  },
+  {
+    "scenario": "huang",
+    "emit_status": "ok",
+    "quotas": [
+      [
+        8,
+        10
+      ],
+      [
+        1,
+        9
+      ],
+      [
+        13,
+        5
+      ],
+      [
+        2,
+        4
+      ]
+    ],
+    "metrics": {
+      "cost": 930942.2646475257,
+      "td": 7339.25,
+      "af": 164,
+      "ad": 44.7515243902439,
+      "load": 282,
+      "objective": 931224.2646475257,
+      "cost_exact": "2178404899275210092297059/2340000000000000000",
+      "objective_exact": "2179064779275210092297059/2340000000000000000",
+      "served": 184,
+      "backlog_end": 0,
+      "recovery_schedule": [
+        3,
+        3,
+        2,
+        2
+      ],
+      "recovery_count": [
+        3,
+        3,
+        2,
+        2
+      ],
+      "t_rec": 3,
+      "t_fc": 5
+    },
+    "methods": [
+      {
+        "name": "E-MIT",
+        "status": "pass",
+        "checks": [
+          {
+            "key": "Bảo toàn danh tính chuyến",
+            "status": "pass",
+            "detail": "Mỗi chuyến nhập được cấp đúng một CTOT; không mất/trùng chuyến."
+          },
+          {
+            "key": "Quota (7)",
+            "status": "pass",
+            "detail": "Σ quota từng kỳ = C_w; 0 ≤ K_w < K_n."
+          },
+          {
+            "key": "CTOT / RBS / slot (8)",
+            "status": "pass",
+            "detail": "Oracle tự dựng lịch slot và chọn slot đầu tiên chưa dùng ≥ ETOT; không làm tròn thời gian."
+          },
+          {
+            "key": "Delay / đơn vị / chi phí (9–11)",
+            "status": "pass",
+            "detail": "Chi phí = (CTOT−ETOT)/60 × (hệ số H/M/L + 50 khách thường + 100 khách quan trọng)."
+          },
+          {
+            "key": "Chỉ tiêu (6), (12), (15)",
+            "status": "pass",
+            "detail": "Tính độc lập Cost, TD, AF, AD, L có bước hồi phục và objective. AD=0 khi AF=0."
+          },
+          {
+            "key": "MIT (5) / Table 2",
+            "status": "pass",
+            "detail": "Ceiling chỉ áp dụng τ/(2K); trailing là hàng, leading là cột; MIT trong kỳ và wake cả qua biên."
+          },
+          {
+            "key": "Năng lực / phục vụ",
+            "status": "pass",
+            "detail": "Lượt CTOT trong kỳ không vượt quota hành lang và năng lực sector."
+          },
+          {
+            "key": "Sổ kỳ / tồn đọng / MIT hiển thị",
+            "status": "pass",
+            "detail": "Oracle tính từ từng ETOT/CTOT; backlog cuối kỳ là chuyến ETOT trước biên và CTOT chưa trước biên."
+          },
+          {
+            "key": "Hồi phục (1–4) và lịch",
+            "status": "pass",
+            "detail": "Kiểm tra riêng r nhỏ nhất theo tổng số đếm và kỳ đầu sạch backlog theo lịch slot."
+          },
+          {
+            "key": "DP: chi phí và lựa chọn độc lập",
+            "status": "pass",
+            "detail": "Liệt kê 4378 phân bổ scalar; min=918943.162724. Đây là mục tiêu surrogate §4.1."
+          },
+          {
+            "key": "0–1: tập ứng viên độc lập",
+            "status": "pass",
+            "detail": "Tạo quota trực tiếp bằng số nguyên có tổng A_w; kỳ giữa ≥1; so toàn bộ tập, không gọi Algorithm 2."
+          },
+          {
+            "key": "Đường chọn / A_w / trace",
+            "status": "pass",
+            "detail": "Quota đầu ra thuộc đúng tập node và A_w đã chọn; đường backtracking có cùng quota và chỉ số node."
+          },
+          {
+            "key": "Pha 3: tối ưu tập ứng viên độc lập",
+            "status": "pass",
+            "detail": "Liệt kê 4719 đường, 289 khả thi; objective nhỏ nhất 931224.264648."
+          }
+        ],
+        "candidate_oracle": {
+          "paths": 4719,
+          "feasible_paths": 289,
+          "best": 931224.2646475257
+        }
+      },
+      {
+        "name": "Rate-based",
+        "status": "pass",
+        "checks": [
+          {
+            "key": "Bảo toàn danh tính chuyến",
+            "status": "pass",
+            "detail": "Mỗi chuyến nhập được cấp đúng một CTOT; không mất/trùng chuyến."
+          },
+          {
+            "key": "Quota (7)",
+            "status": "pass",
+            "detail": "Σ quota từng kỳ = C_w; 0 ≤ K_w < K_n."
+          },
+          {
+            "key": "Quy tắc đối chứng / làm tròn độc lập",
+            "status": "pass",
+            "detail": "Oracle xếp thứ tự toàn bộ residual seats từ tỷ lệ raw, có chặn K_n−1; kiểm tra lựa chọn Rate/Need, không chỉ kiểm tra tính khả thi."
+          },
+          {
+            "key": "CTOT / RBS / slot (8)",
+            "status": "pass",
+            "detail": "Oracle tự dựng lịch slot và chọn slot đầu tiên chưa dùng ≥ ETOT; không làm tròn thời gian."
+          },
+          {
+            "key": "Delay / đơn vị / chi phí (9–11)",
+            "status": "pass",
+            "detail": "Chi phí = (CTOT−ETOT)/60 × (hệ số H/M/L + 50 khách thường + 100 khách quan trọng)."
+          },
+          {
+            "key": "Chỉ tiêu (6), (12), (15)",
+            "status": "pass",
+            "detail": "Tính độc lập Cost, TD, AF, AD, L có bước hồi phục và objective. AD=0 khi AF=0."
+          },
+          {
+            "key": "MIT (5) / Table 2",
+            "status": "pass",
+            "detail": "Ceiling chỉ áp dụng τ/(2K); trailing là hàng, leading là cột; MIT trong kỳ và wake cả qua biên."
+          },
+          {
+            "key": "Năng lực / phục vụ",
+            "status": "pass",
+            "detail": "Lượt CTOT trong kỳ không vượt quota hành lang và năng lực sector."
+          },
+          {
+            "key": "Sổ kỳ / tồn đọng / MIT hiển thị",
+            "status": "pass",
+            "detail": "Oracle tính từ từng ETOT/CTOT; backlog cuối kỳ là chuyến ETOT trước biên và CTOT chưa trước biên."
+          },
+          {
+            "key": "Hồi phục (1–4) và lịch",
+            "status": "pass",
+            "detail": "Kiểm tra riêng r nhỏ nhất theo tổng số đếm và kỳ đầu sạch backlog theo lịch slot."
+          }
+        ],
+        "candidate_oracle": null
+      },
+      {
+        "name": "Need-based",
+        "status": "pass",
+        "checks": [
+          {
+            "key": "Bảo toàn danh tính chuyến",
+            "status": "pass",
+            "detail": "Mỗi chuyến nhập được cấp đúng một CTOT; không mất/trùng chuyến."
+          },
+          {
+            "key": "Quota (7)",
+            "status": "pass",
+            "detail": "Σ quota từng kỳ = C_w; 0 ≤ K_w < K_n."
+          },
+          {
+            "key": "Quy tắc đối chứng / làm tròn độc lập",
+            "status": "pass",
+            "detail": "Oracle xếp thứ tự toàn bộ residual seats từ tỷ lệ raw, có chặn K_n−1; kiểm tra lựa chọn Rate/Need, không chỉ kiểm tra tính khả thi."
+          },
+          {
+            "key": "CTOT / RBS / slot (8)",
+            "status": "pass",
+            "detail": "Oracle tự dựng lịch slot và chọn slot đầu tiên chưa dùng ≥ ETOT; không làm tròn thời gian."
+          },
+          {
+            "key": "Delay / đơn vị / chi phí (9–11)",
+            "status": "pass",
+            "detail": "Chi phí = (CTOT−ETOT)/60 × (hệ số H/M/L + 50 khách thường + 100 khách quan trọng)."
+          },
+          {
+            "key": "Chỉ tiêu (6), (12), (15)",
+            "status": "pass",
+            "detail": "Tính độc lập Cost, TD, AF, AD, L có bước hồi phục và objective. AD=0 khi AF=0."
+          },
+          {
+            "key": "MIT (5) / Table 2",
+            "status": "pass",
+            "detail": "Ceiling chỉ áp dụng τ/(2K); trailing là hàng, leading là cột; MIT trong kỳ và wake cả qua biên."
+          },
+          {
+            "key": "Năng lực / phục vụ",
+            "status": "pass",
+            "detail": "Lượt CTOT trong kỳ không vượt quota hành lang và năng lực sector."
+          },
+          {
+            "key": "Sổ kỳ / tồn đọng / MIT hiển thị",
+            "status": "pass",
+            "detail": "Oracle tính từ từng ETOT/CTOT; backlog cuối kỳ là chuyến ETOT trước biên và CTOT chưa trước biên."
+          },
+          {
+            "key": "Hồi phục (1–4) và lịch",
+            "status": "pass",
+            "detail": "Kiểm tra riêng r nhỏ nhất theo tổng số đếm và kỳ đầu sạch backlog theo lịch slot."
+          }
+        ],
+        "candidate_oracle": null
+      }
+    ],
+    "global": {
+      "status": "unknown",
+      "matrices": 406800,
+      "limit": 50000,
+      "detail": "406800 ma trận trong toàn tập; vượt giới hạn oracle. Chưa đủ chứng cứ tối ưu toàn cục."
+    }
+  }
+]

@@ -1,0 +1,201 @@
+{
+  "date": "2026-10-15",
+  "browser": "Codex in-app browser",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "checks": [
+    {
+      "test": "desktop-huang",
+      "observed": {
+        "comparison": "E-MIT930.942,26Rate-based940.406,27Need-based*940.485,77Thấp hơn ↓E-MITRate-basedNeed-based*Cost930.942,26940.406,27940.485,77TD · phút7.339,257.376,57.391,25AF · chuyến164165164AD · phút44,7544,7145,07L · proxy282118120αCost + βL931.224,26940.524,27940.605,77E-MIT cao hơn mức thấp nhất ở: AD, L.Xanh: thấp nhất / đồng hạng · Cam: E-MIT cao hơn. Đánh dấu trước làm tròn; rê số để xem giá trị tính.* Need-based dùng C_w × tỷ lệ nhu cầu mới (quy ước bổ sung). Rate/Need cùng làm tròn bảo toàn tổng có chặn; xem trace ở Kiểm chứng.",
+        "ids": [
+          "scenario-select",
+          "scenario-facts",
+          "run",
+          "run-status",
+          "input-provenance",
+          "simulation",
+          "empty",
+          "computed",
+          "result-name",
+          "method",
+          "export",
+          "metrics",
+          "time-label",
+          "sector",
+          "play",
+          "reset",
+          "scrub",
+          "speed",
+          "period-label",
+          "current-counts",
+          "corridor-panels",
+          "flight-detail",
+          "comparison",
+          "demand-chart",
+          "flight-search",
+          "flight-table",
+          "scenario",
+          "scenario-title",
+          "scenario-source",
+          "scenario-note",
+          "input-summary",
+          "download-input",
+          "import-input",
+          "input-json",
+          "conventions",
+          "verification",
+          "verification-content",
+          "paper",
+          "paper-content",
+          "codex-browser-sidebar-comments-root"
+        ],
+        "pageWidth": 1905,
+        "rects": [
+          {
+            "bottom": 870.3500366210938,
+            "s": ".sector",
+            "y": 570.3500366210938
+          },
+          {
+            "bottom": 999.1500244140624,
+            "s": ".player",
+            "y": 951.1500244140624
+          },
+          {
+            "bottom": 1023.3999938964844,
+            "s": ".comparison-card",
+            "y": 490.1000061035156
+          }
+        ],
+        "viewport": [
+          1920,
+          1080
+        ]
+      }
+    },
+    {
+      "test": "play-pause",
+      "observed": {
+        "button": "▶ Phát",
+        "time": "80"
+      }
+    },
+    {
+      "test": "scrub-plane-select",
+      "time": 36,
+      "detail": "BJ1106 · COR1 · L · E-MIT\nETOT 20:18:45 → CTOT 20:37:30\nDelay 18,75 phút · Cost 690\n30 khách thường + 5 khách quan trọng\nSlot 6 / quota 8 · kỳ 1\nCTOT chính xác: 75/2 phút từ mốc.\nChưa có thời điểm thực tế vào sector trong mô hình này."
+    },
+    {
+      "test": "switch-method-refresh-flight",
+      "detail": "BJ1106 · COR1 · L · Rate-based\nETOT 20:18:45 → CTOT 20:37:30\nDelay 18,75 phút · Cost 690\n30 khách thường + 5 khách quan trọng\nSlot 6 / quota 8 · kỳ 1\nCTOT chính xác: 75/2 phút từ mốc.\nChưa có thời điểm thực tế vào sector trong mô hình này."
+    },
+    {
+      "test": "need-method-ctot-refresh",
+      "detail": "BJ1106 · COR1 · L · Need-based\nETOT 20:18:45 → CTOT 20:42:51\nDelay 24,107 phút · Cost 887,14\n30 khách thường + 5 khách quan trọng\nSlot 6 / quota 7 · kỳ 1\nCTOT chính xác: 300/7 phút từ mốc.\nChưa có thời điểm thực tế vào sector trong mô hình này."
+    },
+    {
+      "test": "paper-separation",
+      "text": "PAPER HUANG CÔNG BỐ\n\nBảng 4–5 · trang 10\n\nC_n = 48 chuyến/giờ · K_n = 16 / 12 / 15 / 5\nC_w = 24 / 28 · hai kỳ suy giảm.\n\nChỉ tiêu\tRate\tNeed\tBa pha\tILP\nCost\t1.156.187\t1.136.662\t1.069.118\t1.053.433\nAF\t121\t121\t118\t123\nTD (phút)\t4.981\t4.899\t4.852\t4.830\nAD (phút)\t41,2\t40,5\t41,1\t39,3\n\nBảng 5 không công bố L. ILP là kết quả tác giả; web chưa chạy Gurobi để tái lập ILP.\n\nBỘ GIẢI TÍNH TỪ DỮ LIỆU HIỆN TẠI\n\n06 · Bốn hành lang tham chiếu Huang\nChỉ tiêu\tHiện tại\tPaper ba pha\tSai khác\nCost\t930.942,3\t1.069.118\t-138.175,7\nAF\t164\t118\t46\nTD (phút)\t7.339,3\t4.852\t2.487,3\nAD (phút)\t44,8\t41,1\t3,7\n\nCác sai khác chỉ mang tính mô tả; chưa phải sai số tái lập vì đầu vào cấp chuyến khác nhau.\n\nQuota hiện tại: [[8,10],[1,9],[13,5],[2,4]]\nQuota tác giả: [[8,5],[4,9],[9,11],[3,3]]\n\nĐã khớp số đếm Bảng 4 và cấu trúc năng lực; flight-level vẫn là synthetic. Không đủ dữ liệu để đánh giá mức tái lập chính xác Cost/AF/TD/AD của tác giả.\n\nSố đếm Bảng 4 — đối chiếu nguồn đầu vào\nKỳ\tCOR1\tCOR2\tCOR3\tCOR4\tTổng\n20:00\t16\t14\t20\t6\t56\n21:00\t17\t13\t16\t6\t52\n22:00\t10\t5\t7\t2\t24\n23:00\t9\t3\t5\t2\t19\n00:00\t5\t4\t6\t2\t17\n01:00\t5\t4\t6\t1\t16\nCác sai khác phương pháp đã ghi nhận\n\n(7) dùng bất đẳng thức nghiêm ngặt; Algorithm 1 lại dùng ≤, ILP Bảng 5 có quota 16 bằng K_n. Hồ sơ này chọn (7).\n\n(12) cộng cả bước hồi phục; Bảng 7 ghi L=0 cho special case. Hồ sơ này giữ phương trình, nên [8,8] → 16 có L=64.\n\nSlot (8) là τ/K, khác MIT (5) là max(ceil(τ/(2K)), wake). Hình 4 làm tròn 60/8 thành 7; bản tính dùng 7,5 phút. Bảng có giá trị khác ceiling (ví dụ K=9 ghi 3 thay vì 4); hồ sơ này dùng ceiling đúng (5).\n\nNeed in ở §6.2 là tỷ lệ nhu cầu × K_n hành lang, thường không bảo toàn C_w. Đối chứng ở web dùng C_w × tỷ lệ nhu cầu, ghi nhãn bổ sung và trace giữ phép tính bản in.\n\nAlgorithm 2 có lỗi index[i] ở dòng 11/13 và điểm dừng vòng lặp. Bản code dùng bước 10→01 trong phần văn bản, tái tạo đúng sáu phương án Hình 6. Không mở rộng baffles để làm đẹp kết quả.\n\n(4) có chỉ số tổng bên hồi phục không nhất quán. Dùng ngữ nghĩa §2.2 và Hình 1: cộng spare của các kỳ sau suy giảm cho đến khi đủ; kiểm tra riêng backlog thực tế từ slot.\n\nFctl là toàn bộ chuyến nhập; đuôi dữ liệu nhu cầu 0; α,β là tham số nghiên cứu công khai. Đây là quy ước đã được người dùng chấp thuận."
+    },
+    {
+      "test": "hand-scrub-animation-selection",
+      "beforeTransform": "translate(114,190.00000000000003)",
+      "afterTransform": "translate(116.33333333333337,190.00000000000003)",
+      "observed": {
+        "comparison": "E-MIT thấp nhất hoặc đồng hạng ở cả 6 chỉ tiêu. Không suy rộng sang dữ liệu khác.",
+        "detail": "A02 · COR1 · L · E-MITETOT 20:01 → CTOT 20:30Delay 29 phút · Cost 100,530 khách thường + 0 khách quan trọngSlot 2 / quota 2 · kỳ 1CTOT chính xác: 30 phút từ mốc.Chưa có thời điểm thực tế vào sector trong mô hình này.",
+        "metrics": "Chi phí chậm506ĐƠN VỊ CHI PHÍTổng chậm · TD146PHÚTẢnh hưởng · AF3CHUYẾN CÓ DELAY > 0Chậm TB · AD48,7PHÚT / CHUYẾN CHẬMBiến động · L8PROXY · GỒM HỒI PHỤCHồi phục · T_rec1KỲ · THEO LỊCH SLOT",
+        "time": "24.1"
+      }
+    },
+    {
+      "test": "filter-row-selection",
+      "detail": "A03 · COR1 · L · E-MIT\nETOT 20:02 → CTOT 21:00\nDelay 58 phút · Cost 201,07\n0 khách thường + 0 khách quan trọng\nSlot 1 / quota 4 · kỳ 2\nCTOT chính xác: 60 phút từ mốc.\nChưa có thời điểm thực tế vào sector trong mô hình này.",
+      "table": "Chuyến\tHành lang / loại\tETOT\tCTOT\tKỳ / slot\tDelay (phút)\tChi phí\tHành khách thường / quan trọng\nA03\tCOR1 / L\t20:02\t21:00\t2 / 1\t58\t201,07\t0 / 0\n\n1/5 chuyến · Mọi dòng đều từ lần chạy hiện tại."
+    },
+    {
+      "test": "edit-invalidates",
+      "observed": {
+        "computedHidden": true,
+        "status": "Đầu vào hiện tại chưa được tính. Kết quả cũ đã mất hiệu lực.",
+        "verification": "Cần tính lại để kiểm chứng.Đầu vào đã thay đổi; kết quả trước không còn tương ứng."
+      }
+    },
+    {
+      "test": "recompute-changed-input",
+      "observed": {
+        "detail": "Bấm vào một máy bay hoặc dòng lịch để xem hồ sơ chuyến.",
+        "metrics": "Chi phí chậm475ĐƠN VỊ CHI PHÍTổng chậm · TD137PHÚTẢnh hưởng · AF3CHUYẾN CÓ DELAY > 0Chậm TB · AD45,7PHÚT / CHUYẾN CHẬMBiến động · L8PROXY · GỒM HỒI PHỤCHồi phục · T_rec1KỲ · THEO LỊCH SLOT",
+        "status": "Tính mới 0.0094s · E-MIT: Đạt · 8155b9630d27 · 21:17:19"
+      }
+    },
+    {
+      "test": "recovery-tradeoff",
+      "observed": "E-MIT\n13.706,2\nRate-based\n20.921,53\nNeed-based*\n20.921,53\nThấp hơn ↓\tE-MIT\tRate-based\tNeed-based*\nCost\t13.706,2\t20.921,53\t20.921,53\nTD · phút\t347\t237\t237\nAF · chuyến\t7\t8\t8\nAD · phút\t49,57\t29,63\t29,63\nL · proxy\t6\t6\t6\nαCost + βL\t13.712,2\t20.927,53\t20.927,53\n\nE-MIT cao hơn mức thấp nhất ở: TD, AD.\n\nXanh: thấp nhất / đồng hạng · Cam: E-MIT cao hơn. Đánh dấu trước làm tròn; rê số để xem giá trị tính.\n\n* Need-based dùng C_w × tỷ lệ nhu cầu mới (quy ước bổ sung). Rate/Need cùng làm tròn bảo toàn tổng có chặn; xem trace ở Kiểm chứng."
+    },
+    {
+      "test": "pause-recovery",
+      "observed": {
+        "button": "▶ Phát",
+        "time": "110.5"
+      }
+    },
+    {
+      "test": "pause-stable",
+      "before": {
+        "button": "▶ Phát",
+        "time": "110.5"
+      },
+      "after": {
+        "button": "▶ Phát",
+        "time": "110.5"
+      },
+      "equal": true
+    },
+    {
+      "test": "reset",
+      "observed": {
+        "button": "▶ Phát",
+        "clock": "20:00",
+        "time": "0"
+      }
+    },
+    {
+      "test": "recovery-method-changes-ctot",
+      "emit": "A02 · COR1 · M · E-MIT\nETOT 20:08 → CTOT 20:20\nDelay 12 phút · Cost 1.583,2\n100 khách thường + 0 khách quan trọng\nSlot 2 / quota 3 · kỳ 1\nCTOT chính xác: 20 phút từ mốc.\nChưa có thời điểm thực tế vào sector trong mô hình này.",
+      "rate": "A02 · COR1 · M · Rate-based\nETOT 20:08 → CTOT 20:30\nDelay 22 phút · Cost 2.902,53\n100 khách thường + 0 khách quan trọng\nSlot 2 / quota 2 · kỳ 1\nCTOT chính xác: 30 phút từ mốc.\nChưa có thời điểm thực tế vào sector trong mô hình này."
+    },
+    {
+      "test": "verification-tab",
+      "text": "BA CÂU HỎI TÁCH BIỆT\n\nKhả thi · Đúng phép tính · Đúng lựa chọn\n\nverifier.py không import model.py/solver.py; dựng slot, hệ số và phép liệt kê độc lập.\n\nOracle dùng Fraction; số float phải bằng phép chiếu binary64 chuẩn, phân số _exact phải bằng chính xác. Phát hiện mọi thay đổi biểu diễn được; thay đổi nhỏ hơn ULP cần trường _exact để quan sát.\n\nPha 1\nDP\n\nDynamic Programming · (13), Algorithm 1 / §4.1\n\nA_w = 6 / 1 · surrogate cost 11.998,2\n\nPha 2\n0–1\n\n0–1 Combination · Algorithm 2 / Hình 6\n\nCOR1: 1/7\nCOR2: 2/2\n\nPha 3\ns → t\n\nModified shortest path + backtracking · §4.3 / Hình 7\n\nTối ưu trong tập ứng viên cố định sau pha 1, không phải tuyên bố tối ưu toàn cục.\n\nE-MIT · bộ kiểm chứng độc lập\nĐạt\nBảo toàn danh tính chuyến\nĐạt\n\nMỗi chuyến nhập được cấp đúng một CTOT; không mất/trùng chuyến.\n\nSố học hữu tỷ / binary64 / lịch từng chuyến\nĐạt\n\n109 giá trị được đối chiếu; 0 sai khác. Không dùng dung sai tương đối theo độ lớn Cost/CTOT.\n\nQuota (7)\nĐạt\n\nΣ quota từng kỳ = C_w; 0 ≤ K_w < K_n.\n\nCTOT / RBS / slot (8)\nĐạt\n\nOracle tự dựng lịch slot và chọn slot đầu tiên chưa dùng ≥ ETOT; không làm tròn thời gian.\n\nDelay / đơn vị / chi phí (9–11)\nĐạt\n\nChi phí = (CTOT−ETOT)/60 × (hệ số H/M/L + 50 khách thường + 100 khách quan trọng).\n\nChỉ tiêu (6), (12), (15)\nĐạt\n\nTính độc lập Cost, TD, AF, AD, L có bước hồi phục và objective. AD=0 khi AF=0.\n\nMIT (5) / Table 2\nĐạt\n\nCeiling chỉ áp dụng τ/(2K); trailing là hàng, leading là cột; MIT trong kỳ và wake cả qua biên.\n\nNăng lực / phục vụ\nĐạt\n\nLượt CTOT trong kỳ không vượt quota hành lang và năng lực sector.\n\nSổ kỳ / tồn đọng / MIT hiển thị\nĐạt\n\nOracle tính từ từng ETOT/CTOT; backlog cuối kỳ là chuyến ETOT trước biên và CTOT chưa trước biên.\n\nHồi phục (1–4) và lịch\nĐạt\n\nKiểm tra riêng r nhỏ nhất theo tổng số đếm và kỳ đầu sạch backlog theo lịch slot.\n\nDP: chi phí và lựa chọn độc lập\nĐạt\n\nLiệt kê 4 phân bổ scalar; min=11998.200000. Đây là mục tiêu surrogate §4.1.\n\n0–1: tập ứng viên độc lập\nĐạt\n\nTạo quota trực tiếp bằng số nguyên có tổng A_w; kỳ giữa ≥1; so toàn bộ tập, không gọi Algorithm 2.\n\nĐường chọn / A_w / trace\nĐạt\n\nQuota đầu ra thuộc đúng tập node và A_w đã chọn; đường backtracking có cùng quota và chỉ số node.\n\nPha 3: tối ưu tập ứng viên độc lập\nĐạt\n\nLiệt kê 2 đường, 1 khả thi; objective nhỏ nhất 13712.200000.\n\nSố học trace DP / node / đường\nĐạt\n\n45 giá trị được đối chiếu; 0 sai khác. Không dùng dung sai tương đối theo độ lớn Cost/CTOT.\n\nRate-based · bộ kiểm chứng độc lập\nĐạt\nBảo toàn danh tính chuyến\nĐạt\n\nMỗi chuyến nhập được cấp đúng một CTOT; không mất/trùng chuyến.\n\nSố học hữu tỷ / binary64 / lịch từng chuyến\nĐạt\n\n109 giá trị được đối chiếu; 0 sai khác. Không dùng dung sai tương đối theo độ lớn Cost/CTOT.\n\nQuota (7)\nĐạt\n\nΣ quota từng kỳ = C_w; 0 ≤ K_w < K_n.\n\nQuy tắc đối chứng / làm tròn độc lập\nĐạt\n\nOracle xếp thứ tự toàn bộ residual seats từ tỷ lệ raw, có chặn K_n−1; kiểm tra lựa chọn Rate/Need, không chỉ kiểm tra tính khả thi.\n\nCTOT / RBS / slot (8)\nĐạt\n\nOracle tự dựng lịch slot và chọn slot đầu tiên chưa dùng ≥ ETOT; không làm tròn thời gian.\n\nDelay / đơn vị / chi phí (9–11)\nĐạt\n\nChi phí = (CTOT−ETOT)/60 × (hệ số H/M/L + 50 khách thường + 100 khách quan trọng).\n\nChỉ tiêu (6), (12), (15)\nĐạt\n\nTính độc lập Cost, TD, AF, AD, L có bước hồi phục và objective. AD=0 khi AF=0.\n\nMIT (5) / Table 2\nĐạt\n\nCeiling chỉ áp dụng τ/(2K); trailing là hàng, leading là cột; MIT trong kỳ và wake cả qua biên.\n\nNăng lực / phục vụ\nĐạt\n\nLượt CTOT trong kỳ không vượt quota hành lang và năng lực sector.\n\nSổ kỳ / tồn đọng / MIT hiển thị\nĐạt\n\nOracle tính từ từng ETOT/CTOT; backlog cuối kỳ là chuyến ETOT trước biên và CTOT chưa trước biên.\n\nHồi phục (1–4) và lịch\nĐạt\n\nKiểm tra riêng r nhỏ nhất theo tổng số đếm và kỳ đầu sạch backlog theo lịch slot.\n\nNeed-based · bộ kiểm chứng độc lập\nĐạt\nBảo toàn danh tính chuyến\nĐạt\n\nMỗi chuyến nhập được cấp đúng một CTOT; không mất/trùng chuyến.\n\nSố học hữu tỷ / binary64 / lịch từng chuyến\nĐạt\n\n109 giá trị được đối chiếu; 0 sai khác. Không dùng dung sai tương đối theo độ lớn Cost/CTOT.\n\nQuota (7)\nĐạt\n\nΣ quota từng kỳ = C_w; 0 ≤ K_w < K_n.\n\nQuy tắc đối chứng / làm tròn độc lập\nĐạt\n\nOracle xếp thứ tự toàn bộ residual seats từ tỷ lệ raw, có chặn K_n−1; kiểm tra lựa chọn Rate/Need, không chỉ kiểm tra tính khả thi.\n\nCTOT / RBS / slot (8)\nĐạt\n\nOracle tự dựng lịch slot và chọn slot đầu tiên chưa dùng ≥ ETOT; không làm tròn thời gian.\n\nDelay / đơn vị / chi phí (9–11)\nĐạt\n\nChi phí = (CTOT−ETOT)/60 × (hệ số H/M/L + 50 khách thường + 100 khách quan trọng).\n\nChỉ tiêu (6), (12), (15)\nĐạt\n\nTính độc lập Cost, TD, AF, AD, L có bước hồi phục và objective. AD=0 khi AF=0.\n\nMIT (5) / Table 2\nĐạt\n\nCeiling chỉ áp dụng τ/(2K); trailing là hàng, leading là cột; MIT trong kỳ và wake cả qua biên.\n\nNăng lực / phục vụ\nĐạt\n\nLượt CTOT trong kỳ không vượt quota hành lang và năng lực sector.\n\nSổ kỳ / tồn đọng / MIT hiển thị\nĐạt\n\nOracle tính từ từng ETOT/CTOT; backlog cuối kỳ là chuyến ETOT trước biên và CTOT chưa trước biên.\n\nHồi phục (1–4) và lịch\nĐạt\n\nKiểm tra riêng r nhỏ nhất theo tổng số đếm và kỳ đầu sạch backlog theo lịch slot.\n\nOracle toàn bộ tập quota khả thi\nĐã liệt kê toàn tập\n\nLiệt kê đủ 6 ma trận quota nguyên theo (7), cùng Fctl/RBS/chi phí. Gap hữu tỷ khác 0: E-MIT không đạt optimum toàn tập. Đây là giới hạn phương pháp, không tự động là lỗi triển khai.\n\nObjective min: 13.042,8667 · 6 ma trận · Gap E-MIT: 669,3333 · chính xác 2008/3\n\n[[3,2],[0,2]]\n\nNếu bằng optimum, kết luận chỉ có hiệu lực cho đầu vào này và miền quota nguyên với quy ước RBS đã chốt. Không suy rộng thành bảo đảm của phương pháp ba pha.\n\nTruy vết có thể kiểm tra\nPha 1 · đầu vào, trạng thái và kết quả\nPha 2 · đầu vào, trạng thái và kết quả\nPha 3 · đầu vào, trạng thái và kết quả\nTrace Rate/Need và công thức Need in trong paper\n\nSHA-256 đầu vào: e4b11ebfc8a0a04490b45f11d8d92dd6f14082e1ffd0ffea11292e42d24bc834 · thời gian tính 0.0131s."
+    },
+    {
+      "test": "invalid-json",
+      "status": "JSON không hợp lệ: Expected property name or '}' in JSON at position 1 (line 1 column 2)"
+    },
+    {
+      "test": "import-scenario-id-interaction",
+      "observed": {
+        "computedHidden": true,
+        "scenarioTabVisible": true,
+        "selectedIndex": -1,
+        "title": "02 · Một kỳ, kiểm tra bằng tay"
+      }
+    },
+    {
+      "test": "console-errors",
+      "logs": []
+    },
+    {
+      "test": "exact-period-boundary",
+      "observed": {
+        "counts": "5LƯỢT CTOT TÍCH LŨY0ĐANG CHỜ SLOT7NĂNG LỰC KỲ",
+        "period": "Kỳ 2 · Năng lực bình thường",
+        "time": "60"
+      }
+    }
+  ]
+}

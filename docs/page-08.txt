@@ -1,0 +1,148 @@
+8
+(1) Inputthe capacityresourceNand
+(2) Initializethe arrayindex[]withthe
+(3) //setthefirst T − 1ofarray to 1,
+imb
+(4) fori⟵0to T −1 do
+imb
+(5) index[i]�1;
+(6) endfor
+(7) Storethe solutionaccording tothe
+(8) whilehas Done(index,N,T )d
+imb
+(9) fori⟵0 toN+1 do
+(10) //findthe first1-0combina
+(11) if index[i]��1 andindex[i
+(12) index[i]�0;
+(13) index[i]�1;
+(14) Store thesolution fromi
+(15) //move1 ofthe leftof0-
+(16) intcount�0;
+(17) forj⟵0 toido
+(18) ifindex[j]��1 then
+(19) index[j]�0;
+(20) index[count++]
+(21) endif
+(22) endfor
+(23) endif
+(24) break;
+(25) endfor
+(26) endwhile
+ALGORITHM 2: 0-1combin
+0-1 combination C
+algorithm
+0 1
+1 1 0 0 1
+“10”->“01’’ 0 2
+1 0 1 0 1
+“10”->“01’’ 1
+0 1 1 0 1
+Move “1” to left “10”->“01’’ 0
+1 0 0 1 1
+“10”->“01’’ 1
+0 1 0 1 1
+“10”->“01’’
+0 0 1 1 1
+Figure6:Example ofdeterminingcandidatestrategie
+4.3.StrategyGenerationAlgorithm. ForeachcorridorCOR
+i
+(i�1,...,NC), there are |CSi| (�CT imb −1) solutions of al-
+locating Ai resources into T time A p i w + e 1 riods, and different
+w imb
+solutionsinCSiwillhavedifferentdelaycostsandairtraffic
+control load. In this section, we will introduce a modified
+shortest path algorithm based on the backtracking method
+to select the optimal strategy from CSi for each corridor
+COR suchthatthetotaldelaycostandtheairtrafficcontrol
+i
+load can be minimized.
+Costg+Lg, ∀(v,u)∈􏼈s
+c �􏼨
+v,u
+0, ∀(u,v)∈􏼈V
+MathematicalProblemsinEngineering
+time periodsT ;
+imb
+e size ofN+1;
+,whichcorresponds to asolution;
+e values ofarrayindex[];
+do
+ationandchange itto 0-1combination;
+i]��0 then
+index[];
+-1combinationto theleftofarray;
+n
+]�1;
+nationalgorithmforCOR.
+i
+Corresponding allocated results
+(N=3, T=3)
+2 T 0 T 1 T 2
+1 1 0 1 2
+2 1
+1 1 0 2 1
+1 1
+1 1 1 1 1
+3 0
+1 1 0 3 0
+2 0
+1 1 1 2 0
+2 1 0
+1 1 2 1 0
+esforacorridorusingthe 0-1combinationalgorithm.
+Torepresentallthepossiblecandidatestrategiesofall
+corridors,adirectedsearchgraphG (V,E)isconstructed,
+s
+whichcontainsthreesetsofverticesV�s∪Vi∪t,wheres
+is the start vertex, Vi is the candidate strategies set of
+corridorCOR i�1,...,NC,andastrategysoli ∈Viisan
+i j
+arraywithT numbers,andtistheendvertex.Besides,
+imb
+edge set E�􏼈s⟶V1􏼉∪􏽮v ⟶Vi+1|v ∈Vi􏽯
+i,k i,k
+∪􏼈VNC ⟶t􏼉. In addition, the edge costs are defined as
+follows:
+⟶V1􏼉∪􏽮v ⟶Vi+1
+􏼌􏼌􏼌􏼌v
+∈Vi􏽯,
+i,k i,k (14)
+VNC ⟶t􏼉,
+2629,
+2019,
+1,
+Downloaded
+from
+https://onlinelibrary.wiley.com/doi/10.1155/2019/6059608
+by
+Readcube
+(Labtiva
+Inc.),
+Wiley
+Online
+Library
+on
+[10/09/2026].
+See
+the
+Terms
+and
+Conditions
+(https://onlinelibrary.wiley.com/terms-and-conditions)
+on
+Wiley
+Online
+Library
+for
+rules
+of use;
+OA
+articles
+are
+governed
+by
+the
+applicable
+Creative
+Commons
+License

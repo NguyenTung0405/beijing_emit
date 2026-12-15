@@ -1,0 +1,97 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "check": "model.py unchanged",
+      "pass": true,
+      "sha256": "9e82e4f473de3fcf721d4e1d6666e9c96dc0d9aac408dc80dc8812762778b6de"
+    },
+    {
+      "check": "solver.py unchanged",
+      "pass": true,
+      "sha256": "b6d810f914b9aa1943b4fc54a9cc463acb2d8ca08e30f4d271a29d4f70709b1e"
+    },
+    {
+      "check": "verifier.py unchanged",
+      "pass": true,
+      "sha256": "ee80db968a1f872cc558e6f7a613c6a94322a1ffaf8ba9a9029774880b1d305a"
+    },
+    {
+      "check": "scenarios.py unchanged",
+      "pass": true,
+      "sha256": "60917c7aedafdd324004656ae4edcdff5cdbaf4245cda2cc2437452c511812c0"
+    },
+    {
+      "check": "story_route_keys protected",
+      "pass": true
+    },
+    {
+      "check": "story_static_branch protected",
+      "pass": true
+    },
+    {
+      "check": "header_story_link protected",
+      "pass": true
+    },
+    {
+      "check": "readme_step3 protected",
+      "pass": true
+    },
+    {
+      "check": "changelog_story protected",
+      "pass": true
+    },
+    {
+      "check": "web\\story.html protected",
+      "pass": true
+    },
+    {
+      "check": "web\\story\\charts.js protected",
+      "pass": true
+    },
+    {
+      "check": "web\\story\\copy.js protected",
+      "pass": true
+    },
+    {
+      "check": "web\\story\\main.js protected",
+      "pass": true
+    },
+    {
+      "check": "web\\story\\story.css protected",
+      "pass": true
+    },
+    {
+      "check": "launch_assets protected",
+      "pass": true
+    },
+    {
+      "check": "launch_story_opens protected",
+      "pass": true
+    },
+    {
+      "check": "full results unchanged balanced",
+      "pass": true
+    },
+    {
+      "check": "full results unchanged hand",
+      "pass": true
+    },
+    {
+      "check": "full results unchanged recovery",
+      "pass": true
+    },
+    {
+      "check": "full results unchanged zero",
+      "pass": true
+    },
+    {
+      "check": "full results unchanged baffle-empty",
+      "pass": true
+    },
+    {
+      "check": "full results unchanged huang",
+      "pass": true
+    }
+  ]
+}

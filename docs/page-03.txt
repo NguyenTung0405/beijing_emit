@@ -1,0 +1,202 @@
+MathematicalProblemsinEngineering
+trafficmanagementinitiativestobalancethetrafficflowsand
+sector capacity under converse weather. 'at is, the gen-
+eratedstrategyincludestworestrictionsforflightsacrossone
+transfer-of-control point (or, a corridor) of sector:
+(i) 'e maximum allowed number of flights in a time
+period
+(ii) 'e minimal time interval between every two ad-
+jacent flights from the same corridor
+In this paper, we focus on theMITstrategy, along with
+themaximumallowednumberofflights,hereafterreferred
+to as the extended MITstrategy (E-MIT).
+2.2.FlowControlTime. Table1showssomenotationsused
+in this paper.
+OncetheE-MITstrategyisissued,thedurationtimeof
+strategy, i.e., theflow control timeT , must be attachedto
+fc
+the E-MIT strategy so that the air traffic managers can
+control the traffic flows more effectively.
+FlowcontroltimeT isthetotaltimeneededtobalance
+fc
+the sector capacity and traffic flows using the E-MIT
+strategy, which is defined as follows:
+T �T +T , (1)
+fc imb rec
+where T is the duration time periods of convection
+imb
+weather on sector, that is, the time periods of demand-ca-
+pacity imbalance. Because the sector capacity is decreased
+from the normal operation capacity due to the convection
+weather,someplannedflightsaredelayedtothesubsequent
+time periods. And, T is the time period to process the
+rec
+delayedflightssuchthatthebalanceofdemand-capacitycan
+be recovered, which is defined as follows:
+T �max􏽮Ti |1≤i≤NC􏽯, (2)
+rec rec
+whereTi isthetimeperiodneededtoprocessthedelayed
+rec
+flights and recover the demand-capacity imbalance for
+corridor COR.
+i
+Assumethatthesectorisaffectedbyconvectionweather
+during [t ,t ], and let F�􏼈F |the flights set across the
+b e i
+corridor COR,i�1,...,NC} be the flights scheduled to
+i
+arrive at this sector during [t ,− ). 'e time axis can be
+b
+discretized by subdividing [t ,− ) into a set of consecutive
+b
+timeperiods,andthetimespanτofeachtimeperiodcanbe
+setanyvalue.However,becauseoftheaccuracyofweather
+forecast, τ is set to 15 minutes, 30 minutes, or 1 hour,
+practically.Forconvenience,wedefine|Ft|tobethenumber
+i
+offlightsacrossthecorridorCOR duringt-thtimeperiod.
+i
+'us,theimbalancetimeperiodsT canbecalculated
+imb
+as follows:
+t − t
+T � e b, (3)
+imb τ
+whereτ isthetimespanofatimeperiod,andinthiswork,
+we set one hour.
+If the maximum allowed number of flights across the
+corridor COR in a time period TP (1≤t≤T ) is Ki,t
+i t imb w
+under convection weather and the corresponding normal
+3
+Table 1:Someused notations.
+NC 'enumberofcorridorsbelong tothe sector
+COR 'ei-thcorridorofsector, 1≤i≤NC
+i
+'e sectorcapacity undernormal conditionin one
+C
+n timeperiod
+'emaximumallowednumberofflightsforcorridor
+Ki CORin atimeperiodunder normalcondition,
+n i
+1≤i≤NC
+'esector capacityof timeperiodTP under
+Cj j
+w convectionweather condition,1≤j≤T
+'e i-thcorridorcapacity resourceofTP under
+Ki,j j
+w convectionweathercondition,1≤i≤NC, 1≤j≤T
+'etotalcorridorcapacityofCOR ofalltimeperiods
+Ai i
+w underconvectionweather condition,Ai �􏽐T Ki,t w t�1 w
+ti Estimatedtimeoftakeoff forflightfi
+e
+ti Calculated timeoftakeoffforflightfi
+c
+'edurationtimeperiodsofconvectionweatheron
+T
+imb sector
+'etimeperiodsneededto recoverthe overtraffic
+T
+rec flowsofT
+imb
+'edurationtimeofE-MITstrategy,thatis,thetotal
+T timethatneededtobalance thesector capacityand
+fc
+traffic flows
+levelisKi inonetimeperiod,thedemand-capacityrecovery
+n
+timeperiodsTi istheleastvaluethatmeetsthefollowing
+rec
+in-equation:
+T
+􏽘
+imb
+􏼐
+􏼌􏼌􏼌􏼌Ft 􏼌􏼌􏼌􏼌−
+Ki,t􏼑≤
+T
+􏽘
+i rec
+􏼐Ki −
+􏼌􏼌􏼌􏼌Ft 􏼌􏼌􏼌􏼌􏼑.
+(4)
+i w n i
+t�1 t�T imb
+Figure 1 shows an example of calculating the recovery
+time T1 for COR , where the convection weather occurs
+rec 1
+from20:00to22:00,andweseteachtimeperiodatonehour;
+thus, T �2. In these two time periods, the maximum
+imb
+allowednumberofflightsacrossthecorridorCOR isK1,1 �
+1 w
+10 flights per hour and K1,2 �11 flights per hour, respec-
+w
+tively.And,themaximumallowednumberofflightsacross
+COR under normal condition Ki is 16 flights per hour.
+1 n
+FromFigure1,wecanget|F1|�16,|F2|�17,|F3|�10,
+1 1 1
+and |F4|�9. 'us, according to in-equation (4), we can
+1
+calculate the recovery time periods T1 �2 to recover the
+rec
+left 12 flights of the demand-capacity imbalance periods.
+2.3.ProblemDefinition. Basedontheabovedefinitions,the
+problem definition for generating the E-MIT strategy is as
+follows.
+Given the following inputs,
+(1) 'enumberofcorridorsNCofasector,thatisCOR
+i
+1≤i≤NC
+(2) 'e sector capacity under convection weather con-
+dition, Cj, 1≤j≤T
+w imb
+(3) 'esectorcapacityC ofatimeperiodundernormal
+n
+condition
+(4) 'e maximum allowed number of flights Ki (or,
+n
+corridor capacity) of a time period for corridor
+COR, 1≤i≤NC, under normal condition
+i
+2629,
+2019,
+1,
+Downloaded
+from
+https://onlinelibrary.wiley.com/doi/10.1155/2019/6059608
+by
+Readcube
+(Labtiva
+Inc.),
+Wiley
+Online
+Library
+on
+[10/09/2026].
+See
+the
+Terms
+and
+Conditions
+(https://onlinelibrary.wiley.com/terms-and-conditions)
+on
+Wiley
+Online
+Library
+for
+rules
+of
+use;
+OA
+articles
+are
+governed
+by
+the
+applicable
+Creative
+Commons
+License

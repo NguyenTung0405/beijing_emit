@@ -1,0 +1,1057 @@
+[
+  {
+    "name": "crossref-main",
+    "requested_url": "https://api.crossref.org/works/10.1155%2F2019%2F6059608",
+    "checked_at_utc": "2026-10-21T13:27:37.142305+00:00",
+    "method": "GET public metadata; no authentication or correspondence",
+    "http_status": 200,
+    "final_url": "https://api.crossref.org/works/10.1155%2F2019%2F6059608",
+    "content_type": "application/json",
+    "bytes": 15370,
+    "body_sha256": "4b928f0b1557c1f131a47a7eac19cd2c8926f02ca4a8055b1944cb351c505644",
+    "raw_response_file": "beijing_emit\\evidence\\huang-replication-2026-10-21\\source-metadata\\crossref-main.json",
+    "outcome": "accessible_json",
+    "metadata_summary": {
+      "DOI": "10.1155/2019/6059608",
+      "title": [
+        "Generalized Method of Modeling Minute‐in‐Trail Strategy for Air Traffic Flow Management"
+      ],
+      "URL": "https://doi.org/10.1155/2019/6059608",
+      "link": [
+        {
+          "URL": "http://downloads.hindawi.com/journals/mpe/2019/6059608.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "http://downloads.hindawi.com/journals/mpe/2019/6059608.xml",
+          "content-type": "application/xml",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://onlinelibrary.wiley.com/doi/pdf/10.1155/2019/6059608",
+          "content-type": "unspecified",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "relation": {},
+      "resource": {
+        "primary": {
+          "URL": "https://onlinelibrary.wiley.com/doi/10.1155/2019/6059608"
+        }
+      },
+      "author": [
+        {
+          "ORCID": "https://orcid.org/0000-0003-4256-5643",
+          "authenticated-orcid": false,
+          "given": "Jinglei",
+          "family": "Huang",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Qiucheng",
+          "family": "Xu",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-2271-7534",
+          "authenticated-orcid": false,
+          "given": "Yongjie",
+          "family": "Yan",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Hui",
+          "family": "Ding",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Jing",
+          "family": "Tian",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        }
+      ],
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2019,
+                12,
+                26
+              ]
+            ],
+            "date-time": "2019-12-26T00:00:00Z",
+            "timestamp": 1577318400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 359,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "update-to": null
+    }
+  },
+  {
+    "name": "crossref-dp",
+    "requested_url": "https://api.crossref.org/works/10.1109%2FCCDC.2019.8832720",
+    "checked_at_utc": "2026-10-21T13:27:37.143043+00:00",
+    "method": "GET public metadata; no authentication or correspondence",
+    "http_status": 200,
+    "final_url": "https://api.crossref.org/works/10.1109%2FCCDC.2019.8832720",
+    "content_type": "application/json",
+    "bytes": 4802,
+    "body_sha256": "d6a987881e79dee4d0e245390e71d1ae6587a550c50935250b56696f86ecdd07",
+    "raw_response_file": "beijing_emit\\evidence\\huang-replication-2026-10-21\\source-metadata\\crossref-dp.json",
+    "outcome": "accessible_json",
+    "metadata_summary": {
+      "DOI": "10.1109/ccdc.2019.8832720",
+      "title": [
+        "A Dynamical Programming-Based Method to Generate Control Strategy for Air Traffic Flow"
+      ],
+      "URL": "https://doi.org/10.1109/ccdc.2019.8832720",
+      "link": [
+        {
+          "URL": "http://xplorestaging.ieee.org/ielx7/8822348/8832328/08832720.pdf?arnumber=8832720",
+          "content-type": "unspecified",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "relation": {},
+      "resource": {
+        "primary": {
+          "URL": "https://ieeexplore.ieee.org/document/8832720/"
+        }
+      },
+      "author": [
+        {
+          "given": "Jinglei",
+          "family": "Huang",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Qiucheng",
+          "family": "Xu",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Jing",
+          "family": "Tian",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Yongjie",
+          "family": "Yan",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        }
+      ],
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2019,
+                6,
+                1
+              ]
+            ],
+            "date-time": "2019-06-01T00:00:00Z",
+            "timestamp": 1559347200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://ieeexplore.ieee.org/Xplorehelp/downloads/license-information/IEEE.html"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2019,
+                6,
+                1
+              ]
+            ],
+            "date-time": "2019-06-01T00:00:00Z",
+            "timestamp": 1559347200000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-029"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2019,
+                6,
+                1
+              ]
+            ],
+            "date-time": "2019-06-01T00:00:00Z",
+            "timestamp": 1559347200000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-037"
+        }
+      ],
+      "update-to": null
+    }
+  },
+  {
+    "name": "crossref-two-phase",
+    "requested_url": "https://api.crossref.org/works/10.23919%2FChiCC.2019.8866406",
+    "checked_at_utc": "2026-10-21T13:27:37.143471+00:00",
+    "method": "GET public metadata; no authentication or correspondence",
+    "http_status": 200,
+    "final_url": "https://api.crossref.org/works/10.23919%2FChiCC.2019.8866406",
+    "content_type": "application/json",
+    "bytes": 4723,
+    "body_sha256": "b4c615365c813f6250472b5350b76440757e6eec250cbbb158ed6f4577b8936e",
+    "raw_response_file": "beijing_emit\\evidence\\huang-replication-2026-10-21\\source-metadata\\crossref-two-phase.json",
+    "outcome": "accessible_json",
+    "metadata_summary": {
+      "DOI": "10.23919/chicc.2019.8866406",
+      "title": [
+        "A Two-Phase Optimization Method of Generating Control Strategy for Air Traffic Flow"
+      ],
+      "URL": "https://doi.org/10.23919/chicc.2019.8866406",
+      "link": [
+        {
+          "URL": "http://xplorestaging.ieee.org/ielx7/8844507/8865119/08866406.pdf?arnumber=8866406",
+          "content-type": "unspecified",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "relation": {},
+      "resource": {
+        "primary": {
+          "URL": "https://ieeexplore.ieee.org/document/8866406/"
+        }
+      },
+      "author": [
+        {
+          "given": "Jinglei",
+          "family": "Huang",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Qiucheng",
+          "family": "Xu",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Jing",
+          "family": "Tian",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Yongjie",
+          "family": "Yan",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        }
+      ],
+      "license": null,
+      "update-to": null
+    }
+  },
+  {
+    "name": "orcid-record",
+    "requested_url": "https://pub.orcid.org/v3.0/0000-0003-4256-5643/record",
+    "checked_at_utc": "2026-10-21T13:27:37.985905+00:00",
+    "method": "GET public metadata; no authentication or correspondence",
+    "http_status": 200,
+    "final_url": "https://pub.orcid.org/v3.0/0000-0003-4256-5643/record",
+    "content_type": "application/json;charset=UTF-8",
+    "bytes": 10644,
+    "body_sha256": "a56878d8dc91f8ba9afbdf03438afc97580d0b1565b52fe03e407afd08fb2538",
+    "raw_response_file": "beijing_emit\\evidence\\huang-replication-2026-10-21\\source-metadata\\orcid-record.json",
+    "outcome": "accessible_json",
+    "metadata_summary": {
+      "orcid-identifier": {
+        "uri": "https://orcid.org/0000-0003-4256-5643",
+        "path": "0000-0003-4256-5643",
+        "host": "orcid.org"
+      },
+      "preferences": {
+        "locale": "en"
+      },
+      "history": {
+        "creation-method": "MEMBER_REFERRED",
+        "completion-date": null,
+        "submission-date": {
+          "value": 1557320247416
+        },
+        "last-modified-date": {
+          "value": 1723237545069
+        },
+        "claimed": true,
+        "source": null,
+        "deactivation-date": null,
+        "verified-email": true,
+        "verified-primary-email": true
+      },
+      "person": {
+        "last-modified-date": null,
+        "name": {
+          "created-date": {
+            "value": 1557320247416
+          },
+          "last-modified-date": {
+            "value": 1557320247651
+          },
+          "given-names": {
+            "value": "Jinglei"
+          },
+          "family-name": {
+            "value": "Huang"
+          },
+          "credit-name": null,
+          "source": null,
+          "visibility": "public",
+          "path": "0000-0003-4256-5643"
+        },
+        "other-names": {
+          "last-modified-date": null,
+          "other-name": [],
+          "path": "/0000-0003-4256-5643/other-names"
+        },
+        "biography": null,
+        "researcher-urls": {
+          "last-modified-date": null,
+          "researcher-url": [],
+          "path": "/0000-0003-4256-5643/researcher-urls"
+        },
+        "emails": {
+          "last-modified-date": null,
+          "email": [],
+          "path": "/0000-0003-4256-5643/email"
+        },
+        "addresses": {
+          "last-modified-date": null,
+          "address": [],
+          "path": "/0000-0003-4256-5643/address"
+        },
+        "keywords": {
+          "last-modified-date": null,
+          "keyword": [],
+          "path": "/0000-0003-4256-5643/keywords"
+        },
+        "external-identifiers": {
+          "last-modified-date": null,
+          "external-identifier": [],
+          "path": "/0000-0003-4256-5643/external-identifiers"
+        },
+        "path": "/0000-0003-4256-5643/person"
+      },
+      "activities-summary": {
+        "last-modified-date": {
+          "value": 1723237545193
+        },
+        "distinctions": {
+          "last-modified-date": null,
+          "affiliation-group": [],
+          "path": "/0000-0003-4256-5643/distinctions"
+        },
+        "educations": {
+          "last-modified-date": null,
+          "affiliation-group": [],
+          "path": "/0000-0003-4256-5643/educations"
+        },
+        "employments": {
+          "last-modified-date": null,
+          "affiliation-group": [],
+          "path": "/0000-0003-4256-5643/employments"
+        },
+        "fundings": {
+          "last-modified-date": null,
+          "group": [],
+          "path": "/0000-0003-4256-5643/fundings"
+        },
+        "invited-positions": {
+          "last-modified-date": null,
+          "affiliation-group": [],
+          "path": "/0000-0003-4256-5643/invited-positions"
+        },
+        "memberships": {
+          "last-modified-date": null,
+          "affiliation-group": [],
+          "path": "/0000-0003-4256-5643/memberships"
+        },
+        "peer-reviews": {
+          "last-modified-date": null,
+          "group": [],
+          "path": "/0000-0003-4256-5643/peer-reviews"
+        },
+        "qualifications": {
+          "last-modified-date": null,
+          "affiliation-group": [],
+          "path": "/0000-0003-4256-5643/qualifications"
+        },
+        "research-resources": {
+          "last-modified-date": null,
+          "group": [],
+          "path": "/0000-0003-4256-5643/research-resources"
+        },
+        "services": {
+          "last-modified-date": null,
+          "affiliation-group": [],
+          "path": "/0000-0003-4256-5643/services"
+        },
+        "works": {
+          "last-modified-date": {
+            "value": 1723237545193
+          },
+          "group": [
+            {
+              "last-modified-date": {
+                "value": 1698489764393
+              },
+              "external-ids": {
+                "external-id": [
+                  {
+                    "external-id-type": "doi",
+                    "external-id-value": "10.1145/3625295",
+                    "external-id-normalized": {
+                      "value": "10.1145/3625295",
+                      "transient": true
+                    },
+                    "external-id-normalized-error": null,
+                    "external-id-url": {
+                      "value": "https://doi.org/10.1145/3625295"
+                    },
+                    "external-id-relationship": "self"
+                  }
+                ]
+              },
+              "work-summary": [
+                {
+                  "put-code": 145480237,
+                  "created-date": {
+                    "value": 1698489764393
+                  },
+                  "last-modified-date": {
+                    "value": 1698489764393
+                  },
+                  "source": {
+                    "source-orcid": null,
+                    "source-client-id": {
+                      "uri": "https://orcid.org/client/0000-0001-9884-1913",
+                      "path": "0000-0001-9884-1913",
+                      "host": "orcid.org"
+                    },
+                    "source-name": {
+                      "value": "Crossref"
+                    },
+                    "assertion-origin-orcid": null,
+                    "assertion-origin-client-id": null,
+                    "assertion-origin-name": null
+                  },
+                  "title": {
+                    "title": {
+                      "value": "Task Modules Partitioning, Scheduling and Floorplanning for Partially Dynamically Reconfigurable Systems with Heterogeneous Resources"
+                    },
+                    "subtitle": null,
+                    "translated-title": null
+                  },
+                  "external-ids": {
+                    "external-id": [
+                      {
+                        "external-id-type": "doi",
+                        "external-id-value": "10.1145/3625295",
+                        "external-id-normalized": {
+                          "value": "10.1145/3625295",
+                          "transient": true
+                        },
+                        "external-id-normalized-error": null,
+                        "external-id-url": {
+                          "value": "https://doi.org/10.1145/3625295"
+                        },
+                        "external-id-relationship": "self"
+                      }
+                    ]
+                  },
+                  "url": {
+                    "value": "https://doi.org/10.1145/3625295"
+                  },
+                  "type": "journal-article",
+                  "publication-date": {
+                    "year": {
+                      "value": "2023"
+                    },
+                    "month": {
+                      "value": "11"
+                    },
+                    "day": {
+                      "value": "30"
+                    }
+                  },
+                  "journal-title": {
+                    "value": "ACM Transactions on Design Automation of Electronic Systems"
+                  },
+                  "visibility": "public",
+                  "path": "/0000-0003-4256-5643/work/145480237",
+                  "display-index": "0"
+                }
+              ]
+            },
+            {
+              "last-modified-date": {
+                "value": 1674219457565
+              },
+              "external-ids": {
+                "external-id": [
+                  {
+                    "external-id-type": "doi",
+                    "external-id-value": "10.1145/3534968",
+                    "external-id-normalized": {
+                      "value": "10.1145/3534968",
+                      "transient": true
+                    },
+                    "external-id-normalized-error": null,
+                    "external-id-url": {
+                      "value": "https://doi.org/10.1145/3534968"
+                    },
+                    "external-id-relationship": "self"
+                  }
+                ]
+              },
+              "work-summary": [
+                {
+                  "put-code": 113430701,
+                  "created-date": {
+                    "value": 1653297279662
+                  },
+                  "last-modified-date": {
+                    "value": 1674219457565
+                  },
+                  "source": {
+                    "source-orcid": null,
+                    "source-client-id": {
+                      "uri": "https://orcid.org/client/0000-0001-9884-1913",
+                      "path": "0000-0001-9884-1913",
+                      "host": "orcid.org"
+                    },
+                    "source-name": {
+                      "value": "Crossref"
+                    },
+                    "assertion-origin-orcid": null,
+                    "assertion-origin-client-id": null,
+                    "assertion-origin-name": null
+                  },
+                  "title": {
+                    "title": {
+                      "value": "Memory-aware Partitioning, Scheduling, and Floorplanning for Partially Dynamically Reconfigurable Systems"
+                    },
+                    "subtitle": null,
+                    "translated-title": null
+                  },
+                  "external-ids": {
+                    "external-id": [
+                      {
+                        "external-id-type": "doi",
+                        "external-id-value": "10.1145/3534968",
+                        "external-id-normalized": {
+                          "value": "10.1145/3534968",
+                          "transient": true
+                        },
+                        "external-id-normalized-error": null,
+                        "external-id-url": {
+                          "value": "https://doi.org/10.1145/3534968"
+                        },
+                        "external-id-relationship": "self"
+                      }
+                    ]
+                  },
+                  "url": {
+                    "value": "https://doi.org/10.1145/3534968"
+                  },
+                  "type": "journal-article",
+                  "publication-date": {
+                    "year": {
+                      "value": "2023"
+                    },
+                    "month": {
+                      "value": "01"
+                    },
+                    "day": {
+                      "value": "31"
+                    }
+                  },
+                  "journal-title": {
+                    "value": "ACM Transactions on Design Automation of Electronic Systems"
+                  },
+                  "visibility": "public",
+                  "path": "/0000-0003-4256-5643/work/113430701",
+                  "display-index": "0"
+                }
+              ]
+            },
+            {
+              "last-modified-date": {
+                "value": 1653914030295
+              },
+              "external-ids": {
+                "external-id": [
+                  {
+                    "external-id-type": "doi",
+                    "external-id-value": "10.1109/TCAD.2019.2952134",
+                    "external-id-normalized": {
+                      "value": "10.1109/tcad.2019.2952134",
+                      "transient": true
+                    },
+                    "external-id-normalized-error": null,
+                    "external-id-url": {
+                      "value": "https://doi.org/10.1109/TCAD.2019.2952134"
+                    },
+                    "external-id-relationship": "self"
+                  }
+                ]
+              },
+              "work-summary": [
+                {
+                  "put-code": 74381926,
+                  "created-date": {
+                    "value": 1590097875715
+                  },
+                  "last-modified-date": {
+                    "value": 1653914030295
+                  },
+                  "source": {
+                    "source-orcid": null,
+                    "source-client-id": {
+                      "uri": "https://orcid.org/client/0000-0001-9884-1913",
+                      "path": "0000-0001-9884-1913",
+                      "host": "orcid.org"
+                    },
+                    "source-name": {
+                      "value": "Crossref"
+                    },
+                    "assertion-origin-orcid": null,
+                    "assertion-origin-client-id": null,
+                    "assertion-origin-name": null
+                  },
+                  "title": {
+                    "title": {
+                      "value": "Generalized Fault-Tolerance Topology Generation for Application-Specific Network-on-Chips"
+                    },
+                    "subtitle": null,
+                    "translated-title": null
+                  },
+                  "external-ids": {
+                    "external-id": [
+                      {
+                        "external-id-type": "doi",
+                        "external-id-value": "10.1109/TCAD.2019.2952134",
+                        "external-id-normalized": {
+                          "value": "10.1109/tcad.2019.2952134",
+                          "transient": true
+                        },
+                        "external-id-normalized-error": null,
+                        "external-id-url": {
+                          "value": "https://doi.org/10.1109/TCAD.2019.2952134"
+                        },
+                        "external-id-relationship": "self"
+                      }
+                    ]
+                  },
+                  "url": {
+                    "value": "https://doi.org/10.1109/TCAD.2019.2952134"
+                  },
+                  "type": "journal-article",
+                  "publication-date": {
+                    "year": {
+                      "value": "2020"
+                    },
+                    "month": {
+                      "value": "06"
+                    },
+                    "day": null
+                  },
+                  "journal-title": {
+                    "value": "IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems"
+                  },
+                  "visibility": "public",
+                  "path": "/0000-0003-4256-5643/work/74381926",
+                  "display-index": "0"
+                }
+              ]
+            },
+            {
+              "last-modified-date": {
+                "value": 1653909811037
+              },
+              "external-ids": {
+                "external-id": [
+                  {
+                    "external-id-type": "doi",
+                    "external-id-value": "10.1109/TCAD.2018.2883982",
+                    "external-id-normalized": {
+                      "value": "10.1109/tcad.2018.2883982",
+                      "transient": true
+                    },
+                    "external-id-normalized-error": null,
+                    "external-id-url": {
+                      "value": "https://doi.org/10.1109/TCAD.2018.2883982"
+                    },
+                    "external-id-relationship": "self"
+                  }
+                ]
+              },
+              "work-summary": [
+                {
+                  "put-code": 73641712,
+                  "created-date": {
+                    "value": 1588997234248
+                  },
+                  "last-modified-date": {
+                    "value": 1653909811037
+                  },
+                  "source": {
+                    "source-orcid": null,
+                    "source-client-id": {
+                      "uri": "https://orcid.org/client/0000-0001-9884-1913",
+                      "path": "0000-0001-9884-1913",
+                      "host": "orcid.org"
+                    },
+                    "source-name": {
+                      "value": "Crossref"
+                    },
+                    "assertion-origin-orcid": null,
+                    "assertion-origin-client-id": null,
+                    "assertion-origin-name": null
+                  },
+                  "title": {
+                    "title": {
+                      "value": "Integrated Optimization of Partitioning, Scheduling, and Floorplanning for Partially Dynamically Reconfigurable Systems"
+                    },
+                    "subtitle": null,
+                    "translated-title": null
+                  },
+                  "external-ids": {
+                    "external-id": [
+                      {
+                        "external-id-type": "doi",
+                        "external-id-value": "10.1109/TCAD.2018.2883982",
+                        "external-id-normalized": {
+                          "value": "10.1109/tcad.2018.2883982",
+                          "transient": true
+                        },
+                        "external-id-normalized-error": null,
+                        "external-id-url": {
+                          "value": "https://doi.org/10.1109/TCAD.2018.2883982"
+                        },
+                        "external-id-relationship": "self"
+                      }
+                    ]
+                  },
+                  "url": {
+                    "value": "https://doi.org/10.1109/TCAD.2018.2883982"
+                  },
+                  "type": "journal-article",
+                  "publication-date": {
+                    "year": {
+                      "value": "2020"
+                    },
+                    "month": {
+                      "value": "01"
+                    },
+                    "day": null
+                  },
+                  "journal-title": {
+                    "value": "IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems"
+                  },
+                  "visibility": "public",
+                  "path": "/0000-0003-4256-5643/work/73641712",
+                  "display-index": "0"
+                }
+              ]
+            },
+            {
+              "last-modified-date": {
+                "value": 1723237545193
+              },
+              "external-ids": {
+                "external-id": [
+                  {
+                    "external-id-type": "doi",
+                    "external-id-value": "10.1155/2019/6059608",
+                    "external-id-normalized": {
+                      "value": "10.1155/2019/6059608",
+                      "transient": true
+                    },
+                    "external-id-normalized-error": null,
+                    "external-id-url": {
+                      "value": "https://doi.org/10.1155/2019/6059608"
+                    },
+                    "external-id-relationship": "self"
+                  }
+                ]
+              },
+              "work-summary": [
+                {
+                  "put-code": 73641713,
+                  "created-date": {
+                    "value": 1588997234864
+                  },
+                  "last-modified-date": {
+                    "value": 1723237545193
+                  },
+                  "source": {
+                    "source-orcid": null,
+                    "source-client-id": {
+                      "uri": "https://orcid.org/client/0000-0001-9884-1913",
+                      "path": "0000-0001-9884-1913",
+                      "host": "orcid.org"
+                    },
+                    "source-name": {
+                      "value": "Crossref"
+                    },
+                    "assertion-origin-orcid": null,
+                    "assertion-origin-client-id": null,
+                    "assertion-origin-name": null
+                  },
+                  "title": {
+                    "title": {
+                      "value": "Generalized Method of Modeling Minute‐in‐Trail Strategy for Air Traffic Flow Management"
+                    },
+                    "subtitle": null,
+                    "translated-title": null
+                  },
+                  "external-ids": {
+                    "external-id": [
+                      {
+                        "external-id-type": "doi",
+                        "external-id-value": "10.1155/2019/6059608",
+                        "external-id-normalized": {
+                          "value": "10.1155/2019/6059608",
+                          "transient": true
+                        },
+                        "external-id-normalized-error": null,
+                        "external-id-url": {
+                          "value": "https://doi.org/10.1155/2019/6059608"
+                        },
+                        "external-id-relationship": "self"
+                      }
+                    ]
+                  },
+                  "url": {
+                    "value": "https://doi.org/10.1155/2019/6059608"
+                  },
+                  "type": "journal-article",
+                  "publication-date": {
+                    "year": {
+                      "value": "2019"
+                    },
+                    "month": {
+                      "value": "01"
+                    },
+                    "day": null
+                  },
+                  "journal-title": {
+                    "value": "Mathematical Problems in Engineering"
+                  },
+                  "visibility": "public",
+                  "path": "/0000-0003-4256-5643/work/73641713",
+                  "display-index": "0"
+                }
+              ]
+            }
+          ],
+          "path": "/0000-0003-4256-5643/works"
+        },
+        "path": "/0000-0003-4256-5643/activities"
+      },
+      "path": "/0000-0003-4256-5643"
+    }
+  },
+  {
+    "name": "datacite-main",
+    "requested_url": "https://api.datacite.org/dois?query=10.1155%2F2019%2F6059608&page%5Bsize%5D=25",
+    "checked_at_utc": "2026-10-21T13:27:38.064506+00:00",
+    "method": "GET public metadata; no authentication or correspondence",
+    "http_status": 200,
+    "final_url": "https://api.datacite.org/dois?query=10.1155%2F2019%2F6059608&page%5Bsize%5D=25",
+    "content_type": "application/json; charset=utf-8",
+    "bytes": 157,
+    "body_sha256": "7daa76643e35f00d77366c90d0b71ffabae65023af3f6b17d8dc248e05f1e353",
+    "raw_response_file": "beijing_emit\\evidence\\huang-replication-2026-10-21\\source-metadata\\datacite-main.json",
+    "outcome": "accessible_json",
+    "metadata_summary": {
+      "total": 0,
+      "records": []
+    }
+  },
+  {
+    "name": "zenodo-main",
+    "requested_url": "https://zenodo.org/api/records?q=%2210.1155%2F2019%2F6059608%22&size=25",
+    "checked_at_utc": "2026-10-21T13:27:38.404972+00:00",
+    "method": "GET public metadata; no authentication or correspondence",
+    "http_status": 200,
+    "final_url": "https://zenodo.org/api/records?q=%2210.1155%2F2019%2F6059608%22&size=25",
+    "content_type": "application/json",
+    "bytes": 452,
+    "body_sha256": "b1a317249638bf815cb6a52d2469fe1c86556d4d6110aa0ec5646d37fec72914",
+    "raw_response_file": "beijing_emit\\evidence\\huang-replication-2026-10-21\\source-metadata\\zenodo-main.json",
+    "outcome": "accessible_json",
+    "metadata_summary": {
+      "total": 0,
+      "records": []
+    }
+  },
+  {
+    "name": "publisher-xml",
+    "requested_url": "https://downloads.hindawi.com/journals/mpe/2019/6059608.xml",
+    "checked_at_utc": "2026-10-21T13:27:38.437870+00:00",
+    "method": "GET public metadata; no authentication or correspondence",
+    "outcome": "http_error",
+    "http_status": 403,
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "name": "publisher-supinfo",
+    "requested_url": "https://onlinelibrary.wiley.com/doi/suppl/10.1155/2019/6059608/supinfo",
+    "checked_at_utc": "2026-10-21T13:27:38.881415+00:00",
+    "method": "GET public metadata; no authentication or correspondence",
+    "outcome": "http_error",
+    "http_status": 403,
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "name": "archive-downloads-index",
+    "requested_url": "https://web.archive.org/cdx/search/cdx?url=downloads.hindawi.com%2Fjournals%2Fmpe%2F2019%2F6059608*&output=json&filter=statuscode%3A200&collapse=urlkey",
+    "checked_at_utc": "2026-10-21T13:27:39.017728+00:00",
+    "method": "GET public metadata; no authentication or correspondence",
+    "http_status": 200,
+    "final_url": "https://web.archive.org/cdx/search/cdx?url=downloads.hindawi.com%2Fjournals%2Fmpe%2F2019%2F6059608*&output=json&filter=statuscode%3A200&collapse=urlkey",
+    "content_type": "application/json",
+    "bytes": 283,
+    "body_sha256": "833bf5679bfa7147e4e454a10c68b9d3ee6ead27ea4d63aa4fe6293a6a3ae50d",
+    "raw_response_file": "beijing_emit\\evidence\\huang-replication-2026-10-21\\source-metadata\\archive-downloads-index.json",
+    "outcome": "accessible_json",
+    "metadata_summary": [
+      [
+        "urlkey",
+        "timestamp",
+        "original",
+        "mimetype",
+        "statuscode",
+        "digest",
+        "length"
+      ],
+      [
+        "com,hindawi,downloads)/journals/mpe/2019/6059608.pdf",
+        "20200212053640",
+        "http://downloads.hindawi.com/journals/mpe/2019/6059608.pdf",
+        "application/pdf",
+        "200",
+        "CTSYIQSYCTESIPPL4VLRKIHCENSGVXRI",
+        "1355075"
+      ]
+    ]
+  },
+  {
+    "name": "archive-publisher-index",
+    "requested_url": "https://web.archive.org/cdx/search/cdx?url=www.hindawi.com%2Fjournals%2Fmpe%2F2019%2F6059608%2F*&output=json&filter=statuscode%3A200&collapse=urlkey",
+    "checked_at_utc": "2026-10-21T13:27:39.199084+00:00",
+    "method": "GET public metadata; no authentication or correspondence",
+    "outcome": "inaccessible",
+    "error": "TimeoutError: The read operation timed out"
+  }
+]

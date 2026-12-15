@@ -1,0 +1,113 @@
+{
+  "date": "2026-10-16",
+  "variant": "v0.1.2-ui",
+  "model_version_unchanged": "equations-v1 / 0.1.2",
+  "tests": {
+    "run": 40,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "node_syntax_checks": [
+    "web/app.js",
+    "web/problem.js"
+  ],
+  "scientific_core_bytes_equal_baseline": true,
+  "baseline_tag_unchanged": "947257edf81bbf82cf705c6779681aff9c074c36",
+  "baseline_zip_unchanged": true,
+  "all_six_scenarios_and_full_results_equal_v012": true,
+  "expected_method_period_states": 53,
+  "ui_qa": {
+    "browser": "Microsoft Edge on Windows",
+    "viewport_css": [
+      1920,
+      1080
+    ],
+    "direct_scenarios": [
+      "hand",
+      "recovery",
+      "huang"
+    ],
+    "observations": 21,
+    "screenshots": {
+      "after-s02-1920.png": {
+        "pixels": [
+          1920,
+          1080
+        ],
+        "viewport_css": [
+          1920,
+          1080
+        ],
+        "dpr": 1,
+        "sha256": "9b55d10557a3cd3ed11565987bfd3e6148a339f5510a30f2b8238c76d27e9235"
+      },
+      "after-s02-preview-1920.png": {
+        "pixels": [
+          1920,
+          1080
+        ],
+        "viewport_css": [
+          1920,
+          1080
+        ],
+        "dpr": 1,
+        "sha256": "e47c256e2c03ebc804a95df350e480506ba47f43dea5475dd63bc44d1e86e16d"
+      },
+      "after-s03-1920.png": {
+        "pixels": [
+          1920,
+          1080
+        ],
+        "viewport_css": [
+          1920,
+          1080
+        ],
+        "dpr": 1,
+        "sha256": "7649cf3f428c06d18bc9907f6be82e9e8f20957c496c309ad717531fff2af9af"
+      },
+      "after-s06-chart-1920.png": {
+        "pixels": [
+          1920,
+          1080
+        ],
+        "viewport_css": [
+          1920,
+          1080
+        ],
+        "dpr": 1,
+        "sha256": "bd97c0441eb404fe7bb9e794e2e68b7a22c18700e263067821f3f459f4333a0a"
+      },
+      "after-s06-recovery-1920.png": {
+        "pixels": [
+          1920,
+          1080
+        ],
+        "viewport_css": [
+          1920,
+          1080
+        ],
+        "dpr": 1,
+        "sha256": "2090c12759996f03149414979f19813d3f94f8fac8b30bb3ff08052cc7f72623"
+      },
+      "before-s02-1920.png": {
+        "pixels": [
+          3840,
+          2160
+        ],
+        "viewport_css": [
+          1920,
+          1080
+        ],
+        "dpr": 2,
+        "sha256": "a1e03edf0f4e8b4ca2458e6b5e5dd7a734494b257a53bf1527fd21e8c8b4b7ac"
+      }
+    }
+  },
+  "limits": [
+    "Viewport means web content area; F11 recommended for a physical 1920x1080 display.",
+    "Synthetic per-flight Huang inputs do not reproduce original Table 5.",
+    "S05 E-MIT remains without a schedule; no fabricated pass.",
+    "The edited TEST UI input is separate and not used for research comparisons."
+  ]
+}

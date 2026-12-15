@@ -1,0 +1,377 @@
+{
+  "started_at": "2026-10-19T15:56:38.517Z",
+  "url": "http://127.0.0.1:8880/lab",
+  "checks": [
+    {
+      "name": "Concise /lab initial S02 auto-runs once with unchanged scientific values and all five flights",
+      "passed": true,
+      "sha": "e59e27fa659be40c2cd2ff70df4ac6b7be5a8d959dd0b8dbb7f8ed46cc7fff9e",
+      "metrics": {
+        "cost": 506.1333333333333,
+        "td": 146,
+        "af": 3,
+        "ad": 48.666666666666664,
+        "load": 8,
+        "objective": 514.1333333333333,
+        "cost_exact": "7592/15",
+        "objective_exact": "7712/15",
+        "served": 5,
+        "backlog_end": 0,
+        "recovery_schedule": [
+          1,
+          1
+        ],
+        "recovery_count": [
+          1,
+          1
+        ],
+        "t_rec": 1,
+        "t_fc": 2
+      }
+    },
+    {
+      "name": "Subset 5→4 automatically recomputes the current input and linked radar/table",
+      "passed": true,
+      "sha": "e7806e4d53bdd1b1d6927b544a6aa5a793069838e32f5d766a6760424d8f8575",
+      "ids": [
+        "A01",
+        "A02",
+        "B01",
+        "B02"
+      ]
+    },
+    {
+      "name": "Flight selection, comparison method, detailed table and period scrub still synchronize",
+      "passed": true
+    },
+    {
+      "name": "S03 concise verdict retains lower Cost and unfavorable higher TD",
+      "passed": true,
+      "verdict": "Cost ↓ 7.215,33 · TD ↑ 110 phút so với Rate-based.",
+      "emit": {
+        "cost": 13706.2,
+        "td": 347,
+        "af": 7,
+        "ad": 49.57142857142857,
+        "load": 6,
+        "objective": 13712.2,
+        "cost_exact": "68531/5",
+        "objective_exact": "68561/5",
+        "served": 10,
+        "backlog_end": 0,
+        "recovery_schedule": [
+          0,
+          1
+        ],
+        "recovery_count": [
+          0,
+          1
+        ],
+        "t_rec": 1,
+        "t_fc": 3
+      },
+      "rate": {
+        "cost": 20921.533333333333,
+        "td": 237,
+        "af": 8,
+        "ad": 29.625,
+        "load": 6,
+        "objective": 20927.533333333333,
+        "cost_exact": "313823/15",
+        "objective_exact": "313913/15",
+        "served": 10,
+        "backlog_end": 0,
+        "recovery_schedule": [
+          1,
+          1
+        ],
+        "recovery_count": [
+          1,
+          1
+        ],
+        "t_rec": 1,
+        "t_fc": 3
+      }
+    },
+    {
+      "name": "S01 concise verdict retains the unfavorable J result",
+      "passed": true,
+      "verdict": "J ↑ 2 so với Rate-based.",
+      "results": [
+        {
+          "name": "E-MIT",
+          "J": 10
+        },
+        {
+          "name": "Rate-based",
+          "J": 8
+        },
+        {
+          "name": "Need-based",
+          "J": 8
+        }
+      ]
+    },
+    {
+      "name": "S05 empty E-MIT candidates remain distinct from globally infeasible input",
+      "passed": true,
+      "verdict": "E-MIT: không có ứng viên. Quota toàn tập vẫn khả thi.",
+      "oracle_best": 642
+    },
+    {
+      "name": "S06 keeps the synthetic data chip and multi-corridor recovery synchronization",
+      "passed": true,
+      "sha": "afb8c4191f8e7d2997a26d04572b194d63fa07d56544ea31254f7cae4357a767",
+      "period": {
+        "period": 2,
+        "capacity": 48,
+        "quota": 48,
+        "demand": 24,
+        "scheduled": 48,
+        "backlog": 32,
+        "corridors": [
+          {
+            "id": "COR1",
+            "quota": 16,
+            "slot_span": 3.75,
+            "mit": 2,
+            "demand": 10,
+            "scheduled": 16,
+            "backlog": 9
+          },
+          {
+            "id": "COR2",
+            "quota": 12,
+            "slot_span": 5,
+            "mit": 3,
+            "demand": 5,
+            "scheduled": 12,
+            "backlog": 10
+          },
+          {
+            "id": "COR3",
+            "quota": 15,
+            "slot_span": 4,
+            "mit": 2,
+            "demand": 7,
+            "scheduled": 15,
+            "backlog": 10
+          },
+          {
+            "id": "COR4",
+            "quota": 5,
+            "slot_span": 12,
+            "mit": 6,
+            "demand": 2,
+            "scheduled": 5,
+            "backlog": 3
+          }
+        ]
+      }
+    },
+    {
+      "name": "Both requested Edge viewports keep all six tabs free of document horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "Five protected story files and four scientific core files remain byte-for-byte unchanged",
+      "passed": true
+    },
+    {
+      "name": "No page errors, console errors, external page dependencies or source changes during acceptance",
+      "passed": true
+    },
+    {
+      "name": "Default visible simulation text is reduced at both viewports",
+      "passed": true,
+      "measurements": [
+        {
+          "viewport": {
+            "width": 1920,
+            "height": 1080
+          },
+          "before_simulation_words": 969,
+          "after_simulation_words": 417,
+          "reduction_percent": 56.965944272445824,
+          "before_body_words": 1148,
+          "after_body_words": 558
+        },
+        {
+          "viewport": {
+            "width": 1366,
+            "height": 768
+          },
+          "before_simulation_words": 962,
+          "after_simulation_words": 417,
+          "reduction_percent": 56.65280665280665,
+          "before_body_words": 1141,
+          "after_body_words": 558
+        }
+      ]
+    }
+  ],
+  "runs": [
+    {
+      "status": 200,
+      "id": "hand",
+      "sha": "e59e27fa659be40c2cd2ff70df4ac6b7be5a8d959dd0b8dbb7f8ed46cc7fff9e",
+      "input_file": "api-01-hand-input.json",
+      "response_file": "api-01-hand-response.json"
+    },
+    {
+      "status": 200,
+      "id": "hand",
+      "sha": "e7806e4d53bdd1b1d6927b544a6aa5a793069838e32f5d766a6760424d8f8575",
+      "input_file": "api-02-hand-input.json",
+      "response_file": "api-02-hand-response.json"
+    },
+    {
+      "status": 200,
+      "id": "hand",
+      "sha": "e59e27fa659be40c2cd2ff70df4ac6b7be5a8d959dd0b8dbb7f8ed46cc7fff9e",
+      "input_file": "api-03-hand-input.json",
+      "response_file": "api-03-hand-response.json"
+    },
+    {
+      "status": 200,
+      "id": "recovery",
+      "sha": "e4b11ebfc8a0a04490b45f11d8d92dd6f14082e1ffd0ffea11292e42d24bc834",
+      "input_file": "api-04-recovery-input.json",
+      "response_file": "api-04-recovery-response.json"
+    },
+    {
+      "status": 200,
+      "id": "balanced",
+      "sha": "aff2fbd288e191de58578781384c2b977743c0e9dab74cea0c3c606b973d9b1b",
+      "input_file": "api-05-balanced-input.json",
+      "response_file": "api-05-balanced-response.json"
+    },
+    {
+      "status": 200,
+      "id": "baffle-empty",
+      "sha": "400e05c6132f159e9b0b4e2a0a35aad8fb35bc91a8f432f22b06d72bacb6aad5",
+      "input_file": "api-06-baffle-empty-input.json",
+      "response_file": "api-06-baffle-empty-response.json"
+    },
+    {
+      "status": 200,
+      "id": "huang",
+      "sha": "afb8c4191f8e7d2997a26d04572b194d63fa07d56544ea31254f7cae4357a767",
+      "input_file": "api-07-huang-input.json",
+      "response_file": "api-07-huang-response.json"
+    },
+    {
+      "status": 200,
+      "id": "hand",
+      "sha": "e59e27fa659be40c2cd2ff70df4ac6b7be5a8d959dd0b8dbb7f8ed46cc7fff9e",
+      "input_file": "api-08-hand-input.json",
+      "response_file": "api-08-hand-response.json"
+    }
+  ],
+  "page_errors": [],
+  "console_errors": [],
+  "external_requests": [],
+  "screenshots": [
+    "edge-s03-concise-full.png",
+    "edge-s05-concise-full.png",
+    "edge-s06-concise-full.png"
+  ],
+  "source_sha256": {
+    "web/index.html": "5d7d2649b2eff16ceafad15005376b903fafe5ba598481d0fc839075257fcef0",
+    "web/styles.css": "70060e8378112ccd55b79cb70b89f6b8bee43b2567085cf208192f6c97c0c23c",
+    "web/app.js": "e0e180b673bebbf2be5b9b04cea62ababb72a9801cdc5121e01fc8149f057094",
+    "web/academy.js": "4e04053a323ba24459b81432b81b3b51712a5c2efd70981c91fc3ff199605638",
+    "web/controls.js": "9047e8b134a0ea4550aec0ee0edb022d7e2235df5782fd4a348e827a3f1b9877",
+    "web/simulation-view.js": "03c3f3356647a4030bf4ee5fe3dce8905f9e8ab5855e30a6df94963866a23aaf",
+    "web/playback.js": "afd3afc2e6b74315b3b316f97c9c77dc351a2d9cf37d5850e6a73fb4761697f5",
+    "web/problem.js": "e2bfdcbf1ce9ff8e6ed9e48cab3416494f3e2e692d0b90223e37e525b366c36e",
+    "web/story.html": "2f58c01387155b7f742b044b7c8dd609ca6fb35fb9fbb7786954120dbaead59b",
+    "web/story/main.js": "8b0e127f7912a64d3ca94602eb7b04b7c66c210d0132f1d65cf97d7f8d59377a",
+    "web/story/copy.js": "f05955ad995cce30e60f777e2a8aa1bab34b3b3aca721d612f640225e65a81e6",
+    "web/story/charts.js": "9687e610ba4c4ff2f752542f82b3cc87a637612876f4370882b2f44d47dad748",
+    "web/story/story.css": "675754aca802c83b033ccb60d036c93f6f6c2264f9e89f938fb3bbfb8cf2dc9f",
+    "model.py": "9e82e4f473de3fcf721d4e1d6666e9c96dc0d9aac408dc80dc8812762778b6de",
+    "solver.py": "b6d810f914b9aa1943b4fc54a9cc463acb2d8ca08e30f4d271a29d4f70709b1e",
+    "verifier.py": "ee80db968a1f872cc558e6f7a613c6a94322a1ffaf8ba9a9029774880b1d305a",
+    "scenarios.py": "60917c7aedafdd324004656ae4edcdff5cdbaf4245cda2cc2437452c511812c0"
+  },
+  "limitations": [
+    "Actual installed Edge renderer in headless mode; screenshots support a separate human visual review.",
+    "Only loopback page requests are permitted. Browser background or operating-system network traffic is not audited.",
+    "Text reduction uses simulation.innerText with hidden tabs and closed details excluded. Browser select innerText can include option labels; the same method is applied before and after."
+  ],
+  "browser_version": "155.0.4283.45",
+  "protected_comparison": {
+    "web/story.html": {
+      "before": "2f58c01387155b7f742b044b7c8dd609ca6fb35fb9fbb7786954120dbaead59b",
+      "after": "2f58c01387155b7f742b044b7c8dd609ca6fb35fb9fbb7786954120dbaead59b",
+      "unchanged": true
+    },
+    "web/story/main.js": {
+      "before": "8b0e127f7912a64d3ca94602eb7b04b7c66c210d0132f1d65cf97d7f8d59377a",
+      "after": "8b0e127f7912a64d3ca94602eb7b04b7c66c210d0132f1d65cf97d7f8d59377a",
+      "unchanged": true
+    },
+    "web/story/copy.js": {
+      "before": "f05955ad995cce30e60f777e2a8aa1bab34b3b3aca721d612f640225e65a81e6",
+      "after": "f05955ad995cce30e60f777e2a8aa1bab34b3b3aca721d612f640225e65a81e6",
+      "unchanged": true
+    },
+    "web/story/charts.js": {
+      "before": "9687e610ba4c4ff2f752542f82b3cc87a637612876f4370882b2f44d47dad748",
+      "after": "9687e610ba4c4ff2f752542f82b3cc87a637612876f4370882b2f44d47dad748",
+      "unchanged": true
+    },
+    "web/story/story.css": {
+      "before": "675754aca802c83b033ccb60d036c93f6f6c2264f9e89f938fb3bbfb8cf2dc9f",
+      "after": "675754aca802c83b033ccb60d036c93f6f6c2264f9e89f938fb3bbfb8cf2dc9f",
+      "unchanged": true
+    },
+    "model.py": {
+      "before": "9e82e4f473de3fcf721d4e1d6666e9c96dc0d9aac408dc80dc8812762778b6de",
+      "after": "9e82e4f473de3fcf721d4e1d6666e9c96dc0d9aac408dc80dc8812762778b6de",
+      "unchanged": true
+    },
+    "solver.py": {
+      "before": "b6d810f914b9aa1943b4fc54a9cc463acb2d8ca08e30f4d271a29d4f70709b1e",
+      "after": "b6d810f914b9aa1943b4fc54a9cc463acb2d8ca08e30f4d271a29d4f70709b1e",
+      "unchanged": true
+    },
+    "verifier.py": {
+      "before": "ee80db968a1f872cc558e6f7a613c6a94322a1ffaf8ba9a9029774880b1d305a",
+      "after": "ee80db968a1f872cc558e6f7a613c6a94322a1ffaf8ba9a9029774880b1d305a",
+      "unchanged": true
+    },
+    "scenarios.py": {
+      "before": "60917c7aedafdd324004656ae4edcdff5cdbaf4245cda2cc2437452c511812c0",
+      "after": "60917c7aedafdd324004656ae4edcdff5cdbaf4245cda2cc2437452c511812c0",
+      "unchanged": true
+    }
+  },
+  "text_reduction": [
+    {
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "before_simulation_words": 969,
+      "after_simulation_words": 417,
+      "reduction_percent": 56.965944272445824,
+      "before_body_words": 1148,
+      "after_body_words": 558
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "before_simulation_words": 962,
+      "after_simulation_words": 417,
+      "reduction_percent": 56.65280665280665,
+      "before_body_words": 1141,
+      "after_body_words": 558
+    }
+  ],
+  "passed": true,
+  "finished_at": "2026-10-19T15:56:42.885Z"
+}

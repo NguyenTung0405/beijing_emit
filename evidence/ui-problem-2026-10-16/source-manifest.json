@@ -1,0 +1,23 @@
+{
+  "__init__.py": "0f47f1b576b4ae299d5537a8ef9fcaa6f3a2ec19457bb8e45002d8eba0e8807d",
+  "audit.py": "9c05a256c1965bedd4f113ba9c632dc45450fd47d1e903baf3f92075b2af0401",
+  "CHAY_WEB.ps1": "1a8b3eeada8eddfff4cb152619b53e1a540752f39f6b03d1c031acb8de341d4c",
+  "docs/UI_BAI_TOAN_2026-10-16.md": "310106f96d6edf5b10744733bdf779722e80aae99d39020fe05a6089e9ccd6ef",
+  "model.py": "9e82e4f473de3fcf721d4e1d6666e9c96dc0d9aac408dc80dc8812762778b6de",
+  "README.md": "b7a94591df7ed5941e72a64a25b49d4163c365fee4840edb2598164859e372b6",
+  "review_audit.py": "771b15812e09dacccc1a5dbee20a265c0f41466cac306ee5e9129826ddde51a0",
+  "scenarios.py": "60917c7aedafdd324004656ae4edcdff5cdbaf4245cda2cc2437452c511812c0",
+  "server.py": "0b35dec3b716816b6d90e000376aac5ac945d9a9687400b08ee245cdbccf4747",
+  "solver.py": "b6d810f914b9aa1943b4fc54a9cc463acb2d8ca08e30f4d271a29d4f70709b1e",
+  "tests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "tests/test_api.py": "4518839a297747a7ee8132cd6b835c409a7b0c97b9d71469c9438c7494c0fb2c",
+  "tests/test_precision.py": "3117864074a242f9a4846f9ea49fe5bbbe182b8b4d9bf0dc4205e663b6a62511",
+  "tests/test_problem_view.py": "7168f03ed0d0b3b32ba119a3d329f47d3f03e9476e8dd620c615648c920f975e",
+  "tests/test_research.py": "06f85cb18e5b0843244f0d9b38c87bc35aae2258e4bfceb3b695bf9e13d5bff6",
+  "tests/test_web_structure.py": "958a9d06a13141d4d7677110fee955b9f8713d873a939eb2022a2fd2a90c7ab1",
+  "verifier.py": "ee80db968a1f872cc558e6f7a613c6a94322a1ffaf8ba9a9029774880b1d305a",
+  "web/app.js": "97c0109e82711e0e406c8c93f6ee477dc6e9e32784d7f2cdabd1af868879b13f",
+  "web/index.html": "cbe83551152a190499c7ecd72b5b1f7e2765ef326cd82a2575cd34ab2c09cd72",
+  "web/problem.js": "e2bfdcbf1ce9ff8e6ed9e48cab3416494f3e2e692d0b90223e37e525b366c36e",
+  "web/styles.css": "8a3ba9dbea44842c38bf1dd0b51201857149e77fc7ac636353a3acde386a5b7f"
+}

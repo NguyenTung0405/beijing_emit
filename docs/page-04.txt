@@ -1,0 +1,196 @@
+Planned
+number of flights
+Actual
+Need flow control number of flights
+20 6 Capacity
+6 6
+16 12
+4
+12 6 9
+8 14 14 16 16 16 17 5 12
+10 10 9 Balance time
+4 6 6
+0
+18:00 19:00 20:00 21:00 22:00 23:00 24:00
+Imbalance periods Recovery periods
+and the following constraints:
+(1) 'eflightsarenotallowedtotakeoffinadvance,that
+is, ti >ti
+c e
+(2) 'e maximum allowed number of flights across
+COR is recovered to a normal level Ki once the
+i n
+convection weather is over
+(3) 'e maximum allowed number of flights across a
+corridor in one time period under convection
+weatherconditionscannotexceedthecorresponding
+normal level, that is, Ki,j<Ki
+w n
+We try to generate an optimal E-MIT strategy to
+control the air traffic flows from different corridors that
+enter into a sector whose capacity is decreased from the
+normal operation capacity due to the convective weather.
+And, the E-MIT strategy generally includes two restric-
+tions on flights:
+(1) 'e maximum allowed number of flights across a
+corridor COR in a time period TP , i.e., Ki,j
+i j w
+(2) the minimal time interval
+ti,j
+between every two
+int
+adjacentflightsacrossthesamecorridorCOR inone
+i
+time period TP
+j
+'us,thetotalflightdelaycostandairtrafficcontrolload
+are minimized.
+Figure2givesanexampleoftheE-MITcontrolstrategyfor
+asectorinonehour,whereC1 is31flights/h,andthemaximum
+w
+allowed number of flights for each corridor in one hour is 8
+flights/h, 8flights/h, 12 flights/h, and 3 flights/h, respectively.
+However,oncethemaximumallowednumberofflights
+Ki,j ofcorridorCOR intimeperiodTP isdetermined,the
+w i j
+minimal time interval
+ti,j
+can be calculated as follows:
+int
+τ
+ti,j �max􏼨􏼦 􏼧,ti,j 􏼩, i∈[1,NC], j∈[1,T],
+int Ki,j∗2 sep
+w
+(5)
+whereτisthedurationtimeofatimeperiodTP
+andti,j
+is
+j sep
+the minimal separation time between aircraft i and j to
+ensuresafety,whichcanbecalculatedaccordingtoTable2.
+InTable2,threetypesofaircraft,small,large,andheavy,are
+considered [27]. For example, if a heavy aircraft follows a
+largeaircraft,thentheirminimalseparationtimemustbeat
+least 61 seconds.
+ROC
+fo
+yticapaC
+1
+4
+Time
+Figure 1: An example of calculating the recovery time T1 for
+rec
+COR .
+1
+MathematicalProblemsinEngineering
+'us, the E-MIT strategy generation problem is to
+determine Ki,j of corridor COR in time period TP ,
+w i j
+i�1,...,NC, j�1,...,T.
+LetCosti bethetotaldelaycostofcorridorCOR when
+i
+Ki,j ofall timeperiodsare determinedsimultaneously,and
+w
+letLibetheairtrafficcontrolloadofcorridorCOR,whichis
+i
+used to approximate the strategy stability. 'erefore, the
+strategygenerationproblemcanbeformulatedasaresource
+allocation problem as follows:
+NC
+minimize􏽘􏼐α·Cost k+β·Lk􏼑, (6)
+k�1
+subject to
+NC
+􏽘Ki,j �Cj, ∀j∈􏼂1,T 􏼃,
+w w imb
+i�1
+(7)
+Ki,j <Ki, ∀i∈[1,NC],j∈􏼂1,T 􏼃,
+w n imb
+whereαandβcanmaketrade-offbetweenthecontributing
+factors.
+'e first sets of constraints define a limited capacity
+resourceineachtimeperiodTP forsector,andthesecond j
+sets of constraints show the limited value of the maximum
+allowednumberofflightsforeachcorridorCOR inatime
+i
+period TP .
+j
+Toexplainthestrategygenerationproblemmoreclearly,
+an example is given in Figure 3, where the sector has four
+corridors, and the sector capacities of three time periods
+underconvectionweatherareC1,C2,andC3,respectively.
+w w w
+'e strategy generation problem is to determine the values
+of Ki,t, i�1,...,4, t�1,...,3, under the constraints that
+w
+􏽐4 Ki,j �Cj, ∀j∈[1,3]suchthatthetotaldelaycostand
+i�1 w w
+air traffic control load are minimized. Unfortunately, the
+delay cost Costi and air traffic control load Li of corridor
+COR canbecalculated(discussedinthenextsection)onlyif
+i
+the values of Ki,1, Ki,2, and Ki,3 are given simultaneously.
+w w w
+'erefore,itisverydifficulttodirectlysolvethisresource
+allocationproblemsinceKi,j,i�1,...,NC,j�1,...,T ,
+w imb
+cannot be determined simultaneously. And, in this work, a
+three-phase method is proposed to generate the E-MIT
+strategy.
+3.Computation of Objection Function
+3.1.ComputationofDelayCost. OncetheE-MITstrategyis
+generated,itwillbefeedbacktothecollaborativedecision-
+makingsystemoflocalairportandregeneratethecalculated
+time of takeoff (CTOT) for flights such thatthe number of
+flights across a corridor in a time period and the minimal
+timeintervalbetweeneverytwoadjacentflightscouldmeet
+the constraints of E-MIT strategy.
+Here, we take a corridor, for example, as shown in
+Figure 3, given the maximum allowed number of flights
+across COR in one time period under convection weather 1
+conditions, that is, K1,1, K1,2, and K1,3, and the CTOT of
+w w w
+flight fi, ti, can be calculated via the ration-by-schedule
+c
+algorithm [28], which is based on the first-scheduled-first-
+served principle. 'e main steps are listed as follows:
+2629,
+2019,
+1,
+Downloaded
+from
+https://onlinelibrary.wiley.com/doi/10.1155/2019/6059608
+by
+Readcube
+(Labtiva
+Inc.),
+Wiley
+Online
+Library
+on
+[10/09/2026].
+See
+the
+Terms
+and
+Conditions
+(https://onlinelibrary.wiley.com/terms-and-conditions)
+on
+Wiley
+Online
+Library
+for
+rules
+of
+use;
+OA
+articles
+are
+governed
+by
+the
+applicable
+Creative
+Commons
+License

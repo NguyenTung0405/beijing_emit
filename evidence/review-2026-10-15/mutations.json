@@ -1,0 +1,2223 @@
+{
+  "legacy_source_sha256": "c1835a76b611bd3c28e1a527593b120461b2e9401d1d7d8bfdabcf72787db504",
+  "float_cases": [
+    {
+      "field": "metrics.cost",
+      "size": "0.1",
+      "sign": -1,
+      "original": 930942.2646475257,
+      "mutated": 930942.1646475258,
+      "method": "E-MIT",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Chỉ tiêu (6), (12), (15)"
+      ]
+    },
+    {
+      "field": "metrics.cost",
+      "size": "0.1",
+      "sign": 1,
+      "original": 930942.2646475257,
+      "mutated": 930942.3646475257,
+      "method": "E-MIT",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Chỉ tiêu (6), (12), (15)"
+      ]
+    },
+    {
+      "field": "metrics.cost",
+      "size": "0.001",
+      "sign": -1,
+      "original": 930942.2646475257,
+      "mutated": 930942.2636475257,
+      "method": "E-MIT",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Chỉ tiêu (6), (12), (15)"
+      ]
+    },
+    {
+      "field": "metrics.cost",
+      "size": "0.001",
+      "sign": 1,
+      "original": 930942.2646475257,
+      "mutated": 930942.2656475258,
+      "method": "E-MIT",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Chỉ tiêu (6), (12), (15)"
+      ]
+    },
+    {
+      "field": "metrics.cost",
+      "size": "1e-05",
+      "sign": -1,
+      "original": 930942.2646475257,
+      "mutated": 930942.2646375258,
+      "method": "E-MIT",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Chỉ tiêu (6), (12), (15)"
+      ]
+    },
+    {
+      "field": "metrics.cost",
+      "size": "1e-05",
+      "sign": 1,
+      "original": 930942.2646475257,
+      "mutated": 930942.2646575257,
+      "method": "E-MIT",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Chỉ tiêu (6), (12), (15)"
+      ]
+    },
+    {
+      "field": "metrics.cost",
+      "size": "1e-09",
+      "sign": -1,
+      "original": 930942.2646475257,
+      "mutated": 930942.2646475247,
+      "method": "E-MIT",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Chỉ tiêu (6), (12), (15)"
+      ]
+    },
+    {
+      "field": "metrics.cost",
+      "size": "1e-09",
+      "sign": 1,
+      "original": 930942.2646475257,
+      "mutated": 930942.2646475268,
+      "method": "E-MIT",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Chỉ tiêu (6), (12), (15)"
+      ]
+    },
+    {
+      "field": "metrics.cost",
+      "size": "one_ulp",
+      "sign": -1,
+      "original": 930942.2646475257,
+      "mutated": 930942.2646475256,
+      "method": "E-MIT",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Chỉ tiêu (6), (12), (15)"
+      ]
+    },
+    {
+      "field": "metrics.cost",
+      "size": "one_ulp",
+      "sign": 1,
+      "original": 930942.2646475257,
+      "mutated": 930942.2646475259,
+      "method": "E-MIT",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Chỉ tiêu (6), (12), (15)"
+      ]
+    },
+    {
+      "field": "metrics.td",
+      "size": "0.1",
+      "sign": -1,
+      "original": 7339.25,
+      "mutated": 7339.15,
+      "method": "E-MIT",
+      "legacy_detected": true,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Chỉ tiêu (6), (12), (15)"
+      ]
+    },
+    {
+      "field": "metrics.td",
+      "size": "0.1",
+      "sign": 1,
+      "original": 7339.25,
+      "mutated": 7339.35,
+      "method": "E-MIT",
+      "legacy_detected": true,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Chỉ tiêu (6), (12), (15)"
+      ]
+    },
+    {
+      "field": "metrics.td",
+      "size": "0.001",
+      "sign": -1,
+      "original": 7339.25,
+      "mutated": 7339.249,
+      "method": "E-MIT",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Chỉ tiêu (6), (12), (15)"
+      ]
+    },
+    {
+      "field": "metrics.td",
+      "size": "0.001",
+      "sign": 1,
+      "original": 7339.25,
+      "mutated": 7339.251,
+      "method": "E-MIT",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Chỉ tiêu (6), (12), (15)"
+      ]
+    },
+    {
+      "field": "metrics.td",
+      "size": "1e-05",
+      "sign": -1,
+      "original": 7339.25,
+      "mutated": 7339.24999,
+      "method": "E-MIT",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Chỉ tiêu (6), (12), (15)"
+      ]
+    },
+    {
+      "field": "metrics.td",
+      "size": "1e-05",
+      "sign": 1,
+      "original": 7339.25,
+      "mutated": 7339.25001,
+      "method": "E-MIT",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Chỉ tiêu (6), (12), (15)"
+      ]
+    },
+    {
+      "field": "metrics.td",
+      "size": "1e-09",
+      "sign": -1,
+      "original": 7339.25,
+      "mutated": 7339.249999999,
+      "method": "E-MIT",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Chỉ tiêu (6), (12), (15)"
+      ]
+    },
+    {
+      "field": "metrics.td",
+      "size": "1e-09",
+      "sign": 1,
+      "original": 7339.25,
+      "mutated": 7339.250000001,
+      "method": "E-MIT",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Chỉ tiêu (6), (12), (15)"
+      ]
+    },
+    {
+      "field": "metrics.td",
+      "size": "one_ulp",
+      "sign": -1,
+      "original": 7339.25,
+      "mutated": 7339.249999999999,
+      "method": "E-MIT",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Chỉ tiêu (6), (12), (15)"
+      ]
+    },
+    {
+      "field": "metrics.td",
+      "size": "one_ulp",
+      "sign": 1,
+      "original": 7339.25,
+      "mutated": 7339.250000000001,
+      "method": "E-MIT",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Chỉ tiêu (6), (12), (15)"
+      ]
+    },
+    {
+      "field": "metrics.objective",
+      "size": "0.1",
+      "sign": -1,
+      "original": 931224.2646475257,
+      "mutated": 931224.1646475258,
+      "method": "E-MIT",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Chỉ tiêu (6), (12), (15)"
+      ]
+    },
+    {
+      "field": "metrics.objective",
+      "size": "0.1",
+      "sign": 1,
+      "original": 931224.2646475257,
+      "mutated": 931224.3646475257,
+      "method": "E-MIT",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Chỉ tiêu (6), (12), (15)"
+      ]
+    },
+    {
+      "field": "metrics.objective",
+      "size": "0.001",
+      "sign": -1,
+      "original": 931224.2646475257,
+      "mutated": 931224.2636475257,
+      "method": "E-MIT",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Chỉ tiêu (6), (12), (15)"
+      ]
+    },
+    {
+      "field": "metrics.objective",
+      "size": "0.001",
+      "sign": 1,
+      "original": 931224.2646475257,
+      "mutated": 931224.2656475258,
+      "method": "E-MIT",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Chỉ tiêu (6), (12), (15)"
+      ]
+    },
+    {
+      "field": "metrics.objective",
+      "size": "1e-05",
+      "sign": -1,
+      "original": 931224.2646475257,
+      "mutated": 931224.2646375258,
+      "method": "E-MIT",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Chỉ tiêu (6), (12), (15)"
+      ]
+    },
+    {
+      "field": "metrics.objective",
+      "size": "1e-05",
+      "sign": 1,
+      "original": 931224.2646475257,
+      "mutated": 931224.2646575257,
+      "method": "E-MIT",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Chỉ tiêu (6), (12), (15)"
+      ]
+    },
+    {
+      "field": "metrics.objective",
+      "size": "1e-09",
+      "sign": -1,
+      "original": 931224.2646475257,
+      "mutated": 931224.2646475247,
+      "method": "E-MIT",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Chỉ tiêu (6), (12), (15)"
+      ]
+    },
+    {
+      "field": "metrics.objective",
+      "size": "1e-09",
+      "sign": 1,
+      "original": 931224.2646475257,
+      "mutated": 931224.2646475268,
+      "method": "E-MIT",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Chỉ tiêu (6), (12), (15)"
+      ]
+    },
+    {
+      "field": "metrics.objective",
+      "size": "one_ulp",
+      "sign": -1,
+      "original": 931224.2646475257,
+      "mutated": 931224.2646475256,
+      "method": "E-MIT",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Chỉ tiêu (6), (12), (15)"
+      ]
+    },
+    {
+      "field": "metrics.objective",
+      "size": "one_ulp",
+      "sign": 1,
+      "original": 931224.2646475257,
+      "mutated": 931224.2646475259,
+      "method": "E-MIT",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Chỉ tiêu (6), (12), (15)"
+      ]
+    },
+    {
+      "field": "flight.ctot",
+      "size": "0.1",
+      "sign": -1,
+      "original": 352.0,
+      "mutated": 351.9,
+      "method": "E-MIT",
+      "legacy_detected": true,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "CTOT / RBS / slot (8)"
+      ]
+    },
+    {
+      "field": "flight.ctot",
+      "size": "0.1",
+      "sign": 1,
+      "original": 352.0,
+      "mutated": 352.1,
+      "method": "E-MIT",
+      "legacy_detected": true,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "CTOT / RBS / slot (8)"
+      ]
+    },
+    {
+      "field": "flight.ctot",
+      "size": "0.001",
+      "sign": -1,
+      "original": 352.0,
+      "mutated": 351.999,
+      "method": "E-MIT",
+      "legacy_detected": true,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "CTOT / RBS / slot (8)"
+      ]
+    },
+    {
+      "field": "flight.ctot",
+      "size": "0.001",
+      "sign": 1,
+      "original": 352.0,
+      "mutated": 352.001,
+      "method": "E-MIT",
+      "legacy_detected": true,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "CTOT / RBS / slot (8)"
+      ]
+    },
+    {
+      "field": "flight.ctot",
+      "size": "1e-05",
+      "sign": -1,
+      "original": 352.0,
+      "mutated": 351.99999,
+      "method": "E-MIT",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "CTOT / RBS / slot (8)"
+      ]
+    },
+    {
+      "field": "flight.ctot",
+      "size": "1e-05",
+      "sign": 1,
+      "original": 352.0,
+      "mutated": 352.00001,
+      "method": "E-MIT",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "CTOT / RBS / slot (8)"
+      ]
+    },
+    {
+      "field": "flight.ctot",
+      "size": "1e-09",
+      "sign": -1,
+      "original": 352.0,
+      "mutated": 351.999999999,
+      "method": "E-MIT",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "CTOT / RBS / slot (8)"
+      ]
+    },
+    {
+      "field": "flight.ctot",
+      "size": "1e-09",
+      "sign": 1,
+      "original": 352.0,
+      "mutated": 352.000000001,
+      "method": "E-MIT",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "CTOT / RBS / slot (8)"
+      ]
+    },
+    {
+      "field": "flight.ctot",
+      "size": "one_ulp",
+      "sign": -1,
+      "original": 352.0,
+      "mutated": 351.99999999999994,
+      "method": "E-MIT",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "CTOT / RBS / slot (8)"
+      ]
+    },
+    {
+      "field": "flight.ctot",
+      "size": "one_ulp",
+      "sign": 1,
+      "original": 352.0,
+      "mutated": 352.00000000000006,
+      "method": "E-MIT",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "CTOT / RBS / slot (8)"
+      ]
+    },
+    {
+      "field": "flight.cost",
+      "size": "0.1",
+      "sign": -1,
+      "original": 455.56666666666666,
+      "mutated": 455.46666666666664,
+      "method": "E-MIT",
+      "legacy_detected": true,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Delay / đơn vị / chi phí (9–11)"
+      ]
+    },
+    {
+      "field": "flight.cost",
+      "size": "0.1",
+      "sign": 1,
+      "original": 455.56666666666666,
+      "mutated": 455.6666666666667,
+      "method": "E-MIT",
+      "legacy_detected": true,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Delay / đơn vị / chi phí (9–11)"
+      ]
+    },
+    {
+      "field": "flight.cost",
+      "size": "0.001",
+      "sign": -1,
+      "original": 455.56666666666666,
+      "mutated": 455.5656666666667,
+      "method": "E-MIT",
+      "legacy_detected": true,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Delay / đơn vị / chi phí (9–11)"
+      ]
+    },
+    {
+      "field": "flight.cost",
+      "size": "0.001",
+      "sign": 1,
+      "original": 455.56666666666666,
+      "mutated": 455.56766666666664,
+      "method": "E-MIT",
+      "legacy_detected": true,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Delay / đơn vị / chi phí (9–11)"
+      ]
+    },
+    {
+      "field": "flight.cost",
+      "size": "1e-05",
+      "sign": -1,
+      "original": 455.56666666666666,
+      "mutated": 455.5666566666667,
+      "method": "E-MIT",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Delay / đơn vị / chi phí (9–11)"
+      ]
+    },
+    {
+      "field": "flight.cost",
+      "size": "1e-05",
+      "sign": 1,
+      "original": 455.56666666666666,
+      "mutated": 455.56667666666664,
+      "method": "E-MIT",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Delay / đơn vị / chi phí (9–11)"
+      ]
+    },
+    {
+      "field": "flight.cost",
+      "size": "1e-09",
+      "sign": -1,
+      "original": 455.56666666666666,
+      "mutated": 455.5666666656667,
+      "method": "E-MIT",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Delay / đơn vị / chi phí (9–11)"
+      ]
+    },
+    {
+      "field": "flight.cost",
+      "size": "1e-09",
+      "sign": 1,
+      "original": 455.56666666666666,
+      "mutated": 455.56666666766665,
+      "method": "E-MIT",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Delay / đơn vị / chi phí (9–11)"
+      ]
+    },
+    {
+      "field": "flight.cost",
+      "size": "one_ulp",
+      "sign": -1,
+      "original": 455.56666666666666,
+      "mutated": 455.5666666666666,
+      "method": "E-MIT",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Delay / đơn vị / chi phí (9–11)"
+      ]
+    },
+    {
+      "field": "flight.cost",
+      "size": "one_ulp",
+      "sign": 1,
+      "original": 455.56666666666666,
+      "mutated": 455.5666666666667,
+      "method": "E-MIT",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Delay / đơn vị / chi phí (9–11)"
+      ]
+    },
+    {
+      "field": "metrics.cost",
+      "size": "0.1",
+      "sign": -1,
+      "original": 940406.2676847662,
+      "mutated": 940406.1676847662,
+      "method": "Rate-based",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Chỉ tiêu (6), (12), (15)"
+      ]
+    },
+    {
+      "field": "metrics.cost",
+      "size": "0.1",
+      "sign": 1,
+      "original": 940406.2676847662,
+      "mutated": 940406.3676847662,
+      "method": "Rate-based",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Chỉ tiêu (6), (12), (15)"
+      ]
+    },
+    {
+      "field": "metrics.cost",
+      "size": "0.001",
+      "sign": -1,
+      "original": 940406.2676847662,
+      "mutated": 940406.2666847662,
+      "method": "Rate-based",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Chỉ tiêu (6), (12), (15)"
+      ]
+    },
+    {
+      "field": "metrics.cost",
+      "size": "0.001",
+      "sign": 1,
+      "original": 940406.2676847662,
+      "mutated": 940406.2686847663,
+      "method": "Rate-based",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Chỉ tiêu (6), (12), (15)"
+      ]
+    },
+    {
+      "field": "metrics.cost",
+      "size": "1e-05",
+      "sign": -1,
+      "original": 940406.2676847662,
+      "mutated": 940406.2676747662,
+      "method": "Rate-based",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Chỉ tiêu (6), (12), (15)"
+      ]
+    },
+    {
+      "field": "metrics.cost",
+      "size": "1e-05",
+      "sign": 1,
+      "original": 940406.2676847662,
+      "mutated": 940406.2676947662,
+      "method": "Rate-based",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Chỉ tiêu (6), (12), (15)"
+      ]
+    },
+    {
+      "field": "metrics.cost",
+      "size": "1e-09",
+      "sign": -1,
+      "original": 940406.2676847662,
+      "mutated": 940406.2676847652,
+      "method": "Rate-based",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Chỉ tiêu (6), (12), (15)"
+      ]
+    },
+    {
+      "field": "metrics.cost",
+      "size": "1e-09",
+      "sign": 1,
+      "original": 940406.2676847662,
+      "mutated": 940406.2676847673,
+      "method": "Rate-based",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Chỉ tiêu (6), (12), (15)"
+      ]
+    },
+    {
+      "field": "metrics.cost",
+      "size": "one_ulp",
+      "sign": -1,
+      "original": 940406.2676847662,
+      "mutated": 940406.2676847661,
+      "method": "Rate-based",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Chỉ tiêu (6), (12), (15)"
+      ]
+    },
+    {
+      "field": "metrics.cost",
+      "size": "one_ulp",
+      "sign": 1,
+      "original": 940406.2676847662,
+      "mutated": 940406.2676847663,
+      "method": "Rate-based",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Chỉ tiêu (6), (12), (15)"
+      ]
+    },
+    {
+      "field": "metrics.td",
+      "size": "0.1",
+      "sign": -1,
+      "original": 7376.5,
+      "mutated": 7376.4,
+      "method": "Rate-based",
+      "legacy_detected": true,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Chỉ tiêu (6), (12), (15)"
+      ]
+    },
+    {
+      "field": "metrics.td",
+      "size": "0.1",
+      "sign": 1,
+      "original": 7376.5,
+      "mutated": 7376.6,
+      "method": "Rate-based",
+      "legacy_detected": true,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Chỉ tiêu (6), (12), (15)"
+      ]
+    },
+    {
+      "field": "metrics.td",
+      "size": "0.001",
+      "sign": -1,
+      "original": 7376.5,
+      "mutated": 7376.499,
+      "method": "Rate-based",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Chỉ tiêu (6), (12), (15)"
+      ]
+    },
+    {
+      "field": "metrics.td",
+      "size": "0.001",
+      "sign": 1,
+      "original": 7376.5,
+      "mutated": 7376.501,
+      "method": "Rate-based",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Chỉ tiêu (6), (12), (15)"
+      ]
+    },
+    {
+      "field": "metrics.td",
+      "size": "1e-05",
+      "sign": -1,
+      "original": 7376.5,
+      "mutated": 7376.49999,
+      "method": "Rate-based",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Chỉ tiêu (6), (12), (15)"
+      ]
+    },
+    {
+      "field": "metrics.td",
+      "size": "1e-05",
+      "sign": 1,
+      "original": 7376.5,
+      "mutated": 7376.50001,
+      "method": "Rate-based",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Chỉ tiêu (6), (12), (15)"
+      ]
+    },
+    {
+      "field": "metrics.td",
+      "size": "1e-09",
+      "sign": -1,
+      "original": 7376.5,
+      "mutated": 7376.499999999,
+      "method": "Rate-based",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Chỉ tiêu (6), (12), (15)"
+      ]
+    },
+    {
+      "field": "metrics.td",
+      "size": "1e-09",
+      "sign": 1,
+      "original": 7376.5,
+      "mutated": 7376.500000001,
+      "method": "Rate-based",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Chỉ tiêu (6), (12), (15)"
+      ]
+    },
+    {
+      "field": "metrics.td",
+      "size": "one_ulp",
+      "sign": -1,
+      "original": 7376.5,
+      "mutated": 7376.499999999999,
+      "method": "Rate-based",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Chỉ tiêu (6), (12), (15)"
+      ]
+    },
+    {
+      "field": "metrics.td",
+      "size": "one_ulp",
+      "sign": 1,
+      "original": 7376.5,
+      "mutated": 7376.500000000001,
+      "method": "Rate-based",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Chỉ tiêu (6), (12), (15)"
+      ]
+    },
+    {
+      "field": "metrics.objective",
+      "size": "0.1",
+      "sign": -1,
+      "original": 940524.2676847662,
+      "mutated": 940524.1676847662,
+      "method": "Rate-based",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Chỉ tiêu (6), (12), (15)"
+      ]
+    },
+    {
+      "field": "metrics.objective",
+      "size": "0.1",
+      "sign": 1,
+      "original": 940524.2676847662,
+      "mutated": 940524.3676847662,
+      "method": "Rate-based",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Chỉ tiêu (6), (12), (15)"
+      ]
+    },
+    {
+      "field": "metrics.objective",
+      "size": "0.001",
+      "sign": -1,
+      "original": 940524.2676847662,
+      "mutated": 940524.2666847662,
+      "method": "Rate-based",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Chỉ tiêu (6), (12), (15)"
+      ]
+    },
+    {
+      "field": "metrics.objective",
+      "size": "0.001",
+      "sign": 1,
+      "original": 940524.2676847662,
+      "mutated": 940524.2686847663,
+      "method": "Rate-based",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Chỉ tiêu (6), (12), (15)"
+      ]
+    },
+    {
+      "field": "metrics.objective",
+      "size": "1e-05",
+      "sign": -1,
+      "original": 940524.2676847662,
+      "mutated": 940524.2676747662,
+      "method": "Rate-based",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Chỉ tiêu (6), (12), (15)"
+      ]
+    },
+    {
+      "field": "metrics.objective",
+      "size": "1e-05",
+      "sign": 1,
+      "original": 940524.2676847662,
+      "mutated": 940524.2676947662,
+      "method": "Rate-based",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Chỉ tiêu (6), (12), (15)"
+      ]
+    },
+    {
+      "field": "metrics.objective",
+      "size": "1e-09",
+      "sign": -1,
+      "original": 940524.2676847662,
+      "mutated": 940524.2676847652,
+      "method": "Rate-based",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Chỉ tiêu (6), (12), (15)"
+      ]
+    },
+    {
+      "field": "metrics.objective",
+      "size": "1e-09",
+      "sign": 1,
+      "original": 940524.2676847662,
+      "mutated": 940524.2676847673,
+      "method": "Rate-based",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Chỉ tiêu (6), (12), (15)"
+      ]
+    },
+    {
+      "field": "metrics.objective",
+      "size": "one_ulp",
+      "sign": -1,
+      "original": 940524.2676847662,
+      "mutated": 940524.2676847661,
+      "method": "Rate-based",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Chỉ tiêu (6), (12), (15)"
+      ]
+    },
+    {
+      "field": "metrics.objective",
+      "size": "one_ulp",
+      "sign": 1,
+      "original": 940524.2676847662,
+      "mutated": 940524.2676847663,
+      "method": "Rate-based",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Chỉ tiêu (6), (12), (15)"
+      ]
+    },
+    {
+      "field": "flight.ctot",
+      "size": "0.1",
+      "sign": -1,
+      "original": 352.0,
+      "mutated": 351.9,
+      "method": "Rate-based",
+      "legacy_detected": true,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "CTOT / RBS / slot (8)"
+      ]
+    },
+    {
+      "field": "flight.ctot",
+      "size": "0.1",
+      "sign": 1,
+      "original": 352.0,
+      "mutated": 352.1,
+      "method": "Rate-based",
+      "legacy_detected": true,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "CTOT / RBS / slot (8)"
+      ]
+    },
+    {
+      "field": "flight.ctot",
+      "size": "0.001",
+      "sign": -1,
+      "original": 352.0,
+      "mutated": 351.999,
+      "method": "Rate-based",
+      "legacy_detected": true,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "CTOT / RBS / slot (8)"
+      ]
+    },
+    {
+      "field": "flight.ctot",
+      "size": "0.001",
+      "sign": 1,
+      "original": 352.0,
+      "mutated": 352.001,
+      "method": "Rate-based",
+      "legacy_detected": true,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "CTOT / RBS / slot (8)"
+      ]
+    },
+    {
+      "field": "flight.ctot",
+      "size": "1e-05",
+      "sign": -1,
+      "original": 352.0,
+      "mutated": 351.99999,
+      "method": "Rate-based",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "CTOT / RBS / slot (8)"
+      ]
+    },
+    {
+      "field": "flight.ctot",
+      "size": "1e-05",
+      "sign": 1,
+      "original": 352.0,
+      "mutated": 352.00001,
+      "method": "Rate-based",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "CTOT / RBS / slot (8)"
+      ]
+    },
+    {
+      "field": "flight.ctot",
+      "size": "1e-09",
+      "sign": -1,
+      "original": 352.0,
+      "mutated": 351.999999999,
+      "method": "Rate-based",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "CTOT / RBS / slot (8)"
+      ]
+    },
+    {
+      "field": "flight.ctot",
+      "size": "1e-09",
+      "sign": 1,
+      "original": 352.0,
+      "mutated": 352.000000001,
+      "method": "Rate-based",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "CTOT / RBS / slot (8)"
+      ]
+    },
+    {
+      "field": "flight.ctot",
+      "size": "one_ulp",
+      "sign": -1,
+      "original": 352.0,
+      "mutated": 351.99999999999994,
+      "method": "Rate-based",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "CTOT / RBS / slot (8)"
+      ]
+    },
+    {
+      "field": "flight.ctot",
+      "size": "one_ulp",
+      "sign": 1,
+      "original": 352.0,
+      "mutated": 352.00000000000006,
+      "method": "Rate-based",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "CTOT / RBS / slot (8)"
+      ]
+    },
+    {
+      "field": "flight.cost",
+      "size": "0.1",
+      "sign": -1,
+      "original": 455.56666666666666,
+      "mutated": 455.46666666666664,
+      "method": "Rate-based",
+      "legacy_detected": true,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Delay / đơn vị / chi phí (9–11)"
+      ]
+    },
+    {
+      "field": "flight.cost",
+      "size": "0.1",
+      "sign": 1,
+      "original": 455.56666666666666,
+      "mutated": 455.6666666666667,
+      "method": "Rate-based",
+      "legacy_detected": true,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Delay / đơn vị / chi phí (9–11)"
+      ]
+    },
+    {
+      "field": "flight.cost",
+      "size": "0.001",
+      "sign": -1,
+      "original": 455.56666666666666,
+      "mutated": 455.5656666666667,
+      "method": "Rate-based",
+      "legacy_detected": true,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Delay / đơn vị / chi phí (9–11)"
+      ]
+    },
+    {
+      "field": "flight.cost",
+      "size": "0.001",
+      "sign": 1,
+      "original": 455.56666666666666,
+      "mutated": 455.56766666666664,
+      "method": "Rate-based",
+      "legacy_detected": true,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Delay / đơn vị / chi phí (9–11)"
+      ]
+    },
+    {
+      "field": "flight.cost",
+      "size": "1e-05",
+      "sign": -1,
+      "original": 455.56666666666666,
+      "mutated": 455.5666566666667,
+      "method": "Rate-based",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Delay / đơn vị / chi phí (9–11)"
+      ]
+    },
+    {
+      "field": "flight.cost",
+      "size": "1e-05",
+      "sign": 1,
+      "original": 455.56666666666666,
+      "mutated": 455.56667666666664,
+      "method": "Rate-based",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Delay / đơn vị / chi phí (9–11)"
+      ]
+    },
+    {
+      "field": "flight.cost",
+      "size": "1e-09",
+      "sign": -1,
+      "original": 455.56666666666666,
+      "mutated": 455.5666666656667,
+      "method": "Rate-based",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Delay / đơn vị / chi phí (9–11)"
+      ]
+    },
+    {
+      "field": "flight.cost",
+      "size": "1e-09",
+      "sign": 1,
+      "original": 455.56666666666666,
+      "mutated": 455.56666666766665,
+      "method": "Rate-based",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Delay / đơn vị / chi phí (9–11)"
+      ]
+    },
+    {
+      "field": "flight.cost",
+      "size": "one_ulp",
+      "sign": -1,
+      "original": 455.56666666666666,
+      "mutated": 455.5666666666666,
+      "method": "Rate-based",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Delay / đơn vị / chi phí (9–11)"
+      ]
+    },
+    {
+      "field": "flight.cost",
+      "size": "one_ulp",
+      "sign": 1,
+      "original": 455.56666666666666,
+      "mutated": 455.5666666666667,
+      "method": "Rate-based",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Delay / đơn vị / chi phí (9–11)"
+      ]
+    },
+    {
+      "field": "metrics.cost",
+      "size": "0.1",
+      "sign": -1,
+      "original": 940485.7670895281,
+      "mutated": 940485.6670895282,
+      "method": "Need-based",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Chỉ tiêu (6), (12), (15)"
+      ]
+    },
+    {
+      "field": "metrics.cost",
+      "size": "0.1",
+      "sign": 1,
+      "original": 940485.7670895281,
+      "mutated": 940485.8670895281,
+      "method": "Need-based",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Chỉ tiêu (6), (12), (15)"
+      ]
+    },
+    {
+      "field": "metrics.cost",
+      "size": "0.001",
+      "sign": -1,
+      "original": 940485.7670895281,
+      "mutated": 940485.7660895281,
+      "method": "Need-based",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Chỉ tiêu (6), (12), (15)"
+      ]
+    },
+    {
+      "field": "metrics.cost",
+      "size": "0.001",
+      "sign": 1,
+      "original": 940485.7670895281,
+      "mutated": 940485.7680895282,
+      "method": "Need-based",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Chỉ tiêu (6), (12), (15)"
+      ]
+    },
+    {
+      "field": "metrics.cost",
+      "size": "1e-05",
+      "sign": -1,
+      "original": 940485.7670895281,
+      "mutated": 940485.7670795282,
+      "method": "Need-based",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Chỉ tiêu (6), (12), (15)"
+      ]
+    },
+    {
+      "field": "metrics.cost",
+      "size": "1e-05",
+      "sign": 1,
+      "original": 940485.7670895281,
+      "mutated": 940485.7670995281,
+      "method": "Need-based",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Chỉ tiêu (6), (12), (15)"
+      ]
+    },
+    {
+      "field": "metrics.cost",
+      "size": "1e-09",
+      "sign": -1,
+      "original": 940485.7670895281,
+      "mutated": 940485.7670895271,
+      "method": "Need-based",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Chỉ tiêu (6), (12), (15)"
+      ]
+    },
+    {
+      "field": "metrics.cost",
+      "size": "1e-09",
+      "sign": 1,
+      "original": 940485.7670895281,
+      "mutated": 940485.7670895292,
+      "method": "Need-based",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Chỉ tiêu (6), (12), (15)"
+      ]
+    },
+    {
+      "field": "metrics.cost",
+      "size": "one_ulp",
+      "sign": -1,
+      "original": 940485.7670895281,
+      "mutated": 940485.767089528,
+      "method": "Need-based",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Chỉ tiêu (6), (12), (15)"
+      ]
+    },
+    {
+      "field": "metrics.cost",
+      "size": "one_ulp",
+      "sign": 1,
+      "original": 940485.7670895281,
+      "mutated": 940485.7670895283,
+      "method": "Need-based",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Chỉ tiêu (6), (12), (15)"
+      ]
+    },
+    {
+      "field": "metrics.td",
+      "size": "0.1",
+      "sign": -1,
+      "original": 7391.25,
+      "mutated": 7391.15,
+      "method": "Need-based",
+      "legacy_detected": true,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Chỉ tiêu (6), (12), (15)"
+      ]
+    },
+    {
+      "field": "metrics.td",
+      "size": "0.1",
+      "sign": 1,
+      "original": 7391.25,
+      "mutated": 7391.35,
+      "method": "Need-based",
+      "legacy_detected": true,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Chỉ tiêu (6), (12), (15)"
+      ]
+    },
+    {
+      "field": "metrics.td",
+      "size": "0.001",
+      "sign": -1,
+      "original": 7391.25,
+      "mutated": 7391.249,
+      "method": "Need-based",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Chỉ tiêu (6), (12), (15)"
+      ]
+    },
+    {
+      "field": "metrics.td",
+      "size": "0.001",
+      "sign": 1,
+      "original": 7391.25,
+      "mutated": 7391.251,
+      "method": "Need-based",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Chỉ tiêu (6), (12), (15)"
+      ]
+    },
+    {
+      "field": "metrics.td",
+      "size": "1e-05",
+      "sign": -1,
+      "original": 7391.25,
+      "mutated": 7391.24999,
+      "method": "Need-based",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Chỉ tiêu (6), (12), (15)"
+      ]
+    },
+    {
+      "field": "metrics.td",
+      "size": "1e-05",
+      "sign": 1,
+      "original": 7391.25,
+      "mutated": 7391.25001,
+      "method": "Need-based",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Chỉ tiêu (6), (12), (15)"
+      ]
+    },
+    {
+      "field": "metrics.td",
+      "size": "1e-09",
+      "sign": -1,
+      "original": 7391.25,
+      "mutated": 7391.249999999,
+      "method": "Need-based",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Chỉ tiêu (6), (12), (15)"
+      ]
+    },
+    {
+      "field": "metrics.td",
+      "size": "1e-09",
+      "sign": 1,
+      "original": 7391.25,
+      "mutated": 7391.250000001,
+      "method": "Need-based",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Chỉ tiêu (6), (12), (15)"
+      ]
+    },
+    {
+      "field": "metrics.td",
+      "size": "one_ulp",
+      "sign": -1,
+      "original": 7391.25,
+      "mutated": 7391.249999999999,
+      "method": "Need-based",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Chỉ tiêu (6), (12), (15)"
+      ]
+    },
+    {
+      "field": "metrics.td",
+      "size": "one_ulp",
+      "sign": 1,
+      "original": 7391.25,
+      "mutated": 7391.250000000001,
+      "method": "Need-based",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Chỉ tiêu (6), (12), (15)"
+      ]
+    },
+    {
+      "field": "metrics.objective",
+      "size": "0.1",
+      "sign": -1,
+      "original": 940605.7670895281,
+      "mutated": 940605.6670895282,
+      "method": "Need-based",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Chỉ tiêu (6), (12), (15)"
+      ]
+    },
+    {
+      "field": "metrics.objective",
+      "size": "0.1",
+      "sign": 1,
+      "original": 940605.7670895281,
+      "mutated": 940605.8670895281,
+      "method": "Need-based",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Chỉ tiêu (6), (12), (15)"
+      ]
+    },
+    {
+      "field": "metrics.objective",
+      "size": "0.001",
+      "sign": -1,
+      "original": 940605.7670895281,
+      "mutated": 940605.7660895281,
+      "method": "Need-based",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Chỉ tiêu (6), (12), (15)"
+      ]
+    },
+    {
+      "field": "metrics.objective",
+      "size": "0.001",
+      "sign": 1,
+      "original": 940605.7670895281,
+      "mutated": 940605.7680895282,
+      "method": "Need-based",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Chỉ tiêu (6), (12), (15)"
+      ]
+    },
+    {
+      "field": "metrics.objective",
+      "size": "1e-05",
+      "sign": -1,
+      "original": 940605.7670895281,
+      "mutated": 940605.7670795282,
+      "method": "Need-based",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Chỉ tiêu (6), (12), (15)"
+      ]
+    },
+    {
+      "field": "metrics.objective",
+      "size": "1e-05",
+      "sign": 1,
+      "original": 940605.7670895281,
+      "mutated": 940605.7670995281,
+      "method": "Need-based",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Chỉ tiêu (6), (12), (15)"
+      ]
+    },
+    {
+      "field": "metrics.objective",
+      "size": "1e-09",
+      "sign": -1,
+      "original": 940605.7670895281,
+      "mutated": 940605.7670895271,
+      "method": "Need-based",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Chỉ tiêu (6), (12), (15)"
+      ]
+    },
+    {
+      "field": "metrics.objective",
+      "size": "1e-09",
+      "sign": 1,
+      "original": 940605.7670895281,
+      "mutated": 940605.7670895292,
+      "method": "Need-based",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Chỉ tiêu (6), (12), (15)"
+      ]
+    },
+    {
+      "field": "metrics.objective",
+      "size": "one_ulp",
+      "sign": -1,
+      "original": 940605.7670895281,
+      "mutated": 940605.767089528,
+      "method": "Need-based",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Chỉ tiêu (6), (12), (15)"
+      ]
+    },
+    {
+      "field": "metrics.objective",
+      "size": "one_ulp",
+      "sign": 1,
+      "original": 940605.7670895281,
+      "mutated": 940605.7670895283,
+      "method": "Need-based",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Chỉ tiêu (6), (12), (15)"
+      ]
+    },
+    {
+      "field": "flight.ctot",
+      "size": "0.1",
+      "sign": -1,
+      "original": 352.0,
+      "mutated": 351.9,
+      "method": "Need-based",
+      "legacy_detected": true,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "CTOT / RBS / slot (8)"
+      ]
+    },
+    {
+      "field": "flight.ctot",
+      "size": "0.1",
+      "sign": 1,
+      "original": 352.0,
+      "mutated": 352.1,
+      "method": "Need-based",
+      "legacy_detected": true,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "CTOT / RBS / slot (8)"
+      ]
+    },
+    {
+      "field": "flight.ctot",
+      "size": "0.001",
+      "sign": -1,
+      "original": 352.0,
+      "mutated": 351.999,
+      "method": "Need-based",
+      "legacy_detected": true,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "CTOT / RBS / slot (8)"
+      ]
+    },
+    {
+      "field": "flight.ctot",
+      "size": "0.001",
+      "sign": 1,
+      "original": 352.0,
+      "mutated": 352.001,
+      "method": "Need-based",
+      "legacy_detected": true,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "CTOT / RBS / slot (8)"
+      ]
+    },
+    {
+      "field": "flight.ctot",
+      "size": "1e-05",
+      "sign": -1,
+      "original": 352.0,
+      "mutated": 351.99999,
+      "method": "Need-based",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "CTOT / RBS / slot (8)"
+      ]
+    },
+    {
+      "field": "flight.ctot",
+      "size": "1e-05",
+      "sign": 1,
+      "original": 352.0,
+      "mutated": 352.00001,
+      "method": "Need-based",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "CTOT / RBS / slot (8)"
+      ]
+    },
+    {
+      "field": "flight.ctot",
+      "size": "1e-09",
+      "sign": -1,
+      "original": 352.0,
+      "mutated": 351.999999999,
+      "method": "Need-based",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "CTOT / RBS / slot (8)"
+      ]
+    },
+    {
+      "field": "flight.ctot",
+      "size": "1e-09",
+      "sign": 1,
+      "original": 352.0,
+      "mutated": 352.000000001,
+      "method": "Need-based",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "CTOT / RBS / slot (8)"
+      ]
+    },
+    {
+      "field": "flight.ctot",
+      "size": "one_ulp",
+      "sign": -1,
+      "original": 352.0,
+      "mutated": 351.99999999999994,
+      "method": "Need-based",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "CTOT / RBS / slot (8)"
+      ]
+    },
+    {
+      "field": "flight.ctot",
+      "size": "one_ulp",
+      "sign": 1,
+      "original": 352.0,
+      "mutated": 352.00000000000006,
+      "method": "Need-based",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "CTOT / RBS / slot (8)"
+      ]
+    },
+    {
+      "field": "flight.cost",
+      "size": "0.1",
+      "sign": -1,
+      "original": 455.56666666666666,
+      "mutated": 455.46666666666664,
+      "method": "Need-based",
+      "legacy_detected": true,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Delay / đơn vị / chi phí (9–11)"
+      ]
+    },
+    {
+      "field": "flight.cost",
+      "size": "0.1",
+      "sign": 1,
+      "original": 455.56666666666666,
+      "mutated": 455.6666666666667,
+      "method": "Need-based",
+      "legacy_detected": true,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Delay / đơn vị / chi phí (9–11)"
+      ]
+    },
+    {
+      "field": "flight.cost",
+      "size": "0.001",
+      "sign": -1,
+      "original": 455.56666666666666,
+      "mutated": 455.5656666666667,
+      "method": "Need-based",
+      "legacy_detected": true,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Delay / đơn vị / chi phí (9–11)"
+      ]
+    },
+    {
+      "field": "flight.cost",
+      "size": "0.001",
+      "sign": 1,
+      "original": 455.56666666666666,
+      "mutated": 455.56766666666664,
+      "method": "Need-based",
+      "legacy_detected": true,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Delay / đơn vị / chi phí (9–11)"
+      ]
+    },
+    {
+      "field": "flight.cost",
+      "size": "1e-05",
+      "sign": -1,
+      "original": 455.56666666666666,
+      "mutated": 455.5666566666667,
+      "method": "Need-based",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Delay / đơn vị / chi phí (9–11)"
+      ]
+    },
+    {
+      "field": "flight.cost",
+      "size": "1e-05",
+      "sign": 1,
+      "original": 455.56666666666666,
+      "mutated": 455.56667666666664,
+      "method": "Need-based",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Delay / đơn vị / chi phí (9–11)"
+      ]
+    },
+    {
+      "field": "flight.cost",
+      "size": "1e-09",
+      "sign": -1,
+      "original": 455.56666666666666,
+      "mutated": 455.5666666656667,
+      "method": "Need-based",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Delay / đơn vị / chi phí (9–11)"
+      ]
+    },
+    {
+      "field": "flight.cost",
+      "size": "1e-09",
+      "sign": 1,
+      "original": 455.56666666666666,
+      "mutated": 455.56666666766665,
+      "method": "Need-based",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Delay / đơn vị / chi phí (9–11)"
+      ]
+    },
+    {
+      "field": "flight.cost",
+      "size": "one_ulp",
+      "sign": -1,
+      "original": 455.56666666666666,
+      "mutated": 455.5666666666666,
+      "method": "Need-based",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Delay / đơn vị / chi phí (9–11)"
+      ]
+    },
+    {
+      "field": "flight.cost",
+      "size": "one_ulp",
+      "sign": 1,
+      "original": 455.56666666666666,
+      "mutated": 455.5666666666667,
+      "method": "Need-based",
+      "legacy_detected": false,
+      "detected": true,
+      "failed_checks": [
+        "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "Delay / đơn vị / chi phí (9–11)"
+      ]
+    }
+  ],
+  "exact_cases": [
+    {
+      "field": "metrics.cost_exact",
+      "before": "2178404899275210092297059/2340000000000000000",
+      "after": "108920244963760504614852950000000000117/117000000000000000000000000000000",
+      "same_binary64": true,
+      "detected": true
+    },
+    {
+      "field": "metrics.objective_exact",
+      "before": "2179064779275210092297059/2340000000000000000",
+      "after": "108953238963760504614852950000000000117/117000000000000000000000000000000",
+      "same_binary64": true,
+      "detected": true
+    },
+    {
+      "field": "flight.ctot_exact",
+      "before": "352",
+      "after": "352000000000000000000000000000001/1000000000000000000000000000000",
+      "same_binary64": true,
+      "detected": true
+    },
+    {
+      "field": "flight.delay_exact",
+      "before": "2",
+      "after": "2000000000000000000000000000001/1000000000000000000000000000000",
+      "same_binary64": true,
+      "detected": true
+    },
+    {
+      "field": "flight.cost_exact",
+      "before": "13667/30",
+      "after": "1366700000000000000000000000000003/3000000000000000000000000000000",
+      "same_binary64": true,
+      "detected": true
+    }
+  ],
+  "trace_cases": [
+    {
+      "path": [
+        "trace",
+        0,
+        "surrogate_cost"
+      ],
+      "before": 918943.1627244487,
+      "after": 918943.1627244488,
+      "detected": true
+    },
+    {
+      "path": [
+        "trace",
+        0,
+        "dp",
+        4,
+        "52"
+      ],
+      "before": 918943.1627244487,
+      "after": 918943.1627244488,
+      "detected": true
+    },
+    {
+      "path": [
+        "trace",
+        1,
+        "corridors",
+        0,
+        "candidates",
+        0,
+        "cost"
+      ],
+      "before": 290386.71683006536,
+      "after": 290386.7168300654,
+      "detected": true
+    },
+    {
+      "path": [
+        "trace",
+        1,
+        "corridors",
+        0,
+        "candidates",
+        0,
+        "weight"
+      ],
+      "before": 290531.71683006536,
+      "after": 290531.7168300654,
+      "detected": true
+    },
+    {
+      "path": [
+        "trace",
+        2,
+        "chosen_path",
+        0,
+        "edge_weight"
+      ],
+      "before": 251875.39183006537,
+      "after": 251875.3918300654,
+      "detected": true
+    },
+    {
+      "path": [
+        "trace",
+        2,
+        "objective"
+      ],
+      "before": 931224.2646475257,
+      "after": 931224.2646475259,
+      "detected": true
+    }
+  ],
+  "summary": {
+    "float_total": 150,
+    "float_detected": 150,
+    "legacy_float_detected": 30,
+    "exact_detected": 5,
+    "trace_detected": 6
+  }
+}

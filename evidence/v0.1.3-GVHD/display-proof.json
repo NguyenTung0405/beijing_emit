@@ -1,0 +1,2181 @@
+[
+  {
+    "scenario": "balanced",
+    "method": "E-MIT",
+    "input_sha256": "aff2fbd288e191de58578781384c2b977743c0e9dab74cea0c3c606b973d9b1b",
+    "normal": 7,
+    "gap": -1,
+    "period": 0,
+    "capacity": 3,
+    "quota": 3,
+    "demand": 2,
+    "scheduled": 2,
+    "backlog": 0,
+    "corridors": [
+      {
+        "id": "COR1",
+        "quota": 1,
+        "slot_span": 60.0,
+        "mit": 30.0,
+        "demand": 1,
+        "scheduled": 1,
+        "backlog": 0
+      },
+      {
+        "id": "COR2",
+        "quota": 2,
+        "slot_span": 30.0,
+        "mit": 15.0,
+        "demand": 1,
+        "scheduled": 1,
+        "backlog": 0
+      }
+    ],
+    "backlog_in": 0,
+    "available_demand": 2
+  },
+  {
+    "scenario": "balanced",
+    "method": "E-MIT",
+    "input_sha256": "aff2fbd288e191de58578781384c2b977743c0e9dab74cea0c3c606b973d9b1b",
+    "normal": 7,
+    "gap": -6,
+    "period": 1,
+    "capacity": 7,
+    "quota": 7,
+    "demand": 1,
+    "scheduled": 1,
+    "backlog": 0,
+    "corridors": [
+      {
+        "id": "COR1",
+        "quota": 4,
+        "slot_span": 15.0,
+        "mit": 8.0,
+        "demand": 1,
+        "scheduled": 1,
+        "backlog": 0
+      },
+      {
+        "id": "COR2",
+        "quota": 3,
+        "slot_span": 20.0,
+        "mit": 10.0,
+        "demand": 0,
+        "scheduled": 0,
+        "backlog": 0
+      }
+    ],
+    "backlog_in": 0,
+    "available_demand": 1
+  },
+  {
+    "scenario": "balanced",
+    "method": "Rate-based",
+    "input_sha256": "aff2fbd288e191de58578781384c2b977743c0e9dab74cea0c3c606b973d9b1b",
+    "normal": 7,
+    "gap": -1,
+    "period": 0,
+    "capacity": 3,
+    "quota": 3,
+    "demand": 2,
+    "scheduled": 2,
+    "backlog": 0,
+    "corridors": [
+      {
+        "id": "COR1",
+        "quota": 2,
+        "slot_span": 30.0,
+        "mit": 15.0,
+        "demand": 1,
+        "scheduled": 1,
+        "backlog": 0
+      },
+      {
+        "id": "COR2",
+        "quota": 1,
+        "slot_span": 60.0,
+        "mit": 30.0,
+        "demand": 1,
+        "scheduled": 1,
+        "backlog": 0
+      }
+    ],
+    "backlog_in": 0,
+    "available_demand": 2
+  },
+  {
+    "scenario": "balanced",
+    "method": "Rate-based",
+    "input_sha256": "aff2fbd288e191de58578781384c2b977743c0e9dab74cea0c3c606b973d9b1b",
+    "normal": 7,
+    "gap": -6,
+    "period": 1,
+    "capacity": 7,
+    "quota": 7,
+    "demand": 1,
+    "scheduled": 1,
+    "backlog": 0,
+    "corridors": [
+      {
+        "id": "COR1",
+        "quota": 4,
+        "slot_span": 15.0,
+        "mit": 8.0,
+        "demand": 1,
+        "scheduled": 1,
+        "backlog": 0
+      },
+      {
+        "id": "COR2",
+        "quota": 3,
+        "slot_span": 20.0,
+        "mit": 10.0,
+        "demand": 0,
+        "scheduled": 0,
+        "backlog": 0
+      }
+    ],
+    "backlog_in": 0,
+    "available_demand": 1
+  },
+  {
+    "scenario": "balanced",
+    "method": "Need-based",
+    "input_sha256": "aff2fbd288e191de58578781384c2b977743c0e9dab74cea0c3c606b973d9b1b",
+    "normal": 7,
+    "gap": -1,
+    "period": 0,
+    "capacity": 3,
+    "quota": 3,
+    "demand": 2,
+    "scheduled": 2,
+    "backlog": 0,
+    "corridors": [
+      {
+        "id": "COR1",
+        "quota": 2,
+        "slot_span": 30.0,
+        "mit": 15.0,
+        "demand": 1,
+        "scheduled": 1,
+        "backlog": 0
+      },
+      {
+        "id": "COR2",
+        "quota": 1,
+        "slot_span": 60.0,
+        "mit": 30.0,
+        "demand": 1,
+        "scheduled": 1,
+        "backlog": 0
+      }
+    ],
+    "backlog_in": 0,
+    "available_demand": 2
+  },
+  {
+    "scenario": "balanced",
+    "method": "Need-based",
+    "input_sha256": "aff2fbd288e191de58578781384c2b977743c0e9dab74cea0c3c606b973d9b1b",
+    "normal": 7,
+    "gap": -6,
+    "period": 1,
+    "capacity": 7,
+    "quota": 7,
+    "demand": 1,
+    "scheduled": 1,
+    "backlog": 0,
+    "corridors": [
+      {
+        "id": "COR1",
+        "quota": 4,
+        "slot_span": 15.0,
+        "mit": 8.0,
+        "demand": 1,
+        "scheduled": 1,
+        "backlog": 0
+      },
+      {
+        "id": "COR2",
+        "quota": 3,
+        "slot_span": 20.0,
+        "mit": 10.0,
+        "demand": 0,
+        "scheduled": 0,
+        "backlog": 0
+      }
+    ],
+    "backlog_in": 0,
+    "available_demand": 1
+  },
+  {
+    "scenario": "hand",
+    "method": "E-MIT",
+    "input_sha256": "e59e27fa659be40c2cd2ff70df4ac6b7be5a8d959dd0b8dbb7f8ed46cc7fff9e",
+    "normal": 7,
+    "gap": 2,
+    "period": 0,
+    "capacity": 3,
+    "quota": 3,
+    "demand": 5,
+    "scheduled": 3,
+    "backlog": 2,
+    "corridors": [
+      {
+        "id": "COR1",
+        "quota": 2,
+        "slot_span": 30.0,
+        "mit": 15.0,
+        "demand": 3,
+        "scheduled": 2,
+        "backlog": 1
+      },
+      {
+        "id": "COR2",
+        "quota": 1,
+        "slot_span": 60.0,
+        "mit": 30.0,
+        "demand": 2,
+        "scheduled": 1,
+        "backlog": 1
+      }
+    ],
+    "backlog_in": 0,
+    "available_demand": 5
+  },
+  {
+    "scenario": "hand",
+    "method": "E-MIT",
+    "input_sha256": "e59e27fa659be40c2cd2ff70df4ac6b7be5a8d959dd0b8dbb7f8ed46cc7fff9e",
+    "normal": 7,
+    "gap": -7,
+    "period": 1,
+    "capacity": 7,
+    "quota": 7,
+    "demand": 0,
+    "scheduled": 2,
+    "backlog": 0,
+    "corridors": [
+      {
+        "id": "COR1",
+        "quota": 4,
+        "slot_span": 15.0,
+        "mit": 8.0,
+        "demand": 0,
+        "scheduled": 1,
+        "backlog": 0
+      },
+      {
+        "id": "COR2",
+        "quota": 3,
+        "slot_span": 20.0,
+        "mit": 10.0,
+        "demand": 0,
+        "scheduled": 1,
+        "backlog": 0
+      }
+    ],
+    "backlog_in": 2,
+    "available_demand": 2
+  },
+  {
+    "scenario": "hand",
+    "method": "Rate-based",
+    "input_sha256": "e59e27fa659be40c2cd2ff70df4ac6b7be5a8d959dd0b8dbb7f8ed46cc7fff9e",
+    "normal": 7,
+    "gap": 2,
+    "period": 0,
+    "capacity": 3,
+    "quota": 3,
+    "demand": 5,
+    "scheduled": 3,
+    "backlog": 2,
+    "corridors": [
+      {
+        "id": "COR1",
+        "quota": 2,
+        "slot_span": 30.0,
+        "mit": 15.0,
+        "demand": 3,
+        "scheduled": 2,
+        "backlog": 1
+      },
+      {
+        "id": "COR2",
+        "quota": 1,
+        "slot_span": 60.0,
+        "mit": 30.0,
+        "demand": 2,
+        "scheduled": 1,
+        "backlog": 1
+      }
+    ],
+    "backlog_in": 0,
+    "available_demand": 5
+  },
+  {
+    "scenario": "hand",
+    "method": "Rate-based",
+    "input_sha256": "e59e27fa659be40c2cd2ff70df4ac6b7be5a8d959dd0b8dbb7f8ed46cc7fff9e",
+    "normal": 7,
+    "gap": -7,
+    "period": 1,
+    "capacity": 7,
+    "quota": 7,
+    "demand": 0,
+    "scheduled": 2,
+    "backlog": 0,
+    "corridors": [
+      {
+        "id": "COR1",
+        "quota": 4,
+        "slot_span": 15.0,
+        "mit": 8.0,
+        "demand": 0,
+        "scheduled": 1,
+        "backlog": 0
+      },
+      {
+        "id": "COR2",
+        "quota": 3,
+        "slot_span": 20.0,
+        "mit": 10.0,
+        "demand": 0,
+        "scheduled": 1,
+        "backlog": 0
+      }
+    ],
+    "backlog_in": 2,
+    "available_demand": 2
+  },
+  {
+    "scenario": "hand",
+    "method": "Need-based",
+    "input_sha256": "e59e27fa659be40c2cd2ff70df4ac6b7be5a8d959dd0b8dbb7f8ed46cc7fff9e",
+    "normal": 7,
+    "gap": 2,
+    "period": 0,
+    "capacity": 3,
+    "quota": 3,
+    "demand": 5,
+    "scheduled": 3,
+    "backlog": 2,
+    "corridors": [
+      {
+        "id": "COR1",
+        "quota": 2,
+        "slot_span": 30.0,
+        "mit": 15.0,
+        "demand": 3,
+        "scheduled": 2,
+        "backlog": 1
+      },
+      {
+        "id": "COR2",
+        "quota": 1,
+        "slot_span": 60.0,
+        "mit": 30.0,
+        "demand": 2,
+        "scheduled": 1,
+        "backlog": 1
+      }
+    ],
+    "backlog_in": 0,
+    "available_demand": 5
+  },
+  {
+    "scenario": "hand",
+    "method": "Need-based",
+    "input_sha256": "e59e27fa659be40c2cd2ff70df4ac6b7be5a8d959dd0b8dbb7f8ed46cc7fff9e",
+    "normal": 7,
+    "gap": -7,
+    "period": 1,
+    "capacity": 7,
+    "quota": 7,
+    "demand": 0,
+    "scheduled": 2,
+    "backlog": 0,
+    "corridors": [
+      {
+        "id": "COR1",
+        "quota": 4,
+        "slot_span": 15.0,
+        "mit": 8.0,
+        "demand": 0,
+        "scheduled": 1,
+        "backlog": 0
+      },
+      {
+        "id": "COR2",
+        "quota": 3,
+        "slot_span": 20.0,
+        "mit": 10.0,
+        "demand": 0,
+        "scheduled": 1,
+        "backlog": 0
+      }
+    ],
+    "backlog_in": 2,
+    "available_demand": 2
+  },
+  {
+    "scenario": "recovery",
+    "method": "E-MIT",
+    "input_sha256": "e4b11ebfc8a0a04490b45f11d8d92dd6f14082e1ffd0ffea11292e42d24bc834",
+    "normal": 7,
+    "gap": 2,
+    "period": 0,
+    "capacity": 3,
+    "quota": 3,
+    "demand": 5,
+    "scheduled": 3,
+    "backlog": 2,
+    "corridors": [
+      {
+        "id": "COR1",
+        "quota": 3,
+        "slot_span": 20.0,
+        "mit": 10.0,
+        "demand": 3,
+        "scheduled": 3,
+        "backlog": 0
+      },
+      {
+        "id": "COR2",
+        "quota": 0,
+        "slot_span": null,
+        "mit": null,
+        "demand": 2,
+        "scheduled": 0,
+        "backlog": 2
+      }
+    ],
+    "backlog_in": 0,
+    "available_demand": 5
+  },
+  {
+    "scenario": "recovery",
+    "method": "E-MIT",
+    "input_sha256": "e4b11ebfc8a0a04490b45f11d8d92dd6f14082e1ffd0ffea11292e42d24bc834",
+    "normal": 7,
+    "gap": 0,
+    "period": 1,
+    "capacity": 4,
+    "quota": 4,
+    "demand": 4,
+    "scheduled": 3,
+    "backlog": 3,
+    "corridors": [
+      {
+        "id": "COR1",
+        "quota": 3,
+        "slot_span": 20.0,
+        "mit": 10.0,
+        "demand": 2,
+        "scheduled": 2,
+        "backlog": 0
+      },
+      {
+        "id": "COR2",
+        "quota": 1,
+        "slot_span": 60.0,
+        "mit": 30.0,
+        "demand": 2,
+        "scheduled": 1,
+        "backlog": 3
+      }
+    ],
+    "backlog_in": 2,
+    "available_demand": 6
+  },
+  {
+    "scenario": "recovery",
+    "method": "E-MIT",
+    "input_sha256": "e4b11ebfc8a0a04490b45f11d8d92dd6f14082e1ffd0ffea11292e42d24bc834",
+    "normal": 7,
+    "gap": -6,
+    "period": 2,
+    "capacity": 7,
+    "quota": 7,
+    "demand": 1,
+    "scheduled": 4,
+    "backlog": 0,
+    "corridors": [
+      {
+        "id": "COR1",
+        "quota": 4,
+        "slot_span": 15.0,
+        "mit": 8.0,
+        "demand": 1,
+        "scheduled": 1,
+        "backlog": 0
+      },
+      {
+        "id": "COR2",
+        "quota": 3,
+        "slot_span": 20.0,
+        "mit": 10.0,
+        "demand": 0,
+        "scheduled": 3,
+        "backlog": 0
+      }
+    ],
+    "backlog_in": 3,
+    "available_demand": 4
+  },
+  {
+    "scenario": "recovery",
+    "method": "Rate-based",
+    "input_sha256": "e4b11ebfc8a0a04490b45f11d8d92dd6f14082e1ffd0ffea11292e42d24bc834",
+    "normal": 7,
+    "gap": 2,
+    "period": 0,
+    "capacity": 3,
+    "quota": 3,
+    "demand": 5,
+    "scheduled": 3,
+    "backlog": 2,
+    "corridors": [
+      {
+        "id": "COR1",
+        "quota": 2,
+        "slot_span": 30.0,
+        "mit": 15.0,
+        "demand": 3,
+        "scheduled": 2,
+        "backlog": 1
+      },
+      {
+        "id": "COR2",
+        "quota": 1,
+        "slot_span": 60.0,
+        "mit": 30.0,
+        "demand": 2,
+        "scheduled": 1,
+        "backlog": 1
+      }
+    ],
+    "backlog_in": 0,
+    "available_demand": 5
+  },
+  {
+    "scenario": "recovery",
+    "method": "Rate-based",
+    "input_sha256": "e4b11ebfc8a0a04490b45f11d8d92dd6f14082e1ffd0ffea11292e42d24bc834",
+    "normal": 7,
+    "gap": 0,
+    "period": 1,
+    "capacity": 4,
+    "quota": 4,
+    "demand": 4,
+    "scheduled": 4,
+    "backlog": 2,
+    "corridors": [
+      {
+        "id": "COR1",
+        "quota": 2,
+        "slot_span": 30.0,
+        "mit": 15.0,
+        "demand": 2,
+        "scheduled": 2,
+        "backlog": 1
+      },
+      {
+        "id": "COR2",
+        "quota": 2,
+        "slot_span": 30.0,
+        "mit": 15.0,
+        "demand": 2,
+        "scheduled": 2,
+        "backlog": 1
+      }
+    ],
+    "backlog_in": 2,
+    "available_demand": 6
+  },
+  {
+    "scenario": "recovery",
+    "method": "Rate-based",
+    "input_sha256": "e4b11ebfc8a0a04490b45f11d8d92dd6f14082e1ffd0ffea11292e42d24bc834",
+    "normal": 7,
+    "gap": -6,
+    "period": 2,
+    "capacity": 7,
+    "quota": 7,
+    "demand": 1,
+    "scheduled": 3,
+    "backlog": 0,
+    "corridors": [
+      {
+        "id": "COR1",
+        "quota": 4,
+        "slot_span": 15.0,
+        "mit": 8.0,
+        "demand": 1,
+        "scheduled": 2,
+        "backlog": 0
+      },
+      {
+        "id": "COR2",
+        "quota": 3,
+        "slot_span": 20.0,
+        "mit": 10.0,
+        "demand": 0,
+        "scheduled": 1,
+        "backlog": 0
+      }
+    ],
+    "backlog_in": 2,
+    "available_demand": 3
+  },
+  {
+    "scenario": "recovery",
+    "method": "Need-based",
+    "input_sha256": "e4b11ebfc8a0a04490b45f11d8d92dd6f14082e1ffd0ffea11292e42d24bc834",
+    "normal": 7,
+    "gap": 2,
+    "period": 0,
+    "capacity": 3,
+    "quota": 3,
+    "demand": 5,
+    "scheduled": 3,
+    "backlog": 2,
+    "corridors": [
+      {
+        "id": "COR1",
+        "quota": 2,
+        "slot_span": 30.0,
+        "mit": 15.0,
+        "demand": 3,
+        "scheduled": 2,
+        "backlog": 1
+      },
+      {
+        "id": "COR2",
+        "quota": 1,
+        "slot_span": 60.0,
+        "mit": 30.0,
+        "demand": 2,
+        "scheduled": 1,
+        "backlog": 1
+      }
+    ],
+    "backlog_in": 0,
+    "available_demand": 5
+  },
+  {
+    "scenario": "recovery",
+    "method": "Need-based",
+    "input_sha256": "e4b11ebfc8a0a04490b45f11d8d92dd6f14082e1ffd0ffea11292e42d24bc834",
+    "normal": 7,
+    "gap": 0,
+    "period": 1,
+    "capacity": 4,
+    "quota": 4,
+    "demand": 4,
+    "scheduled": 4,
+    "backlog": 2,
+    "corridors": [
+      {
+        "id": "COR1",
+        "quota": 2,
+        "slot_span": 30.0,
+        "mit": 15.0,
+        "demand": 2,
+        "scheduled": 2,
+        "backlog": 1
+      },
+      {
+        "id": "COR2",
+        "quota": 2,
+        "slot_span": 30.0,
+        "mit": 15.0,
+        "demand": 2,
+        "scheduled": 2,
+        "backlog": 1
+      }
+    ],
+    "backlog_in": 2,
+    "available_demand": 6
+  },
+  {
+    "scenario": "recovery",
+    "method": "Need-based",
+    "input_sha256": "e4b11ebfc8a0a04490b45f11d8d92dd6f14082e1ffd0ffea11292e42d24bc834",
+    "normal": 7,
+    "gap": -6,
+    "period": 2,
+    "capacity": 7,
+    "quota": 7,
+    "demand": 1,
+    "scheduled": 3,
+    "backlog": 0,
+    "corridors": [
+      {
+        "id": "COR1",
+        "quota": 4,
+        "slot_span": 15.0,
+        "mit": 8.0,
+        "demand": 1,
+        "scheduled": 2,
+        "backlog": 0
+      },
+      {
+        "id": "COR2",
+        "quota": 3,
+        "slot_span": 20.0,
+        "mit": 10.0,
+        "demand": 0,
+        "scheduled": 1,
+        "backlog": 0
+      }
+    ],
+    "backlog_in": 2,
+    "available_demand": 3
+  },
+  {
+    "scenario": "zero",
+    "method": "E-MIT",
+    "input_sha256": "722542b3c5357a7ec21836ad7060e94500e95681d1f809af30b5d78438973baa",
+    "normal": 7,
+    "gap": 2,
+    "period": 0,
+    "capacity": 0,
+    "quota": 0,
+    "demand": 2,
+    "scheduled": 0,
+    "backlog": 2,
+    "corridors": [
+      {
+        "id": "COR1",
+        "quota": 0,
+        "slot_span": null,
+        "mit": null,
+        "demand": 1,
+        "scheduled": 0,
+        "backlog": 1
+      },
+      {
+        "id": "COR2",
+        "quota": 0,
+        "slot_span": null,
+        "mit": null,
+        "demand": 1,
+        "scheduled": 0,
+        "backlog": 1
+      }
+    ],
+    "backlog_in": 0,
+    "available_demand": 2
+  },
+  {
+    "scenario": "zero",
+    "method": "E-MIT",
+    "input_sha256": "722542b3c5357a7ec21836ad7060e94500e95681d1f809af30b5d78438973baa",
+    "normal": 7,
+    "gap": -7,
+    "period": 1,
+    "capacity": 7,
+    "quota": 7,
+    "demand": 0,
+    "scheduled": 2,
+    "backlog": 0,
+    "corridors": [
+      {
+        "id": "COR1",
+        "quota": 4,
+        "slot_span": 15.0,
+        "mit": 8.0,
+        "demand": 0,
+        "scheduled": 1,
+        "backlog": 0
+      },
+      {
+        "id": "COR2",
+        "quota": 3,
+        "slot_span": 20.0,
+        "mit": 10.0,
+        "demand": 0,
+        "scheduled": 1,
+        "backlog": 0
+      }
+    ],
+    "backlog_in": 2,
+    "available_demand": 2
+  },
+  {
+    "scenario": "zero",
+    "method": "Rate-based",
+    "input_sha256": "722542b3c5357a7ec21836ad7060e94500e95681d1f809af30b5d78438973baa",
+    "normal": 7,
+    "gap": 2,
+    "period": 0,
+    "capacity": 0,
+    "quota": 0,
+    "demand": 2,
+    "scheduled": 0,
+    "backlog": 2,
+    "corridors": [
+      {
+        "id": "COR1",
+        "quota": 0,
+        "slot_span": null,
+        "mit": null,
+        "demand": 1,
+        "scheduled": 0,
+        "backlog": 1
+      },
+      {
+        "id": "COR2",
+        "quota": 0,
+        "slot_span": null,
+        "mit": null,
+        "demand": 1,
+        "scheduled": 0,
+        "backlog": 1
+      }
+    ],
+    "backlog_in": 0,
+    "available_demand": 2
+  },
+  {
+    "scenario": "zero",
+    "method": "Rate-based",
+    "input_sha256": "722542b3c5357a7ec21836ad7060e94500e95681d1f809af30b5d78438973baa",
+    "normal": 7,
+    "gap": -7,
+    "period": 1,
+    "capacity": 7,
+    "quota": 7,
+    "demand": 0,
+    "scheduled": 2,
+    "backlog": 0,
+    "corridors": [
+      {
+        "id": "COR1",
+        "quota": 4,
+        "slot_span": 15.0,
+        "mit": 8.0,
+        "demand": 0,
+        "scheduled": 1,
+        "backlog": 0
+      },
+      {
+        "id": "COR2",
+        "quota": 3,
+        "slot_span": 20.0,
+        "mit": 10.0,
+        "demand": 0,
+        "scheduled": 1,
+        "backlog": 0
+      }
+    ],
+    "backlog_in": 2,
+    "available_demand": 2
+  },
+  {
+    "scenario": "zero",
+    "method": "Need-based",
+    "input_sha256": "722542b3c5357a7ec21836ad7060e94500e95681d1f809af30b5d78438973baa",
+    "normal": 7,
+    "gap": 2,
+    "period": 0,
+    "capacity": 0,
+    "quota": 0,
+    "demand": 2,
+    "scheduled": 0,
+    "backlog": 2,
+    "corridors": [
+      {
+        "id": "COR1",
+        "quota": 0,
+        "slot_span": null,
+        "mit": null,
+        "demand": 1,
+        "scheduled": 0,
+        "backlog": 1
+      },
+      {
+        "id": "COR2",
+        "quota": 0,
+        "slot_span": null,
+        "mit": null,
+        "demand": 1,
+        "scheduled": 0,
+        "backlog": 1
+      }
+    ],
+    "backlog_in": 0,
+    "available_demand": 2
+  },
+  {
+    "scenario": "zero",
+    "method": "Need-based",
+    "input_sha256": "722542b3c5357a7ec21836ad7060e94500e95681d1f809af30b5d78438973baa",
+    "normal": 7,
+    "gap": -7,
+    "period": 1,
+    "capacity": 7,
+    "quota": 7,
+    "demand": 0,
+    "scheduled": 2,
+    "backlog": 0,
+    "corridors": [
+      {
+        "id": "COR1",
+        "quota": 4,
+        "slot_span": 15.0,
+        "mit": 8.0,
+        "demand": 0,
+        "scheduled": 1,
+        "backlog": 0
+      },
+      {
+        "id": "COR2",
+        "quota": 3,
+        "slot_span": 20.0,
+        "mit": 10.0,
+        "demand": 0,
+        "scheduled": 1,
+        "backlog": 0
+      }
+    ],
+    "backlog_in": 2,
+    "available_demand": 2
+  },
+  {
+    "scenario": "baffle-empty",
+    "method": "Rate-based",
+    "input_sha256": "400e05c6132f159e9b0b4e2a0a35aad8fb35bc91a8f432f22b06d72bacb6aad5",
+    "normal": 6,
+    "gap": 1,
+    "period": 0,
+    "capacity": 0,
+    "quota": 0,
+    "demand": 1,
+    "scheduled": 0,
+    "backlog": 1,
+    "corridors": [
+      {
+        "id": "COR1",
+        "quota": 0,
+        "slot_span": null,
+        "mit": null,
+        "demand": 1,
+        "scheduled": 0,
+        "backlog": 1
+      },
+      {
+        "id": "COR2",
+        "quota": 0,
+        "slot_span": null,
+        "mit": null,
+        "demand": 0,
+        "scheduled": 0,
+        "backlog": 0
+      }
+    ],
+    "backlog_in": 0,
+    "available_demand": 1
+  },
+  {
+    "scenario": "baffle-empty",
+    "method": "Rate-based",
+    "input_sha256": "400e05c6132f159e9b0b4e2a0a35aad8fb35bc91a8f432f22b06d72bacb6aad5",
+    "normal": 6,
+    "gap": 0,
+    "period": 1,
+    "capacity": 0,
+    "quota": 0,
+    "demand": 0,
+    "scheduled": 0,
+    "backlog": 1,
+    "corridors": [
+      {
+        "id": "COR1",
+        "quota": 0,
+        "slot_span": null,
+        "mit": null,
+        "demand": 0,
+        "scheduled": 0,
+        "backlog": 1
+      },
+      {
+        "id": "COR2",
+        "quota": 0,
+        "slot_span": null,
+        "mit": null,
+        "demand": 0,
+        "scheduled": 0,
+        "backlog": 0
+      }
+    ],
+    "backlog_in": 1,
+    "available_demand": 1
+  },
+  {
+    "scenario": "baffle-empty",
+    "method": "Rate-based",
+    "input_sha256": "400e05c6132f159e9b0b4e2a0a35aad8fb35bc91a8f432f22b06d72bacb6aad5",
+    "normal": 6,
+    "gap": 0,
+    "period": 2,
+    "capacity": 0,
+    "quota": 0,
+    "demand": 0,
+    "scheduled": 0,
+    "backlog": 1,
+    "corridors": [
+      {
+        "id": "COR1",
+        "quota": 0,
+        "slot_span": null,
+        "mit": null,
+        "demand": 0,
+        "scheduled": 0,
+        "backlog": 1
+      },
+      {
+        "id": "COR2",
+        "quota": 0,
+        "slot_span": null,
+        "mit": null,
+        "demand": 0,
+        "scheduled": 0,
+        "backlog": 0
+      }
+    ],
+    "backlog_in": 1,
+    "available_demand": 1
+  },
+  {
+    "scenario": "baffle-empty",
+    "method": "Rate-based",
+    "input_sha256": "400e05c6132f159e9b0b4e2a0a35aad8fb35bc91a8f432f22b06d72bacb6aad5",
+    "normal": 6,
+    "gap": -6,
+    "period": 3,
+    "capacity": 6,
+    "quota": 6,
+    "demand": 0,
+    "scheduled": 1,
+    "backlog": 0,
+    "corridors": [
+      {
+        "id": "COR1",
+        "quota": 3,
+        "slot_span": 20.0,
+        "mit": 10.0,
+        "demand": 0,
+        "scheduled": 1,
+        "backlog": 0
+      },
+      {
+        "id": "COR2",
+        "quota": 3,
+        "slot_span": 20.0,
+        "mit": 10.0,
+        "demand": 0,
+        "scheduled": 0,
+        "backlog": 0
+      }
+    ],
+    "backlog_in": 1,
+    "available_demand": 1
+  },
+  {
+    "scenario": "baffle-empty",
+    "method": "Need-based",
+    "input_sha256": "400e05c6132f159e9b0b4e2a0a35aad8fb35bc91a8f432f22b06d72bacb6aad5",
+    "normal": 6,
+    "gap": 1,
+    "period": 0,
+    "capacity": 0,
+    "quota": 0,
+    "demand": 1,
+    "scheduled": 0,
+    "backlog": 1,
+    "corridors": [
+      {
+        "id": "COR1",
+        "quota": 0,
+        "slot_span": null,
+        "mit": null,
+        "demand": 1,
+        "scheduled": 0,
+        "backlog": 1
+      },
+      {
+        "id": "COR2",
+        "quota": 0,
+        "slot_span": null,
+        "mit": null,
+        "demand": 0,
+        "scheduled": 0,
+        "backlog": 0
+      }
+    ],
+    "backlog_in": 0,
+    "available_demand": 1
+  },
+  {
+    "scenario": "baffle-empty",
+    "method": "Need-based",
+    "input_sha256": "400e05c6132f159e9b0b4e2a0a35aad8fb35bc91a8f432f22b06d72bacb6aad5",
+    "normal": 6,
+    "gap": 0,
+    "period": 1,
+    "capacity": 0,
+    "quota": 0,
+    "demand": 0,
+    "scheduled": 0,
+    "backlog": 1,
+    "corridors": [
+      {
+        "id": "COR1",
+        "quota": 0,
+        "slot_span": null,
+        "mit": null,
+        "demand": 0,
+        "scheduled": 0,
+        "backlog": 1
+      },
+      {
+        "id": "COR2",
+        "quota": 0,
+        "slot_span": null,
+        "mit": null,
+        "demand": 0,
+        "scheduled": 0,
+        "backlog": 0
+      }
+    ],
+    "backlog_in": 1,
+    "available_demand": 1
+  },
+  {
+    "scenario": "baffle-empty",
+    "method": "Need-based",
+    "input_sha256": "400e05c6132f159e9b0b4e2a0a35aad8fb35bc91a8f432f22b06d72bacb6aad5",
+    "normal": 6,
+    "gap": 0,
+    "period": 2,
+    "capacity": 0,
+    "quota": 0,
+    "demand": 0,
+    "scheduled": 0,
+    "backlog": 1,
+    "corridors": [
+      {
+        "id": "COR1",
+        "quota": 0,
+        "slot_span": null,
+        "mit": null,
+        "demand": 0,
+        "scheduled": 0,
+        "backlog": 1
+      },
+      {
+        "id": "COR2",
+        "quota": 0,
+        "slot_span": null,
+        "mit": null,
+        "demand": 0,
+        "scheduled": 0,
+        "backlog": 0
+      }
+    ],
+    "backlog_in": 1,
+    "available_demand": 1
+  },
+  {
+    "scenario": "baffle-empty",
+    "method": "Need-based",
+    "input_sha256": "400e05c6132f159e9b0b4e2a0a35aad8fb35bc91a8f432f22b06d72bacb6aad5",
+    "normal": 6,
+    "gap": -6,
+    "period": 3,
+    "capacity": 6,
+    "quota": 6,
+    "demand": 0,
+    "scheduled": 1,
+    "backlog": 0,
+    "corridors": [
+      {
+        "id": "COR1",
+        "quota": 3,
+        "slot_span": 20.0,
+        "mit": 10.0,
+        "demand": 0,
+        "scheduled": 1,
+        "backlog": 0
+      },
+      {
+        "id": "COR2",
+        "quota": 3,
+        "slot_span": 20.0,
+        "mit": 10.0,
+        "demand": 0,
+        "scheduled": 0,
+        "backlog": 0
+      }
+    ],
+    "backlog_in": 1,
+    "available_demand": 1
+  },
+  {
+    "scenario": "huang",
+    "method": "E-MIT",
+    "input_sha256": "b43ecdedc8adaedf13c153b0ba41422278cc05c8497e4fa756fc1675457cba76",
+    "normal": 48,
+    "gap": 32,
+    "period": 0,
+    "capacity": 24,
+    "quota": 24,
+    "demand": 56,
+    "scheduled": 24,
+    "backlog": 32,
+    "corridors": [
+      {
+        "id": "COR1",
+        "quota": 8,
+        "slot_span": 7.5,
+        "mit": 4.0,
+        "demand": 16,
+        "scheduled": 8,
+        "backlog": 8
+      },
+      {
+        "id": "COR2",
+        "quota": 1,
+        "slot_span": 60.0,
+        "mit": 30.0,
+        "demand": 14,
+        "scheduled": 1,
+        "backlog": 13
+      },
+      {
+        "id": "COR3",
+        "quota": 13,
+        "slot_span": 4.615384615384615,
+        "mit": 3.0,
+        "demand": 20,
+        "scheduled": 13,
+        "backlog": 7
+      },
+      {
+        "id": "COR4",
+        "quota": 2,
+        "slot_span": 30.0,
+        "mit": 15.0,
+        "demand": 6,
+        "scheduled": 2,
+        "backlog": 4
+      }
+    ],
+    "backlog_in": 0,
+    "available_demand": 56
+  },
+  {
+    "scenario": "huang",
+    "method": "E-MIT",
+    "input_sha256": "b43ecdedc8adaedf13c153b0ba41422278cc05c8497e4fa756fc1675457cba76",
+    "normal": 48,
+    "gap": 24,
+    "period": 1,
+    "capacity": 28,
+    "quota": 28,
+    "demand": 52,
+    "scheduled": 28,
+    "backlog": 56,
+    "corridors": [
+      {
+        "id": "COR1",
+        "quota": 10,
+        "slot_span": 6.0,
+        "mit": 3.0,
+        "demand": 17,
+        "scheduled": 10,
+        "backlog": 15
+      },
+      {
+        "id": "COR2",
+        "quota": 9,
+        "slot_span": 6.666666666666667,
+        "mit": 4.0,
+        "demand": 13,
+        "scheduled": 9,
+        "backlog": 17
+      },
+      {
+        "id": "COR3",
+        "quota": 5,
+        "slot_span": 12.0,
+        "mit": 6.0,
+        "demand": 16,
+        "scheduled": 5,
+        "backlog": 18
+      },
+      {
+        "id": "COR4",
+        "quota": 4,
+        "slot_span": 15.0,
+        "mit": 8.0,
+        "demand": 6,
+        "scheduled": 4,
+        "backlog": 6
+      }
+    ],
+    "backlog_in": 32,
+    "available_demand": 84
+  },
+  {
+    "scenario": "huang",
+    "method": "E-MIT",
+    "input_sha256": "b43ecdedc8adaedf13c153b0ba41422278cc05c8497e4fa756fc1675457cba76",
+    "normal": 48,
+    "gap": -24,
+    "period": 2,
+    "capacity": 48,
+    "quota": 48,
+    "demand": 24,
+    "scheduled": 48,
+    "backlog": 32,
+    "corridors": [
+      {
+        "id": "COR1",
+        "quota": 16,
+        "slot_span": 3.75,
+        "mit": 2.0,
+        "demand": 10,
+        "scheduled": 16,
+        "backlog": 9
+      },
+      {
+        "id": "COR2",
+        "quota": 12,
+        "slot_span": 5.0,
+        "mit": 3.0,
+        "demand": 5,
+        "scheduled": 12,
+        "backlog": 10
+      },
+      {
+        "id": "COR3",
+        "quota": 15,
+        "slot_span": 4.0,
+        "mit": 2.0,
+        "demand": 7,
+        "scheduled": 15,
+        "backlog": 10
+      },
+      {
+        "id": "COR4",
+        "quota": 5,
+        "slot_span": 12.0,
+        "mit": 6.0,
+        "demand": 2,
+        "scheduled": 5,
+        "backlog": 3
+      }
+    ],
+    "backlog_in": 56,
+    "available_demand": 80
+  },
+  {
+    "scenario": "huang",
+    "method": "E-MIT",
+    "input_sha256": "b43ecdedc8adaedf13c153b0ba41422278cc05c8497e4fa756fc1675457cba76",
+    "normal": 48,
+    "gap": -29,
+    "period": 3,
+    "capacity": 48,
+    "quota": 48,
+    "demand": 19,
+    "scheduled": 48,
+    "backlog": 3,
+    "corridors": [
+      {
+        "id": "COR1",
+        "quota": 16,
+        "slot_span": 3.75,
+        "mit": 2.0,
+        "demand": 9,
+        "scheduled": 16,
+        "backlog": 2
+      },
+      {
+        "id": "COR2",
+        "quota": 12,
+        "slot_span": 5.0,
+        "mit": 3.0,
+        "demand": 3,
+        "scheduled": 12,
+        "backlog": 1
+      },
+      {
+        "id": "COR3",
+        "quota": 15,
+        "slot_span": 4.0,
+        "mit": 2.0,
+        "demand": 5,
+        "scheduled": 15,
+        "backlog": 0
+      },
+      {
+        "id": "COR4",
+        "quota": 5,
+        "slot_span": 12.0,
+        "mit": 6.0,
+        "demand": 2,
+        "scheduled": 5,
+        "backlog": 0
+      }
+    ],
+    "backlog_in": 32,
+    "available_demand": 51
+  },
+  {
+    "scenario": "huang",
+    "method": "E-MIT",
+    "input_sha256": "b43ecdedc8adaedf13c153b0ba41422278cc05c8497e4fa756fc1675457cba76",
+    "normal": 48,
+    "gap": -31,
+    "period": 4,
+    "capacity": 48,
+    "quota": 48,
+    "demand": 17,
+    "scheduled": 20,
+    "backlog": 0,
+    "corridors": [
+      {
+        "id": "COR1",
+        "quota": 16,
+        "slot_span": 3.75,
+        "mit": 2.0,
+        "demand": 5,
+        "scheduled": 7,
+        "backlog": 0
+      },
+      {
+        "id": "COR2",
+        "quota": 12,
+        "slot_span": 5.0,
+        "mit": 3.0,
+        "demand": 4,
+        "scheduled": 5,
+        "backlog": 0
+      },
+      {
+        "id": "COR3",
+        "quota": 15,
+        "slot_span": 4.0,
+        "mit": 2.0,
+        "demand": 6,
+        "scheduled": 6,
+        "backlog": 0
+      },
+      {
+        "id": "COR4",
+        "quota": 5,
+        "slot_span": 12.0,
+        "mit": 6.0,
+        "demand": 2,
+        "scheduled": 2,
+        "backlog": 0
+      }
+    ],
+    "backlog_in": 3,
+    "available_demand": 20
+  },
+  {
+    "scenario": "huang",
+    "method": "E-MIT",
+    "input_sha256": "b43ecdedc8adaedf13c153b0ba41422278cc05c8497e4fa756fc1675457cba76",
+    "normal": 48,
+    "gap": -32,
+    "period": 5,
+    "capacity": 48,
+    "quota": 48,
+    "demand": 16,
+    "scheduled": 16,
+    "backlog": 0,
+    "corridors": [
+      {
+        "id": "COR1",
+        "quota": 16,
+        "slot_span": 3.75,
+        "mit": 2.0,
+        "demand": 5,
+        "scheduled": 5,
+        "backlog": 0
+      },
+      {
+        "id": "COR2",
+        "quota": 12,
+        "slot_span": 5.0,
+        "mit": 3.0,
+        "demand": 4,
+        "scheduled": 4,
+        "backlog": 0
+      },
+      {
+        "id": "COR3",
+        "quota": 15,
+        "slot_span": 4.0,
+        "mit": 2.0,
+        "demand": 6,
+        "scheduled": 6,
+        "backlog": 0
+      },
+      {
+        "id": "COR4",
+        "quota": 5,
+        "slot_span": 12.0,
+        "mit": 6.0,
+        "demand": 1,
+        "scheduled": 1,
+        "backlog": 0
+      }
+    ],
+    "backlog_in": 0,
+    "available_demand": 16
+  },
+  {
+    "scenario": "huang",
+    "method": "Rate-based",
+    "input_sha256": "b43ecdedc8adaedf13c153b0ba41422278cc05c8497e4fa756fc1675457cba76",
+    "normal": 48,
+    "gap": 32,
+    "period": 0,
+    "capacity": 24,
+    "quota": 24,
+    "demand": 56,
+    "scheduled": 24,
+    "backlog": 32,
+    "corridors": [
+      {
+        "id": "COR1",
+        "quota": 8,
+        "slot_span": 7.5,
+        "mit": 4.0,
+        "demand": 16,
+        "scheduled": 8,
+        "backlog": 8
+      },
+      {
+        "id": "COR2",
+        "quota": 6,
+        "slot_span": 10.0,
+        "mit": 5.0,
+        "demand": 14,
+        "scheduled": 6,
+        "backlog": 8
+      },
+      {
+        "id": "COR3",
+        "quota": 8,
+        "slot_span": 7.5,
+        "mit": 4.0,
+        "demand": 20,
+        "scheduled": 8,
+        "backlog": 12
+      },
+      {
+        "id": "COR4",
+        "quota": 2,
+        "slot_span": 30.0,
+        "mit": 15.0,
+        "demand": 6,
+        "scheduled": 2,
+        "backlog": 4
+      }
+    ],
+    "backlog_in": 0,
+    "available_demand": 56
+  },
+  {
+    "scenario": "huang",
+    "method": "Rate-based",
+    "input_sha256": "b43ecdedc8adaedf13c153b0ba41422278cc05c8497e4fa756fc1675457cba76",
+    "normal": 48,
+    "gap": 24,
+    "period": 1,
+    "capacity": 28,
+    "quota": 28,
+    "demand": 52,
+    "scheduled": 28,
+    "backlog": 56,
+    "corridors": [
+      {
+        "id": "COR1",
+        "quota": 9,
+        "slot_span": 6.666666666666667,
+        "mit": 4.0,
+        "demand": 17,
+        "scheduled": 9,
+        "backlog": 16
+      },
+      {
+        "id": "COR2",
+        "quota": 7,
+        "slot_span": 8.571428571428571,
+        "mit": 5.0,
+        "demand": 13,
+        "scheduled": 7,
+        "backlog": 14
+      },
+      {
+        "id": "COR3",
+        "quota": 9,
+        "slot_span": 6.666666666666667,
+        "mit": 4.0,
+        "demand": 16,
+        "scheduled": 9,
+        "backlog": 19
+      },
+      {
+        "id": "COR4",
+        "quota": 3,
+        "slot_span": 20.0,
+        "mit": 10.0,
+        "demand": 6,
+        "scheduled": 3,
+        "backlog": 7
+      }
+    ],
+    "backlog_in": 32,
+    "available_demand": 84
+  },
+  {
+    "scenario": "huang",
+    "method": "Rate-based",
+    "input_sha256": "b43ecdedc8adaedf13c153b0ba41422278cc05c8497e4fa756fc1675457cba76",
+    "normal": 48,
+    "gap": -24,
+    "period": 2,
+    "capacity": 48,
+    "quota": 48,
+    "demand": 24,
+    "scheduled": 48,
+    "backlog": 32,
+    "corridors": [
+      {
+        "id": "COR1",
+        "quota": 16,
+        "slot_span": 3.75,
+        "mit": 2.0,
+        "demand": 10,
+        "scheduled": 16,
+        "backlog": 10
+      },
+      {
+        "id": "COR2",
+        "quota": 12,
+        "slot_span": 5.0,
+        "mit": 3.0,
+        "demand": 5,
+        "scheduled": 12,
+        "backlog": 7
+      },
+      {
+        "id": "COR3",
+        "quota": 15,
+        "slot_span": 4.0,
+        "mit": 2.0,
+        "demand": 7,
+        "scheduled": 15,
+        "backlog": 11
+      },
+      {
+        "id": "COR4",
+        "quota": 5,
+        "slot_span": 12.0,
+        "mit": 6.0,
+        "demand": 2,
+        "scheduled": 5,
+        "backlog": 4
+      }
+    ],
+    "backlog_in": 56,
+    "available_demand": 80
+  },
+  {
+    "scenario": "huang",
+    "method": "Rate-based",
+    "input_sha256": "b43ecdedc8adaedf13c153b0ba41422278cc05c8497e4fa756fc1675457cba76",
+    "normal": 48,
+    "gap": -29,
+    "period": 3,
+    "capacity": 48,
+    "quota": 48,
+    "demand": 19,
+    "scheduled": 46,
+    "backlog": 5,
+    "corridors": [
+      {
+        "id": "COR1",
+        "quota": 16,
+        "slot_span": 3.75,
+        "mit": 2.0,
+        "demand": 9,
+        "scheduled": 16,
+        "backlog": 3
+      },
+      {
+        "id": "COR2",
+        "quota": 12,
+        "slot_span": 5.0,
+        "mit": 3.0,
+        "demand": 3,
+        "scheduled": 10,
+        "backlog": 0
+      },
+      {
+        "id": "COR3",
+        "quota": 15,
+        "slot_span": 4.0,
+        "mit": 2.0,
+        "demand": 5,
+        "scheduled": 15,
+        "backlog": 1
+      },
+      {
+        "id": "COR4",
+        "quota": 5,
+        "slot_span": 12.0,
+        "mit": 6.0,
+        "demand": 2,
+        "scheduled": 5,
+        "backlog": 1
+      }
+    ],
+    "backlog_in": 32,
+    "available_demand": 51
+  },
+  {
+    "scenario": "huang",
+    "method": "Rate-based",
+    "input_sha256": "b43ecdedc8adaedf13c153b0ba41422278cc05c8497e4fa756fc1675457cba76",
+    "normal": 48,
+    "gap": -31,
+    "period": 4,
+    "capacity": 48,
+    "quota": 48,
+    "demand": 17,
+    "scheduled": 22,
+    "backlog": 0,
+    "corridors": [
+      {
+        "id": "COR1",
+        "quota": 16,
+        "slot_span": 3.75,
+        "mit": 2.0,
+        "demand": 5,
+        "scheduled": 8,
+        "backlog": 0
+      },
+      {
+        "id": "COR2",
+        "quota": 12,
+        "slot_span": 5.0,
+        "mit": 3.0,
+        "demand": 4,
+        "scheduled": 4,
+        "backlog": 0
+      },
+      {
+        "id": "COR3",
+        "quota": 15,
+        "slot_span": 4.0,
+        "mit": 2.0,
+        "demand": 6,
+        "scheduled": 7,
+        "backlog": 0
+      },
+      {
+        "id": "COR4",
+        "quota": 5,
+        "slot_span": 12.0,
+        "mit": 6.0,
+        "demand": 2,
+        "scheduled": 3,
+        "backlog": 0
+      }
+    ],
+    "backlog_in": 5,
+    "available_demand": 22
+  },
+  {
+    "scenario": "huang",
+    "method": "Rate-based",
+    "input_sha256": "b43ecdedc8adaedf13c153b0ba41422278cc05c8497e4fa756fc1675457cba76",
+    "normal": 48,
+    "gap": -32,
+    "period": 5,
+    "capacity": 48,
+    "quota": 48,
+    "demand": 16,
+    "scheduled": 16,
+    "backlog": 0,
+    "corridors": [
+      {
+        "id": "COR1",
+        "quota": 16,
+        "slot_span": 3.75,
+        "mit": 2.0,
+        "demand": 5,
+        "scheduled": 5,
+        "backlog": 0
+      },
+      {
+        "id": "COR2",
+        "quota": 12,
+        "slot_span": 5.0,
+        "mit": 3.0,
+        "demand": 4,
+        "scheduled": 4,
+        "backlog": 0
+      },
+      {
+        "id": "COR3",
+        "quota": 15,
+        "slot_span": 4.0,
+        "mit": 2.0,
+        "demand": 6,
+        "scheduled": 6,
+        "backlog": 0
+      },
+      {
+        "id": "COR4",
+        "quota": 5,
+        "slot_span": 12.0,
+        "mit": 6.0,
+        "demand": 1,
+        "scheduled": 1,
+        "backlog": 0
+      }
+    ],
+    "backlog_in": 0,
+    "available_demand": 16
+  },
+  {
+    "scenario": "huang",
+    "method": "Need-based",
+    "input_sha256": "b43ecdedc8adaedf13c153b0ba41422278cc05c8497e4fa756fc1675457cba76",
+    "normal": 48,
+    "gap": 32,
+    "period": 0,
+    "capacity": 24,
+    "quota": 24,
+    "demand": 56,
+    "scheduled": 24,
+    "backlog": 32,
+    "corridors": [
+      {
+        "id": "COR1",
+        "quota": 7,
+        "slot_span": 8.571428571428571,
+        "mit": 5.0,
+        "demand": 16,
+        "scheduled": 7,
+        "backlog": 9
+      },
+      {
+        "id": "COR2",
+        "quota": 6,
+        "slot_span": 10.0,
+        "mit": 5.0,
+        "demand": 14,
+        "scheduled": 6,
+        "backlog": 8
+      },
+      {
+        "id": "COR3",
+        "quota": 9,
+        "slot_span": 6.666666666666667,
+        "mit": 4.0,
+        "demand": 20,
+        "scheduled": 9,
+        "backlog": 11
+      },
+      {
+        "id": "COR4",
+        "quota": 2,
+        "slot_span": 30.0,
+        "mit": 15.0,
+        "demand": 6,
+        "scheduled": 2,
+        "backlog": 4
+      }
+    ],
+    "backlog_in": 0,
+    "available_demand": 56
+  },
+  {
+    "scenario": "huang",
+    "method": "Need-based",
+    "input_sha256": "b43ecdedc8adaedf13c153b0ba41422278cc05c8497e4fa756fc1675457cba76",
+    "normal": 48,
+    "gap": 24,
+    "period": 1,
+    "capacity": 28,
+    "quota": 28,
+    "demand": 52,
+    "scheduled": 28,
+    "backlog": 56,
+    "corridors": [
+      {
+        "id": "COR1",
+        "quota": 9,
+        "slot_span": 6.666666666666667,
+        "mit": 4.0,
+        "demand": 17,
+        "scheduled": 9,
+        "backlog": 17
+      },
+      {
+        "id": "COR2",
+        "quota": 7,
+        "slot_span": 8.571428571428571,
+        "mit": 5.0,
+        "demand": 13,
+        "scheduled": 7,
+        "backlog": 14
+      },
+      {
+        "id": "COR3",
+        "quota": 9,
+        "slot_span": 6.666666666666667,
+        "mit": 4.0,
+        "demand": 16,
+        "scheduled": 9,
+        "backlog": 18
+      },
+      {
+        "id": "COR4",
+        "quota": 3,
+        "slot_span": 20.0,
+        "mit": 10.0,
+        "demand": 6,
+        "scheduled": 3,
+        "backlog": 7
+      }
+    ],
+    "backlog_in": 32,
+    "available_demand": 84
+  },
+  {
+    "scenario": "huang",
+    "method": "Need-based",
+    "input_sha256": "b43ecdedc8adaedf13c153b0ba41422278cc05c8497e4fa756fc1675457cba76",
+    "normal": 48,
+    "gap": -24,
+    "period": 2,
+    "capacity": 48,
+    "quota": 48,
+    "demand": 24,
+    "scheduled": 48,
+    "backlog": 32,
+    "corridors": [
+      {
+        "id": "COR1",
+        "quota": 16,
+        "slot_span": 3.75,
+        "mit": 2.0,
+        "demand": 10,
+        "scheduled": 16,
+        "backlog": 11
+      },
+      {
+        "id": "COR2",
+        "quota": 12,
+        "slot_span": 5.0,
+        "mit": 3.0,
+        "demand": 5,
+        "scheduled": 12,
+        "backlog": 7
+      },
+      {
+        "id": "COR3",
+        "quota": 15,
+        "slot_span": 4.0,
+        "mit": 2.0,
+        "demand": 7,
+        "scheduled": 15,
+        "backlog": 10
+      },
+      {
+        "id": "COR4",
+        "quota": 5,
+        "slot_span": 12.0,
+        "mit": 6.0,
+        "demand": 2,
+        "scheduled": 5,
+        "backlog": 4
+      }
+    ],
+    "backlog_in": 56,
+    "available_demand": 80
+  },
+  {
+    "scenario": "huang",
+    "method": "Need-based",
+    "input_sha256": "b43ecdedc8adaedf13c153b0ba41422278cc05c8497e4fa756fc1675457cba76",
+    "normal": 48,
+    "gap": -29,
+    "period": 3,
+    "capacity": 48,
+    "quota": 48,
+    "demand": 19,
+    "scheduled": 46,
+    "backlog": 5,
+    "corridors": [
+      {
+        "id": "COR1",
+        "quota": 16,
+        "slot_span": 3.75,
+        "mit": 2.0,
+        "demand": 9,
+        "scheduled": 16,
+        "backlog": 4
+      },
+      {
+        "id": "COR2",
+        "quota": 12,
+        "slot_span": 5.0,
+        "mit": 3.0,
+        "demand": 3,
+        "scheduled": 10,
+        "backlog": 0
+      },
+      {
+        "id": "COR3",
+        "quota": 15,
+        "slot_span": 4.0,
+        "mit": 2.0,
+        "demand": 5,
+        "scheduled": 15,
+        "backlog": 0
+      },
+      {
+        "id": "COR4",
+        "quota": 5,
+        "slot_span": 12.0,
+        "mit": 6.0,
+        "demand": 2,
+        "scheduled": 5,
+        "backlog": 1
+      }
+    ],
+    "backlog_in": 32,
+    "available_demand": 51
+  },
+  {
+    "scenario": "huang",
+    "method": "Need-based",
+    "input_sha256": "b43ecdedc8adaedf13c153b0ba41422278cc05c8497e4fa756fc1675457cba76",
+    "normal": 48,
+    "gap": -31,
+    "period": 4,
+    "capacity": 48,
+    "quota": 48,
+    "demand": 17,
+    "scheduled": 22,
+    "backlog": 0,
+    "corridors": [
+      {
+        "id": "COR1",
+        "quota": 16,
+        "slot_span": 3.75,
+        "mit": 2.0,
+        "demand": 5,
+        "scheduled": 9,
+        "backlog": 0
+      },
+      {
+        "id": "COR2",
+        "quota": 12,
+        "slot_span": 5.0,
+        "mit": 3.0,
+        "demand": 4,
+        "scheduled": 4,
+        "backlog": 0
+      },
+      {
+        "id": "COR3",
+        "quota": 15,
+        "slot_span": 4.0,
+        "mit": 2.0,
+        "demand": 6,
+        "scheduled": 6,
+        "backlog": 0
+      },
+      {
+        "id": "COR4",
+        "quota": 5,
+        "slot_span": 12.0,
+        "mit": 6.0,
+        "demand": 2,
+        "scheduled": 3,
+        "backlog": 0
+      }
+    ],
+    "backlog_in": 5,
+    "available_demand": 22
+  },
+  {
+    "scenario": "huang",
+    "method": "Need-based",
+    "input_sha256": "b43ecdedc8adaedf13c153b0ba41422278cc05c8497e4fa756fc1675457cba76",
+    "normal": 48,
+    "gap": -32,
+    "period": 5,
+    "capacity": 48,
+    "quota": 48,
+    "demand": 16,
+    "scheduled": 16,
+    "backlog": 0,
+    "corridors": [
+      {
+        "id": "COR1",
+        "quota": 16,
+        "slot_span": 3.75,
+        "mit": 2.0,
+        "demand": 5,
+        "scheduled": 5,
+        "backlog": 0
+      },
+      {
+        "id": "COR2",
+        "quota": 12,
+        "slot_span": 5.0,
+        "mit": 3.0,
+        "demand": 4,
+        "scheduled": 4,
+        "backlog": 0
+      },
+      {
+        "id": "COR3",
+        "quota": 15,
+        "slot_span": 4.0,
+        "mit": 2.0,
+        "demand": 6,
+        "scheduled": 6,
+        "backlog": 0
+      },
+      {
+        "id": "COR4",
+        "quota": 5,
+        "slot_span": 12.0,
+        "mit": 6.0,
+        "demand": 1,
+        "scheduled": 1,
+        "backlog": 0
+      }
+    ],
+    "backlog_in": 0,
+    "available_demand": 16
+  }
+]

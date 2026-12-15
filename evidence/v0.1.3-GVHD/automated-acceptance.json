@@ -1,0 +1,27 @@
+{
+  "app_version": "0.1.3-GVHD",
+  "baseline_version": "v0.1.2-ui",
+  "scientific_core_sha256_unchanged": true,
+  "tests": {
+    "run": 55,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "six_full_results_equal_baseline": true,
+  "method_period_states": 53,
+  "automated_status": "pass",
+  "visual_acceptance": "pending_user_edge_checklist",
+  "browser_automation_used": false,
+  "manual_required": [
+    "Edge1920x1080",
+    "Edge1366x768",
+    "radar motion and click targets",
+    "chart/legend and tooltips",
+    "keyboard focus",
+    "offline real browser",
+    "console and import/export downloads"
+  ],
+  "release_status": "packaged_for_manual_acceptance; not fully accepted",
+  "computed_at_unix": 1792409744.3908765
+}

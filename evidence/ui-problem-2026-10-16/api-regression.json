@@ -1,0 +1,110 @@
+[
+  {
+    "scenario": "balanced",
+    "full_solver_results_equal_v012": true,
+    "methods": [
+      {
+        "name": "E-MIT",
+        "status": "pass"
+      },
+      {
+        "name": "Rate-based",
+        "status": "pass"
+      },
+      {
+        "name": "Need-based",
+        "status": "pass"
+      }
+    ]
+  },
+  {
+    "scenario": "hand",
+    "full_solver_results_equal_v012": true,
+    "methods": [
+      {
+        "name": "E-MIT",
+        "status": "pass"
+      },
+      {
+        "name": "Rate-based",
+        "status": "pass"
+      },
+      {
+        "name": "Need-based",
+        "status": "pass"
+      }
+    ]
+  },
+  {
+    "scenario": "recovery",
+    "full_solver_results_equal_v012": true,
+    "methods": [
+      {
+        "name": "E-MIT",
+        "status": "pass"
+      },
+      {
+        "name": "Rate-based",
+        "status": "pass"
+      },
+      {
+        "name": "Need-based",
+        "status": "pass"
+      }
+    ]
+  },
+  {
+    "scenario": "zero",
+    "full_solver_results_equal_v012": true,
+    "methods": [
+      {
+        "name": "E-MIT",
+        "status": "pass"
+      },
+      {
+        "name": "Rate-based",
+        "status": "pass"
+      },
+      {
+        "name": "Need-based",
+        "status": "pass"
+      }
+    ]
+  },
+  {
+    "scenario": "baffle-empty",
+    "full_solver_results_equal_v012": true,
+    "methods": [
+      {
+        "name": "E-MIT",
+        "status": "unknown"
+      },
+      {
+        "name": "Rate-based",
+        "status": "pass"
+      },
+      {
+        "name": "Need-based",
+        "status": "pass"
+      }
+    ]
+  },
+  {
+    "scenario": "huang",
+    "full_solver_results_equal_v012": true,
+    "methods": [
+      {
+        "name": "E-MIT",
+        "status": "pass"
+      },
+      {
+        "name": "Rate-based",
+        "status": "pass"
+      },
+      {
+        "name": "Need-based",
+        "status": "pass"
+      }
+    ]
+  }
+]

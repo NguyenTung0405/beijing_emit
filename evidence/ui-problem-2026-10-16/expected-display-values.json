@@ -1,0 +1,2075 @@
+[
+  {
+    "scenario": "baffle-empty",
+    "method": "Rate-based",
+    "period": 1,
+    "time_minutes": 0,
+    "normal": 6,
+    "new_demand": 1,
+    "current_capacity": 0,
+    "gap": 1,
+    "backlog_start": 0,
+    "scheduled_whole_period": 0,
+    "backlog_end": 1,
+    "corridors": [
+      {
+        "id": "COR1",
+        "normal": 3,
+        "new_demand": 1,
+        "quota": 0,
+        "scheduled": 0,
+        "backlog_end": 1,
+        "mit": null
+      },
+      {
+        "id": "COR2",
+        "normal": 3,
+        "new_demand": 0,
+        "quota": 0,
+        "scheduled": 0,
+        "backlog_end": 0,
+        "mit": null
+      }
+    ]
+  },
+  {
+    "scenario": "baffle-empty",
+    "method": "Rate-based",
+    "period": 2,
+    "time_minutes": 60,
+    "normal": 6,
+    "new_demand": 0,
+    "current_capacity": 0,
+    "gap": 0,
+    "backlog_start": 1,
+    "scheduled_whole_period": 0,
+    "backlog_end": 1,
+    "corridors": [
+      {
+        "id": "COR1",
+        "normal": 3,
+        "new_demand": 0,
+        "quota": 0,
+        "scheduled": 0,
+        "backlog_end": 1,
+        "mit": null
+      },
+      {
+        "id": "COR2",
+        "normal": 3,
+        "new_demand": 0,
+        "quota": 0,
+        "scheduled": 0,
+        "backlog_end": 0,
+        "mit": null
+      }
+    ]
+  },
+  {
+    "scenario": "baffle-empty",
+    "method": "Rate-based",
+    "period": 3,
+    "time_minutes": 120,
+    "normal": 6,
+    "new_demand": 0,
+    "current_capacity": 0,
+    "gap": 0,
+    "backlog_start": 1,
+    "scheduled_whole_period": 0,
+    "backlog_end": 1,
+    "corridors": [
+      {
+        "id": "COR1",
+        "normal": 3,
+        "new_demand": 0,
+        "quota": 0,
+        "scheduled": 0,
+        "backlog_end": 1,
+        "mit": null
+      },
+      {
+        "id": "COR2",
+        "normal": 3,
+        "new_demand": 0,
+        "quota": 0,
+        "scheduled": 0,
+        "backlog_end": 0,
+        "mit": null
+      }
+    ]
+  },
+  {
+    "scenario": "baffle-empty",
+    "method": "Rate-based",
+    "period": 4,
+    "time_minutes": 180,
+    "normal": 6,
+    "new_demand": 0,
+    "current_capacity": 6,
+    "gap": -6,
+    "backlog_start": 1,
+    "scheduled_whole_period": 1,
+    "backlog_end": 0,
+    "corridors": [
+      {
+        "id": "COR1",
+        "normal": 3,
+        "new_demand": 0,
+        "quota": 3,
+        "scheduled": 1,
+        "backlog_end": 0,
+        "mit": 10.0
+      },
+      {
+        "id": "COR2",
+        "normal": 3,
+        "new_demand": 0,
+        "quota": 3,
+        "scheduled": 0,
+        "backlog_end": 0,
+        "mit": 10.0
+      }
+    ]
+  },
+  {
+    "scenario": "baffle-empty",
+    "method": "Need-based",
+    "period": 1,
+    "time_minutes": 0,
+    "normal": 6,
+    "new_demand": 1,
+    "current_capacity": 0,
+    "gap": 1,
+    "backlog_start": 0,
+    "scheduled_whole_period": 0,
+    "backlog_end": 1,
+    "corridors": [
+      {
+        "id": "COR1",
+        "normal": 3,
+        "new_demand": 1,
+        "quota": 0,
+        "scheduled": 0,
+        "backlog_end": 1,
+        "mit": null
+      },
+      {
+        "id": "COR2",
+        "normal": 3,
+        "new_demand": 0,
+        "quota": 0,
+        "scheduled": 0,
+        "backlog_end": 0,
+        "mit": null
+      }
+    ]
+  },
+  {
+    "scenario": "baffle-empty",
+    "method": "Need-based",
+    "period": 2,
+    "time_minutes": 60,
+    "normal": 6,
+    "new_demand": 0,
+    "current_capacity": 0,
+    "gap": 0,
+    "backlog_start": 1,
+    "scheduled_whole_period": 0,
+    "backlog_end": 1,
+    "corridors": [
+      {
+        "id": "COR1",
+        "normal": 3,
+        "new_demand": 0,
+        "quota": 0,
+        "scheduled": 0,
+        "backlog_end": 1,
+        "mit": null
+      },
+      {
+        "id": "COR2",
+        "normal": 3,
+        "new_demand": 0,
+        "quota": 0,
+        "scheduled": 0,
+        "backlog_end": 0,
+        "mit": null
+      }
+    ]
+  },
+  {
+    "scenario": "baffle-empty",
+    "method": "Need-based",
+    "period": 3,
+    "time_minutes": 120,
+    "normal": 6,
+    "new_demand": 0,
+    "current_capacity": 0,
+    "gap": 0,
+    "backlog_start": 1,
+    "scheduled_whole_period": 0,
+    "backlog_end": 1,
+    "corridors": [
+      {
+        "id": "COR1",
+        "normal": 3,
+        "new_demand": 0,
+        "quota": 0,
+        "scheduled": 0,
+        "backlog_end": 1,
+        "mit": null
+      },
+      {
+        "id": "COR2",
+        "normal": 3,
+        "new_demand": 0,
+        "quota": 0,
+        "scheduled": 0,
+        "backlog_end": 0,
+        "mit": null
+      }
+    ]
+  },
+  {
+    "scenario": "baffle-empty",
+    "method": "Need-based",
+    "period": 4,
+    "time_minutes": 180,
+    "normal": 6,
+    "new_demand": 0,
+    "current_capacity": 6,
+    "gap": -6,
+    "backlog_start": 1,
+    "scheduled_whole_period": 1,
+    "backlog_end": 0,
+    "corridors": [
+      {
+        "id": "COR1",
+        "normal": 3,
+        "new_demand": 0,
+        "quota": 3,
+        "scheduled": 1,
+        "backlog_end": 0,
+        "mit": 10.0
+      },
+      {
+        "id": "COR2",
+        "normal": 3,
+        "new_demand": 0,
+        "quota": 3,
+        "scheduled": 0,
+        "backlog_end": 0,
+        "mit": 10.0
+      }
+    ]
+  },
+  {
+    "scenario": "balanced",
+    "method": "E-MIT",
+    "period": 1,
+    "time_minutes": 0,
+    "normal": 7,
+    "new_demand": 2,
+    "current_capacity": 3,
+    "gap": -1,
+    "backlog_start": 0,
+    "scheduled_whole_period": 2,
+    "backlog_end": 0,
+    "corridors": [
+      {
+        "id": "COR1",
+        "normal": 4,
+        "new_demand": 1,
+        "quota": 1,
+        "scheduled": 1,
+        "backlog_end": 0,
+        "mit": 30.0
+      },
+      {
+        "id": "COR2",
+        "normal": 3,
+        "new_demand": 1,
+        "quota": 2,
+        "scheduled": 1,
+        "backlog_end": 0,
+        "mit": 15.0
+      }
+    ]
+  },
+  {
+    "scenario": "balanced",
+    "method": "E-MIT",
+    "period": 2,
+    "time_minutes": 60,
+    "normal": 7,
+    "new_demand": 1,
+    "current_capacity": 7,
+    "gap": -6,
+    "backlog_start": 0,
+    "scheduled_whole_period": 1,
+    "backlog_end": 0,
+    "corridors": [
+      {
+        "id": "COR1",
+        "normal": 4,
+        "new_demand": 1,
+        "quota": 4,
+        "scheduled": 1,
+        "backlog_end": 0,
+        "mit": 8.0
+      },
+      {
+        "id": "COR2",
+        "normal": 3,
+        "new_demand": 0,
+        "quota": 3,
+        "scheduled": 0,
+        "backlog_end": 0,
+        "mit": 10.0
+      }
+    ]
+  },
+  {
+    "scenario": "balanced",
+    "method": "Rate-based",
+    "period": 1,
+    "time_minutes": 0,
+    "normal": 7,
+    "new_demand": 2,
+    "current_capacity": 3,
+    "gap": -1,
+    "backlog_start": 0,
+    "scheduled_whole_period": 2,
+    "backlog_end": 0,
+    "corridors": [
+      {
+        "id": "COR1",
+        "normal": 4,
+        "new_demand": 1,
+        "quota": 2,
+        "scheduled": 1,
+        "backlog_end": 0,
+        "mit": 15.0
+      },
+      {
+        "id": "COR2",
+        "normal": 3,
+        "new_demand": 1,
+        "quota": 1,
+        "scheduled": 1,
+        "backlog_end": 0,
+        "mit": 30.0
+      }
+    ]
+  },
+  {
+    "scenario": "balanced",
+    "method": "Rate-based",
+    "period": 2,
+    "time_minutes": 60,
+    "normal": 7,
+    "new_demand": 1,
+    "current_capacity": 7,
+    "gap": -6,
+    "backlog_start": 0,
+    "scheduled_whole_period": 1,
+    "backlog_end": 0,
+    "corridors": [
+      {
+        "id": "COR1",
+        "normal": 4,
+        "new_demand": 1,
+        "quota": 4,
+        "scheduled": 1,
+        "backlog_end": 0,
+        "mit": 8.0
+      },
+      {
+        "id": "COR2",
+        "normal": 3,
+        "new_demand": 0,
+        "quota": 3,
+        "scheduled": 0,
+        "backlog_end": 0,
+        "mit": 10.0
+      }
+    ]
+  },
+  {
+    "scenario": "balanced",
+    "method": "Need-based",
+    "period": 1,
+    "time_minutes": 0,
+    "normal": 7,
+    "new_demand": 2,
+    "current_capacity": 3,
+    "gap": -1,
+    "backlog_start": 0,
+    "scheduled_whole_period": 2,
+    "backlog_end": 0,
+    "corridors": [
+      {
+        "id": "COR1",
+        "normal": 4,
+        "new_demand": 1,
+        "quota": 2,
+        "scheduled": 1,
+        "backlog_end": 0,
+        "mit": 15.0
+      },
+      {
+        "id": "COR2",
+        "normal": 3,
+        "new_demand": 1,
+        "quota": 1,
+        "scheduled": 1,
+        "backlog_end": 0,
+        "mit": 30.0
+      }
+    ]
+  },
+  {
+    "scenario": "balanced",
+    "method": "Need-based",
+    "period": 2,
+    "time_minutes": 60,
+    "normal": 7,
+    "new_demand": 1,
+    "current_capacity": 7,
+    "gap": -6,
+    "backlog_start": 0,
+    "scheduled_whole_period": 1,
+    "backlog_end": 0,
+    "corridors": [
+      {
+        "id": "COR1",
+        "normal": 4,
+        "new_demand": 1,
+        "quota": 4,
+        "scheduled": 1,
+        "backlog_end": 0,
+        "mit": 8.0
+      },
+      {
+        "id": "COR2",
+        "normal": 3,
+        "new_demand": 0,
+        "quota": 3,
+        "scheduled": 0,
+        "backlog_end": 0,
+        "mit": 10.0
+      }
+    ]
+  },
+  {
+    "scenario": "hand",
+    "method": "E-MIT",
+    "period": 1,
+    "time_minutes": 0,
+    "normal": 7,
+    "new_demand": 5,
+    "current_capacity": 3,
+    "gap": 2,
+    "backlog_start": 0,
+    "scheduled_whole_period": 3,
+    "backlog_end": 2,
+    "corridors": [
+      {
+        "id": "COR1",
+        "normal": 4,
+        "new_demand": 3,
+        "quota": 2,
+        "scheduled": 2,
+        "backlog_end": 1,
+        "mit": 15.0
+      },
+      {
+        "id": "COR2",
+        "normal": 3,
+        "new_demand": 2,
+        "quota": 1,
+        "scheduled": 1,
+        "backlog_end": 1,
+        "mit": 30.0
+      }
+    ]
+  },
+  {
+    "scenario": "hand",
+    "method": "E-MIT",
+    "period": 2,
+    "time_minutes": 60,
+    "normal": 7,
+    "new_demand": 0,
+    "current_capacity": 7,
+    "gap": -7,
+    "backlog_start": 2,
+    "scheduled_whole_period": 2,
+    "backlog_end": 0,
+    "corridors": [
+      {
+        "id": "COR1",
+        "normal": 4,
+        "new_demand": 0,
+        "quota": 4,
+        "scheduled": 1,
+        "backlog_end": 0,
+        "mit": 8.0
+      },
+      {
+        "id": "COR2",
+        "normal": 3,
+        "new_demand": 0,
+        "quota": 3,
+        "scheduled": 1,
+        "backlog_end": 0,
+        "mit": 10.0
+      }
+    ]
+  },
+  {
+    "scenario": "hand",
+    "method": "Rate-based",
+    "period": 1,
+    "time_minutes": 0,
+    "normal": 7,
+    "new_demand": 5,
+    "current_capacity": 3,
+    "gap": 2,
+    "backlog_start": 0,
+    "scheduled_whole_period": 3,
+    "backlog_end": 2,
+    "corridors": [
+      {
+        "id": "COR1",
+        "normal": 4,
+        "new_demand": 3,
+        "quota": 2,
+        "scheduled": 2,
+        "backlog_end": 1,
+        "mit": 15.0
+      },
+      {
+        "id": "COR2",
+        "normal": 3,
+        "new_demand": 2,
+        "quota": 1,
+        "scheduled": 1,
+        "backlog_end": 1,
+        "mit": 30.0
+      }
+    ]
+  },
+  {
+    "scenario": "hand",
+    "method": "Rate-based",
+    "period": 2,
+    "time_minutes": 60,
+    "normal": 7,
+    "new_demand": 0,
+    "current_capacity": 7,
+    "gap": -7,
+    "backlog_start": 2,
+    "scheduled_whole_period": 2,
+    "backlog_end": 0,
+    "corridors": [
+      {
+        "id": "COR1",
+        "normal": 4,
+        "new_demand": 0,
+        "quota": 4,
+        "scheduled": 1,
+        "backlog_end": 0,
+        "mit": 8.0
+      },
+      {
+        "id": "COR2",
+        "normal": 3,
+        "new_demand": 0,
+        "quota": 3,
+        "scheduled": 1,
+        "backlog_end": 0,
+        "mit": 10.0
+      }
+    ]
+  },
+  {
+    "scenario": "hand",
+    "method": "Need-based",
+    "period": 1,
+    "time_minutes": 0,
+    "normal": 7,
+    "new_demand": 5,
+    "current_capacity": 3,
+    "gap": 2,
+    "backlog_start": 0,
+    "scheduled_whole_period": 3,
+    "backlog_end": 2,
+    "corridors": [
+      {
+        "id": "COR1",
+        "normal": 4,
+        "new_demand": 3,
+        "quota": 2,
+        "scheduled": 2,
+        "backlog_end": 1,
+        "mit": 15.0
+      },
+      {
+        "id": "COR2",
+        "normal": 3,
+        "new_demand": 2,
+        "quota": 1,
+        "scheduled": 1,
+        "backlog_end": 1,
+        "mit": 30.0
+      }
+    ]
+  },
+  {
+    "scenario": "hand",
+    "method": "Need-based",
+    "period": 2,
+    "time_minutes": 60,
+    "normal": 7,
+    "new_demand": 0,
+    "current_capacity": 7,
+    "gap": -7,
+    "backlog_start": 2,
+    "scheduled_whole_period": 2,
+    "backlog_end": 0,
+    "corridors": [
+      {
+        "id": "COR1",
+        "normal": 4,
+        "new_demand": 0,
+        "quota": 4,
+        "scheduled": 1,
+        "backlog_end": 0,
+        "mit": 8.0
+      },
+      {
+        "id": "COR2",
+        "normal": 3,
+        "new_demand": 0,
+        "quota": 3,
+        "scheduled": 1,
+        "backlog_end": 0,
+        "mit": 10.0
+      }
+    ]
+  },
+  {
+    "scenario": "huang",
+    "method": "E-MIT",
+    "period": 1,
+    "time_minutes": 0,
+    "normal": 48,
+    "new_demand": 56,
+    "current_capacity": 24,
+    "gap": 32,
+    "backlog_start": 0,
+    "scheduled_whole_period": 24,
+    "backlog_end": 32,
+    "corridors": [
+      {
+        "id": "COR1",
+        "normal": 16,
+        "new_demand": 16,
+        "quota": 8,
+        "scheduled": 8,
+        "backlog_end": 8,
+        "mit": 4.0
+      },
+      {
+        "id": "COR2",
+        "normal": 12,
+        "new_demand": 14,
+        "quota": 1,
+        "scheduled": 1,
+        "backlog_end": 13,
+        "mit": 30.0
+      },
+      {
+        "id": "COR3",
+        "normal": 15,
+        "new_demand": 20,
+        "quota": 13,
+        "scheduled": 13,
+        "backlog_end": 7,
+        "mit": 3.0
+      },
+      {
+        "id": "COR4",
+        "normal": 5,
+        "new_demand": 6,
+        "quota": 2,
+        "scheduled": 2,
+        "backlog_end": 4,
+        "mit": 15.0
+      }
+    ]
+  },
+  {
+    "scenario": "huang",
+    "method": "E-MIT",
+    "period": 2,
+    "time_minutes": 60,
+    "normal": 48,
+    "new_demand": 52,
+    "current_capacity": 28,
+    "gap": 24,
+    "backlog_start": 32,
+    "scheduled_whole_period": 28,
+    "backlog_end": 56,
+    "corridors": [
+      {
+        "id": "COR1",
+        "normal": 16,
+        "new_demand": 17,
+        "quota": 10,
+        "scheduled": 10,
+        "backlog_end": 15,
+        "mit": 3.0
+      },
+      {
+        "id": "COR2",
+        "normal": 12,
+        "new_demand": 13,
+        "quota": 9,
+        "scheduled": 9,
+        "backlog_end": 17,
+        "mit": 4.0
+      },
+      {
+        "id": "COR3",
+        "normal": 15,
+        "new_demand": 16,
+        "quota": 5,
+        "scheduled": 5,
+        "backlog_end": 18,
+        "mit": 6.0
+      },
+      {
+        "id": "COR4",
+        "normal": 5,
+        "new_demand": 6,
+        "quota": 4,
+        "scheduled": 4,
+        "backlog_end": 6,
+        "mit": 8.0
+      }
+    ]
+  },
+  {
+    "scenario": "huang",
+    "method": "E-MIT",
+    "period": 3,
+    "time_minutes": 120,
+    "normal": 48,
+    "new_demand": 24,
+    "current_capacity": 48,
+    "gap": -24,
+    "backlog_start": 56,
+    "scheduled_whole_period": 48,
+    "backlog_end": 32,
+    "corridors": [
+      {
+        "id": "COR1",
+        "normal": 16,
+        "new_demand": 10,
+        "quota": 16,
+        "scheduled": 16,
+        "backlog_end": 9,
+        "mit": 2.0
+      },
+      {
+        "id": "COR2",
+        "normal": 12,
+        "new_demand": 5,
+        "quota": 12,
+        "scheduled": 12,
+        "backlog_end": 10,
+        "mit": 3.0
+      },
+      {
+        "id": "COR3",
+        "normal": 15,
+        "new_demand": 7,
+        "quota": 15,
+        "scheduled": 15,
+        "backlog_end": 10,
+        "mit": 2.0
+      },
+      {
+        "id": "COR4",
+        "normal": 5,
+        "new_demand": 2,
+        "quota": 5,
+        "scheduled": 5,
+        "backlog_end": 3,
+        "mit": 6.0
+      }
+    ]
+  },
+  {
+    "scenario": "huang",
+    "method": "E-MIT",
+    "period": 4,
+    "time_minutes": 180,
+    "normal": 48,
+    "new_demand": 19,
+    "current_capacity": 48,
+    "gap": -29,
+    "backlog_start": 32,
+    "scheduled_whole_period": 48,
+    "backlog_end": 3,
+    "corridors": [
+      {
+        "id": "COR1",
+        "normal": 16,
+        "new_demand": 9,
+        "quota": 16,
+        "scheduled": 16,
+        "backlog_end": 2,
+        "mit": 2.0
+      },
+      {
+        "id": "COR2",
+        "normal": 12,
+        "new_demand": 3,
+        "quota": 12,
+        "scheduled": 12,
+        "backlog_end": 1,
+        "mit": 3.0
+      },
+      {
+        "id": "COR3",
+        "normal": 15,
+        "new_demand": 5,
+        "quota": 15,
+        "scheduled": 15,
+        "backlog_end": 0,
+        "mit": 2.0
+      },
+      {
+        "id": "COR4",
+        "normal": 5,
+        "new_demand": 2,
+        "quota": 5,
+        "scheduled": 5,
+        "backlog_end": 0,
+        "mit": 6.0
+      }
+    ]
+  },
+  {
+    "scenario": "huang",
+    "method": "E-MIT",
+    "period": 5,
+    "time_minutes": 240,
+    "normal": 48,
+    "new_demand": 17,
+    "current_capacity": 48,
+    "gap": -31,
+    "backlog_start": 3,
+    "scheduled_whole_period": 20,
+    "backlog_end": 0,
+    "corridors": [
+      {
+        "id": "COR1",
+        "normal": 16,
+        "new_demand": 5,
+        "quota": 16,
+        "scheduled": 7,
+        "backlog_end": 0,
+        "mit": 2.0
+      },
+      {
+        "id": "COR2",
+        "normal": 12,
+        "new_demand": 4,
+        "quota": 12,
+        "scheduled": 5,
+        "backlog_end": 0,
+        "mit": 3.0
+      },
+      {
+        "id": "COR3",
+        "normal": 15,
+        "new_demand": 6,
+        "quota": 15,
+        "scheduled": 6,
+        "backlog_end": 0,
+        "mit": 2.0
+      },
+      {
+        "id": "COR4",
+        "normal": 5,
+        "new_demand": 2,
+        "quota": 5,
+        "scheduled": 2,
+        "backlog_end": 0,
+        "mit": 6.0
+      }
+    ]
+  },
+  {
+    "scenario": "huang",
+    "method": "E-MIT",
+    "period": 6,
+    "time_minutes": 300,
+    "normal": 48,
+    "new_demand": 16,
+    "current_capacity": 48,
+    "gap": -32,
+    "backlog_start": 0,
+    "scheduled_whole_period": 16,
+    "backlog_end": 0,
+    "corridors": [
+      {
+        "id": "COR1",
+        "normal": 16,
+        "new_demand": 5,
+        "quota": 16,
+        "scheduled": 5,
+        "backlog_end": 0,
+        "mit": 2.0
+      },
+      {
+        "id": "COR2",
+        "normal": 12,
+        "new_demand": 4,
+        "quota": 12,
+        "scheduled": 4,
+        "backlog_end": 0,
+        "mit": 3.0
+      },
+      {
+        "id": "COR3",
+        "normal": 15,
+        "new_demand": 6,
+        "quota": 15,
+        "scheduled": 6,
+        "backlog_end": 0,
+        "mit": 2.0
+      },
+      {
+        "id": "COR4",
+        "normal": 5,
+        "new_demand": 1,
+        "quota": 5,
+        "scheduled": 1,
+        "backlog_end": 0,
+        "mit": 6.0
+      }
+    ]
+  },
+  {
+    "scenario": "huang",
+    "method": "Rate-based",
+    "period": 1,
+    "time_minutes": 0,
+    "normal": 48,
+    "new_demand": 56,
+    "current_capacity": 24,
+    "gap": 32,
+    "backlog_start": 0,
+    "scheduled_whole_period": 24,
+    "backlog_end": 32,
+    "corridors": [
+      {
+        "id": "COR1",
+        "normal": 16,
+        "new_demand": 16,
+        "quota": 8,
+        "scheduled": 8,
+        "backlog_end": 8,
+        "mit": 4.0
+      },
+      {
+        "id": "COR2",
+        "normal": 12,
+        "new_demand": 14,
+        "quota": 6,
+        "scheduled": 6,
+        "backlog_end": 8,
+        "mit": 5.0
+      },
+      {
+        "id": "COR3",
+        "normal": 15,
+        "new_demand": 20,
+        "quota": 8,
+        "scheduled": 8,
+        "backlog_end": 12,
+        "mit": 4.0
+      },
+      {
+        "id": "COR4",
+        "normal": 5,
+        "new_demand": 6,
+        "quota": 2,
+        "scheduled": 2,
+        "backlog_end": 4,
+        "mit": 15.0
+      }
+    ]
+  },
+  {
+    "scenario": "huang",
+    "method": "Rate-based",
+    "period": 2,
+    "time_minutes": 60,
+    "normal": 48,
+    "new_demand": 52,
+    "current_capacity": 28,
+    "gap": 24,
+    "backlog_start": 32,
+    "scheduled_whole_period": 28,
+    "backlog_end": 56,
+    "corridors": [
+      {
+        "id": "COR1",
+        "normal": 16,
+        "new_demand": 17,
+        "quota": 9,
+        "scheduled": 9,
+        "backlog_end": 16,
+        "mit": 4.0
+      },
+      {
+        "id": "COR2",
+        "normal": 12,
+        "new_demand": 13,
+        "quota": 7,
+        "scheduled": 7,
+        "backlog_end": 14,
+        "mit": 5.0
+      },
+      {
+        "id": "COR3",
+        "normal": 15,
+        "new_demand": 16,
+        "quota": 9,
+        "scheduled": 9,
+        "backlog_end": 19,
+        "mit": 4.0
+      },
+      {
+        "id": "COR4",
+        "normal": 5,
+        "new_demand": 6,
+        "quota": 3,
+        "scheduled": 3,
+        "backlog_end": 7,
+        "mit": 10.0
+      }
+    ]
+  },
+  {
+    "scenario": "huang",
+    "method": "Rate-based",
+    "period": 3,
+    "time_minutes": 120,
+    "normal": 48,
+    "new_demand": 24,
+    "current_capacity": 48,
+    "gap": -24,
+    "backlog_start": 56,
+    "scheduled_whole_period": 48,
+    "backlog_end": 32,
+    "corridors": [
+      {
+        "id": "COR1",
+        "normal": 16,
+        "new_demand": 10,
+        "quota": 16,
+        "scheduled": 16,
+        "backlog_end": 10,
+        "mit": 2.0
+      },
+      {
+        "id": "COR2",
+        "normal": 12,
+        "new_demand": 5,
+        "quota": 12,
+        "scheduled": 12,
+        "backlog_end": 7,
+        "mit": 3.0
+      },
+      {
+        "id": "COR3",
+        "normal": 15,
+        "new_demand": 7,
+        "quota": 15,
+        "scheduled": 15,
+        "backlog_end": 11,
+        "mit": 2.0
+      },
+      {
+        "id": "COR4",
+        "normal": 5,
+        "new_demand": 2,
+        "quota": 5,
+        "scheduled": 5,
+        "backlog_end": 4,
+        "mit": 6.0
+      }
+    ]
+  },
+  {
+    "scenario": "huang",
+    "method": "Rate-based",
+    "period": 4,
+    "time_minutes": 180,
+    "normal": 48,
+    "new_demand": 19,
+    "current_capacity": 48,
+    "gap": -29,
+    "backlog_start": 32,
+    "scheduled_whole_period": 46,
+    "backlog_end": 5,
+    "corridors": [
+      {
+        "id": "COR1",
+        "normal": 16,
+        "new_demand": 9,
+        "quota": 16,
+        "scheduled": 16,
+        "backlog_end": 3,
+        "mit": 2.0
+      },
+      {
+        "id": "COR2",
+        "normal": 12,
+        "new_demand": 3,
+        "quota": 12,
+        "scheduled": 10,
+        "backlog_end": 0,
+        "mit": 3.0
+      },
+      {
+        "id": "COR3",
+        "normal": 15,
+        "new_demand": 5,
+        "quota": 15,
+        "scheduled": 15,
+        "backlog_end": 1,
+        "mit": 2.0
+      },
+      {
+        "id": "COR4",
+        "normal": 5,
+        "new_demand": 2,
+        "quota": 5,
+        "scheduled": 5,
+        "backlog_end": 1,
+        "mit": 6.0
+      }
+    ]
+  },
+  {
+    "scenario": "huang",
+    "method": "Rate-based",
+    "period": 5,
+    "time_minutes": 240,
+    "normal": 48,
+    "new_demand": 17,
+    "current_capacity": 48,
+    "gap": -31,
+    "backlog_start": 5,
+    "scheduled_whole_period": 22,
+    "backlog_end": 0,
+    "corridors": [
+      {
+        "id": "COR1",
+        "normal": 16,
+        "new_demand": 5,
+        "quota": 16,
+        "scheduled": 8,
+        "backlog_end": 0,
+        "mit": 2.0
+      },
+      {
+        "id": "COR2",
+        "normal": 12,
+        "new_demand": 4,
+        "quota": 12,
+        "scheduled": 4,
+        "backlog_end": 0,
+        "mit": 3.0
+      },
+      {
+        "id": "COR3",
+        "normal": 15,
+        "new_demand": 6,
+        "quota": 15,
+        "scheduled": 7,
+        "backlog_end": 0,
+        "mit": 2.0
+      },
+      {
+        "id": "COR4",
+        "normal": 5,
+        "new_demand": 2,
+        "quota": 5,
+        "scheduled": 3,
+        "backlog_end": 0,
+        "mit": 6.0
+      }
+    ]
+  },
+  {
+    "scenario": "huang",
+    "method": "Rate-based",
+    "period": 6,
+    "time_minutes": 300,
+    "normal": 48,
+    "new_demand": 16,
+    "current_capacity": 48,
+    "gap": -32,
+    "backlog_start": 0,
+    "scheduled_whole_period": 16,
+    "backlog_end": 0,
+    "corridors": [
+      {
+        "id": "COR1",
+        "normal": 16,
+        "new_demand": 5,
+        "quota": 16,
+        "scheduled": 5,
+        "backlog_end": 0,
+        "mit": 2.0
+      },
+      {
+        "id": "COR2",
+        "normal": 12,
+        "new_demand": 4,
+        "quota": 12,
+        "scheduled": 4,
+        "backlog_end": 0,
+        "mit": 3.0
+      },
+      {
+        "id": "COR3",
+        "normal": 15,
+        "new_demand": 6,
+        "quota": 15,
+        "scheduled": 6,
+        "backlog_end": 0,
+        "mit": 2.0
+      },
+      {
+        "id": "COR4",
+        "normal": 5,
+        "new_demand": 1,
+        "quota": 5,
+        "scheduled": 1,
+        "backlog_end": 0,
+        "mit": 6.0
+      }
+    ]
+  },
+  {
+    "scenario": "huang",
+    "method": "Need-based",
+    "period": 1,
+    "time_minutes": 0,
+    "normal": 48,
+    "new_demand": 56,
+    "current_capacity": 24,
+    "gap": 32,
+    "backlog_start": 0,
+    "scheduled_whole_period": 24,
+    "backlog_end": 32,
+    "corridors": [
+      {
+        "id": "COR1",
+        "normal": 16,
+        "new_demand": 16,
+        "quota": 7,
+        "scheduled": 7,
+        "backlog_end": 9,
+        "mit": 5.0
+      },
+      {
+        "id": "COR2",
+        "normal": 12,
+        "new_demand": 14,
+        "quota": 6,
+        "scheduled": 6,
+        "backlog_end": 8,
+        "mit": 5.0
+      },
+      {
+        "id": "COR3",
+        "normal": 15,
+        "new_demand": 20,
+        "quota": 9,
+        "scheduled": 9,
+        "backlog_end": 11,
+        "mit": 4.0
+      },
+      {
+        "id": "COR4",
+        "normal": 5,
+        "new_demand": 6,
+        "quota": 2,
+        "scheduled": 2,
+        "backlog_end": 4,
+        "mit": 15.0
+      }
+    ]
+  },
+  {
+    "scenario": "huang",
+    "method": "Need-based",
+    "period": 2,
+    "time_minutes": 60,
+    "normal": 48,
+    "new_demand": 52,
+    "current_capacity": 28,
+    "gap": 24,
+    "backlog_start": 32,
+    "scheduled_whole_period": 28,
+    "backlog_end": 56,
+    "corridors": [
+      {
+        "id": "COR1",
+        "normal": 16,
+        "new_demand": 17,
+        "quota": 9,
+        "scheduled": 9,
+        "backlog_end": 17,
+        "mit": 4.0
+      },
+      {
+        "id": "COR2",
+        "normal": 12,
+        "new_demand": 13,
+        "quota": 7,
+        "scheduled": 7,
+        "backlog_end": 14,
+        "mit": 5.0
+      },
+      {
+        "id": "COR3",
+        "normal": 15,
+        "new_demand": 16,
+        "quota": 9,
+        "scheduled": 9,
+        "backlog_end": 18,
+        "mit": 4.0
+      },
+      {
+        "id": "COR4",
+        "normal": 5,
+        "new_demand": 6,
+        "quota": 3,
+        "scheduled": 3,
+        "backlog_end": 7,
+        "mit": 10.0
+      }
+    ]
+  },
+  {
+    "scenario": "huang",
+    "method": "Need-based",
+    "period": 3,
+    "time_minutes": 120,
+    "normal": 48,
+    "new_demand": 24,
+    "current_capacity": 48,
+    "gap": -24,
+    "backlog_start": 56,
+    "scheduled_whole_period": 48,
+    "backlog_end": 32,
+    "corridors": [
+      {
+        "id": "COR1",
+        "normal": 16,
+        "new_demand": 10,
+        "quota": 16,
+        "scheduled": 16,
+        "backlog_end": 11,
+        "mit": 2.0
+      },
+      {
+        "id": "COR2",
+        "normal": 12,
+        "new_demand": 5,
+        "quota": 12,
+        "scheduled": 12,
+        "backlog_end": 7,
+        "mit": 3.0
+      },
+      {
+        "id": "COR3",
+        "normal": 15,
+        "new_demand": 7,
+        "quota": 15,
+        "scheduled": 15,
+        "backlog_end": 10,
+        "mit": 2.0
+      },
+      {
+        "id": "COR4",
+        "normal": 5,
+        "new_demand": 2,
+        "quota": 5,
+        "scheduled": 5,
+        "backlog_end": 4,
+        "mit": 6.0
+      }
+    ]
+  },
+  {
+    "scenario": "huang",
+    "method": "Need-based",
+    "period": 4,
+    "time_minutes": 180,
+    "normal": 48,
+    "new_demand": 19,
+    "current_capacity": 48,
+    "gap": -29,
+    "backlog_start": 32,
+    "scheduled_whole_period": 46,
+    "backlog_end": 5,
+    "corridors": [
+      {
+        "id": "COR1",
+        "normal": 16,
+        "new_demand": 9,
+        "quota": 16,
+        "scheduled": 16,
+        "backlog_end": 4,
+        "mit": 2.0
+      },
+      {
+        "id": "COR2",
+        "normal": 12,
+        "new_demand": 3,
+        "quota": 12,
+        "scheduled": 10,
+        "backlog_end": 0,
+        "mit": 3.0
+      },
+      {
+        "id": "COR3",
+        "normal": 15,
+        "new_demand": 5,
+        "quota": 15,
+        "scheduled": 15,
+        "backlog_end": 0,
+        "mit": 2.0
+      },
+      {
+        "id": "COR4",
+        "normal": 5,
+        "new_demand": 2,
+        "quota": 5,
+        "scheduled": 5,
+        "backlog_end": 1,
+        "mit": 6.0
+      }
+    ]
+  },
+  {
+    "scenario": "huang",
+    "method": "Need-based",
+    "period": 5,
+    "time_minutes": 240,
+    "normal": 48,
+    "new_demand": 17,
+    "current_capacity": 48,
+    "gap": -31,
+    "backlog_start": 5,
+    "scheduled_whole_period": 22,
+    "backlog_end": 0,
+    "corridors": [
+      {
+        "id": "COR1",
+        "normal": 16,
+        "new_demand": 5,
+        "quota": 16,
+        "scheduled": 9,
+        "backlog_end": 0,
+        "mit": 2.0
+      },
+      {
+        "id": "COR2",
+        "normal": 12,
+        "new_demand": 4,
+        "quota": 12,
+        "scheduled": 4,
+        "backlog_end": 0,
+        "mit": 3.0
+      },
+      {
+        "id": "COR3",
+        "normal": 15,
+        "new_demand": 6,
+        "quota": 15,
+        "scheduled": 6,
+        "backlog_end": 0,
+        "mit": 2.0
+      },
+      {
+        "id": "COR4",
+        "normal": 5,
+        "new_demand": 2,
+        "quota": 5,
+        "scheduled": 3,
+        "backlog_end": 0,
+        "mit": 6.0
+      }
+    ]
+  },
+  {
+    "scenario": "huang",
+    "method": "Need-based",
+    "period": 6,
+    "time_minutes": 300,
+    "normal": 48,
+    "new_demand": 16,
+    "current_capacity": 48,
+    "gap": -32,
+    "backlog_start": 0,
+    "scheduled_whole_period": 16,
+    "backlog_end": 0,
+    "corridors": [
+      {
+        "id": "COR1",
+        "normal": 16,
+        "new_demand": 5,
+        "quota": 16,
+        "scheduled": 5,
+        "backlog_end": 0,
+        "mit": 2.0
+      },
+      {
+        "id": "COR2",
+        "normal": 12,
+        "new_demand": 4,
+        "quota": 12,
+        "scheduled": 4,
+        "backlog_end": 0,
+        "mit": 3.0
+      },
+      {
+        "id": "COR3",
+        "normal": 15,
+        "new_demand": 6,
+        "quota": 15,
+        "scheduled": 6,
+        "backlog_end": 0,
+        "mit": 2.0
+      },
+      {
+        "id": "COR4",
+        "normal": 5,
+        "new_demand": 1,
+        "quota": 5,
+        "scheduled": 1,
+        "backlog_end": 0,
+        "mit": 6.0
+      }
+    ]
+  },
+  {
+    "scenario": "recovery",
+    "method": "E-MIT",
+    "period": 1,
+    "time_minutes": 0,
+    "normal": 7,
+    "new_demand": 5,
+    "current_capacity": 3,
+    "gap": 2,
+    "backlog_start": 0,
+    "scheduled_whole_period": 3,
+    "backlog_end": 2,
+    "corridors": [
+      {
+        "id": "COR1",
+        "normal": 4,
+        "new_demand": 3,
+        "quota": 3,
+        "scheduled": 3,
+        "backlog_end": 0,
+        "mit": 10.0
+      },
+      {
+        "id": "COR2",
+        "normal": 3,
+        "new_demand": 2,
+        "quota": 0,
+        "scheduled": 0,
+        "backlog_end": 2,
+        "mit": null
+      }
+    ]
+  },
+  {
+    "scenario": "recovery",
+    "method": "E-MIT",
+    "period": 2,
+    "time_minutes": 60,
+    "normal": 7,
+    "new_demand": 4,
+    "current_capacity": 4,
+    "gap": 0,
+    "backlog_start": 2,
+    "scheduled_whole_period": 3,
+    "backlog_end": 3,
+    "corridors": [
+      {
+        "id": "COR1",
+        "normal": 4,
+        "new_demand": 2,
+        "quota": 3,
+        "scheduled": 2,
+        "backlog_end": 0,
+        "mit": 10.0
+      },
+      {
+        "id": "COR2",
+        "normal": 3,
+        "new_demand": 2,
+        "quota": 1,
+        "scheduled": 1,
+        "backlog_end": 3,
+        "mit": 30.0
+      }
+    ]
+  },
+  {
+    "scenario": "recovery",
+    "method": "E-MIT",
+    "period": 3,
+    "time_minutes": 120,
+    "normal": 7,
+    "new_demand": 1,
+    "current_capacity": 7,
+    "gap": -6,
+    "backlog_start": 3,
+    "scheduled_whole_period": 4,
+    "backlog_end": 0,
+    "corridors": [
+      {
+        "id": "COR1",
+        "normal": 4,
+        "new_demand": 1,
+        "quota": 4,
+        "scheduled": 1,
+        "backlog_end": 0,
+        "mit": 8.0
+      },
+      {
+        "id": "COR2",
+        "normal": 3,
+        "new_demand": 0,
+        "quota": 3,
+        "scheduled": 3,
+        "backlog_end": 0,
+        "mit": 10.0
+      }
+    ]
+  },
+  {
+    "scenario": "recovery",
+    "method": "Rate-based",
+    "period": 1,
+    "time_minutes": 0,
+    "normal": 7,
+    "new_demand": 5,
+    "current_capacity": 3,
+    "gap": 2,
+    "backlog_start": 0,
+    "scheduled_whole_period": 3,
+    "backlog_end": 2,
+    "corridors": [
+      {
+        "id": "COR1",
+        "normal": 4,
+        "new_demand": 3,
+        "quota": 2,
+        "scheduled": 2,
+        "backlog_end": 1,
+        "mit": 15.0
+      },
+      {
+        "id": "COR2",
+        "normal": 3,
+        "new_demand": 2,
+        "quota": 1,
+        "scheduled": 1,
+        "backlog_end": 1,
+        "mit": 30.0
+      }
+    ]
+  },
+  {
+    "scenario": "recovery",
+    "method": "Rate-based",
+    "period": 2,
+    "time_minutes": 60,
+    "normal": 7,
+    "new_demand": 4,
+    "current_capacity": 4,
+    "gap": 0,
+    "backlog_start": 2,
+    "scheduled_whole_period": 4,
+    "backlog_end": 2,
+    "corridors": [
+      {
+        "id": "COR1",
+        "normal": 4,
+        "new_demand": 2,
+        "quota": 2,
+        "scheduled": 2,
+        "backlog_end": 1,
+        "mit": 15.0
+      },
+      {
+        "id": "COR2",
+        "normal": 3,
+        "new_demand": 2,
+        "quota": 2,
+        "scheduled": 2,
+        "backlog_end": 1,
+        "mit": 15.0
+      }
+    ]
+  },
+  {
+    "scenario": "recovery",
+    "method": "Rate-based",
+    "period": 3,
+    "time_minutes": 120,
+    "normal": 7,
+    "new_demand": 1,
+    "current_capacity": 7,
+    "gap": -6,
+    "backlog_start": 2,
+    "scheduled_whole_period": 3,
+    "backlog_end": 0,
+    "corridors": [
+      {
+        "id": "COR1",
+        "normal": 4,
+        "new_demand": 1,
+        "quota": 4,
+        "scheduled": 2,
+        "backlog_end": 0,
+        "mit": 8.0
+      },
+      {
+        "id": "COR2",
+        "normal": 3,
+        "new_demand": 0,
+        "quota": 3,
+        "scheduled": 1,
+        "backlog_end": 0,
+        "mit": 10.0
+      }
+    ]
+  },
+  {
+    "scenario": "recovery",
+    "method": "Need-based",
+    "period": 1,
+    "time_minutes": 0,
+    "normal": 7,
+    "new_demand": 5,
+    "current_capacity": 3,
+    "gap": 2,
+    "backlog_start": 0,
+    "scheduled_whole_period": 3,
+    "backlog_end": 2,
+    "corridors": [
+      {
+        "id": "COR1",
+        "normal": 4,
+        "new_demand": 3,
+        "quota": 2,
+        "scheduled": 2,
+        "backlog_end": 1,
+        "mit": 15.0
+      },
+      {
+        "id": "COR2",
+        "normal": 3,
+        "new_demand": 2,
+        "quota": 1,
+        "scheduled": 1,
+        "backlog_end": 1,
+        "mit": 30.0
+      }
+    ]
+  },
+  {
+    "scenario": "recovery",
+    "method": "Need-based",
+    "period": 2,
+    "time_minutes": 60,
+    "normal": 7,
+    "new_demand": 4,
+    "current_capacity": 4,
+    "gap": 0,
+    "backlog_start": 2,
+    "scheduled_whole_period": 4,
+    "backlog_end": 2,
+    "corridors": [
+      {
+        "id": "COR1",
+        "normal": 4,
+        "new_demand": 2,
+        "quota": 2,
+        "scheduled": 2,
+        "backlog_end": 1,
+        "mit": 15.0
+      },
+      {
+        "id": "COR2",
+        "normal": 3,
+        "new_demand": 2,
+        "quota": 2,
+        "scheduled": 2,
+        "backlog_end": 1,
+        "mit": 15.0
+      }
+    ]
+  },
+  {
+    "scenario": "recovery",
+    "method": "Need-based",
+    "period": 3,
+    "time_minutes": 120,
+    "normal": 7,
+    "new_demand": 1,
+    "current_capacity": 7,
+    "gap": -6,
+    "backlog_start": 2,
+    "scheduled_whole_period": 3,
+    "backlog_end": 0,
+    "corridors": [
+      {
+        "id": "COR1",
+        "normal": 4,
+        "new_demand": 1,
+        "quota": 4,
+        "scheduled": 2,
+        "backlog_end": 0,
+        "mit": 8.0
+      },
+      {
+        "id": "COR2",
+        "normal": 3,
+        "new_demand": 0,
+        "quota": 3,
+        "scheduled": 1,
+        "backlog_end": 0,
+        "mit": 10.0
+      }
+    ]
+  },
+  {
+    "scenario": "zero",
+    "method": "E-MIT",
+    "period": 1,
+    "time_minutes": 0,
+    "normal": 7,
+    "new_demand": 2,
+    "current_capacity": 0,
+    "gap": 2,
+    "backlog_start": 0,
+    "scheduled_whole_period": 0,
+    "backlog_end": 2,
+    "corridors": [
+      {
+        "id": "COR1",
+        "normal": 4,
+        "new_demand": 1,
+        "quota": 0,
+        "scheduled": 0,
+        "backlog_end": 1,
+        "mit": null
+      },
+      {
+        "id": "COR2",
+        "normal": 3,
+        "new_demand": 1,
+        "quota": 0,
+        "scheduled": 0,
+        "backlog_end": 1,
+        "mit": null
+      }
+    ]
+  },
+  {
+    "scenario": "zero",
+    "method": "E-MIT",
+    "period": 2,
+    "time_minutes": 60,
+    "normal": 7,
+    "new_demand": 0,
+    "current_capacity": 7,
+    "gap": -7,
+    "backlog_start": 2,
+    "scheduled_whole_period": 2,
+    "backlog_end": 0,
+    "corridors": [
+      {
+        "id": "COR1",
+        "normal": 4,
+        "new_demand": 0,
+        "quota": 4,
+        "scheduled": 1,
+        "backlog_end": 0,
+        "mit": 8.0
+      },
+      {
+        "id": "COR2",
+        "normal": 3,
+        "new_demand": 0,
+        "quota": 3,
+        "scheduled": 1,
+        "backlog_end": 0,
+        "mit": 10.0
+      }
+    ]
+  },
+  {
+    "scenario": "zero",
+    "method": "Rate-based",
+    "period": 1,
+    "time_minutes": 0,
+    "normal": 7,
+    "new_demand": 2,
+    "current_capacity": 0,
+    "gap": 2,
+    "backlog_start": 0,
+    "scheduled_whole_period": 0,
+    "backlog_end": 2,
+    "corridors": [
+      {
+        "id": "COR1",
+        "normal": 4,
+        "new_demand": 1,
+        "quota": 0,
+        "scheduled": 0,
+        "backlog_end": 1,
+        "mit": null
+      },
+      {
+        "id": "COR2",
+        "normal": 3,
+        "new_demand": 1,
+        "quota": 0,
+        "scheduled": 0,
+        "backlog_end": 1,
+        "mit": null
+      }
+    ]
+  },
+  {
+    "scenario": "zero",
+    "method": "Rate-based",
+    "period": 2,
+    "time_minutes": 60,
+    "normal": 7,
+    "new_demand": 0,
+    "current_capacity": 7,
+    "gap": -7,
+    "backlog_start": 2,
+    "scheduled_whole_period": 2,
+    "backlog_end": 0,
+    "corridors": [
+      {
+        "id": "COR1",
+        "normal": 4,
+        "new_demand": 0,
+        "quota": 4,
+        "scheduled": 1,
+        "backlog_end": 0,
+        "mit": 8.0
+      },
+      {
+        "id": "COR2",
+        "normal": 3,
+        "new_demand": 0,
+        "quota": 3,
+        "scheduled": 1,
+        "backlog_end": 0,
+        "mit": 10.0
+      }
+    ]
+  },
+  {
+    "scenario": "zero",
+    "method": "Need-based",
+    "period": 1,
+    "time_minutes": 0,
+    "normal": 7,
+    "new_demand": 2,
+    "current_capacity": 0,
+    "gap": 2,
+    "backlog_start": 0,
+    "scheduled_whole_period": 0,
+    "backlog_end": 2,
+    "corridors": [
+      {
+        "id": "COR1",
+        "normal": 4,
+        "new_demand": 1,
+        "quota": 0,
+        "scheduled": 0,
+        "backlog_end": 1,
+        "mit": null
+      },
+      {
+        "id": "COR2",
+        "normal": 3,
+        "new_demand": 1,
+        "quota": 0,
+        "scheduled": 0,
+        "backlog_end": 1,
+        "mit": null
+      }
+    ]
+  },
+  {
+    "scenario": "zero",
+    "method": "Need-based",
+    "period": 2,
+    "time_minutes": 60,
+    "normal": 7,
+    "new_demand": 0,
+    "current_capacity": 7,
+    "gap": -7,
+    "backlog_start": 2,
+    "scheduled_whole_period": 2,
+    "backlog_end": 0,
+    "corridors": [
+      {
+        "id": "COR1",
+        "normal": 4,
+        "new_demand": 0,
+        "quota": 4,
+        "scheduled": 1,
+        "backlog_end": 0,
+        "mit": 8.0
+      },
+      {
+        "id": "COR2",
+        "normal": 3,
+        "new_demand": 0,
+        "quota": 3,
+        "scheduled": 1,
+        "backlog_end": 0,
+        "mit": 10.0
+      }
+    ]
+  }
+]

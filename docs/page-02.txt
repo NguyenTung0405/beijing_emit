@@ -1,0 +1,163 @@
+2
+ease of implementation [17], which is the strategy that im-
+poses the time/distance spacing restrictions between every
+two adjacent aircraft flying along a routing path from the
+samecorridor.Becausetheminute-in-trailstrategyandmiles-
+in-trailstrategycanbeinterconverted,thispaperfocuseson
+the minute-in-trail strategy, hereafter referred to as MIT.
+However, most of traffic managers rely largely on ex-
+perience to determine the MITrestrictions, and no tool is
+available to support the traffic managers to balance the
+interests of all stakeholders, airlines, and passengers,
+resultinginthelargerdelaycost.'erefore,itisnecessaryto
+study the MITstrategy generation problem.
+Many studies have focused on modeling the strategy of
+MIT.In[17],theauthorspresentedaperspectiveontheMIT
+strategy,wherethestrengthsandshortcomingsofMITwere
+discussedindetailsandprovedthatMITisaneffectivetraffic
+managementstrategyforhigh-densitysectors.Ostwaldetal.
+[18] proposed an operational concept for arrival MIT re-
+strictions using the MIA capability, where MIA is the tool
+used to evaluate the impacts of the proposed MITrestric-
+tions on resources and flights before implementing them.
+Shethetal.[19,20]developedamodeltocomputeMITand
+pass back restrictions in the NAS for current traffic con-
+ditions, and the maximum ground delay and absorbable
+airborne delay are incorporated in the model.
+In [21], the authors proposed a method based on the
+genetic algorithm for generating the MITstrategy to make
+fulluseofthestoragecapacitiesofthesector.Unfortunately,
+the stochastic optimization algorithm would lead to the
+differentMITstrategiesindifferentrunsforthesamescene;
+thus, the method cannot be used in the actual control
+practice. To achieve the goal of demand-capacity balance,
+YuanhuaandZhang[22]proposedamethodtorestrictthe
+intervalofeverytwoflightsfromsurroundingareasandthe
+departuretimeofflightsofairportsinthisareathroughthe
+strategy of GDP so that the total delay is minimized.
+Machine learning has been applied to solve air traffic
+management problems. In [23], four machine learning al-
+gorithms,includingsupportvectormachine,randomforest,
+decision tree algorithm, and softmax regression algorithm,
+are used to evaluate the miles-in-trail. Wang and Grabbe
+[24]offeredanupdateanalysisofthecause,frequency,and
+duration of historical MIT restrictions and subsequently
+usingmachinelearningtechniquestopredicttheoccurrence
+ofMITrestrictionstomanagearrivalsintotheATLairport.
+However,mostofthepreviousworksmainlyfocusedon
+generating a control strategy to restrict the flights into a
+sectorwithminimizationofthetotaldelaywhilethetypesof
+aircraft and passengers are not considered, resulting in the
+largerdelaycost.Inaddition,thegeneratedMITstrategyof
+the previous work is difficult to operate for air traffic
+managers because of the frequent change of traffic flow
+managementstrategywouldleadtohigherairtrafficcontrol
+load [25].
+In[26],theauthorsproposedanevolutionaryalgorithm
+to generate the MITstrategy, where a traffic flow-capacity
+matchingmodelbasedonworkloadrestrictionispresented
+andthestabilityfunctionforevaluatingthestrategyineach
+slot time is defined, and an evolutionary algorithm is
+MathematicalProblemsinEngineering
+proposed to generate the MITstrategy. Unfortunately, the
+stochasticoptimizationalgorithmwouldleadtothedifferent
+strategies indifferent runs,resultinginthelarger air traffic
+control load.
+Motivatedbythesearguments,weproposeamethodfor
+generating the E-MIT strategy to control the aircraft from
+differentdirectionsheadingtowardsasectorwhosecapacity
+isdecreasedfromthenormaloperationcapacityduetothe
+convectiveweather.'emaincontributionsofthispaperare
+outlined as follows:
+(1) GiventhesectorcapacityCt ,t�1,...,T ,under
+w imb
+convection weather, we propose a three-phase op-
+timization framework to generate the E-MIT
+strategy to achieve the demand-capacity balance. A
+dynamicalprogramming-basedmethodisproposed
+to allocate the total sector capacity of T time
+imb
+periodsunderconvectionweather,􏽐T imbCt ,forNC t�1 w
+corridors, and a 0-1 combination algorithm is used
+todeterminethecandidatestrategiessetCSiforeach
+corridor.Finally,amodifiedshortestpathalgorithm
+basedonthebacktrackingmethodistakentoselect
+the optimal strategy from CSi for all corridors with
+minimization of the total delay cost and air traffic
+control load.
+(2) Additionally, a dynamical programming-based
+method is proposed to solve the E-MIT strategy
+generation problem for the special case that sector
+capacitiesofdifferenttimeperiodsunderconvection
+weatherarethesame,thatis,C1
+w
+�C2
+w
+�···�CT wimb,
+andthegeneratedstrategiesofT timeperiodsfor
+imb
+a corridor are also the same.
+Experimentalresultsshowthatcomparedwiththerate-
+based method and need-based method, the proposed gen-
+eralized method can reduce the average cost by 9.1% and
+5.2%, respectively. When considering the special case, the
+experimental results show that compared with the rate-
+based method and need-based method, the proposed dy-
+namicalprogramming-basedmethodcanreducetheaverage
+cost by 9.2% and 7.0%, respectively.
+'e remainder of the paper is organized as follows:
+Section 2 describes the problem definition. Section 3 gives
+the details of computing delay cost and air traffic control
+load.'egeneralizedE-MITstrategygenerationmethodis
+discussed in Section 4. Section 5 discusses the generation
+method for a special case. Experimental results and con-
+clusions are shown and discussed in Sections 6 and 7,
+respectively.
+2.Problem Description
+2.1. Extended MIT Strategy. Minute-in-trail/miles-in-trail
+(MIT)isthestrategythatrequirestheflightsinaflowofair
+trafficcrossingacertaincorridorofsectormustbeseparated
+by a certain number of minutes or miles. 'rough this
+strategy,wecancontrolthevolumeofairtrafficintosectors
+and airports at a safe level.
+In the actual control practice, MIT, along with the
+maximumallowednumberofflights,isthefrequentlyused
+2629,
+2019,
+1,
+Downloaded
+from
+https://onlinelibrary.wiley.com/doi/10.1155/2019/6059608
+by
+Readcube
+(Labtiva
+Inc.),
+Wiley
+Online
+Library
+on
+[10/09/2026].
+See
+the
+Terms
+and
+Conditions
+(https://onlinelibrary.wiley.com/terms-and-conditions)
+on
+Wiley
+Online
+Library
+for
+rules
+of
+use;
+OA
+articles
+are
+governed
+by
+the
+applicable
+Creative
+Commons
+License

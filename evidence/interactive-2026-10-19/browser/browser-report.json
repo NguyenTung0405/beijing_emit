@@ -1,0 +1,1113 @@
+{
+  "started_at": "2026-10-19T14:56:51.339Z",
+  "base": "http://127.0.0.1:8879",
+  "browser": "Microsoft Edge (headless)",
+  "checks": [
+    {
+      "name": "S02 initial automatic live solve, quotas, exact metrics and all five labeled flights",
+      "passed": true,
+      "measured_at": "2026-10-19T14:56:52.693Z",
+      "sha": "e59e27fa659be40c2cd2ff70df4ac6b7be5a8d959dd0b8dbb7f8ed46cc7fff9e",
+      "metrics": {
+        "cost": 506.1333333333333,
+        "td": 146,
+        "af": 3,
+        "ad": 48.666666666666664,
+        "load": 8,
+        "objective": 514.1333333333333,
+        "cost_exact": "7592/15",
+        "objective_exact": "7712/15",
+        "served": 5,
+        "backlog_end": 0,
+        "recovery_schedule": [
+          1,
+          1
+        ],
+        "recovery_count": [
+          1,
+          1
+        ],
+        "t_rec": 1,
+        "t_fc": 2
+      },
+      "plane_labels": [
+        {
+          "id": "A01",
+          "fill": "rgb(242, 248, 252)",
+          "box": {
+            "x": 377.70733642578125,
+            "y": 796.0545043945312,
+            "width": 34.265655517578125,
+            "height": 24,
+            "top": 796.0545043945312,
+            "right": 411.9729919433594,
+            "bottom": 820.0545043945312,
+            "left": 377.70733642578125
+          }
+        },
+        {
+          "id": "A02",
+          "fill": "rgb(242, 248, 252)",
+          "box": {
+            "x": 480.5768737792969,
+            "y": 796.0545043945312,
+            "width": 34.265655517578125,
+            "height": 24,
+            "top": 796.0545043945312,
+            "right": 514.842529296875,
+            "bottom": 820.0545043945312,
+            "left": 480.5768737792969
+          }
+        },
+        {
+          "id": "A03",
+          "fill": "rgb(242, 248, 252)",
+          "box": {
+            "x": 595.407958984375,
+            "y": 796.0545043945312,
+            "width": 34.265625,
+            "height": 24,
+            "top": 796.0545043945312,
+            "right": 629.673583984375,
+            "bottom": 820.0545043945312,
+            "left": 595.407958984375
+          }
+        },
+        {
+          "id": "B01",
+          "fill": "rgb(242, 248, 252)",
+          "box": {
+            "x": 379.26983642578125,
+            "y": 946.770263671875,
+            "width": 32.140625,
+            "height": 24,
+            "top": 946.770263671875,
+            "right": 411.41046142578125,
+            "bottom": 970.770263671875,
+            "left": 379.26983642578125
+          }
+        },
+        {
+          "id": "B02",
+          "fill": "rgb(242, 248, 252)",
+          "box": {
+            "x": 482.1393737792969,
+            "y": 946.770263671875,
+            "width": 32.140594482421875,
+            "height": 24,
+            "top": 946.770263671875,
+            "right": 514.2799682617188,
+            "bottom": 970.770263671875,
+            "left": 482.1393737792969
+          }
+        }
+      ]
+    },
+    {
+      "name": "Explicit Tính lại performs a fresh POST and computation for unchanged input with the same SHA and unchanged scientific result",
+      "passed": true,
+      "measured_at": "2026-10-19T14:56:52.996Z",
+      "sha": "e59e27fa659be40c2cd2ff70df4ac6b7be5a8d959dd0b8dbb7f8ed46cc7fff9e",
+      "first_computed_at": 1792421812.0969188,
+      "recomputed_at": 1792421812.9671028
+    },
+    {
+      "name": "Slider 5→4 immediately invalidates and automatically posts the actual subset",
+      "passed": true,
+      "measured_at": "2026-10-19T14:56:53.626Z",
+      "sha": "e7806e4d53bdd1b1d6927b544a6aa5a793069838e32f5d766a6760424d8f8575",
+      "retained": [
+        "A01",
+        "A02",
+        "B01",
+        "B02"
+      ],
+      "metrics": {
+        "cost": 305.06666666666666,
+        "td": 88,
+        "af": 2,
+        "ad": 44,
+        "load": 10,
+        "objective": 315.06666666666666,
+        "cost_exact": "4576/15",
+        "objective_exact": "4726/15",
+        "served": 4,
+        "backlog_end": 0,
+        "recovery_schedule": [
+          1,
+          0
+        ],
+        "recovery_count": [
+          1,
+          0
+        ],
+        "t_rec": 1,
+        "t_fc": 2
+      }
+    },
+    {
+      "name": "Capacity 3→2 automatically recomputes quota, CTOT, cost and backlog",
+      "passed": true,
+      "measured_at": "2026-10-19T14:56:54.229Z",
+      "sha": "009aae98095857b6975a00f3e2390369f5d91b6b200aa727c774cf5313bb67ec",
+      "quotas": [
+        [
+          1
+        ],
+        [
+          1
+        ]
+      ],
+      "metrics": {
+        "cost": 409.06666666666666,
+        "td": 118,
+        "af": 2,
+        "ad": 59,
+        "load": 13,
+        "objective": 422.06666666666666,
+        "cost_exact": "6136/15",
+        "objective_exact": "6331/15",
+        "served": 4,
+        "backlog_end": 0,
+        "recovery_schedule": [
+          1,
+          1
+        ],
+        "recovery_count": [
+          1,
+          1
+        ],
+        "t_rec": 1,
+        "t_fc": 2
+      },
+      "period": {
+        "period": 0,
+        "capacity": 2,
+        "quota": 2,
+        "demand": 4,
+        "scheduled": 2,
+        "backlog": 2,
+        "corridors": [
+          {
+            "id": "COR1",
+            "quota": 1,
+            "slot_span": 60,
+            "mit": 30,
+            "demand": 2,
+            "scheduled": 1,
+            "backlog": 1
+          },
+          {
+            "id": "COR2",
+            "quota": 1,
+            "slot_span": 60,
+            "mit": 30,
+            "demand": 2,
+            "scheduled": 1,
+            "backlog": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "JSON type edit posts current data and preserves editable text",
+      "passed": true,
+      "measured_at": "2026-10-19T14:56:55.163Z",
+      "sha": "10da23fa4b341a54c8628bfb94c0fab6140f2f9ceeef5ee172f847d0c8bbc035",
+      "flight": {
+        "id": "A02",
+        "corridor": "COR1",
+        "etot": 1,
+        "type": "H",
+        "ordinary": 0,
+        "important": 0,
+        "ctot": 20,
+        "delay": 19,
+        "cost": 1319.55,
+        "period": 0,
+        "slot_index": 1,
+        "quota": 3,
+        "slot_span": 20,
+        "ctot_exact": "20",
+        "delay_exact": "19",
+        "cost_exact": "26391/20"
+      },
+      "cost": 1933.15
+    },
+    {
+      "name": "JSON ordinary edit posts current data and preserves editable text",
+      "passed": true,
+      "measured_at": "2026-10-19T14:56:55.863Z",
+      "sha": "6bd7960b1ab5bf54d6500ebd1461c5ce3fdddcc2f7df465d97fea2953c43cf93",
+      "flight": {
+        "id": "A02",
+        "corridor": "COR1",
+        "etot": 1,
+        "type": "H",
+        "ordinary": 9,
+        "important": 0,
+        "ctot": 20,
+        "delay": 19,
+        "cost": 1462.05,
+        "period": 0,
+        "slot_index": 1,
+        "quota": 3,
+        "slot_span": 20,
+        "ctot_exact": "20",
+        "delay_exact": "19",
+        "cost_exact": "29241/20"
+      },
+      "cost": 2075.65
+    },
+    {
+      "name": "JSON important edit posts current data and preserves editable text",
+      "passed": true,
+      "measured_at": "2026-10-19T14:56:56.584Z",
+      "sha": "b0e5818c4c5e86003569af19ca6d4426e06a411b5851f508c8f1e77bd3039d75",
+      "flight": {
+        "id": "A02",
+        "corridor": "COR1",
+        "etot": 1,
+        "type": "H",
+        "ordinary": 9,
+        "important": 2,
+        "ctot": 20,
+        "delay": 19,
+        "cost": 1525.3833333333334,
+        "period": 0,
+        "slot_index": 1,
+        "quota": 3,
+        "slot_span": 20,
+        "ctot_exact": "20",
+        "delay_exact": "19",
+        "cost_exact": "91523/60"
+      },
+      "cost": 2138.983333333333
+    },
+    {
+      "name": "JSON etot edit posts current data and preserves editable text",
+      "passed": true,
+      "measured_at": "2026-10-19T14:56:57.298Z",
+      "sha": "f84e5f70f7f99c77416a4037bb10b2a470adea543e9036933eb30002ac4a9b76",
+      "flight": {
+        "id": "A02",
+        "corridor": "COR1",
+        "etot": 5,
+        "type": "H",
+        "ordinary": 9,
+        "important": 2,
+        "ctot": 40,
+        "delay": 35,
+        "cost": 2809.9166666666665,
+        "period": 0,
+        "slot_index": 2,
+        "quota": 3,
+        "slot_span": 20,
+        "ctot_exact": "40",
+        "delay_exact": "35",
+        "cost_exact": "33719/12"
+      },
+      "cost": 3354.1833333333334
+    },
+    {
+      "name": "Invalid JSON removes results and sends no solver request",
+      "passed": true,
+      "measured_at": "2026-10-19T14:56:58.074Z"
+    },
+    {
+      "name": "A delayed genuine request cannot publish after an input revision; only latest queued data runs",
+      "passed": true,
+      "measured_at": "2026-10-19T14:56:59.583Z",
+      "obsolete_sha": "91bf64f6883ac938c21303042f1d13767b17eda4523d75455dd0cf8faf89e98d",
+      "published_sha": "55cd189c02c4d494afbe2adc13d82229046b794da9be314ef66d689a4391949f",
+      "publication_history": [
+        "Chưa có hồ sơ cho đầu vào hiện tại.",
+        "SHA-256: 55cd189c02c4d494afbe2adc13d82229046b794da9be314ef66d689a4391949f · Python tính mới 0.005s · 21:56:59 19/10/2026 · mọi đồ thị, lịch và kiểm chứng dùng cùng hồ sơ này."
+      ]
+    },
+    {
+      "name": "Rapid slider edits debounce into one real latest-input request with at most one run transport",
+      "passed": true,
+      "measured_at": "2026-10-19T14:57:01.181Z"
+    },
+    {
+      "name": "Blank numeric draft stays invalid and is not coerced to zero or posted",
+      "passed": true,
+      "measured_at": "2026-10-19T14:57:01.852Z"
+    },
+    {
+      "name": "S03 keeps real pooled phase-one cost and exposes Cost/TD tradeoff",
+      "passed": true,
+      "measured_at": "2026-10-19T14:57:01.954Z",
+      "emit": {
+        "cost": 13706.2,
+        "td": 347,
+        "af": 7,
+        "ad": 49.57142857142857,
+        "load": 6,
+        "objective": 13712.2,
+        "cost_exact": "68531/5",
+        "objective_exact": "68561/5",
+        "served": 10,
+        "backlog_end": 0,
+        "recovery_schedule": [
+          0,
+          1
+        ],
+        "recovery_count": [
+          0,
+          1
+        ],
+        "t_rec": 1,
+        "t_fc": 3
+      },
+      "rate": {
+        "cost": 20921.533333333333,
+        "td": 237,
+        "af": 8,
+        "ad": 29.625,
+        "load": 6,
+        "objective": 20927.533333333333,
+        "cost_exact": "313823/15",
+        "objective_exact": "313913/15",
+        "served": 10,
+        "backlog_end": 0,
+        "recovery_schedule": [
+          1,
+          1
+        ],
+        "recovery_count": [
+          1,
+          1
+        ],
+        "t_rec": 1,
+        "t_fc": 3
+      },
+      "quotas": [
+        [
+          3,
+          3
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "pooled_exact": "73223/15"
+    },
+    {
+      "name": "S01 preserves E-MIT objective worse than a baseline",
+      "passed": true,
+      "measured_at": "2026-10-19T14:57:02.195Z",
+      "results": [
+        {
+          "method": "E-MIT",
+          "status": "ok",
+          "objective": 10
+        },
+        {
+          "method": "Rate-based",
+          "status": "ok",
+          "objective": 8
+        },
+        {
+          "method": "Need-based",
+          "status": "ok",
+          "objective": 8
+        }
+      ]
+    },
+    {
+      "name": "S05 reports empty E-MIT candidate set while oracle and baseline prove global feasibility",
+      "passed": true,
+      "measured_at": "2026-10-19T14:57:02.386Z",
+      "error": "Pha 2 có tập ứng viên rỗng; không thay đổi A_w hay mở rộng baffles tự động.",
+      "global": {
+        "status": "pass",
+        "matrices": 1,
+        "best": 642,
+        "best_quotas": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "gap": null,
+        "gap_exact": null,
+        "emit_globally_optimal": null,
+        "detail": "Liệt kê đủ 1 ma trận quota nguyên theo (7), cùng Fctl/RBS/chi phí. Chưa có lịch E-MIT để đối chiếu với optimum toàn tập."
+      },
+      "method": "Rate-based"
+    },
+    {
+      "name": "S06 four corridors and recovery period synchronise radar, cards, chart and backend ledger",
+      "passed": true,
+      "measured_at": "2026-10-19T14:57:03.709Z",
+      "sha": "afb8c4191f8e7d2997a26d04572b194d63fa07d56544ea31254f7cae4357a767",
+      "period": {
+        "period": 2,
+        "capacity": 48,
+        "quota": 48,
+        "demand": 24,
+        "scheduled": 48,
+        "backlog": 32,
+        "corridors": [
+          {
+            "id": "COR1",
+            "quota": 16,
+            "slot_span": 3.75,
+            "mit": 2,
+            "demand": 10,
+            "scheduled": 16,
+            "backlog": 9
+          },
+          {
+            "id": "COR2",
+            "quota": 12,
+            "slot_span": 5,
+            "mit": 3,
+            "demand": 5,
+            "scheduled": 12,
+            "backlog": 10
+          },
+          {
+            "id": "COR3",
+            "quota": 15,
+            "slot_span": 4,
+            "mit": 2,
+            "demand": 7,
+            "scheduled": 15,
+            "backlog": 10
+          },
+          {
+            "id": "COR4",
+            "quota": 5,
+            "slot_span": 12,
+            "mit": 6,
+            "demand": 2,
+            "scheduled": 5,
+            "backlog": 3
+          }
+        ]
+      }
+    },
+    {
+      "name": "Flight selection, method switch, period selection, scrub and real-time playback stay linked",
+      "passed": true,
+      "measured_at": "2026-10-19T14:57:05.076Z"
+    },
+    {
+      "name": "Manual sandbox calls Python independently and preserves the accepted solver bundle",
+      "passed": true,
+      "measured_at": "2026-10-19T14:57:05.175Z",
+      "manual_status": 200,
+      "manual_metrics": {
+        "cost": 679.4666666666667,
+        "td": 196,
+        "af": 4,
+        "ad": 49,
+        "load": 10,
+        "objective": 689.4666666666667,
+        "cost_exact": "10192/15",
+        "objective_exact": "10342/15",
+        "served": 5,
+        "backlog_end": 0,
+        "recovery_schedule": [
+          0,
+          1
+        ],
+        "recovery_count": [
+          0,
+          1
+        ],
+        "t_rec": 1,
+        "t_fc": 2
+      }
+    },
+    {
+      "name": "Installed Edge renders both required viewports without horizontal document overflow, script errors or external page network dependencies",
+      "passed": true,
+      "measured_at": "2026-10-19T14:57:05.930Z",
+      "browser_version": "155.0.4283.45",
+      "requests": 31
+    }
+  ],
+  "runs": [
+    {
+      "started_at": "2026-10-19T14:56:52.087Z",
+      "status": 200,
+      "finished": true,
+      "finished_at": "2026-10-19T14:56:52.118Z",
+      "transport_finished_at": "2026-10-19T14:56:52.119Z",
+      "scenario": "hand",
+      "flights": 5,
+      "capacities": [
+        3
+      ],
+      "input_file": "api-01-hand-input.json",
+      "response_file": "api-01-hand-response.json",
+      "input_sha256": "e59e27fa659be40c2cd2ff70df4ac6b7be5a8d959dd0b8dbb7f8ed46cc7fff9e"
+    },
+    {
+      "started_at": "2026-10-19T14:56:52.958Z",
+      "status": 200,
+      "finished": true,
+      "finished_at": "2026-10-19T14:56:52.968Z",
+      "transport_finished_at": "2026-10-19T14:56:52.968Z",
+      "scenario": "hand",
+      "flights": 5,
+      "capacities": [
+        3
+      ],
+      "input_file": "api-02-hand-input.json",
+      "response_file": "api-02-hand-response.json",
+      "input_sha256": "e59e27fa659be40c2cd2ff70df4ac6b7be5a8d959dd0b8dbb7f8ed46cc7fff9e"
+    },
+    {
+      "started_at": "2026-10-19T14:56:53.584Z",
+      "status": 200,
+      "finished": true,
+      "finished_at": "2026-10-19T14:56:53.593Z",
+      "transport_finished_at": "2026-10-19T14:56:53.594Z",
+      "scenario": "hand",
+      "flights": 4,
+      "capacities": [
+        3
+      ],
+      "input_file": "api-03-hand-input.json",
+      "response_file": "api-03-hand-response.json",
+      "input_sha256": "e7806e4d53bdd1b1d6927b544a6aa5a793069838e32f5d766a6760424d8f8575"
+    },
+    {
+      "started_at": "2026-10-19T14:56:54.189Z",
+      "status": 200,
+      "finished": true,
+      "finished_at": "2026-10-19T14:56:54.197Z",
+      "transport_finished_at": "2026-10-19T14:56:54.198Z",
+      "scenario": "hand",
+      "flights": 4,
+      "capacities": [
+        2
+      ],
+      "input_file": "api-04-hand-input.json",
+      "response_file": "api-04-hand-response.json",
+      "input_sha256": "009aae98095857b6975a00f3e2390369f5d91b6b200aa727c774cf5313bb67ec"
+    },
+    {
+      "started_at": "2026-10-19T14:56:54.391Z",
+      "status": 200,
+      "finished": true,
+      "finished_at": "2026-10-19T14:56:54.401Z",
+      "transport_finished_at": "2026-10-19T14:56:54.402Z",
+      "scenario": "hand",
+      "flights": 5,
+      "capacities": [
+        3
+      ],
+      "input_file": "api-05-hand-input.json",
+      "response_file": "api-05-hand-response.json",
+      "input_sha256": "e59e27fa659be40c2cd2ff70df4ac6b7be5a8d959dd0b8dbb7f8ed46cc7fff9e"
+    },
+    {
+      "started_at": "2026-10-19T14:56:55.128Z",
+      "status": 200,
+      "finished": true,
+      "finished_at": "2026-10-19T14:56:55.137Z",
+      "transport_finished_at": "2026-10-19T14:56:55.138Z",
+      "scenario": "hand",
+      "flights": 5,
+      "capacities": [
+        3
+      ],
+      "input_file": "api-06-hand-input.json",
+      "response_file": "api-06-hand-response.json",
+      "input_sha256": "10da23fa4b341a54c8628bfb94c0fab6140f2f9ceeef5ee172f847d0c8bbc035"
+    },
+    {
+      "started_at": "2026-10-19T14:56:55.822Z",
+      "status": 200,
+      "finished": true,
+      "finished_at": "2026-10-19T14:56:55.831Z",
+      "transport_finished_at": "2026-10-19T14:56:55.832Z",
+      "scenario": "hand",
+      "flights": 5,
+      "capacities": [
+        3
+      ],
+      "input_file": "api-07-hand-input.json",
+      "response_file": "api-07-hand-response.json",
+      "input_sha256": "6bd7960b1ab5bf54d6500ebd1461c5ce3fdddcc2f7df465d97fea2953c43cf93"
+    },
+    {
+      "started_at": "2026-10-19T14:56:56.533Z",
+      "status": 200,
+      "finished": true,
+      "finished_at": "2026-10-19T14:56:56.543Z",
+      "transport_finished_at": "2026-10-19T14:56:56.543Z",
+      "scenario": "hand",
+      "flights": 5,
+      "capacities": [
+        3
+      ],
+      "input_file": "api-08-hand-input.json",
+      "response_file": "api-08-hand-response.json",
+      "input_sha256": "b0e5818c4c5e86003569af19ca6d4426e06a411b5851f508c8f1e77bd3039d75"
+    },
+    {
+      "started_at": "2026-10-19T14:56:57.239Z",
+      "status": 200,
+      "finished": true,
+      "finished_at": "2026-10-19T14:56:57.248Z",
+      "transport_finished_at": "2026-10-19T14:56:57.248Z",
+      "scenario": "hand",
+      "flights": 5,
+      "capacities": [
+        3
+      ],
+      "input_file": "api-09-hand-input.json",
+      "response_file": "api-09-hand-response.json",
+      "input_sha256": "f84e5f70f7f99c77416a4037bb10b2a470adea543e9036933eb30002ac4a9b76"
+    },
+    {
+      "started_at": "2026-10-19T14:56:58.733Z",
+      "status": 200,
+      "finished": true,
+      "finished_at": "2026-10-19T14:56:59.534Z",
+      "transport_finished_at": "2026-10-19T14:56:59.535Z",
+      "scenario": "hand",
+      "flights": 5,
+      "capacities": [
+        3
+      ],
+      "input_file": "api-10-hand-input.json",
+      "response_file": "api-10-hand-response.json",
+      "input_sha256": "91bf64f6883ac938c21303042f1d13767b17eda4523d75455dd0cf8faf89e98d"
+    },
+    {
+      "started_at": "2026-10-19T14:56:59.535Z",
+      "status": 200,
+      "finished": true,
+      "finished_at": "2026-10-19T14:56:59.545Z",
+      "transport_finished_at": "2026-10-19T14:56:59.545Z",
+      "scenario": "hand",
+      "flights": 5,
+      "capacities": [
+        3
+      ],
+      "input_file": "api-11-hand-input.json",
+      "response_file": "api-11-hand-response.json",
+      "input_sha256": "55cd189c02c4d494afbe2adc13d82229046b794da9be314ef66d689a4391949f"
+    },
+    {
+      "started_at": "2026-10-19T14:56:59.589Z",
+      "status": 200,
+      "finished": true,
+      "finished_at": "2026-10-19T14:56:59.598Z",
+      "transport_finished_at": "2026-10-19T14:56:59.599Z",
+      "scenario": "hand",
+      "flights": 5,
+      "capacities": [
+        3
+      ],
+      "input_file": "api-12-hand-input.json",
+      "response_file": "api-12-hand-response.json",
+      "input_sha256": "e59e27fa659be40c2cd2ff70df4ac6b7be5a8d959dd0b8dbb7f8ed46cc7fff9e"
+    },
+    {
+      "started_at": "2026-10-19T14:57:00.484Z",
+      "status": 200,
+      "finished": true,
+      "finished_at": "2026-10-19T14:57:00.493Z",
+      "transport_finished_at": "2026-10-19T14:57:00.493Z",
+      "scenario": "hand",
+      "flights": 4,
+      "capacities": [
+        3
+      ],
+      "input_file": "api-13-hand-input.json",
+      "response_file": "api-13-hand-response.json",
+      "input_sha256": "e7806e4d53bdd1b1d6927b544a6aa5a793069838e32f5d766a6760424d8f8575"
+    },
+    {
+      "started_at": "2026-10-19T14:57:01.858Z",
+      "status": 200,
+      "finished": true,
+      "finished_at": "2026-10-19T14:57:01.872Z",
+      "transport_finished_at": "2026-10-19T14:57:01.873Z",
+      "scenario": "recovery",
+      "flights": 10,
+      "capacities": [
+        3,
+        4
+      ],
+      "input_file": "api-14-recovery-input.json",
+      "response_file": "api-14-recovery-response.json",
+      "input_sha256": "e4b11ebfc8a0a04490b45f11d8d92dd6f14082e1ffd0ffea11292e42d24bc834"
+    },
+    {
+      "started_at": "2026-10-19T14:57:02.161Z",
+      "status": 200,
+      "finished": true,
+      "finished_at": "2026-10-19T14:57:02.169Z",
+      "transport_finished_at": "2026-10-19T14:57:02.170Z",
+      "scenario": "balanced",
+      "flights": 3,
+      "capacities": [
+        3
+      ],
+      "input_file": "api-15-balanced-input.json",
+      "response_file": "api-15-balanced-response.json",
+      "input_sha256": "aff2fbd288e191de58578781384c2b977743c0e9dab74cea0c3c606b973d9b1b"
+    },
+    {
+      "started_at": "2026-10-19T14:57:02.200Z",
+      "status": 200,
+      "finished": true,
+      "finished_at": "2026-10-19T14:57:02.206Z",
+      "transport_finished_at": "2026-10-19T14:57:02.207Z",
+      "scenario": "baffle-empty",
+      "flights": 1,
+      "capacities": [
+        0,
+        0,
+        0
+      ],
+      "input_file": "api-16-baffle-empty-input.json",
+      "response_file": "api-16-baffle-empty-response.json",
+      "input_sha256": "400e05c6132f159e9b0b4e2a0a35aad8fb35bc91a8f432f22b06d72bacb6aad5"
+    },
+    {
+      "started_at": "2026-10-19T14:57:02.396Z",
+      "status": 200,
+      "finished": true,
+      "finished_at": "2026-10-19T14:57:03.051Z",
+      "transport_finished_at": "2026-10-19T14:57:03.052Z",
+      "scenario": "huang",
+      "flights": 184,
+      "capacities": [
+        24,
+        28
+      ],
+      "input_file": "api-17-huang-input.json",
+      "response_file": "api-17-huang-response.json",
+      "input_sha256": "afb8c4191f8e7d2997a26d04572b194d63fa07d56544ea31254f7cae4357a767"
+    },
+    {
+      "started_at": "2026-10-19T14:57:03.720Z",
+      "status": 200,
+      "finished": true,
+      "finished_at": "2026-10-19T14:57:03.731Z",
+      "transport_finished_at": "2026-10-19T14:57:03.731Z",
+      "scenario": "hand",
+      "flights": 5,
+      "capacities": [
+        3
+      ],
+      "input_file": "api-18-hand-input.json",
+      "response_file": "api-18-hand-response.json",
+      "input_sha256": "e59e27fa659be40c2cd2ff70df4ac6b7be5a8d959dd0b8dbb7f8ed46cc7fff9e"
+    },
+    {
+      "started_at": "2026-10-19T14:57:05.184Z",
+      "status": 200,
+      "finished": true,
+      "finished_at": "2026-10-19T14:57:05.194Z",
+      "transport_finished_at": "2026-10-19T14:57:05.195Z",
+      "scenario": "hand",
+      "flights": 5,
+      "capacities": [
+        3
+      ],
+      "input_file": "api-19-hand-input.json",
+      "response_file": "api-19-hand-response.json",
+      "input_sha256": "e59e27fa659be40c2cd2ff70df4ac6b7be5a8d959dd0b8dbb7f8ed46cc7fff9e"
+    }
+  ],
+  "manual": [
+    {
+      "status": 200,
+      "response_file": "manual-1-response.json"
+    }
+  ],
+  "network": [
+    {
+      "url": "http://127.0.0.1:8879/",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:8879/styles.css",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:8879/app.js",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:8879/simulation-view.js",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:8879/playback.js",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:8879/academy.js",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:8879/problem.js",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:8879/controls.js",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:8879/api/research-notes",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:8879/api/scenarios",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:8879/api/run",
+      "method": "POST"
+    },
+    {
+      "url": "http://127.0.0.1:8879/api/run",
+      "method": "POST"
+    },
+    {
+      "url": "http://127.0.0.1:8879/api/run",
+      "method": "POST"
+    },
+    {
+      "url": "http://127.0.0.1:8879/api/run",
+      "method": "POST"
+    },
+    {
+      "url": "http://127.0.0.1:8879/api/run",
+      "method": "POST"
+    },
+    {
+      "url": "http://127.0.0.1:8879/api/run",
+      "method": "POST"
+    },
+    {
+      "url": "http://127.0.0.1:8879/api/run",
+      "method": "POST"
+    },
+    {
+      "url": "http://127.0.0.1:8879/api/run",
+      "method": "POST"
+    },
+    {
+      "url": "http://127.0.0.1:8879/api/run",
+      "method": "POST"
+    },
+    {
+      "url": "http://127.0.0.1:8879/api/run",
+      "method": "POST"
+    },
+    {
+      "url": "http://127.0.0.1:8879/api/run",
+      "method": "POST"
+    },
+    {
+      "url": "http://127.0.0.1:8879/api/run",
+      "method": "POST"
+    },
+    {
+      "url": "http://127.0.0.1:8879/api/run",
+      "method": "POST"
+    },
+    {
+      "url": "http://127.0.0.1:8879/api/run",
+      "method": "POST"
+    },
+    {
+      "url": "http://127.0.0.1:8879/api/value-probe",
+      "method": "POST"
+    },
+    {
+      "url": "http://127.0.0.1:8879/api/run",
+      "method": "POST"
+    },
+    {
+      "url": "http://127.0.0.1:8879/api/run",
+      "method": "POST"
+    },
+    {
+      "url": "http://127.0.0.1:8879/api/run",
+      "method": "POST"
+    },
+    {
+      "url": "http://127.0.0.1:8879/api/run",
+      "method": "POST"
+    },
+    {
+      "url": "http://127.0.0.1:8879/api/evaluate-quota",
+      "method": "POST"
+    },
+    {
+      "url": "http://127.0.0.1:8879/api/run",
+      "method": "POST"
+    }
+  ],
+  "external_blocked": [],
+  "console_errors": [],
+  "page_errors": [],
+  "screenshots": [
+    "edge-1920x1080-s02-top.png",
+    "edge-1920x1080-s02-full.png",
+    "edge-s02-subset4-capacity2.png",
+    "edge-invalid-json.png",
+    "edge-s03-tradeoff-full.png",
+    "edge-s05-no-candidates-full.png",
+    "edge-s06-recovery-full.png",
+    "edge-1920x1080-final-top.png",
+    "edge-1920x1080-final-full.png",
+    "edge-1366x768-final-top.png",
+    "edge-1366x768-final-full.png"
+  ],
+  "viewports": [
+    {
+      "label": "1920x1080 S02 simulation",
+      "width": 1920,
+      "height": 1080,
+      "document": 1920,
+      "body": 1920,
+      "active": "simulation"
+    },
+    {
+      "label": "1920x1080 final S02",
+      "width": 1920,
+      "height": 1080,
+      "document": 1920,
+      "body": 1920,
+      "active": "simulation"
+    },
+    {
+      "label": "1920x1080 scenario",
+      "width": 1920,
+      "height": 1080,
+      "document": 1920,
+      "body": 1920,
+      "active": "scenario"
+    },
+    {
+      "label": "1920x1080 comparison-view",
+      "width": 1920,
+      "height": 1080,
+      "document": 1920,
+      "body": 1920,
+      "active": "comparison-view"
+    },
+    {
+      "label": "1920x1080 verification",
+      "width": 1920,
+      "height": 1080,
+      "document": 1920,
+      "body": 1920,
+      "active": "verification"
+    },
+    {
+      "label": "1920x1080 paper",
+      "width": 1920,
+      "height": 1080,
+      "document": 1920,
+      "body": 1920,
+      "active": "paper"
+    },
+    {
+      "label": "1366x768 final S02",
+      "width": 1366,
+      "height": 768,
+      "document": 1366,
+      "body": 1366,
+      "active": "simulation"
+    },
+    {
+      "label": "1366x768 scenario",
+      "width": 1366,
+      "height": 768,
+      "document": 1366,
+      "body": 1366,
+      "active": "scenario"
+    },
+    {
+      "label": "1366x768 comparison-view",
+      "width": 1366,
+      "height": 768,
+      "document": 1366,
+      "body": 1366,
+      "active": "comparison-view"
+    },
+    {
+      "label": "1366x768 verification",
+      "width": 1366,
+      "height": 768,
+      "document": 1366,
+      "body": 1366,
+      "active": "verification"
+    },
+    {
+      "label": "1366x768 paper",
+      "width": 1366,
+      "height": 768,
+      "document": 1366,
+      "body": 1366,
+      "active": "paper"
+    }
+  ],
+  "max_run_requests_in_flight": 1,
+  "max_open_http_transports": 1,
+  "limitations": [
+    "Headless Microsoft Edge uses the installed rendering engine; no visible desktop window or human visual approval is implied.",
+    "Page resource requests are restricted to the loopback server. This verifies operation without external web assets; it does not disable or audit operating-system or browser background network traffic.",
+    "The deliberate race delays delivery of one real request. The backend response and all displayed schedules are computed by the production Python API."
+  ],
+  "source_sha256": {
+    "web/academy.js": "84a24368dd0ecdc95d3cd6406a417936108c8e794f4604e876a9ee2f8f594f0a",
+    "web/app.js": "8edbbade0652ae5f5f3c7d0041d2e06338ddc83868cc0a7ade02e99090d13002",
+    "web/controls.js": "9047e8b134a0ea4550aec0ee0edb022d7e2235df5782fd4a348e827a3f1b9877",
+    "web/index.html": "5deab68b0142de1117a2fa0c94f41a147994264b31d8a61ed40d3153e4797ba7",
+    "web/playback.js": "afd3afc2e6b74315b3b316f97c9c77dc351a2d9cf37d5850e6a73fb4761697f5",
+    "web/problem.js": "e2bfdcbf1ce9ff8e6ed9e48cab3416494f3e2e692d0b90223e37e525b366c36e",
+    "web/simulation-view.js": "b827f06980520311f81c0bbd1030f3895b77aea29c3869552284e233729834b8",
+    "web/story.html": "2f58c01387155b7f742b044b7c8dd609ca6fb35fb9fbb7786954120dbaead59b",
+    "web/styles.css": "71131526c44ea4be225eec5d4dfd0f6ad1034f90153d42a018f59d1797198340",
+    "server.py": "cd0e9981e46bf5ff2ce1c91ef89e6869e0cf7301ccb6e0718b54690e808977ae",
+    "solver.py": "b6d810f914b9aa1943b4fc54a9cc463acb2d8ca08e30f4d271a29d4f70709b1e",
+    "model.py": "9e82e4f473de3fcf721d4e1d6666e9c96dc0d9aac408dc80dc8812762778b6de",
+    "verifier.py": "ee80db968a1f872cc558e6f7a613c6a94322a1ffaf8ba9a9029774880b1d305a",
+    "scenarios.py": "60917c7aedafdd324004656ae4edcdff5cdbaf4245cda2cc2437452c511812c0",
+    "teaching.py": "dfa4283c5af39f4447456dc85092755711ae8d973e9c8ffb69ecbd3b43522cd6",
+    "tests/browser_interactive.cjs": "b5259c471a22a2f82607cad4ed16e5339a63e5c7d689c61e831978d992f94b69"
+  },
+  "browser_version": "155.0.4283.45",
+  "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.0.0 Safari/537.36 Edg/155.0.0.0",
+  "source_unchanged_during_test": true,
+  "passed": true,
+  "finished_at": "2026-10-19T14:57:05.934Z",
+  "screenshot_sha256": {
+    "edge-1920x1080-s02-top.png": "32fbf54054bb24442d44e19b937cc8db25743fd75ca801a3564381469733ef38",
+    "edge-1920x1080-s02-full.png": "599194c876b6f4004d343daacdabe4bdeceed49162b7b9a2c8ab307946cc3d89",
+    "edge-s02-subset4-capacity2.png": "5121c7d8317dbbfa3328db999fdaefee80efd0224e4cd3abfbfad1b2b942eab5",
+    "edge-invalid-json.png": "29fd7cb185baed52bcef879da2d1c12a133d51ede6cba3d304e2c35f546956e5",
+    "edge-s03-tradeoff-full.png": "16097af6ce202205305bfaacf97022916a8d58ffb2032dcc3de726adc9b9aaad",
+    "edge-s05-no-candidates-full.png": "318d53bead3ecb471285fbc6878695cd2ecc3b0ac6208076d8a0596c07be0830",
+    "edge-s06-recovery-full.png": "2414df9f95ec35af2877a4672d57a1bfca63ae82e67f3ede9a7a01d2bffb0ce8",
+    "edge-1920x1080-final-top.png": "32fbf54054bb24442d44e19b937cc8db25743fd75ca801a3564381469733ef38",
+    "edge-1920x1080-final-full.png": "3bf246795b6475030722eeb3899bc1cdc6a15496f2e2e2bfee62c88c75ed5884",
+    "edge-1366x768-final-top.png": "1cab36222898e10d16018bf8f0b37dd66bf8cf09ae37b966ce89d57c93277792",
+    "edge-1366x768-final-full.png": "47ad2e816cd5ceddbb43d868ecfc6dd04df416876498fe21a17d108ac380df69"
+  }
+}

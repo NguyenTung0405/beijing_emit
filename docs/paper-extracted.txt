@@ -1,0 +1,943 @@
+
+=== PAGE 1 ===
+Hindawi
+Mathematical Problems in Engineering
+Volume 2019, Article ID 6059608, 14 pages
+https://doi.org/10.1155/2019/6059608
+
+
+Research       Article
+Generalized            Method            of            Modeling            Minute-in-Trail            Strategy            for            Air
+Traffic                Flow                Management
+
+
+
+             Jinglei          Huang          ,          Qiucheng          Xu,          Yongjie          Yan,          Hui          Ding,          and          Jing          Tian
+
+             State    Key    Laboratory    of    Air    Traﬃc    Management    System    and    Technology,
+              e    28th    Research    Institute    of    China    Electronics    Technology    Group    Corporation,    Nanjing    210007,    China
+
+             Correspondence   should   be   addressed   to   Jinglei   Huang;   huangjl@mail.ustc.edu.cn
+
+             Received 11 August 2019; Revised 19 November 2019; Accepted 10 December 2019; Published 26 December 2019
+
+             Academic   Editor:   Mahmoud     Mesbah
+
+             Copyright©    2019  Jinglei  Huang  et  al.  'is  is  an  open  access  article  distributed  under  the  Creative  Commons  Attribution  License,
+             which   permits   unrestricted   use,   distribution,   and   reproduction   in   any   medium,   provided   the   original   work   is   properly   cited.
+
+             With    the    rapidly    increasing    air    traﬃc    demand,    the    demand-capacity    imbalance    problem    of    sector    is    surfaced    gradually.    And,
+             minute-in-trail/miles-in-trail  (MIT)  is  an  eﬀective  strategy  to  balance  the  traﬃc  demands  and  capacity.  In  this  work,  we  consider
+             the   MIT strategy   generation  problem   for   the   situation   that   a   sector  with   NC   corridors   is   aﬀected   by   convection   weather   forTimb
+             time   periods.   Given   the   sector   capacityCtw,t         �   1,                       .     .     .      ,     Timb ,   under   convection   weather,   we   propose   a   three-phase   optimization
+             framework   to   generateE-MIT              strategy   to   achieve   the   demand-capacity   balance.   First,   we   take   the   sector   capacity   ofTimb     time
+             periods  under  convection  weather  as  a  whole,  that  is,􏽐Timbt�1                                       Ctw,  and  then  a  dynamical  programming-based  method  is  proposed  to
+             allocate􏽐Timbt�1                                       Ctw   for   NC   corridors   such   that   the   capacity   resourcesAiw   of   each   corridor   CORi,i          �   1,                       .      .     .     ,  NC,  can   be   determined.
+             Second,  a  0-1  combination  algorithm  is  used  to  allocate  the  capacity  resourcesAiw   intoTimb    time  periods  for  each  corridor  CORi                           i
+             such   that   the   candidate   strategies   set   CSi    of   each   corridor   can   be   determined,   where   a   strategy   solj   ∈CS         i    is   an   array   withTimb
+             numbers  and  each  number  represents  the  maximum  allowed  number  of  ﬂights  entering  into  sector  from  CORi  in  one  time  period.
+             Finally,  a  modiﬁed  shortest  path  algorithm  based  on  the  backtracking  method  is  taken  to  select  the  optimal  strategy  from  CSi   for
+             NC   corridors   such   that   the   total   delay   cost   and   air   traﬃc   control   load   are   minimized.   Additionally,   a   dynamical   programming-
+             based  method  is  proposed  to  generateE-MIT             strategy  for  the  special  case  that  the  sector  capacities  of  diﬀerent  time  periods  under
+             convection  weather  are  the  same,  that  is,C1w           �         C2w            �         ·     ·      ·         �         CTimbw          ,  and  the  generated  strategies  ofTimb   time  periods  for  a  corridor  are
+             also  the  same.  Experimental  results  show  that  compared  with  the  proposed  three-phase  optimization  method,  rate-based  method
+             and    need-based    method    will    spend    more    8.1%    and    6.3%    of    delay    cost,    respectively.    When    considering    the    special    case,    the
+             experimental  results  show  that  compared  with  the  proposed  dynamical  programming-based  method,  the  rate-based  method  and
+             need-based    method    will   spend    more    10.2%    and    7.5%    of    delay    cost,    respectively.
+
+
+1.        Introduction                                                                                 'e  second  way  is  to  regulate  the  traﬃc  ﬂow  by  using  the
+                                                                                                 traﬃc      management      initiatives      (TMIs)      [8],      such      that      the
+With      the      rapidly      growing      air      traﬃc      demands,      air      traﬃclimited     capacity     can     be     used     eﬃciently     and     the     impact     of
+control     load     [1]     is     increased,     and     the     air     traﬃc     problemsunavoidable  delays  would  be  reduced  [9].  And,  the  TMIs  can
+[2–4],     such     as     air     traﬃc     congestion,     the     demand-capacitybe   classiﬁed   into   two   categories:   (1)   strategic   actions,   which
+imbalance     problem     [5],     and     ﬂight     delays     [6],     are     surfacedare  the  strategies  that  taken  before  the  aircraft  has  been  taken
+gradually.    And,   the    demand-capacity   imbalance    problem   isoﬀ,   including   ground   delay   program   [10],   ground   stop   [11],
+often   occurred,   particularly   when   capacity   has   been   reducedairspace   ﬂow   program   [12],   minute-in-trail   or   miles-in-trail
+due    to    the    convection    weather.                                                       [13],  and  Collaborative  Trajectory  Options  Program  [14]  and
+     Generally,   the   demand-capacity   imbalance   problem   can(2)   tactical   actions,    which    are   the   strategies   that    taken   after
+be   dealt   with   in   two   ways   [7].   One   is   the   long-term   strategythe    aircraft    is    airborne,    consisting    of    rerouting    [15],    speed
+through      the      construction      of      infrastructure,      such      as      newadjustment,    airborne    holding    [16],    and    ﬁx    balancing.
+airports      and      runways      to      enlarge      capacity.      However,      thisAmong   these   strategies,   the   minute-in-trail/miles-in-trail
+procedure    would    take    a    long    time    and    high    cost.                          is   the   most   frequently   used   TMI   because   of   its   simplicity   and
+
+=== PAGE 2 ===
+2                                                                                                                                                                                                                                                                                                                                                                                                                                                                     Mathematical   Problems   in   Engineering
+
+ease     of     implementation     [17],    which     is     the     strategy    that     im-proposed    to    generate    the    MIT   strategy.    Unfortunately,    the
+poses      the      time/distance      spacing      restrictions      between      everystochastic  optimization  algorithm  would  lead  to  the  diﬀerent
+two     adjacent     aircraft     ﬂying     along     a     routing     path     from     thestrategies    in    diﬀerent    runs,    resulting    in    the    larger    air    traﬃc
+same  corridor.  Because  the  minute-in-trail  strategy  and  miles-control    load.
+in-trail    strategy    can    be    interconverted,    this    paper    focuses    onMotivated   by   these   arguments,   we   propose   a   method   for
+the    minute-in-trail    strategy,    hereafter    referred    to    as    MIT.generating    theE-MIT                strategy    to    control    the    aircraft    from
+     However,     most     of     traﬃc     managers     rely     largely     on     ex-diﬀerent   directions   heading   towards   a   sector   whose   capacity
+perience    to    determine    the    MIT   restrictions,    and    no    tool    isis   decreased   from   the   normal   operation   capacity   due   to   the
+available      to      support      the      traﬃc      managers      to      balance      theconvective  weather.  'e  main  contributions  of  this  paper  are
+interests          of          all          stakeholders,          airlines,          and          passengers,outlined    as    follows:
+resulting   in   the  larger   delay  cost.   'erefore,   it  is   necessary   to(1)    Given   the   sector   capacityCt                                        t           �   1,                         .      .      .      ,      Timb ,   under
+study    the    MIT   strategy    generation    problem.                                                         convection     weather,     we     propose     a     three-phase     op-w,
+     Many    studies    have    focused    on    modeling    the    strategy    of                               timization          framework          to          generate          theE-MIT
+MIT.  In  [17],  the  authors  presented  a  perspective  on  the  MIT                                           strategy    to    achieve    the    demand-capacity    balance.    A
+strategy,   where   the   strengths   and   shortcomings   of   MIT  were                                        dynamical   programming-based   method   is   proposed
+discussed  in  details  and  proved  that  MIT is  an  eﬀective  traﬃc                                           to      allocate      the      total      sector      capacity      ofTimb        time
+management  strategy  for  high-density  sectors.  Ostwald  et  al.                                              periods   under   convection   weather,􏽐Timb
+[18]     proposed     an     operational     concept     for     arrival     MIT    re-                          corridors,    and    a    0-1    combination    algorithm    is    usedt�1                                           Ctw,   for   NC
+strictions    using    the    MIA    capability,    where    MIA    is    the    tool                            to  determine  the  candidate   strategies  set  CSi   for  each
+used    to    evaluate    the    impacts    of    the    proposed    MIT   restric-                              corridor.   Finally,   a   modiﬁed   shortest   path   algorithm
+tions     on     resources     and     ﬂights     before     implementing     them.                              based   on   the   backtracking   method   is   taken   to   select
+Sheth   et   al.   [19,   20]   developed   a   model   to   compute   MIT  and                                  the    optimal    strategy    from    CSi    for    all    corridors    with
+pass     back     restrictions     in     the     NAS     for     current     traﬃc     con-                     minimization     of     the     total     delay     cost     and     air     traﬃc
+ditions,      and      the      maximum      ground      delay      and      absorbable                          control    load.
+airborne    delay    are    incorporated    in    the    model.                                            (2)    Additionally,             a             dynamical             programming-based
+     In     [21],     the     authors     proposed     a     method     based     on     the                     method      is      proposed      to      solve      theE-MIT                  strategy
+genetic    algorithm    for    generating    the    MIT   strategy    to    make                                 generation    problem    for    the    special    case    that    sector
+full  use  of  the  storage  capacities  of  the  sector.  Unfortunately,capacities  of  diﬀerent  time  periods  under  convection
+the      stochastic      optimization      algorithm      would      lead      to      the                       weather   are   the   same,   that   is,C1
+diﬀerent   MIT strategies   in   diﬀerent   runs   for   the   same   scene;                                     and   the   generated   strategies   ofTimb    time   periods   forw             �           C2w            �           ·      ·      ·           �           CTimbw           ,
+thus,       the       method       cannot       be       used       in       the       actual       control      a    corridor    are    also    the    same.
+practice.     To     achieve     the     goal     of     demand-capacity     balance,
+Yuanhua   and   Zhang   [22]   proposed   a   method   to   restrict   the                                 Experimental   results   show   that   compared   with   the   rate-
+interval   of   every   two   ﬂights   from   surrounding   areas   and   thebased    method    and    need-based    method,    the    proposed    gen-
+departure   time   of   ﬂights   of   airports   in   this   area   through   theeralized     method     can     reduce     the     average     cost     by     9.1%     and
+strategy    of    GDP    so    that    the    total    delay    is    minimized.                     5.2%,     respectively.     When     considering     the     special     case,     the
+     Machine     learning     has     been     applied     to     solve     air     traﬃcexperimental      results      show      that      compared      with      the      rate-
+management    problems.    In    [23],    four    machine    learning    al-based     method     and     need-based     method,     the     proposed     dy-
+gorithms,   including   support   vector   machine,   random   forest,namical  programming-based  method  can  reduce  the  average
+decision    tree    algorithm,    and    softmax    regression    algorithm,cost    by    9.2%    and    7.0%,    respectively.
+are     used     to     evaluate     the     miles-in-trail.     Wang     and     Grabbe'e      remainder      of      the      paper      is      organized      as      follows:
+[24]   oﬀered   an   update   analysis   of   the   cause,   frequency,   andSection    2    describes    the    problem    deﬁnition.    Section    3    gives
+duration      of      historical      MIT     restrictions      and      subsequentlythe     details     of     computing     delay     cost     and     air     traﬃc     control
+using  machine  learning  techniques  to  predict  the  occurrenceload.   'e   generalizedE-MIT               strategy   generation   method   is
+of   MIT  restrictions   to   manage   arrivals   into   the   ATL   airport.discussed     in     Section     4.     Section     5     discusses     the     generation
+     However,   most   of   the   previous   works   mainly   focused   onmethod     for     a     special     case.     Experimental     results     and     con-
+generating     a     control     strategy     to     restrict     the     ﬂights     into     aclusions       are       shown       and       discussed       in       Sections       6       and       7,
+sector  with  minimization  of  the  total  delay  while  the  types  ofrespectively.
+aircraft    and    passengers    are    not    considered,    resulting    in    the
+larger   delay   cost.   In   addition,   the   generated   MIT  strategy   of2.        Problem          Description
+the       previous       work       is       diﬃcult       to       operate       for       air       traﬃc
+managers      because      of      the      frequent      change      of      traﬃc      ﬂow2.1.        Extended        MIT        Strategy.Minute-in-trail/miles-in-trail
+management   strategy   would   lead   to   higher   air   traﬃc   control(MIT)   is   the   strategy   that   requires   the   ﬂights   in   a   ﬂow   of   air
+load    [25].                                                                                        traﬃc  crossing  a  certain  corridor  of  sector  must  be  separated
+     In   [26],   the   authors   proposed   an   evolutionary   algorithmby      a      certain      number      of      minutes      or      miles.      'rough      this
+to    generate    the    MIT   strategy,    where    a    traﬃc    ﬂow-capacitystrategy,   we   can   control   the   volume   of   air   traﬃc   into   sectors
+matching   model   based   on   workload   restriction   is   presentedand    airports    at    a    safe    level.
+and   the   stability   function   for   evaluating   the   strategy   in   eachIn       the       actual       control       practice,       MIT,       along       with       the
+slot        time        is        deﬁned,        and        an        evolutionary        algorithm        ismaximum   allowed   number   of   ﬂights,   is   the   frequently   used
+
+=== PAGE 3 ===
+Mathematical   Problems   in   Engineering                                                                                                                                                                                                                                                                                                                                                                                                                                                  3
+
+traﬃc  management  initiatives  to  balance  the  traﬃc  ﬂows  and                                                                                                          Table                     1:   Some    used    notations.
+sector     capacity     under     converse     weather.     'at     is,     the     gen-NC                                                           'e   number    of    corridors    belong    to   the    sector
+erated  strategy  includes  two  restrictions  for  ﬂights  across  oneCOR                           i                                                                     'e   i-th    corridor    of    sector,    1≤i ≤NC
+transfer-of-control    point    (or,    a    corridor)    of    sector:Cn                                                 'e    sector   capacity    under   normal    condition   in    one
+         (i)    'e    maximum    allowed    number    of    ﬂights    in    a    time                                                                                                                     time    period
+                period                                                                                                                                             'e  maximum  allowed  number  of  ﬂights  for  corridor
+                                                                                                                                           Kin                         COR                           iin    a    time    period    under    normal   condition,
+        (ii)    'e     minimal     time     interval     between     every     two     ad-                                                                                                                  1   ≤i ≤NC
+                jacent    ﬂights    from    the    same    corridor                                                                        Cjw                                                                'e   sector    capacity   of    time    period    TPconvection    weather    condition,   1≤j ≤junderT
+       In    this    paper,    we    focus    on    the    MIT  strategy,    along    withKi,j                                                                                -th   corridor    capacity    resource    of    TPj    under
+the   maximum   allowed   number   of   ﬂights,   hereafter   referredw                                                    'e   iconvection    weather    condition,   1≤i ≤NC,    1 ≤j ≤T
+to    as    the    extended    MIT   strategy    (E-MIT).                                                                                  Ai                                                                                        i  of  all  time  periods
+                                                                                                                                              w                                             'e  total  corridor  capacity  of  CORunder   convection    weather    condition,Aiw            �         􏽐Tt�1                            Ki,tw
+                                                                                                                                           tie                                                                                       Estimated    time    of    takeoﬀ    for    ﬂightfi
+2.2.   Flow   Control   Time.Table   1   shows   some   notations   used                                                                   tic                                                                                      Calculated    time    of    takeoﬀ   for    ﬂightfi
+in    this    paper.                                                                                                                       Timb                                       'e   duration   time   periods   of   convection   weather   onsector
+       Once   the      E-MIT               strategy   is   issued,   the   duration   time   of
+strategy,    i.e.,    the    ﬂow    control    timeTfc,    must    be    attached    to                                                    Trec                                         'e   time    periods    needed    to    recover    the    over   traﬃcﬂows    of        Timb
+the   E-MIT                  strategy      so      that      the      air      traﬃc      managers      can                                                        'e  duration  time  ofE-MIT             strategy,  that  is,  the  total
+control    the    traﬃc    ﬂows    more    eﬀectively.                                                                                     Tfc                     time    that    needed    to   balance    the   sector    capacity   and
+       Flow   control   timeTfc is   the   total   time   needed   to   balance                                                                                                                           traﬃc    ﬂows
+the        sector        capacity       and        traﬃc       ﬂows        using       theE-MIT
+strategy,    which    is    deﬁned    as    follows:
+                                             Tfc     �           Timb             +        Trec,                                                                                                                                                                                                                                                                                                 (1)level  isKin   in  one  time  period,  the  demand-capacity  recovery
+                                                                                                                                          time    periodsTirec  is   the   least    value   that   meets    the   following
+where                   Timb        is       the       duration       time       periods       of       convectionin-equation:
+weather    on    sector,    that    is,    the    time    periods    of    demand-ca-                                                                                Timb      􏼌                              Tirec                􏼌
+                                                                                                                                                                               􏼌     􏼌                                             􏼌     􏼌
+pacity     imbalance.     Because     the     sector    capacity     is    decreased                                                                                           􏼌     􏼌                                             􏼌     􏼌
+                                                                                                                                                                      􏽘􏼐                                                                                                                                                         􏼑  ≤􏼌                                   􏼌Fti􏼌        −                      Ki,tw􏽘􏼐                                                                                                                                         􏼑.                                                                                                                                                           (Kin          −                          Ft􏼌                                   􏼌i􏼌4)
+from    the    normal    operation    capacity    due    to    the    convection                                                                                      t�1                                  t�T        imb
+weather,   some   planned   ﬂights   are   delayed   to   the   subsequentFigure    1    shows    an    example    of    calculating    the    recovery
+time     periods.     And,Trec   is     the     time     period     to     process     thetime       T1rec   for    COR     1 ,    where    the     convection    weather    occurs
+delayed  ﬂights  such  that  the  balance  of  demand-capacity  canfrom  20:00  to  22:00,  and  we  set  each  time  period  at  one  hour;
+be    recovered,    which    is    deﬁned    as    follows:                                                                               thus,Timb               �   2.     In      these     two     time      periods,      the     maximum
+                                 Trec     �   max                          Ti􏽮                                                                                                                                                                                                                                                    􏽯,                                                                                                                                                                                                   (rec|1   ≤i  ≤NC2)allowed  number  of  ﬂights  across  the  corridor  COR1    isK1,1
+                                                                                                                                                                                                   ,2                                                            w                          �
+where        Tirec is   the   time   period   needed   to   process   the   delayed10    ﬂights    per    hour    andK1w                          �   11    ﬂights    per    hour,    respec-
+ﬂights        and        recover        the        demand-capacity        imbalance        fortively.   And,   the   maximum   allowed   number   of   ﬂights   across
+corridor    COR    i.                                                                                                                     COR          1      under    normal    conditionKin     is    16    ﬂights    per    hour.
+       Assume   that   the   sector   is   aﬀected   by   convection   weather                                                                    From   Figure   1,   we   can   get|F   11     |           �16,|F   21     |           �17,|F   31     |           �10,
+during        [t                b  ,      te  ],      and      letF           �                          Fi        |􏼈                   the      ﬂights      set      across      theand                  |F   41     |          �9.      'us,      according      to      in-equation      (4),      we      can
+corridor      COR    i ,      i           �   1,                         .      .      .      ,  NC}      be      the      ﬂights      scheduled      tocalculate    the    recovery    time    periodsT1rec     �   2    to    recover    the
+arrive      at      this      sector      during[t                b  ,      −             ).      'e      time      axis      can      be left    12    ﬂights    of    the    demand-capacity    imbalance    periods.
+discretized    by    subdividing[t                b  ,      −             )    into    a    set    of    consecutive
+time   periods,   and  the   time   spanτ  of   each   time   period   can   be                                                           2.3.   Problem   Deﬁnition.Based   on   the   above   deﬁnitions,   the
+set   any   value.   However,   because   of   the   accuracy    of   weatherproblem    deﬁnition    for    generating    theE-MIT                strategy    is    as
+forecast,τ      is      set      to      15      minutes,      30      minutes,      or      1      hour,follows.
+practically.  For  convenience,  we  deﬁne|F          ti    |to  be  the  number                                                                  Given    the    following    inputs,
+of   ﬂights   across   the   corridor   CORi    duringt-th   time   period.
+       'us,   the   imbalance   time   periodsTimb    can   be   calculated                                                                       (1)    'e  number  of  corridors  NC  of  a  sector,  that  is  CORi
+as    follows:                                                                                                                                            1   ≤i  ≤NC
+                                                 Timb               �te          −                      tb               3)                       (2)    'e    sector    capacity    under    convection    weather    con-
+                                                                      τ                                     ,                                                                                                                                                                                                                                                                                                                           (dition,Cjw,    1≤j  ≤Timb
+where   τ   is   the   time   span   of   a   time   period,   and   in   this   work,(3)    'e  sector  capacityCn   of  a  time  period  under  normal
+we    set    one    hour.                                                                                                                                 condition
+       If     the     maximum     allowed     number     of     ﬂights     across     the                                                         (4)    'e      maximum      allowed      number      of      ﬂights       Kin      (or,
+corridor     COR    i      in     a     time     period     TPt                   (1         ≤t  ≤Timb    )     is   Ki,tw                                corridor       capacity)       of       a       time       period       for       corridor
+under     convection     weather     and     the     corresponding     normal                                                                             COR                              i,    1≤i  ≤NC,    under    normal    condition
+
+=== PAGE 4 ===
+4                                                                                                                                                                                                                                                                                                                                                                                                                                                                     Mathematical   Problems   in   Engineering
+
+                                                                                                                                      'us,       theE-MIT                   strategy       generation       problem       is       to
+                                                                                                                              determine          Ki,jw           of        corridor        CORi         in        time        period        TPj,
+                                                                                                                              i           �   1,                         .      .      .      ,  NC,      j           �   1,                         .      .      .      ,      T.
+                                                                                                                                      Let   Costi    be   the   total   delay   cost   of   corridor   CORi    when
+                                                                                                                              Ki,jw      of   all    time    periods   are    determined    simultaneously,    and
+                                                                                                                              letLi   be  the  air  traﬃc  control  load  of  corridor  CORi,  which  is
+                                                                                                                              used      to      approximate     the      strategy     stability.      'erefore,     the
+                                                                                                                              strategy   generation  problem  can  be  formulated  as  a  resource
+                                                                                                                              allocation    problem    as    follows:
+                                                                                                                                                                              NC
+                                                                                                                                                          minimize 􏽘􏼐                                                                                                                                                                                                                                                                       􏼑,                                                                                                                                                                           (α          ·   Costk          +   β         ·         Lk6)
+
+                                                                                                           1rec   for                                                         k�1
+Figure                       1:    An    example    of     calculating    the    recovery    timeT
+COR         1 .                                                                                                               subject    to
+
+                                                                                                                                                 NC
+       and    the    following    constraints:                                                                                                   􏽘    Ki,jw                   �           Cjw  ,              ∀j          ∈1􏼂                                                                                                          􏼃,,      T      imb
+                                                                                                                                                 i�1                                                                                          (7)
+       (1)    'e  ﬂights  are  not  allowed  to  take  oﬀ  in  advance,  that
+              is,tic  >tie                                                                                                                            Ki,jw    <Kin  ,              ∀i          ∈[1,              NC],      j                         ∈1􏼂                                                                                                          􏼃,,      T      imb
+       (2)    'e       maximum       allowed       number       of       ﬂights       across                                  where   α   and    β   can   make   trade-oﬀ   between   the   contributing
+              COR                              i      is     recovered     to     a     normal     levelKin      once     the factors.
+              convection    weather    is    over                                                                                     'e      ﬁrst      sets      of      constraints      deﬁne      a      limited      capacity
+       (3)    'e     maximum     allowed     number     of     ﬂights     across     a                                        resource   in   each   time   period   TPj    for   sector,   and   the   second
+              corridor         in         one         time         period         under         convectionsets    of    constraints    show    the    limited    value    of    the    maximum
+              weather  conditions  cannot  exceed  the  correspondingallowed   number   of   ﬂights   for   each   corridor   CORi    in   a   time
+              normal    level,    that    is,Ki,jw    <Kin                                                                    period    TPj.
+       We       try       to       generate       an       optimalE-MIT                   strategy       to                           To  explain   the  strategy   generation  problem  more  clearly,
+control     the     air     traﬃc     ﬂows     from     diﬀerent     corridors     thatan    example    is    given    in    Figure    3,    where    the    sector    has    four
+enter     into     a     sector     whose     capacity     is     decreased     from     thecorridors,     and     the     sector     capacities     of     three     time     periods
+normal    operation    capacity    due    to    the    convective    weather.under   convection   weather   areC1w,C2w,   andC3w,   respectively.
+And,     theE-MIT                 strategy     generally     includes     two     restric-'e    strategy    generation    problem    is    to    determine    the    values
+tions    on    ﬂights:                                                                                                        of      Ki,tw ,i           �   1,                         .      .      .      ,  4,t           �   1,                         .      .      .      ,  3,    under    the    constraints    that
+                                                                                                                              􏽐4i�1                             Ki,jw                   �           Cjw  ,    ∀j          ∈[1,              3]          such   that   the   total   delay   cost   and
+       (1)    'e     maximum     allowed     number     of     ﬂights     across     a                                        air     traﬃc     control     load     are     minimized.     Unfortunately,     the
+              corridor    COR    i     in    a    time    period    TPj,    i.e.,Ki,jw                                        delay     cost     Costi     and     air     traﬃc     control     loadLi     of     corridor
+       (2)    the      minimal      time      intervalti,jint   between      every      two                                   COR                              i   can  be  calculated  (discussed  in  the  next  section)  only  if
+              adjacent  ﬂights  across  the  same  corridor  CORi   in  one                                                   the    values    ofKi,1w   ,Ki,2w   ,    andKi,3w       are    given    simultaneously.
+              time    period    TPj                                                                                                   'erefore,  it  is  very  diﬃcult  to  directly  solve  this  resource
+       'us,  the  total  ﬂight  delay  cost  and  air  traﬃc  control  loadallocation   problem   sinceKi,jw  ,i           �   1,                         .      .      .      ,  NC,   j           �   1,                         .      .      .      ,      Timb ,
+are    minimized.                                                                                                             cannot    be    determined    simultaneously.    And,    in    this    work,    a
+       Figure   2   gives   an   example   of   theE-MIT               control   strategy   forthree-phase      method      is      proposed      to      generate      theE-MIT
+a  sector  in  one  hour,  whereC1                                                                                            strategy.
+                                                     w   is  31  ﬂights/h,  and  the  maximum
+allowed     number     of     ﬂights     for     each     corridor     in     one     hour     is     83.        Computation          of          Objection          Function
+ﬂights/h,    8    ﬂights/h,    12    ﬂights/h,    and    3    ﬂights/h,    respectively.
+       However,   once   the   maximum   allowed   number   of   ﬂights                                                       3.1.   Computation  of   Delay  Cost.Once   the      E-MIT               strategy   is
+Ki,jw      of   corridor   CORi    in   time   period   TPj    is   determined,   thegenerated,   it   will   be   feed   back   to   the   collaborative   decision-
+minimal    time    intervalti,jint can    be    calculated    as    follows:                                                  making   system   of   local   airport   and   regenerate   the   calculated
+      ti,j                􏼨                                                                                                                                                                                                                                    􏼩,                                              i   ∈􏼦                                                                                                                 􏼧,      ti,jτ[1,              NC],             j                         ∈[1,      T],time    of    takeoﬀ    (CTOT)    for    ﬂights    such    that    the    number    of
+        int  �   max            Ki,j        2       sep                                                                       ﬂights    across    a    corridor    in    a    time    period    and    the    minimal
+                                    w    ∗
+                                                                                                               (5)            time   interval   between   every   two   adjacent   ﬂights   could   meet
+                                                                                                                              the    constraints    ofE-MIT                strategy.
+where   τ  is   the   duration   time   of   a   time   period   TPj    and          ti,jsep  is                                      Here,      we      take      a      corridor,      for      example,      as      shown      in
+the      minimal      separation      time      between      aircrafti   and       j   to                                     Figure      3,      given      the      maximum      allowed      number      of      ﬂights
+ensure   safety,   which   can   be   calculated   according   to   Table   2.across    COR   1      in    one    time    period    under    convection    weather
+In  Table  2,  three  types  of  aircraft,  small,  large,  and  heavy,  areconditions,     that     is,K1,1                                                                     K1,2                 K1,3
+                                                                                                                                                                          w     ,    w     ,     and     w     ,     and     the     CTOT    of
+considered    [27].    For    example,    if    a    heavy    aircraft    follows    aﬂight  fi,tic,     can     be      calculated     via     the      ration-by-schedule
+large   aircraft,   then   their   minimal   separation   time   must   be   atalgorithm    [28],    which    is    based    on    the    ﬁrst-scheduled-ﬁrst-
+least    61    seconds.                                                                                                       served    principle.    'e    main    steps    are    listed    as    follows:
+
+=== PAGE 5 ===
+Mathematical   Problems   in   Engineering                                                                                                                                                                                                                                                                                                                                                                                                                                                  5
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                            Figure                       2:    Example    of    theE-MIT               control   strategy    for    a    sector.
+
+
+Table                      2:     Aircraft     types     and     minimum     separation     timeti,jsep    (in                                             Figure   4    gives   an   example   of   calculatingtic    for   ﬂightfi,
+seconds).                                                                                                                                          where               K1,1              K1,2                   K1,3                             K1
+                                                                                                                                                                       w                          �   4,w                          �   3,w                          �   4,     andn             �   8      ﬂights     per
+                                                                         Leading    aircraft    type                                               hour.   Because   the   time   span   of   one   time   period   is   one   hour,
+                                                                              Small                         Large                         Heavy    the    time    span    of    each    slot    are    60/4� 15    minutes,    60/3�  20
+                                                       Small                                  59                                        88                                       109minutes,     60/4� 15     minutes,     and     60/8�  7     minutes,     respec-
+ Trailing    aircraft    type                          Large                                  59                                        61                                       109tively.  Based  on  the  ﬁrst-scheduled-ﬁrst-served  principle,  we
+                                                      Heavy                                59                                        61                                          90allocate      these      slot      times      to      the      ﬂights      according      to      their
+                                                                                                                                                   estimated     time      of     takeoﬀtie      (which      is     given     as     input)     as
+                                                                                                                                                   shown    in    Steps    (b)    and    (c).
+                                                                                                                                                           As     shown     in     Figure     4,     for     ﬂightf2 ,     whose     estimated
+                                                                                                                                                   takeoﬀ     timetie      is     20:07     and     through     the     procedure     of     al-
+                                                                                                                                                   locating  time  slots,  its  calculated  takeoﬀ  timetic   is  20:15;  thus,
+                                                                                                                                                   the    delay    timetid     is    8    minutes.
+                                                                                                                                                           Once     the     delay     timetid      of     ﬂightsfi      are     obtained,     the
+                                                                                                                                                   delay     cost     Costk      for     corridor     CORk      can     be     calculated      as
+                                                                                                                                                   follows:
+                                                                                                                                                                                                   Costk             �           Cf          +        Cp  ,                                                                                                                                                                                                                                                                                                (9)
+
+                                                                                                                                                   where          Cf     represents    the    delay    cost    of    ﬂights    andCp     is    the
+                                                                                                                                                   delay    cost    of    passengers.
+                                                                                                                                                           'e   delay   cost   of   ﬂightsCf   depends   on   the   delay   time   of
+                                                                                                                                                   ﬂightstid,    which    can    be    calculated    as    follows:
+          Figure                      3:    Example    of    the   strategy    generation    problem.                                                                                                               Fctl
+                                                                                                                                                                                                      Cf             �           􏽘α i           ·        tid  ,                                                                                                                                                                                                                                                                                                 (10)
+         (a)    Determine  the  number  of  time  slotsnslotand  the  time                                                                                                                                          i�1
+                 span    of    each    slottslot                                                                                                   where              Fctl is     the     set     of     aﬀected     ﬂights,     which     can     be     de-
+        (b)    Sort   the   ﬂightsFctlaccording   to   their   estimated   timetermined    according    to    the    ﬂow    control    timeTfc.   α i     repre-
+                 of    takeoﬀtie                                                                                                                   sents   the   delay   cost   per   hour   for   ﬂightfi,   which   depends   on
+         (c)    Allocate   the   time   slots   for   the   sorted   ﬂights   in   order,the   type   of   aircraft   as   shown   in   Table   3,   where   three   types   of
+                 and    the    allocated    slot    is    at    or    later    than    the    ﬂight’saircraft    are    given.
+                 estimated    time    of    takeoﬀtie                                                                                                      And,  the   delay  cost   of  passengersCp   can  be  calculated   as
+        (d)    'e    beginning    time    of    slot    is    taken    astic                                                                       follows:
+        'e  procedure  is  repeated  until  each  ﬂight  is  allocated  a  time                                                                                                                                Fctl
+slot.    At    last,    the    delay    timeti                                         fi     can    be    determined.                                                                            Cp             �           􏽘βi          ·        nip          ·         tid  ,                                                                                                                                                                                                                                                                  (11)
+                                                               d     of    ﬂight                                                                                                                               i�1
+        In  Step  (a),  the  number  of  time  slotsnslotis  the  maximum
+allowed   number   of   ﬂights   across   COR1     in   one   time   period,                                                                       where           nip     represents    the    number    of    passengers    of    ﬂightfi
+and   the   time   span   of   each   slottslotcan   be   deﬁned   as   follows:                                                                   and   βi   represents   the   delay   cost   of   one   people   of   ﬂightfi.   In
+                                                        tslot�           τ     ,                                                                                                                                                                                                                                                                                                                                                     (8)this    work,    we    take    the    cost    analysis    model    [29]    to    estimate
+                                                                      nslot                                                                        the   delay   cost   of   passengers,   where   the   unit   delay   costβi    of
+                                                                                                                                                   ordinary     passengers     is     set     50     per     hour     and     the     important
+where    τ    is    the    time    span    of    a    time    period.                                                                              passenger    is    100    per    hour.
+
+=== PAGE 6 ===
+6                                                                                                                                                                                                                                                                                                                                                                                                                                                                Mathematical   Problems   in   Engineering
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                                              Figure                      5:    Example    of    allocating   sector   capacity.
+
+                Figure                       4:    Example    of    calculatingti                            fi.                                               condition    can    be    calculated    asTimb ∗τ       /j        and     τ/K             i
+                                                                                      c    for   ﬂight                                                                                                                                                                      n,
+                                                                                                                                                               respectively
+                                Table                     3:   Flight    delay   cost    model.                                                       (ii)    'en,      through      the      procedures      of      allocating      time
+ Aircraft    type                                                                                                              H                                                                    M                                                                  Lslots  in  Section  3.1,  the  delay  timetid   of  each  ﬂightfi
+                                                                                                                                                               can    be    calculated
+ Unit    delay    costα i    (h            −    1 )                                             4167                                             2916                                             208(iii)    At    last,    the    delay    costvj
+                                                                                                                                                                                                                   i      for    corridor    CORi     can    be
+                                                                                                                                                               calculated    according    to    equation    (9)
+3.2.   Computation   of   Air   Traﬃc   Control   Load.In   this   work,   a                                                                         LetVji      be   the   minimum   total   delay   cost   when   the   ﬁrsti
+method      similar      to      [26]      is      taken      to      calculate      the      air      traﬃc(1         ≤i  ≤NC)                     corridors,   COR1     ,      .      .      .      ,  COR                              i,   are   allocated   to   the
+control  loadLg   for  corridorCOR                              g,  which  is  deﬁned  as  follows:totalj resources,    which    can    be    calculated    according    to    the
+                                                 Timb                                                                                       following    two    steps:
+                                     Lg             �                􏽘􏼐                                                                                                                                                                                                           􏼑2     .                                                                                                                                                                                                            (Kg,j+112)
+                                                               w                                                       −                      Kg,jw  (1)    'e    ﬁrsti-1    corridors,    COR1     ,      .      .      .      ,  COR                              i−     1 ,    are    allo-
+                                                  j�1
+                                                                                                                                                             cated    to    the    totalm                        (m        ≤j)          resources
+        What     is     more,     the     air     traﬃc     control     loadLg      can     also                                                     (2)    'e        remaining          j        −                      m        resources        are        allocated        to
+represent   the   strategy   stability,   where   the   bigger   value   ofLg                                                                                corridor    COR    i
+will    cause    the    less    strategy    stability.                                                                                               'us,    the    recursive    relation    formula    of    dynamical    pro-
+4.E-MIT                                                                                                                                     gramming    can    be    formulated    as    follows:
+                                                                                                                                                                                Vj                   􏼐                                                                                                                                                                                                                                            􏼑.                                                                                                                                                                                              (−                     m13)
+Given      the      sector       capacityCt                                                                          t                        �   1,                                i                 �   min                       Vji      ,      Vmi−     1              +        vji
+                                                                w       of       time      periodTP          t       (
+.      .      .      ,      Timb )         under         the         convection         weather,         a         three-phaseAlgorithm  1  gives  a  detailed  description  of  the  dynamical
+method  is  proposed  to  generate  theE-MIT              strategy  for  ﬂightsprogramming-based       method       to       allocate       the       total       sector
+with    minimization    of    delay    cost    and    air    traﬃc    control    load.capacity    SC    for    NC    corridors.
+                                                                                                                                                     In  lines  2–5  in  Algorithm  1,  we  initialize  the  values  ofV0i  ,
+4.1.   Allocation   of   Sector   Capacity.In   this   work,   we   ﬁrst   takei           �   1,                         .      .      .      ,  NC,    and       Vm1    .    From    lines    13    to    line    15,    we    check
+the    sector    capacity    ofTimb      time    periods    under    convection                                                             whether     allocating(j                             −                     m)               ﬂights     ofTimb      time     periods     to
+weather   as   a   whole,   that   is,   SC�           􏽐Timb                                                                                corridor   COR    i   will   violate   the   constraint   (3).   If   the   allocated
+                                                                            t�1                                           Ctw;   thus,   the   strategy(j                             −                     m)              ﬂights   meet   the   constraints   and   have   less   delay   cost
+generation     problem     can     be     regarded     as     a     classic     resourcethan      the      current      cost      recorded      by      MIN_COST,      we      will
+allocation    problem    that    allocates    SC    for    NC    corridors    withupdate     the     minimum     delay     cost     and     record     the     allocated
+minimization    of    total    delay    cost.     And,    in     this    work,     a    dy-capacity    resource    for    COR
+namical     programming-based     method     is     proposed     to     solve                                                                        Once  Algorithm  1  is  ﬁnished,  the  total  allocated  capacityi     in    lines    17-18.
+this    resource    allocation    problem    such    that    the    capacity    re-resourcesAi
+sourcesAiw      of     each     corridor     CORi,i           �   1,                         .      .      .      ,  NC,     can     be                                w    of    Timb     time    periods    for    each    corridor    CORi,
+determined.                                                                                                                                 i           �   1,                         .      .      .      ,  NC,    can    be    determined    as    shown    in    line    27.
+        Figure   5   shows   an   example   of   allocating   sector   capacity,
+where  the  sector  has  four  corridors  and  SC�           C1w          +        C2w          +        C3w.                               4.2.    Candidate    Strategies    for    a    Corridor.Once    the    total    ca-
+Our   goal   is   to   determine   the   capacity   resourcesA1w,A2w,A3w,                                                                   pacity    resourceAi
+and             A4w.                                                                                                                        COR                              i(i                        �   1,                         .      .      .      ,  NC)     is     determined,     we     will     use     0-1     com-w     of      Timb      time    periods    for    each    corridor
+        If      corridor      CORi       is      allocated      toj   resources,      we      can                                           bination   algorithm   to   allocateAi
+calculate    the    delay    costvji      for    corridor    CORi     as    follows:                                                        each  corridor  CORi   such  that  the  candidate  strategies  set  CSw   intoTimb    time   periods   fori
+
+           (i)    Firstly,   according   to   the   equation   (8),   the   time   spanof        each        corridor        can        be        determined,        where        a        strategy
+                  of    each    slot    under    convection    weather    and    normalsoli                                                               CS          i    is   an   array   withTimb     numbers,   and   each   number
+                                                                                                                                                   j    ∈
+
+=== PAGE 7 ===
+Mathematical   Problems   in   Engineering                                                                                                                                                                                                                                                                                                                                                                                                                                                  7
+
+
+
+                                                                            (1)    Input    the    total   sector    capacity   SC    and    the    number    of    corridors    NC;
+                                                                           (2)    Initialize    the   valuesV0i  ,∀i         ∈[1,            NC];
+                                                                           (3)      for   m ⟵ 1    to    min(SC,     T                                      imb            ·       Kin )           do
+                                                                           (4)                                                                                       Vm1                       �         vm1    ;
+                                                                           (5)        end           for
+                                                                           (6)    total_cap�   0;
+                                                                           (7)             for   i ⟵ 2    to   NC                               do
+                                                                           (8)                            total_cap+         �                                                                                                                                          Timb            ·       Ki−     1
+                                                                                                                                                 n       ;
+                                                                           (9)                                                                         for   j ⟵ 1    to   SC                   do
+                                                                         (10)                                        MIN_COST                                                                   �  INF;
+                                                                         (11)                                                                                                                                mmax              � min(j,                           total_cap);
+                                                                         (12)                                                                                                                                for   m ⟵ 0    to          mmax                    do
+                                                                         (13)                                                                                                                                                          if(j                         −                    m)          >Timb            ·       Kin             then
+                                                                         (14)                                                                   Continue;
+                                                                         (15)                                                                                                                                                            end           if−                   m
+                                                                         (16)                                                                                                                                                       ifMIN_COST                  >Vmi−     1             +       vji                                                    then−                   m
+                                                                         (17)                                                                  MIN_COST                                                            �     Vmi−     1             +       vji             ;
+                                                                         (18)                                                                 Roadji           �  m;
+                                                                         (19)                                                                                                                                                      end           if
+                                                                        (20)                                                                                                                                 end           for
+                                                                         (21)                                                                                                                                Vji           �  MIN_COST;
+                                                                        (22)                                                                                            end           for
+                                                                        (23)           end           for
+                                                                        (24)    //backtrack    output    results
+                                                                        (25)             j          �   SC;
+                                                                        (26)       for   i ⟵ NCto   1                               do
+                                                                        (27)                                                                                          Aiw           �         j        −      Roadji ;
+                                                                        (28)                                                                                      j          �   Roadji ;
+                                                                        (29)      end           for
+
+                                                                                                            A  LGORITHM                1:  Sector_capacity_allocation.
+
+
+represents   the   maximum   allowed   number   of   ﬂights   entering                                                                                                       (3)    Move  all  1  of  the  left  of  0-1  combination  to  the  left  of
+into    sector    from    CORi     in    one    time    period.                                                                                                                        array
+         To     simplify     the     discussion,     the     total     allocated     capacityRepeat    Steps    2    and    3    until    the    lastTimb    −    1    numbers    of
+resourceAiw     of    corridor     CORi     is     relabeled     asN;     thus,     the                                                                             array    index[      ]                            are    1.
+corridor     capacity     resource     allocation     problem     can     be     for-Once     the     0-1     combination     algorithm     is     ﬁnished,     we
+mulated   as   the   problem   of   placingTimb    −    1   baﬄes   between   N                                                                                     can    get    the    candidate    strategies    setCS          i    for    each    corridor
+numbers,  which  is  the  combination  optimization  problem  ofCOR                              i       (i                         �   1,                         .       .       .      ,  NC)      according      to      the      values      of      array
+selectingTimb    −    1  from     N    +  1,  and,  there  hasCTimb   −   1N+1                           solutions.                                                 index[      ].
+In      this      work,      we      take      the      0-1      combination      algorithm      to                                                                          Figure    6    shows    an    example    of    determining    candidate
+search    those    solutions,    and    Algorithm    2    shows    the    overallstrategiesCS   1       for     corridorCOR          1       using     the     0-1     combi-
+ﬂow    of    the    0-1    combination    algorithm.                                                                                                                nation     algorithm,    whereA1
+         In  line  2  in  Algorithm  2,  we  initialize  the  arrayindex[      ]                                                                                    deﬁne    an    arrayindex[      ]       with    size    of    4,    and    according    tow        �  3    and           Timb           �  3.    Firstly,    we
+with     the     size     ofN    +  1,     andindex[i]                 is     the     ﬂag     that     rep-                                                         Steps   4–25   of   Algorithm   2,   we   can   ﬁnd                    |CS      1     |          �6possible
+resents   whether   the   corresponding   baﬄe   is   placed   or   not.solutions  for  the  combination  problem  of  selectingTimb    −    1
+Ifindex[i]           �                1,    there    is    a    baﬄe    between    thei-th    number                                                                from              A1
+and  the  (i  +  1)-th  number.  Otherwise,  thei-th  number  and                                                                                                   solution,   according   to   the   values   of   arrayw          +   1,    as    shown    in    Figure    6(a).    Secondly,    for    eachindex[      ],   we   can
+the       (i +  1)-th       number       are       allocated       to       the       same       time                                                               get   the  positions   of  baﬄes  placed   between  numbers.  Here,
+period.                                                                                                                                                             we   take   the   third   solution   (“0110”),   for   example,   because
+         'e  combination  optimization  problem  is  solved  in  linesindex[1]      �                 1,       and        we       place       a       baﬄe        between       the       ﬁrst
+8–26,   and   the   main   steps   of   0-1   combination   algorithm   arenumber      and      the      second      number.      Similarly,      a      baﬄe      is
+listed    as    follows:                                                                                                                                            placed   between   the   second   number   and   the   third   number
+          (1)    Set   the   ﬁrstTimb    −    1   numbers   of   array   index[      ]                           to   1   as                                        as   shown   in   Figure   6(b).   At   last,   we   calculate   the   numbers
+                   shown   in   lines   4–6,   which   corresponds   to   a   solutionbetween   adjacent   baﬄes,   and   each   number   represents   the
+         (2)    Find   the   ﬁrst   1-0   combination   of   array   index[      ]        and                                                                       maximum   allowed   number   of   ﬂights   entering   into   sector
+                   change   it   to   0-1   combination   as   shown   in   line   11–13from     COR                              i     in    one    time    period.
+
+=== PAGE 8 ===
+8                                                                                                                                                                                                                                                                                                                                                                                                                                                                  Mathematical   Problems   in   Engineering
+
+
+
+                                                                                                                  (1)    Input    the    capacity   resourceN      and    time    periodsTimb ;
+                                                                                                                  (2)    Initialize   the    array   index[      ]with   the    size    ofN    +  1;
+                                                                                                                  (3)    //set    the   ﬁrstTimb    −    1   of    array    to    1,   which    corresponds    to    a    solution;
+                                                                                                                  (4)                for   i ⟵ 0   to          Timb    −    1                do
+                                                                                                                  (5)                            index[i]                                                                                                 �  1;
+                                                                                                                  (6)  end           for
+                                                                                                                  (7)    Store   the    solution    according    to   the    values    of    array   index[      ];
+                                                                                                                  (8)         whilehas    Done   (index,N,          Timb )                do
+                                                                                                                  (9)                                                                         for   i ⟵ 0    to    N    +  1                   do
+                                                                                                              (10)                                        //ﬁnd    the    ﬁrst    1-0    combination    and    change    it   to    0-1   combination;
+                                                                                                              (11)                                                                                                                                ifindex[i]                                                                                                      �     �  1    and    index[i]                                                                                                            �     �  0                 then
+                                                                                                              (12)                                                    index[i]                                                                                                              �  0;
+                                                                                                              (13)                                                    index[i]                                                                                                    �  1;
+                                                                                                              (14)                                                    Store    the   solution    from   index[      ];
+                                                                                                              (15)                                                    //move    1    of    the    left    of    0-1    combination    to    the   left    of    array;
+                                                                                                              (16)                                                    int    count� 0;
+                                                                                                              (17)                                                                                                                                                                 for   j ⟵ 0    to    i   do
+                                                                                                              (18)                                                                                                                                                                                                                                     ifindex[j]                                                                                                      �      � 1                then
+                                                                                                              (19)                                                                                                  index[j]                                                                                                      � 0;
+                                                                                                             (20)                                                                                                       index[count++]�  1;
+                                                                                                              (21)                                                                                                                                                                                                                                            end           if
+                                                                                                             (22)                                                                                                                                                                    end           for
+                                                                                                             (23)                                                                                                                      end           if
+                                                                                                             (24)                                        break;
+                                                                                                             (25)                                                                                     end           for
+                                                                                                             (26)       end           while
+
+
+                                                                                                                                                               A  LGORITHM                 2:  0-1    combination    algorithm    for    CORi.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                     Figure                       6:   Example    of    determining    candidate    strategies    for    a    corridor    using   the    0-1    combination    algorithm.
+
+4.3.   Strategy   Generation   Algorithm.For   each   corridor   CORi                                                                                                                                                                                                                           To  represent  all  the  possible  candidate  strategies  of  all
+(i                        �   1,                         .      .      .      ,  NC),     there     are|CS                    i |(�C                                     Timb   −   1Ai1            )     solutions     of     al-                                              corridors,  a  directed  search  graphGs  (V,      E)                is  constructed,
+                                                                                                                                                                 w +
+locatingAiw    resources    intoTimb     time    periods,    and    diﬀerentwhich  contains  three  sets  of  verticesV           �           s  ∪Vi  ∪t,  wheres
+solutions   in   CSi    will   have   diﬀerent   delay   costs   and   air   traﬃcis     the     start     vertex,Vi      is     the     candidate     strategies     set     of
+control    load.    In    this    section,    we    will    introduce    a    modiﬁedcorridorCOR                              i           i           �   1,                         .       .       .      ,  NC,  and   a  strategysoli                                                                                                                                                                                                                                                                    Vi   is  an
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              j    ∈
+shortest    path    algorithm    based    on    the    backtracking    methodarray   withTimb    numbers,   andtis   the   end   vertex.   Besides,
+to     select     the     optimal     strategy     from     CSi      for     each     corridor                                                                                                                                                                                  edge                           set                                                                 E           �                          s   ⟶          V1􏼈                                                                                                                                                􏼉  ∪􏽮                                                                                                                                                                                                                                                                                                                                                                 􏽯vi,k    ⟶          Vi+1                                    |vi,k    ∈Vi
+COR                              i   such   that   the   total   delay  cost   and   the   air   traﬃc   control∪􏼈                                                                                                                                                                         􏼉.    In    addition,    the    edge    costs    are    deﬁned    asVNC         ⟶          t
+load    can    be    minimized.                                                                                                                                                                                                                                                 follows:
+
+
+                                                                                                                                                                                                                                                                                                                                                                                􏼌
+                                                                                                                                                                  g           +        Lg ,                        ∀                                                                                                                                                +1                                                     vi,k􏼌
+                                                                                                                                                                                                                                                                                                                                                                                􏼌
+                                                                                                              cv,u             �            Cost􏼨                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        ((v,      u)                       ∈􏼈                                                                                                                                                􏼉  ∪s   ⟶          V1􏽮                                                                                                                                                                                                                                                                                                                                                                 􏽯,vi,k    ⟶          Vi􏼌                    ∈Vi14)
+                                                                                                                                               0,                                                                              ∀(u,      v)                      ∈􏼈                                                                                                                                                                        􏼉,VNC         ⟶          t
+
+=== PAGE 9 ===
+Mathematical   Problems   in   Engineering                                                                                                                                                                                                                                                                                                                                                                                                                                                  9
+
+where  Costg    and           Lg    are   the   delay   cost    and   air   traﬃc    control
+load  if  corridorCOR                              g   uses  the  strategy  that  nodeu   represents.
+      Figure    7    shows    an    example    of    a    directed    search    graph
+Gs  (V,      E).
+      'us,      the      optimal      strategies      for      each      corridor      can     be
+determined      by      ﬁnding      the      shortest      path      froms    to    t   on
+Gs  (V,      E),    and    each    node    represents    a    strategy.
+      To   speed   up   the   search   procedure   of   the   strategies   for   all
+corridors    with    minimization    of    the    total    delay    cost    and    air
+traﬃc     control     load,     we     propose     a     modiﬁed     shortest     path
+algorithm    based    on    the    backtracking    method    [30]    to    select
+the    allocation    solution    for    each    corridor    while    meeting    the
+constraint     that     the     corridor     capacity     of     each     time     periodFigure                       7:    Example    of    a    directed    search   graphGs (V,      E).
+cannot    exceed    the    corresponding    normal    level,Ki,jw    <Kin.
+      Once    the    modiﬁed    shortest    path    algorithm    [30]    is    ﬁn-
+ished,  each  node  in  the  returned  shortest  path  represents  the
+best       solution,       that       is,Ki,jw  ,       1≤i  ≤NC,       1 ≤j  ≤Timb .       And,
+according     to     formula     (5),     we     can     determine     the     minimal
+time  intervalti,jintbetween  every   two  adjacent  ﬂights  from  the
+same    corridor    COR      i     and    time    period    TPj.
+
+5.        A          Special          Case
+
+In   this   section,   we   consider   a   situation   that   the   input   sector
+capacities     of     theTimb       time     periods     are     the     same,     that     is,
+C1w             �           C2w             �           ·      ·      ·           �           CTimbw           ,     and     the     generated     strategies     of     dif-
+ferent   time  periods   for  a  corridor   are  also  same   (that   is,   for  a
+corridor    COR    i,Ki,1w                    �           Ki,2w                    �,                             ·      ·      ·      ,      �           Ki,Timbw                ).Figure                       8:    An    example   of    the    special    case.
+      Figure  8  shows  an  example  of  a  special  case.  For  this  case,
+if   the   strategy   of   a   time   period   TPt   for   each   corridor,   that   is,
+Ki,t    i           �   1,                         .      .      .      ,  NC,   is   given,   the   delay   cost   Costi    for   corridor6.2.   Results   and   Analysis.To   explore   the   eﬀectiveness   of   the
+   w ,
+COR                              i,i           �   1,                         .      .      .      ,  NC,    can    be    determined.proposed         generalized         method,         we         perform         two         other
+      'us,     this     special     case     can     be     solved     by     allocating     themethods,  rate-based  method  and  need-based  method,  which
+sector    capacity     resourceC1w     into    NC     corridors    with    mini-                                  are    often    used    in    the    actual    control    practice:
+mization     of     total     delay     cost.     And,     a     dynamical     program-(i)    Rate-based  method:  based  on  the  descending  ratio  of
+ming-based    method    similar    to    Section    4.1    is    used    to    solve                                            capacity      in      time      period      TPj                        �   1,                         .      .      .      ,      Timb ),λj             �
+this    special    case.                                                                                                        Cj   C             n      (λ             j  <1),      the      maximum      allowed      number      ofj(
+                                                                                                                                   w/
+                                                                                                                                ﬂightsKi,jw     of  corridor  CORi   in  time  period  TPj   is  set
+6.        Experiments                                                                                                           λj          ·        Kin.
+6.1.      Experimental      Setup.'e      proposed      method      has      been                                        (ii)    Need-based  method:  letβi,j   be  the  rate  that  the  traﬃc
+implemented    in    C    language    on    a    Linux    64  bit    workstation                                                ﬂows      of      corridor      CORi       to      the      total      ﬂows      of      NC
+(Intel    2.4  GHz,    256  GB    RAM).                                                                                         corridors    in    time    period    TPj.    'at    is,    for    each    time
+      To    explore    the    eﬀectiveness    of    the    proposed    algorithm,                                               period       TPj,􏽐NCi�1            βi,j            �   1,       the       capacityKi,jw          is       set
+we    construct    a    case    benchmark    by    referring    to    the    typical                                            βi,j          ·        Kin.
+operating   day   of   sector   06   in   the   terminal   area   of   Beijing   asAs   a   baseline   situation,   we   solve   the   resource   allocation
+shown    in    Table    4,    which    has    four    corridors,    COR1 ,    COR2 ,                              problem    using    an    integer    linear    programming    (“ILP”),    and
+COR          3,    and    COR4 ,    and    the    sector    capacityCn     is    48    in    one                  the    manual    in    the    study    of    Gurobi    [31]    is    used    as    the    ILP
+time    period    under    normal    condition.                                                                   solver    to    ﬁnd    the    optimal    solution.
+      In   Table   4,   the   ﬁrst   rowNOC                  represents   the   maximum                                  In   experiments,   we   setTimb               �   2;   that   is,   the   sector   in   20:
+allowed   number   of   ﬂightsKin   across   the   corridorCOR                              i   in   a            00-21:00       and       21:00-22:00       are       aﬀected       by       the       convective
+time    period    under    normal    conditions.    'e    other    rows    listweather.  And,  the  sector  capacities  of  these  two  time  periods,
+the     traﬃc     ﬂows    from     each    direction     across     a    corridor     inC1w     and              C2w,    are    assumed    to    be    24    and    28    ﬂights    per    hour,
+diﬀerent    time    periods,    where    the    used    corridors    of    ﬂightsrespectively.
+are      predetermined      and      the      sequence      of      ﬂights      are      kept                            Table  5  shows  the  experimental  results.  AF  represents  the
+unchanged.      In     addition,      the     aircraft      type,      the     estimatednumber  of  aﬀected  ﬂights,  whose  estimated  time  of  takeoﬀtie
+arrival    time    of    aircraft    and    the    type    of    passengers    are    alsois     not     equal     to     the     calculated     time     of     takeoﬀtic.     'e     total
+given.                                                                                                            delay    time    TD    is    deﬁned    as    follows:
+
+=== PAGE 10 ===
+10                                                                                                                                                                                                                                                                                                                                                                                                                                                                Mathematical   Problems   in   Engineering
+
+
+                                                                                                                       Table                     4:    Information    of    sector    and    traﬃc    ﬂows.
+                                                              Corridor                                                                                                                                                                                COR         1                                                                        COR         2                                                                         COR         3                                                                      COR         4
+                                                    NOC   (ﬂights/h)                                                                                                                                                                                   16                                                                                       12                                                                                            15                                                                                            5
+                                                                                                                    20:00-21:00                                                                                  16                                                                                       14                                                                                            20                                                                                               6
+                                                                                                                    21:00-22:00                                                                                  17                                                                                           13                                                                                        16                                                                                          6
+ Traﬃc    ﬂow    (ﬂight    number)                                                                                  22:00-23:00                                                                               10                                                                                               5                                                                                             7                                                                                               2
+                                                                                                                    23:00-24:00                                                                                  9                                                                                           3                                                                                            5                                                                                             2
+                                                                                                                    00:00-01:00                                                                                      5                                                                                             4                                                                                                6                                                                                           2
+                                                                                                                    01:00-02:00                                                                                     5                                                                                             4                                                                                                6                                                                                           1
+
+
+                                             Table                     5:   Comparison    with    therate-    and                                                         need-based    methods    under                                                   Timb              �   2    (C     1w           �   24    and                      C2w           �   28).
+               —                                                         Rate-based   method                                                     Need-based    method                                                  'ree-phase    method                                                                    “ILP”
+                                             T0 :    8    (4  min/ﬂight),T1 :    9                                               T0 :    6    (5  min/ﬂight),T1 :   9                                                T0 :    8    (4  min/ﬂight),T1 :   5                                              T0 :    9    (3  min/ﬂight),T1 :   16
+                                                              (3  min/ﬂight)                                                                      (3  min/ﬂight)                                                                     (6  min/ﬂight)                                                                      (2  min/ﬂight)
+                    COR         1         T2 :   16    (2  min/ﬂight),T3:   16                                                T2 :   16    (2  min/ﬂight),T3:   16                                                T2 :   16    (2  min/ﬂight),T3:   16                                               T2 :   16    (2 min/ﬂight),T3:   16
+                                                              (2  min/ﬂight)                                                                      (2  min/ﬂight)                                                                     (2  min/ﬂight)                                                                      (2  min/ﬂight)
+                                                    T4 :   16   (2  min/ﬂight)                                                                                                                                     T4 :   16   (2  min/ﬂight)                                                                                                                                     T4 :   16   (2  min/ﬂight)                                                                                                                                     T4 :   16   (2  min/ﬂight)
+                                             T0 :    7    (4  min/ﬂight),T1 :    8                                               T0 :    7    (4  min/ﬂight),T1 :   8                                                T0 :    4    (8  min/ﬂight),T1 :   9                                               T0 :    4    (8 min/ﬂight),T1 :   6
+                                                              (4  min/ﬂight)                                                                      (4  min/ﬂight)                                                                     (3  min/ﬂight)                                                                      (5  min/ﬂight)
+                    COR         2         T2 :   12    (3  min/ﬂight),T3:   12                                                T2 :   12    (3  min/ﬂight),T3:   12                                                T2 :   12    (3  min/ﬂight),T3:   12                                               T2 :   12    (3 min/ﬂight),T3:   12
+                                                              (3  min/ﬂight)                                                                      (3  min/ﬂight)                                                                     (3  min/ﬂight)                                                                      (3  min/ﬂight)
+ Strat.                                             T4 :   12   (3  min/ﬂight)                                                                                                                                         T4 :   12   (3  min/ﬂight)                                                                                                                                         T4 :   12   (3  min/ﬂight)                                                                                                                                         T4 :   12   (3  min/ﬂight)
+                                             T0 :    7    (4  min/ﬂight),T1 :    9                                               T0 :    8    (4  min/ﬂight),T1 :   8                                              T0 :    9    (3  min/ﬂight),T1 :   11                                                T0 :    8    (4 min/ﬂight),T1 :   4
+                                                              (2  min/ﬂight)                                                                      (4  min/ﬂight)                                                                     (3  min/ﬂight)                                                                      (8  min/ﬂight)
+                    COR         3         T2 :   15    (2  min/ﬂight),T3:   15                                                T2 :   15    (2  min/ﬂight),T3:   15                                                T2 :   15    (2  min/ﬂight),T3:   15                                               T2 :   15    (2 min/ﬂight),T3:   15
+                                                              (2  min/ﬂight)                                                                      (2  min/ﬂight)                                                                     (2  min/ﬂight)                                                                      (2  min/ﬂight)
+                                                    T4 :   15   (2  min/ﬂight)                                                                                                                                           T4 :   15   (2  min/ﬂight)                                                                                                                                           T4 :   15   (2  min/ﬂight)                                                                                                                                           T4 :   15   (2  min/ﬂight)
+                                            T0 :    2    (15 min/ﬂight),T1 :    2                                              T0 :    3   (10 min/ﬂight),T1 :    3                                                T0 :    3   (10 min/ﬂight),T1 :    3                                                T0 :    3   (10 min/ﬂight),T1 :    2
+                                                             (15 min/ﬂight)                                                                     (10 min/ﬂight)                                                                      (10 min/ﬂight)                                                                      (15 min/ﬂight)
+                    COR         4            T2 :    5    (6  min/ﬂight),T3:    5                                                T2 :    5    (6  min/ﬂight),T3:   5                                                 T2 :    5    (6  min/ﬂight),T3:   5                                                T2 :    5    (6 min/ﬂight),T3:   5
+                                                              (6  min/ﬂight)                                                                      (6  min/ﬂight)                                                                     (6  min/ﬂight)                                                                      (6  min/ﬂight)
+                                                      T4 :    5    (6  min/ﬂight)                                                                                                                                        T4 :    5    (6  min/ﬂight)                                                                                                                                        T4 :    5    (6 min/ﬂight)                                                                                                                                        T4 :    5   (6  min/ﬂight)
+ Total    cost                                                       1156187    (1.081)                                                                    1136662    (1.063)                                                                     1069118    (1.0)                                                                               1053433    (0.985)
+ AF                                                                                                                         121                                                                                                                                          121                                                                                                                                          118                                                                                                                                       123
+ TD    (min.)                                                                                      4981                                                                                                                               4899                                                                                                                         4852                                                                                                                                 4830
+ AD    (min.)                                                                                      41.2                                                                                                                                      40.5                                                                                                                                   41.1                                                                                                                                      39.3
+
+
+                                                                                           AF                                                                                                    time      periods,      and      the      minimal      interval      between      every
+                                                                        TD                                   �           􏽘tid  .                                                                                                                                                                                                                                                                                                                          (15)adjacent     ﬂights     is     determined     according     to     formula     (5).
+                                                                                           i�1                                                                                                   Here,   we   take   corridor   2,   for   example,   whose   ﬂow   control
+           And,          the          average          delay          time          AD          is           deﬁned          astime   is   ﬁve   hours   and   the   strategies   are   listed   as   follows   in
+AD                                  �   TD/AF.                                                                                                                                                   detail:
+           As  shown  in  Table  5,  compared  with  the  proposed  three-                                                                                                                                      (i)    20:00     to     21:00:     the     maximum     allowed     number     of
+phase       optimization       method,       the       rate-based       method       and                                                                                                                                  ﬂights    is    4    ﬂights/h,    and    the    minimal    time    interval
+need-based   method   will   spend   more   8.1%   and   6.3%   of   delay                                                                                                                                                between    adjacent    ﬂights    is    8    minutes
+cost,       respectively,       which       shows       the       eﬀectiveness       of       the(ii)    21:00     to     22:00:     the     maximum     allowed     number     of
+proposed      method.      In      addition,      the      proposed      three-phase                                                                                                                                      ﬂights     is     9     ﬂights/h,     and     the     minimal     interval     be-
+optimization   method   can   reduce   the   aﬀected   ﬂights   AF   of   3                                                                                                                                               tween    adjacent    ﬂights    is    3    minutes
+aircraft  and  3  aircraft  on  average  when  compared  to  the  rate-(iii)    22:00     to     23:00:     the     maximum     allowed     number     of
+based    method    and    need-based    method,    respectively.                                                                                                                                                          ﬂights       is       12       ﬂights/h,       and       the       minimal       interval
+           In     Table     5,     the     delay     cost     obtained     by     the     proposed                                                                                                                        between    adjacent    ﬂights    is    3    minutes
+method   is   a   litter   higher   (1.5%)   than   the   baseline   situation(iv)    23:00     to     00:00:     the     maximum     allowed     number     of
+of       “ILP,”       which       demonstrates       the       eﬀectiveness       of       the                                                                                                                            ﬂights       is       12       ﬂights/h,       and       the       minimal       interval
+proposed    method.                                                                                                                                                                                                       between    adjacent    ﬂights    is    3    minutes
+           Table  5  also  lists  the  strategy  generated  by  the  proposed
+three-phase      method      for      each      directions      to      control      the                                                                                                                      (v)    00:00     to     01:00:     the     maximum     allowed     number     of
+maximum  allowed  number  of  ﬂights  and  the  minimal  time                                                                                                                                                             ﬂights       is       12       ﬂights/h,       and       the       minimal       interval
+interval      between      every      two      adjacent      ﬂights      in      diﬀerent                                                                                                                                 between    adjacent    ﬂights    is    3    minutes
+
+=== PAGE 11 ===
+Mathematical   Problems   in   Engineering                                                                                                                                                                                                                                                                                                                                                                                                                                           11
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                            (a)                                                                                          (b)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                            (c)                                                                                          (d)
+
+Figure                     9:  'e  comparison  results  of  (a)  delay  cost,  (b)  the  number  of  aﬀected  ﬂights,  (c)  air  traﬃc  control  load,  and  (d)  average  delay  time
+under   the    diﬀerent    sector    capacity,   whereK1w    is    set    to   30    andK2w    is    ranged    from   25    to   35.
+
+6.3.         Impacts         of         Sector         Capacity         on         E-MIT.         Further         toconsistent  with  the  actual  situation.  What  is  more,  compared
+demonstrate     the     eﬀectiveness     of     the     proposed     three-phasewith     the     rate-based     method     and     need-based     method,     the
+optimization     method,     we     perform     the     comparison     experi-proposed   three-phase   optimization   method   can   achieve   the
+ments     on     diﬀerent    sector     capacities     of     these     two    time     pe-least    delay    cost    and    delay    time.
+riods,   whereC1w    is   set   to   30   andC2w    is   ranged   from   25   to   35.
+Figure     9     shows     the     changing     trend     of     the     delay     cost,     the6.5.     Results     of     the     Special     Case.In     this     section,     to     demon-
+number    of    aﬀected    ﬂights,    air    traﬃc    control    load,    and    av-strate       the       eﬀectiveness       of       the       proposed       dynamical       pro-
+erage  delay  time  with  changingC2w   under  the  sameC1w.  Form                                            gramming-based     method     for     the     special     case,     we     perform
+Figure       9,       it       can       be       seen       that       the       proposed       three-phaseexperiments      with      the      rate-based      method      and      need-based
+method  can  generate  the  control  strategy  with  the  least  delaymethod  as  shown  in  Table  6,  where  the  sectors  in  20:00-21:00
+cost   and   the   least   air   traﬃc   load   when   compared   to   the   rate-and   21:00-22:00   are   aﬀected   by   the   convective   weather,   and
+based     method     and     need-based     method.     And,     as     shown     in                          the   corresponding   sector   capacity   of   these   two   time   periods
+Figures  9(b)  and  9(d),  the  proposed   three-phase  method  canare    both    set    to    be    31    ﬂights    per    hour.
+achieve     the     least     average     delay     time     with     a     little     more     ofFrom     Table     6,     it     can     be     seen     that,     compared     with     the
+aﬀected    ﬂights.                                                                                            proposed      DP-based      method,      the      rate-based      method      and
+                                                                                                              need-based  method  will  spend  more  10.2%  and  7.5%  of  delay
+6.4.     Impacts     ofTimb      on     E-MIT.                                          To     evaluate     the     impact     ofcost,       respectively,       which       shows       the       eﬀectiveness       of       the
+Timb        on      the      generated      strategyE-MIT,      we      perform      the                      proposed       method       for       the       special       case.       In       addition,       the
+experiments    on    the    test    benchmark    as    shown    in    Figure    10,proposed    DP-based   method    can   save   the   average    delay   AD
+where   the   duration   time   periods   of   convection   weatherTimb                                       of   2.0   minutes   and   1.6   minutes   on   average   when   compared
+ranged     from     2     to     5,     and     in     each     time     period,     the     sectorto           the           rate-based           method           and           need-based           method,
+capacityCtw,t           �   1,                         .      .      .      ,      Timb ,    is    set    to    31.respectively.
+      As     shown     in     Figure     10,     with     the     increasingTimb ,     the                           In   addition,  we   also  compare   the   DP-based  method   with
+delay     cost     and     average     delay     time     are     increased,     which     isthe    proposed    three-phase    method    as    shown    in    Table    7.    In
+
+=== PAGE 12 ===
+12                                                                                                                                                                                                                                                                                                                                                                                                                                                                Mathematical   Problems   in   Engineering
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                    (a)                                                                                                                                                                                                      (b)
+
+Figure                     10:  Impacts  ofTimb    on  the  generated  strategyE-MIT,  where                                                                                      Timb    ranges  from  2  to  5.  (a)  'e  results  of  delay  cost.  (b)  'e  results  of
+delay   time.
+
+                          Table                     6:   Comparison    with    therate-    and                                                         nee     d-based    methods    under   T          �   2   for    the    special    case   (1                                                                                                                                C
+                                                                                                                                                                                                                                                                                                                                                                             w           �   31    and            C2w           �   31).
+                       —                                                                                             Rate-based   method                                                                                              Need-based   method                                                                                                        DP-based   method
+                                                          T0 :  10  (3 min/ﬂight),T1 :10  (3 min/ﬂight)          T0 : 10  (3 min/ﬂight),T1 : 10  (3 min/ﬂight)             T0 :   8   (3 min/ﬂight),T1 :   8   (3 min/ﬂight)
+                                 COR        1             T2 : 16  (2 min/ﬂight),T3: 16  (2 min/ﬂight)      T2 : 16  (2 min/ﬂight),T3: 16  (2 min/ﬂight)      T2 : 16  (2 min/ﬂight),T3: 16  (2 min/ﬂight)
+                                                                                                                                                                                                                                                                                                                                                                            T4 :   16   (2 min/ﬂight)
+                                                           T0 :   9   (4 min/ﬂight),T1 :   9   (4 min/ﬂight)       T0 :   8   (4 min/ﬂight),T1 :   8   (4 min/ﬂight)               T0 :   8   (4 min/ﬂight),T1 :   8   (4 min/ﬂight)
+                                 COR        2             T2 : 12  (3 min/ﬂight),T3: 12  (3 min/ﬂight)         T2 : 12  (3 min/ﬂight),T3: 12  (3 min/ﬂight)          T2 : 12  (3 min/ﬂight),T3: 12  (3 min/ﬂight)
+ Strategy                                                                                                                                                                                                                                                                                                                                                                   T4 :   12   (3 min/ﬂight)
+                                                           T0 :   9   (4 min/ﬂight),T1 :   9   (4 min/ﬂight)    T0 : 10  (3 min/ﬂight),T1 : 10  (3 min/ﬂight)          T0 : 12  (3 min/ﬂight),T1 : 12  (3 min/ﬂight)
+                                 COR        3             T2 : 15  (2 min/ﬂight),T3: 15  (2 min/ﬂight)           T2 : 15  (2 min/ﬂight),T3: 15  (2 min/ﬂight)            T2 : 15  (2 min/ﬂight),T3: 15  (2 min/ﬂight)
+                                                                                                                                                                                                                                                                                                                                                                            T4 :   15   (2 min/ﬂight)
+                                                          T0 :  3  (10 min/ﬂight),T1 :  3  (10 min/ﬂight)          T0 :  3  (10 min/ﬂight),T1 :  3  (10 min/ﬂight)          T0 :  3  (10 min/ﬂight),T1 :  3  (10 min/ﬂight)
+                                 COR        4              T2 :   5   (6 min/ﬂight),T3:   5   (6 min/ﬂight) T2 :   5   (6 min/ﬂight),T3:   5   (6 min/ﬂight) T2 :   5   (6 min/ﬂight),T3:   5   (6 min/ﬂight)
+                                                                                                                                                                                                                                                                                                                                                                              T4 :   5   (6 min/ﬂight)
+ Total   cost                                                                                        787041   (1.102)                                                                                                                                           768141   (1.075)                                                                                                                                         714464   (1.0)
+ AF                                                                                                                                                            101                                                                                                                                                                                         101                                                                                                                                                                                         104
+ TD   (min.)                                                                                                                          3341                                                                                                                                                                               3307                                                                                                                                                                              3236
+ AD   (min.)                                                                                                                           33.1                                                                                                                                                                               32.7                                                                                                                                                                                 31.1
+
+
+                                                                                                                              Table                     7:    Comparison   with    the    proposed    three-phase    method.
+ C1                                                                                                                       DP-based    method                                                                                                                                                                                                                 'ree-phase   method
+       w                                                                           C2wT.Cost                            A.Flight                        T.Delay                        A.Delay                        Load                            T.Cost                            A.Flight                        T.Delay                        A.Delay                         Load
+
+ 15                             15                          2028187                                    141                                           8907                                         63.2                                           0                                 1986784                                    141                                           8912                                         63.2                                      615
+ 16                             16                          1931099                                    141                                           8491                                         60.2                                           0                                  1899271                                    139                                           8512                                          61.2                                      500
+ 17                             17                          1834914                                    140                                           8074                                         57.7                                           0                                  1810957                                    139                                           8099                                         58.3                                      467
+ 18                             18                          1739630                                   140                                           7660                                         54.7                                           0                                  1721609                                    133                                           7657                                         57.6                                      444
+ 19                             19                          1650660                                   136                                           7318                                         53.8                                           0                                 1633627                                   130                                           7317                                         56.3                                      525
+ 20                             20                          1561976                                    138                                           6869                                         49.8                                           0                                  1535481                                    130                                           6857                                         52.7                                      308
+ 21                              21                          1473005                                   134                                           6527                                         48.7                                           0                                 1447824                                   126                                           6496                                         51.6                                      279
+ 22                             22                          1385355                                    131                                           6140                                         46.9                                           0                                 1368293                                   124                                           6129                                         49.4                                      238
+ 23                             23                          1298882                                   130                                           5759                                         44.3                                           0                                 1275632                                   122                                           5801                                         47.6                                      223
+ 24                             24                          1216527                                    129                                           5471                                         42.4                                           0                                 1193387                                   120                                           5376                                         44.8                                      238
+ 25                             25                          1137924                                   127                                           5143                                         40.5                                           0                                 1107526                                   118                                           5046                                         42.8                                      227
+ 26                             26                          1061984                                    117                                           4748                                         40.6                                           0                                 1043709                                   117                                           4731                                         40.4                                      218
+ 27                             27                             983381                                      115                                           4420                                         38.4                                           0                                    970058                                      109                                           4369                                         40.1                                      159
+ 28                             28                             910680                                      113                                           4102                                         36.3                                           0                                     914595                                      108                                           4076                                         37.7                                      122
+
+=== PAGE 13 ===
+Mathematical   Problems   in   Engineering                                                                                                                                                                                                                                                                                                                                                                                                                                           13
+
+
+                                                                                                                       T         able                7:    Continued.
+ C1                                                                       DP-based    method                                                                                                                                                                                                                 'ree-phase   method
+    w                                                                           C2wT.Cost                            A.Flight                        T.Delay                        A.Delay                        Load                            T.Cost                            A.Flight                        T.Delay                        A.Delay                         Load
+
+ 29                             29                             843689                                      112                                           3835                                         34.2                                           0                                    848398                                      106                                           3785                                         35.7                                      111
+ 30                             30                             778042                                      105                                           3526                                         33.6                                           0                                    775967                                      104                                           3511                                         33.8                                      108
+ 31                              31                             714465                                      104                                           3236                                          31.1                                           0                                    708205                                      103                                           3251                                          31.6                                      101
+ 32                             32                             651009                                      103                                           2982                                         29.0                                           0                                    643665                                      102                                           2974                                         29.2                                      104
+ 33                             33                             587866                                      101                                           2695                                         26.7                                           0                                    578850                                      101                                           2691                                         26.6                                         87
+ 34                             34                             526066                                         98                                              2454                                         25.0                                           0                                     518742                                         98                                              2390                                         24.4                                      108
+ 35                             35                             476363                                         94                                              2180                                         23.2                                           0                                    468282                                         96                                              2139                                         22.3                                         69
+ Average                                                    1.0                                                 121                                       5263.7                                     41.9                                           0                                            0.98                                             117                                      5243.7                                     43.2                                  249.5
+
+this    experiment,    the    sector    capacitiesC1w    and             C2w    are    set    to                                                 Data          Availability
+the   same   values,   which   are   ranging   from   15   to   35   ﬂights   per'e      data      used      to      support      the      ﬁndings      of      this      study      are
+hour.     As     shown     in     Table     7,     compared     with     the     DP-based
+method,      the      proposed      three-phase      method      can      save      2%available    from    the    corresponding    author    upon    request.
+delay     cost     because     it     could     explore     larger     solution     space,
+while      the      DP-based      method      assumes      that      the      generatedDisclosure
+strategies   of   diﬀerent   time   periods   for   a   corridor   to   be   same;
+thus,   the   air   traﬃc   control   load   is   zero   as   shown   in   Table   7.'is  manuscript  is  an  extension  of  our  previous  publications
+                                                                                                                                                 [32,    33].
+7.        Conclusion                                                                                                                             Conflicts          of          Interest
+
+In        this        work,        we        consider        the        MIT       strategy        generation'e     authors     declare     that     there     are     no     conﬂicts     of     interest
+problem    for    the    situation    that    a    sector    withNC            corridors    is
+aﬀected    by    convection    weather    forTimb     time    periods.    Given                                                                  regarding    the    publication    of    this    paper.
+the       sector       capacityCtw,t           �   1,                         .      .      .      ,      Timb ,       under       convection
+weather,  we  propose  a  three-phase  optimization  framework  toAcknowledgments
+generateE-MIT                   strategy      to      achieve      the      demand-capacity
+balance.      Firstly,      we      take      the      sector      capacity      ofTimb        time                                              'is    work    was    partially    supported    by    the    National    Natural
+periods  under  convection  weather  as  a  whole,  that  is,􏽐Timbt�1                                          Ctw,                              Science        Foundation        of        China        (NSFC)        under        grant        no.
+and     then     a     dynamical     programming-based     method     is     pro-61903346     and     Jiangsu     Provincial     Natural     Science    Founda-
+posed     to     allocate􏽐Timbt�1                                           Ctw      for NC             corridors     such      that     thetion    (BK20170157).
+capacity   resourcesAiw    of    each   corridorCOR                              i,i           �   1,                         .      .      .      ,  NC,
+can   be   determined.   Secondly,   a   0-1   combination   algorithm   isReferences
+used      to     allocate      the     capacity      resourcesAiw      into Timb       time
+periods       for       each       corridorCOR                              i        such       that       the       candidate                      [1]     J.-C.     Sperandio,     “'e     regulation     of     working     methods     as     a
+strategies   setCS         i   of   each   corridor   can   be   determined,   where   a                                                                    function     of     work-load     among     air     traﬃc     controllers,”Ergo-
+strategysoli                     CS         i     is    an    array    withTimb      numbers,    and    each                                                nomics,    vol.    21,    no.    3,    pp.   195–202,   1978.
+                         j    ∈                                                                                                                     [2]     A.    R.    Odoni,    “'e    ﬂow    management    problem    in    air    traﬃc
+number    represents    the    maximum    allowed    number    of    ﬂights                                                                                 control,”  inFlow   Control   of   Congested   Networks,  pp.  269–288,
+entering   into   sector   fromCOR                              i    in   one   time   period.   Finally,   a                                               Springer,    Berlin,    Germany,    1987.
+modiﬁed    shortest    path    algorithm    based    on    the    backtracking[3]     G.    Lulli    and    A.    Odoni,    “'e    european    air    traﬃc    ﬂow    man-
+method  is  taken  to  select  the  optimal  strategy  fromCS         i   forNC                                                                             agement      problem,”Transportation       Science,      vol.      41,      no.      4,
+corridors   such   that   the   total   delay   cost   and   air   traﬃc   controlpp.    431–443,   2007.
+load  are  minimized.  Additionally,  a  dynamical  programming-[4]     Y.     Yan     and     G.     Cao,     “Operational     concepts     and     key     tech-
+based   method   is   proposed   to   generate  theE-MIT               strategy   for                                                                       nologies    of     next    generation    air    traﬃc     mangement    system,”
+the     special     case     that     the     sector     capacities     of     diﬀerent     timeCommand    Information    System    and    Technology,   vol.   9,   no.   3,
+periods   under   convection   weather   are   the   same,   that   is,C1w             �                                                                    pp.    8–17,   2018.
+C2w             �               ·      ·      ·           �           CTimbw           ,     and     the     generated     strategies     ofTimb      time[5]     T.    Myers    and    D.    Kierstead,    “Network    model    to    address    ca-
+periods   for   a   corridor   are   also   the   same.   Experimental   resultspacity/demand  imbalances  in  the  national  airspace  system,”  in
+show      that      compared      with      the      proposed      three-phase      opti-                                                                   Proceedings     of     the     AIAA     Guidance,     Navigation     and     Control
+mization  method,  rate-based  method  and  need-based  method                                                                                              Conference    and    Exhibit,   p.   6518,   Honolulu,   HI,   USA,   August
+will     spend     more     8.1%     and     6.3%     of     delay     cost,     respectively.2008.
+When    considering    the    special    case,    the    experimental    results[6]     M.    Ball,    C.    Barnhart,    M.    Dresner    et    al.,Total     Delay     Impact
+show       that       compared       with       the       proposed       dynamical       pro-                                                               Study:    A    Comprehensive    Assessment    of    the    Costs    and    Impacts
+gramming-based    method,    the    rate-based    method    and    need-                                                                                    of    Flight    Delay    in    the    United    States,   University   of   California,
+                                                                                                                                                            Berkeley,    CA,    USA,   2010.
+based   method   will   spend   more   10.2%   and   7.5%   of   delay   cost,                                                                      [7]     D.  Bertsimas  and  A.  Odoni,  “A  critical  survey  of  optimization
+respectively.                                                                                                                                               models     for     tactical     and     strategic     aspects     of     air     traﬃc     ﬂow
+
+=== PAGE 14 ===
+14                                                                                                                                                                                                                                                                                                                                                                                                                                                                Mathematical   Problems   in   Engineering
+
+
+       management,”      Technical      report,      NASA,      Washington,      DC,                            Proceedings   of   the   International   Conference   on   Research   in   Air
+       USA,   1997.                                                                                             Transportation,    Berkeley,    CA,    USA,    May   2012.
+ [8]     F.A.  Administration,Traﬃc  Flow  Management  in  the  National                                 [24]     Y.  Wang  and  S.  Grabbe,  “Modeling  weather  impact  on  airport
+       Airspace     System,    FAA    National    Headquarters,    Washington,                                  arrival    miles-in-trail    restrictions,”SAE    International    Journal
+       DC,    USA,   2009.                                                                                      of    Aerospace,    vol.   6,    no.   1,    pp.   247–259,    2013.
+ [9]     T.  Bolic,  L.  Castelli,  L.  Corolli,  and  D.  Rigonat,  “Reducing  atfm´                    [25]     Y.   Y.   Wen   and   F.   Q.   Dai,   “Terminal   area   capacity   assessment
+       delays       through        strategic        ﬂight       planning,”Transportation                        based   on   taam,”Journal   of    Civil    Aviation    Flight    University    of
+       Research   Part   E:   Logistics   and   Transportation   Review,   vol.   98,                           China,    vol.    24,   no.    6,    pp.    9–14,    2013.
+       pp.   42–59,    2017.                                                                             [26]     F.  Sun,  S.  Han,  G.  Qian,  and  Z.  Shen,  “A  novel  multi-objective
+[10]     M.    O.    Ball,    R.    Hoﬀman,    and    A.    Mukherjee,    “Ground    delay                      optimization      model      for      minute-in-trail      strategy      based      on
+       program   planning   under   uncertainty   based   on   the   ration-by-                                 sector    workload    restriction,”    inProceedings     of     the     2015     3rd
+       distance      principle,”Transportation       Science,      vol.      44,      no.     1,                International     Conference    on     Artiﬁcial    Intelligence,    Modelling
+       pp.   1–14,    2010.                                                                                     and       Simulation       (AIMS),     pp.      65–70,      IEEE,     Kota      Kinabalu,
+[11]     Y.      Wang,      “Analysis      and      prediction      of      weather      impacted               Malaysia,    December    2015.
+       ground     stop     operations,”     inProceedings      of      the      2014      IEEE/[27]     G.    Gupta,    W.    Malik,    and    Y.    Jung,    “A    mixed    integer    linear
+       AIAA        33rd        Digital        Avionics        Systems        Conference        (DASC),          program   for   airport   departure   scheduling,”   inProceedings    of
+       p.    7A2–1,   October    2014.                                                                          the     9th     AIAA     Aviation     Technology,     Integration,     and     Opera-
+[12]     J.    Krozel,    R.    Jakobovits,    and    S.    Penny,    “An    algorithmic    ap-tions      Conference      (ATIO)      and      Aircraft      Noise      and      Emissions
+       proach       for       airspace       ﬂow       programs,”Air        Traﬃc        Control                Reduction     Symposium     (ANERS),    p.    6933,    Hilton    Head,     SC,
+       Quarterly,   vol.   14,   no.    3,    pp.    203–229,   2006.                                           USA,    September    2009.
+[13]     P.  T.   Wang,  C.  R.   Wanke,  and  F.  P.  Wieland,  “Modeling   time[28]     K.   Chang,   K.   Howard,   R.   Oiesen,   L.   Shisler,   M.   Tanino,   and
+       and  space  metering  of  ﬂights  in  the  national  airspace  system,”M.   C.   Wambsganss,   “Enhancements   to   the   faa   ground-delay
+       in  Proceedings    of    the    36th    Conference    on    Winter    Simulation,                        program      under      collaborative      decision      making,”Interfaces,
+       pp.   1299–1304,   Washington,    DC,    USA,   December    2004.                                        vol.    31,   no.   1,    pp.   57–76,    2001.
+[14]     O.    Rodionova,    H.    Arneson,    B.    Sridhar,    and    A.    Evans,    “Eﬃ-[29]     X.  Xu  and  X.  Li,  “Cost  analysis  of  ﬂight  delays  and  simulation
+       cient    trajectory    options    allocation    for    the    collaborative    tra-in    ground-holding    model,”Journal     of     Nanjing     University     of
+       jectory    options    program,”    inProceedings     of     the     2017     IEEE/                       Aeronautics   &   Astronautics,   vol.   38,   no.  1,   pp.  115–120,   2006.
+       AIAA        36th        Digital        Avionics        Systems        Conference        (DASC),   [30]     J.     Huang,     W.     Zhong,     Z.     Li,     and     S.     Chen,     “Lagrangian     re-
+       pp.   1–10,    IEEE,    St.    Petersburg,    FL,    USA,   September    2017.                           laxation  based  routing  path  allocation  for  application-speciﬁc
+[15]     X.  Diao  and  C.-H.  Chen,  “A  sequence  model  for  air  traﬃc  ﬂow                                 network-on-chips,”Integration,    vol.   61,    pp.   20–28,    2018.
+       management      rerouting      problem,”Transportation       Research                             [31]     I.    Gurobi     Optimization,    “Gurobi    optimizer     reference     man-
+       Part          E:          Logistics          and          Transportation          Review,         vol.        110,ual,”    2015,    http://www.gurobi.com.
+       pp.   15–30,    2018.                                                                             [32]     J.     Huang,     Q.     Xu,     J.     Tian,     and     Y.     Yan,     “A     dynamical     pro-
+[16]     Y.  Xu,  R.  Dalmau,  and  X.  Prats,  “Maximizing  airborne  delay  atgramming-based   method   to   generate   control   strategy   for   air
+       no  extra  fuel  cost  by  means  of  linear  holding,”Transportation                                    traﬃc    ﬂow,”    inProceedings    of     the    31th     Chinese    Control    and
+       Research    Part   C:    Emerging    Technologies,   vol.   81,   pp.  137–152,                          Decision    Conference,    pp.   1–6,    Nanchang,   China,    June   2019.
+       2017.                                                                                             [33]     J.     Huang,     Q.     Xu,     J.     Tian,     and     Y.     Yan,     “A     two-phase     opti-
+[17]     P.   Kopardekar,   S.   Green,   T.   Roherty,   and   J.   Aston,   “Miles-in-mization   method   of   generating   control   strategy   for   air   traﬃc
+       trail  operations:  a  perspective,”  inProceedings  of  the  AIAA  3rd                                  ﬂow,”   inProceedings    of    the    38th    Chinese    Control    Conference
+       Annual        Aviation        Technology,        Integration,        and        Operations(CCC2019),   pp.   1–5,    Guangzhou,   China,    July   2019.
+       (ATIO)    Conference,    Denver,    CO,    USA,   November    2003.
+[18]     P.   Ostwald,   T.   Topiwala,   and   J.   DeArmon,   “'e   miles-in-trail
+       impact  assessment  capability,”  inProceedings   of   the   6th   AIAA
+       Aviation     Technology,     Integration     and     Operations     Conference
+       (ATIO),    pp.    77–80,   Wichita,    KS,    USA,   September    2006.
+[19]     K.  Sheth,  S.  Gutierrez-Nolasco,  and  J.  Petersen,  “Analysis  and
+       modeling  of  miles-in-trail  restrictions  in  the  national  airspace
+       system,”    inProceedings    of    the    2013    Aviation    Technology,    In-
+       tegration,   and   Operations   Conference,  pp.  42–47,  Los  Angeles,
+       CA,    USA,    August    2013.
+[20]     K.  Sheth  and  S.  Gutierrez-Nolasco,  “Development  of  miles-in-
+       trail      passback      restrictions      for      air      traﬃc      management,”      in
+       Proceedings       of       the       2014       IEEE/AIAA       33rd       Digital       Avionics
+       Systems    Conference    (DASC),   p.   1D3–1,    December    2014.
+[21]     H.   Sun,   M.-H.   Hu,   and   Y.   Zhang,   “Research   of   miles-in-trail
+       strategy      in      sector      boundary      based      on      genetic      algorithm,”
+       Journal    of     Transportation     Systems     Engineering     and     Informa-
+       tion    Technology,    vol.    6,   2010.
+[22]     G.   Yuanhua   and   W.   Zhang,   “Modeling   to   area   air   traﬃc   ﬂow
+       control,”     inProceedings      of      the      International      Conference      on
+       Transportation   Engineering,   pp.   2602–2607,   Chengdu,   China,
+       July   2009.
+[23]     M.    Bloem,    D.    Hattaway,    and    N.    Bambos,    “Evaluation    of    al-
+       gorithms       for        a       miles-in-trail       decision       support       tool,”        in

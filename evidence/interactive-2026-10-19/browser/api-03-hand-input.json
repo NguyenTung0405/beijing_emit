@@ -1,0 +1,79 @@
+{
+  "id": "hand",
+  "name": "02 · Một kỳ, kiểm tra bằng tay · đầu vào dẫn xuất",
+  "tau": 60,
+  "start_hour": 20,
+  "normal_capacity": 7,
+  "corridors": [
+    {
+      "id": "COR1",
+      "normal": 4
+    },
+    {
+      "id": "COR2",
+      "normal": 3
+    }
+  ],
+  "capacities": [
+    3
+  ],
+  "data_periods": 1,
+  "alpha": 1,
+  "beta": 1,
+  "flights": [
+    {
+      "id": "A01",
+      "corridor": "COR1",
+      "etot": 0,
+      "type": "L",
+      "ordinary": 0,
+      "important": 0
+    },
+    {
+      "id": "A02",
+      "corridor": "COR1",
+      "etot": 1,
+      "type": "L",
+      "ordinary": 0,
+      "important": 0
+    },
+    {
+      "id": "B01",
+      "corridor": "COR2",
+      "etot": 0,
+      "type": "L",
+      "ordinary": 0,
+      "important": 0
+    },
+    {
+      "id": "B02",
+      "corridor": "COR2",
+      "etot": 1,
+      "type": "L",
+      "ordinary": 0,
+      "important": 0
+    }
+  ],
+  "source": "Tập con từ preset hand; chọn ID và năng lực công khai, chưa phải dữ liệu tác giả.",
+  "note": "Chọn luân phiên theo hành lang/kỳ; trong nhóm giữ ETOT sớm rồi mã chuyến. Có thể đổi số từng nhóm. Type/pax/ETOT của chuyến giữ nguyên. Tính lại tự động tại backend.",
+  "profile": "equations-v1",
+  "derivation": {
+    "from_fixture": "hand",
+    "policy": "bucket-round-robin; within-bucket ETOT then id",
+    "retained_ids": [
+      "A01",
+      "A02",
+      "B01",
+      "B02"
+    ],
+    "excluded_ids": [
+      "A03"
+    ],
+    "capacities_before": [
+      3
+    ],
+    "capacities_after": [
+      3
+    ]
+  }
+}

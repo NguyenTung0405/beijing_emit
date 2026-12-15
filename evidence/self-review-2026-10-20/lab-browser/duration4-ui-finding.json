@@ -1,0 +1,20 @@
+{
+  "started_at": "2026-10-20T15:22:54.310Z",
+  "job_id": "169601eeec0d4ba8aa7216dcdc9e7c57",
+  "case_id": "duration-4",
+  "input_sha256": "6773c51a2e552e208b4dcbc9c6232a0bc97644dd2058661e8ffb918410537ae6",
+  "errors": [],
+  "console_errors": [],
+  "external": [],
+  "replayed_source_cue": "Dữ liệu người dùng",
+  "replayed_status": "Chạm giới hạn tìm kiếm",
+  "replayed_method": "Rate-based",
+  "phase3_text": "3 · Chọn đường thỏa năng lực từng kỳ§4.3 · Hình7 · (14)Đồ thị ứng viên dựng lại từ trace; bảng đường liệt kê riêng khi ≤512 tổ hợp. Đường tô là solver chọn. Không phải phát lại từng trạng thái visited của code C. Quy mô lớn: chỉ vẽ đường đã chọn, không dựng DAG giả.Không có đường E-MIT từ tập ứng viên này; không đồng nghĩa toàn bài toán không có lịch khả thi.stMàu xanh: đường solver đã chọn. Bấm bảng đường để kiểm tra phương án khác.Kiểm tra tổng quota của từng đường (15260559600 tổ hợp)Không liệt kê đường: tập rỗng hoặc vượt giới hạn hiển thị512; xem trace đầy đủ trong Kiểm chứng.Các nhánh nối biểu diễn lựa chọn ứng viên; tính khả thi được kiểm trên tổng quota cả đường. Không bảo đảm tối ưu toàn cục ngoài tập pha1/2.",
+  "observed_false_no_path": true,
+  "observed_false_chosen_caption": true,
+  "actual_solver_status": "resource_limit",
+  "actual_solver_error": "Pha 3 vượt 250000 trạng thái; không trả nghiệm tìm dở như nghiệm tối ưu.",
+  "screenshot": "duration4-phase3-misleading-message.png",
+  "reproduction_confirmed": true,
+  "finished_at": "2026-10-20T15:22:56.184Z"
+}

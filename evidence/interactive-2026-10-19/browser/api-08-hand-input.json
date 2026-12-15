@@ -1,0 +1,68 @@
+{
+  "id": "hand",
+  "name": "02 · Một kỳ, kiểm tra bằng tay",
+  "tau": 60,
+  "start_hour": 20,
+  "normal_capacity": 7,
+  "corridors": [
+    {
+      "id": "COR1",
+      "normal": 4
+    },
+    {
+      "id": "COR2",
+      "normal": 3
+    }
+  ],
+  "capacities": [
+    3
+  ],
+  "data_periods": 1,
+  "alpha": 1,
+  "beta": 1,
+  "flights": [
+    {
+      "id": "A01",
+      "corridor": "COR1",
+      "etot": 0,
+      "type": "L",
+      "ordinary": 0,
+      "important": 0
+    },
+    {
+      "id": "A02",
+      "corridor": "COR1",
+      "etot": 1,
+      "type": "H",
+      "ordinary": 9,
+      "important": 2
+    },
+    {
+      "id": "A03",
+      "corridor": "COR1",
+      "etot": 2,
+      "type": "L",
+      "ordinary": 0,
+      "important": 0
+    },
+    {
+      "id": "B01",
+      "corridor": "COR2",
+      "etot": 0,
+      "type": "L",
+      "ordinary": 0,
+      "important": 0
+    },
+    {
+      "id": "B02",
+      "corridor": "COR2",
+      "etot": 1,
+      "type": "L",
+      "ordinary": 0,
+      "important": 0
+    }
+  ],
+  "source": "Dữ liệu kiểm thử tổng hợp do nhóm tạo",
+  "note": "5 chuyến, 3 quota; chi phí chỉ gồm tàu bay L, 208 đơn vị/giờ.",
+  "profile": "equations-v1"
+}

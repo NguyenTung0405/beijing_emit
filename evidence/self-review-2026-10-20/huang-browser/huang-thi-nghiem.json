@@ -1,0 +1,707 @@
+{
+  "catalog": {
+    "schema_version": "huang-research-v1",
+    "title": "S06 · Thí nghiệm Huang",
+    "app_version": "0.1.3-GVHD",
+    "model_version": "equations-v1 / 0.1.2",
+    "source_status": "synthetic_table4",
+    "note": "Bảng 4 Huang: số đếm công bố; ETOT, loại tàu bay và hành khách tổng hợp. Chưa tái lập định lượng Bảng 5 vì thiếu dữ liệu từng chuyến gốc và quy ước tác giả.",
+    "fixture": {
+      "id": "huang",
+      "flight_count": 184,
+      "tau": 60,
+      "start_hour": 20,
+      "data_periods": 6,
+      "normal_capacity": 48,
+      "normal": [
+        16,
+        12,
+        15,
+        5
+      ],
+      "capacities": [
+        24,
+        28
+      ],
+      "alpha": 1,
+      "beta": 1,
+      "table4": [
+        [
+          16,
+          14,
+          20,
+          6
+        ],
+        [
+          17,
+          13,
+          16,
+          6
+        ],
+        [
+          10,
+          5,
+          7,
+          2
+        ],
+        [
+          9,
+          3,
+          5,
+          2
+        ],
+        [
+          5,
+          4,
+          6,
+          2
+        ],
+        [
+          5,
+          4,
+          6,
+          1
+        ]
+      ],
+      "input_sha256": "b43ecdedc8adaedf13c153b0ba41422278cc05c8497e4fa756fc1675457cba76",
+      "source_hashes": {
+        "model.py": "9e82e4f473de3fcf721d4e1d6666e9c96dc0d9aac408dc80dc8812762778b6de",
+        "solver.py": "b6d810f914b9aa1943b4fc54a9cc463acb2d8ca08e30f4d271a29d4f70709b1e",
+        "verifier.py": "ee80db968a1f872cc558e6f7a613c6a94322a1ffaf8ba9a9029774880b1d305a",
+        "scenarios.py": "60917c7aedafdd324004656ae4edcdff5cdbaf4245cda2cc2437452c511812c0"
+      }
+    },
+    "suites": [
+      {
+        "id": "main",
+        "label": "Thí nghiệm chính",
+        "reference": "§6.1–6.2 · Bảng 4–5",
+        "x_label": "Thí nghiệm chính",
+        "cases": [
+          {
+            "id": "main-24-28",
+            "suite": "main",
+            "label": "Bảng 5 · 24 / 28",
+            "x": 28,
+            "capacities": [
+              24,
+              28
+            ],
+            "paper_section": "6.1–6.2",
+            "paper_figure": "Bảng 4–5"
+          }
+        ],
+        "total_cases": 1
+      },
+      {
+        "id": "capacity",
+        "label": "Thay đổi năng lực",
+        "reference": "§6.3 · Hình 9",
+        "x_label": "Năng lực kỳ 2 (chuyến/kỳ)",
+        "cases": [
+          {
+            "id": "capacity-25",
+            "suite": "capacity",
+            "label": "C₁ = 30 · C₂ = 25",
+            "x": 25,
+            "capacities": [
+              30,
+              25
+            ],
+            "paper_section": "6.3",
+            "paper_figure": "Hình 9"
+          },
+          {
+            "id": "capacity-26",
+            "suite": "capacity",
+            "label": "C₁ = 30 · C₂ = 26",
+            "x": 26,
+            "capacities": [
+              30,
+              26
+            ],
+            "paper_section": "6.3",
+            "paper_figure": "Hình 9"
+          },
+          {
+            "id": "capacity-27",
+            "suite": "capacity",
+            "label": "C₁ = 30 · C₂ = 27",
+            "x": 27,
+            "capacities": [
+              30,
+              27
+            ],
+            "paper_section": "6.3",
+            "paper_figure": "Hình 9"
+          },
+          {
+            "id": "capacity-28",
+            "suite": "capacity",
+            "label": "C₁ = 30 · C₂ = 28",
+            "x": 28,
+            "capacities": [
+              30,
+              28
+            ],
+            "paper_section": "6.3",
+            "paper_figure": "Hình 9"
+          },
+          {
+            "id": "capacity-29",
+            "suite": "capacity",
+            "label": "C₁ = 30 · C₂ = 29",
+            "x": 29,
+            "capacities": [
+              30,
+              29
+            ],
+            "paper_section": "6.3",
+            "paper_figure": "Hình 9"
+          },
+          {
+            "id": "capacity-30",
+            "suite": "capacity",
+            "label": "C₁ = 30 · C₂ = 30",
+            "x": 30,
+            "capacities": [
+              30,
+              30
+            ],
+            "paper_section": "6.3",
+            "paper_figure": "Hình 9"
+          },
+          {
+            "id": "capacity-31",
+            "suite": "capacity",
+            "label": "C₁ = 30 · C₂ = 31",
+            "x": 31,
+            "capacities": [
+              30,
+              31
+            ],
+            "paper_section": "6.3",
+            "paper_figure": "Hình 9"
+          },
+          {
+            "id": "capacity-32",
+            "suite": "capacity",
+            "label": "C₁ = 30 · C₂ = 32",
+            "x": 32,
+            "capacities": [
+              30,
+              32
+            ],
+            "paper_section": "6.3",
+            "paper_figure": "Hình 9"
+          },
+          {
+            "id": "capacity-33",
+            "suite": "capacity",
+            "label": "C₁ = 30 · C₂ = 33",
+            "x": 33,
+            "capacities": [
+              30,
+              33
+            ],
+            "paper_section": "6.3",
+            "paper_figure": "Hình 9"
+          },
+          {
+            "id": "capacity-34",
+            "suite": "capacity",
+            "label": "C₁ = 30 · C₂ = 34",
+            "x": 34,
+            "capacities": [
+              30,
+              34
+            ],
+            "paper_section": "6.3",
+            "paper_figure": "Hình 9"
+          },
+          {
+            "id": "capacity-35",
+            "suite": "capacity",
+            "label": "C₁ = 30 · C₂ = 35",
+            "x": 35,
+            "capacities": [
+              30,
+              35
+            ],
+            "paper_section": "6.3",
+            "paper_figure": "Hình 9"
+          }
+        ],
+        "total_cases": 11
+      },
+      {
+        "id": "duration",
+        "label": "Kéo dài suy giảm",
+        "reference": "§6.4 · Hình 10",
+        "x_label": "Số kỳ suy giảm",
+        "cases": [
+          {
+            "id": "duration-2",
+            "suite": "duration",
+            "label": "2 kỳ · 31 chuyến/kỳ",
+            "x": 2,
+            "capacities": [
+              31,
+              31
+            ],
+            "paper_section": "6.4",
+            "paper_figure": "Hình 10"
+          },
+          {
+            "id": "duration-3",
+            "suite": "duration",
+            "label": "3 kỳ · 31 chuyến/kỳ",
+            "x": 3,
+            "capacities": [
+              31,
+              31,
+              31
+            ],
+            "paper_section": "6.4",
+            "paper_figure": "Hình 10"
+          },
+          {
+            "id": "duration-4",
+            "suite": "duration",
+            "label": "4 kỳ · 31 chuyến/kỳ",
+            "x": 4,
+            "capacities": [
+              31,
+              31,
+              31,
+              31
+            ],
+            "paper_section": "6.4",
+            "paper_figure": "Hình 10"
+          },
+          {
+            "id": "duration-5",
+            "suite": "duration",
+            "label": "5 kỳ · 31 chuyến/kỳ",
+            "x": 5,
+            "capacities": [
+              31,
+              31,
+              31,
+              31,
+              31
+            ],
+            "paper_section": "6.4",
+            "paper_figure": "Hình 10"
+          }
+        ],
+        "total_cases": 4
+      }
+    ],
+    "paper": {
+      "doi": "10.1155/2019/6059608",
+      "normal": [
+        16,
+        12,
+        15,
+        5
+      ],
+      "capacity": [
+        24,
+        28
+      ],
+      "demand": [
+        [
+          16,
+          14,
+          20,
+          6
+        ],
+        [
+          17,
+          13,
+          16,
+          6
+        ],
+        [
+          10,
+          5,
+          7,
+          2
+        ],
+        [
+          9,
+          3,
+          5,
+          2
+        ],
+        [
+          5,
+          4,
+          6,
+          2
+        ],
+        [
+          5,
+          4,
+          6,
+          1
+        ]
+      ],
+      "table5": {
+        "Rate-based": {
+          "quotas": [
+            [
+              8,
+              9
+            ],
+            [
+              7,
+              8
+            ],
+            [
+              7,
+              9
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "cost": 1156187,
+          "af": 121,
+          "td": 4981,
+          "ad": 41.2
+        },
+        "Need-based": {
+          "quotas": [
+            [
+              6,
+              9
+            ],
+            [
+              7,
+              8
+            ],
+            [
+              8,
+              8
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "cost": 1136662,
+          "af": 121,
+          "td": 4899,
+          "ad": 40.5
+        },
+        "E-MIT": {
+          "quotas": [
+            [
+              8,
+              5
+            ],
+            [
+              4,
+              9
+            ],
+            [
+              9,
+              11
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "cost": 1069118,
+          "af": 118,
+          "td": 4852,
+          "ad": 41.1
+        },
+        "ILP": {
+          "quotas": [
+            [
+              9,
+              16
+            ],
+            [
+              4,
+              6
+            ],
+            [
+              8,
+              4
+            ],
+            [
+              3,
+              2
+            ]
+          ],
+          "cost": 1053433,
+          "af": 123,
+          "td": 4830,
+          "ad": 39.3
+        }
+      }
+    },
+    "paper_url": "https://doi.org/10.1155/2019/6059608",
+    "paper_reference_status": "not_quantitatively_reproduced",
+    "limitations": [
+      "Bảng 4 chỉ cung cấp số đếm. ETOT, H/M/L và hành khách là dữ liệu tổng hợp giữ nguyên của S06.",
+      "Mọi chuyến nhập thuộc Fctl; α=β=1 và L gồm bước hồi phục là quy ước mô hình đã chốt, chưa xác nhận tác giả.",
+      "Need-based* bảo toàn năng lực bằng C_w × tỷ lệ nhu cầu mới; làm tròn có chặn K_n−1. Khác công thức Need bản in.",
+      "ILP Bảng 5 là số tác giả công bố. Quota bằng K_n trong bảng khác miền nghiêm ngặt K_w<K_n hiện tại.",
+      "Resource limit và oracle unknown được giữ nguyên; không dùng nghiệm tìm dở hay đổi thuật toán để làm đẹp đồ thị.",
+      "Không ép dữ liệu tổng hợp khớp Bảng 5 và không đặt tiêu chí E-MIT thắng mọi chỉ số."
+    ],
+    "special_case": {
+      "status": "separate_method_pending",
+      "reference": "§5, §6.5 · Bảng 6–7",
+      "note": "DP với quota không đổi giữa các kỳ là phương pháp riêng. Chưa triển khai; cần giải quyết quy ước L trước khi đối chiếu Bảng 6–7."
+    },
+    "metrics": [
+      {
+        "key": "cost",
+        "label": "Chi phí chậm",
+        "unit": "đơn vị chi phí"
+      },
+      {
+        "key": "td",
+        "label": "Tổng chậm",
+        "unit": "phút"
+      },
+      {
+        "key": "af",
+        "label": "Chuyến bị chậm",
+        "unit": "chuyến"
+      },
+      {
+        "key": "ad",
+        "label": "Chậm trung bình",
+        "unit": "phút/chuyến chậm"
+      },
+      {
+        "key": "load",
+        "label": "Biến động quota",
+        "unit": "proxy"
+      },
+      {
+        "key": "objective",
+        "label": "Mục tiêu J",
+        "unit": "αCost + βL"
+      }
+    ]
+  },
+  "study": {
+    "id": "5d724df1c2ac4f42b009431b7225d538",
+    "kind": "suite",
+    "suite": "main",
+    "status": "completed",
+    "completed": 1,
+    "total": 1,
+    "cases": [
+      {
+        "id": "main-24-28",
+        "suite": "main",
+        "label": "Bảng 5 · 24 / 28",
+        "x": 28,
+        "capacities": [
+          24,
+          28
+        ],
+        "paper_section": "6.1–6.2",
+        "paper_figure": "Bảng 4–5",
+        "input_sha256": "b43ecdedc8adaedf13c153b0ba41422278cc05c8497e4fa756fc1675457cba76",
+        "elapsed_seconds": 0.6754,
+        "computed_at_unix": 1792509560.1220248,
+        "methods": [
+          {
+            "name": "E-MIT",
+            "status": "ok",
+            "verification_status": "pass",
+            "candidate_oracle": {
+              "paths": 4719,
+              "feasible_paths": 289,
+              "best": 931224.2646475257
+            },
+            "verification_notes": [],
+            "quotas": [
+              [
+                8,
+                10
+              ],
+              [
+                1,
+                9
+              ],
+              [
+                13,
+                5
+              ],
+              [
+                2,
+                4
+              ]
+            ],
+            "metrics": {
+              "cost": 930942.2646475257,
+              "td": 7339.25,
+              "af": 164,
+              "ad": 44.7515243902439,
+              "load": 282,
+              "objective": 931224.2646475257,
+              "cost_exact": "2178404899275210092297059/2340000000000000000",
+              "objective_exact": "2179064779275210092297059/2340000000000000000",
+              "served": 184,
+              "backlog_end": 0,
+              "recovery_schedule": [
+                3,
+                3,
+                2,
+                2
+              ],
+              "recovery_count": [
+                3,
+                3,
+                2,
+                2
+              ],
+              "t_rec": 3,
+              "t_fc": 5
+            }
+          },
+          {
+            "name": "Rate-based",
+            "status": "ok",
+            "verification_status": "pass",
+            "candidate_oracle": null,
+            "verification_notes": [],
+            "quotas": [
+              [
+                8,
+                9
+              ],
+              [
+                6,
+                7
+              ],
+              [
+                8,
+                9
+              ],
+              [
+                2,
+                3
+              ]
+            ],
+            "metrics": {
+              "cost": 940406.2676847662,
+              "td": 7376.5,
+              "af": 165,
+              "ad": 44.7060606060606,
+              "load": 118,
+              "objective": 940524.2676847662,
+              "cost_exact": "1184911897282805434313801/1260000000000000000",
+              "objective_exact": "1185060577282805434313801/1260000000000000000",
+              "served": 184,
+              "backlog_end": 0,
+              "recovery_schedule": [
+                3,
+                2,
+                3,
+                3
+              ],
+              "recovery_count": [
+                3,
+                2,
+                3,
+                3
+              ],
+              "t_rec": 3,
+              "t_fc": 5
+            }
+          },
+          {
+            "name": "Need-based",
+            "status": "ok",
+            "verification_status": "pass",
+            "candidate_oracle": null,
+            "verification_notes": [],
+            "quotas": [
+              [
+                7,
+                9
+              ],
+              [
+                6,
+                7
+              ],
+              [
+                9,
+                9
+              ],
+              [
+                2,
+                3
+              ]
+            ],
+            "metrics": {
+              "cost": 940485.7670895281,
+              "td": 7391.25,
+              "af": 164,
+              "ad": 45.06859756097561,
+              "load": 120,
+              "objective": 940605.7670895281,
+              "cost_exact": "1185012066532805434313801/1260000000000000000",
+              "objective_exact": "1185163266532805434313801/1260000000000000000",
+              "served": 184,
+              "backlog_end": 0,
+              "recovery_schedule": [
+                3,
+                2,
+                2,
+                3
+              ],
+              "recovery_count": [
+                3,
+                2,
+                2,
+                3
+              ],
+              "t_rec": 3,
+              "t_fc": 5
+            }
+          }
+        ],
+        "status": "ok",
+        "verification_status": "pass",
+        "completion": "complete",
+        "global": {
+          "status": "unknown",
+          "matrices": 406800,
+          "limit": 50000,
+          "detail": "406800 ma trận trong toàn tập; vượt giới hạn oracle. Chưa đủ chứng cứ tối ưu toàn cục."
+        },
+        "source_kind": "synthetic_table4",
+        "paper_reference_status": "not_quantitatively_reproduced",
+        "source_hashes": {
+          "model.py": "9e82e4f473de3fcf721d4e1d6666e9c96dc0d9aac408dc80dc8812762778b6de",
+          "solver.py": "b6d810f914b9aa1943b4fc54a9cc463acb2d8ca08e30f4d271a29d4f70709b1e",
+          "verifier.py": "ee80db968a1f872cc558e6f7a613c6a94322a1ffaf8ba9a9029774880b1d305a",
+          "scenarios.py": "60917c7aedafdd324004656ae4edcdff5cdbaf4245cda2cc2437452c511812c0"
+        }
+      }
+    ],
+    "created_at_unix": 1792509559.4456673,
+    "updated_at_unix": 1792509560.1238935,
+    "current_case": null,
+    "error": null,
+    "finished_at_unix": 1792509560.123892
+  },
+  "benchmark": null,
+  "exported_at": "2026-10-20T15:19:20.288Z",
+  "note": "Kết quả tính từ dữ liệu cấp chuyến tổng hợp; chưa tái lập định lượng Bảng 5."
+}

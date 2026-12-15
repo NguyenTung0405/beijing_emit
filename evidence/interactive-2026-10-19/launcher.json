@@ -1,0 +1,38 @@
+{
+  "base_url": "http://127.0.0.1:8890",
+  "runtime": "Bundled Python 3.12.14; exactly MO_WEB.cmd interpreter and CONG_CU/mo_web.py shortcut",
+  "arguments": "--port 8890 --no-browser",
+  "status": "pass",
+  "live_S02_input_sha256": "e59e27fa659be40c2cd2ff70df4ac6b7be5a8d959dd0b8dbb7f8ed46cc7fff9e",
+  "live_S02_TD": 146.0,
+  "live_S02_cost": 506.1333333333333,
+  "assets": {
+    "/": {
+      "status": 200,
+      "sha256": "2a22435e8ff23b4bcffd9ace4a7287262b3d83bd472425a8daec895ea15e8695",
+      "content_type": "text/html; charset=utf-8"
+    },
+    "/app.js": {
+      "status": 200,
+      "sha256": "2efc2a38fe9586f0267dd6d80f0bd5cc0a7450a2d7c023b988087e58f20a25d2",
+      "content_type": "text/javascript; charset=utf-8"
+    },
+    "/simulation-view.js": {
+      "status": 200,
+      "sha256": "b527ad82773ce44d6f77ae08262e7b7602c209816e848a3c6a8e2c5128ae7094",
+      "content_type": "text/javascript; charset=utf-8"
+    },
+    "/controls.js": {
+      "status": 200,
+      "sha256": "9047e8b134a0ea4550aec0ee0edb022d7e2235df5782fd4a348e827a3f1b9877",
+      "content_type": "text/javascript; charset=utf-8"
+    },
+    "/api/health": {
+      "status": 200,
+      "sha256": "ebfcd39116571610b156380279fce9a81a32f1f836e2a92d034a427f070179ff",
+      "content_type": "application/json; charset=utf-8"
+    }
+  },
+  "automatic_open_browser_not_exercised": true,
+  "external_story_changes_preserved": true
+}

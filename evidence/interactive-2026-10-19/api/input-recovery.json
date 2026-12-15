@@ -1,0 +1,109 @@
+{
+  "id": "recovery",
+  "name": "03 · Hai kỳ suy giảm và hồi phục",
+  "tau": 60,
+  "start_hour": 20,
+  "normal_capacity": 7,
+  "corridors": [
+    {
+      "id": "COR1",
+      "normal": 4
+    },
+    {
+      "id": "COR2",
+      "normal": 3
+    }
+  ],
+  "capacities": [
+    3,
+    4
+  ],
+  "data_periods": 3,
+  "alpha": 1,
+  "beta": 1,
+  "flights": [
+    {
+      "id": "A01",
+      "corridor": "COR1",
+      "etot": 0,
+      "type": "H",
+      "ordinary": 180,
+      "important": 5
+    },
+    {
+      "id": "A02",
+      "corridor": "COR1",
+      "etot": 8,
+      "type": "M",
+      "ordinary": 100,
+      "important": 0
+    },
+    {
+      "id": "A03",
+      "corridor": "COR1",
+      "etot": 25,
+      "type": "M",
+      "ordinary": 100,
+      "important": 0
+    },
+    {
+      "id": "A04",
+      "corridor": "COR1",
+      "etot": 60,
+      "type": "M",
+      "ordinary": 100,
+      "important": 0
+    },
+    {
+      "id": "A05",
+      "corridor": "COR1",
+      "etot": 80,
+      "type": "M",
+      "ordinary": 100,
+      "important": 0
+    },
+    {
+      "id": "A06",
+      "corridor": "COR1",
+      "etot": 125,
+      "type": "M",
+      "ordinary": 100,
+      "important": 0
+    },
+    {
+      "id": "B01",
+      "corridor": "COR2",
+      "etot": 0,
+      "type": "L",
+      "ordinary": 30,
+      "important": 0
+    },
+    {
+      "id": "B02",
+      "corridor": "COR2",
+      "etot": 20,
+      "type": "L",
+      "ordinary": 30,
+      "important": 0
+    },
+    {
+      "id": "B03",
+      "corridor": "COR2",
+      "etot": 60,
+      "type": "L",
+      "ordinary": 30,
+      "important": 0
+    },
+    {
+      "id": "B04",
+      "corridor": "COR2",
+      "etot": 90,
+      "type": "L",
+      "ordinary": 30,
+      "important": 0
+    }
+  ],
+  "source": "Dữ liệu kiểm thử tổng hợp do nhóm tạo",
+  "note": "Kiểm tra tồn đọng liên kỳ, bước hồi phục trong L và chi phí hành khách.",
+  "profile": "equations-v1"
+}

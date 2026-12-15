@@ -1,0 +1,36 @@
+{
+  "explicit_user_locks": 5,
+  "story_tests": 22,
+  "status": "pass",
+  "protected_content": {
+    "server_story_routes": [
+      "'/story':'story.html'",
+      "'/story.html':'story.html'"
+    ],
+    "server_story_branch": "        elif path.startswith('/story/'):\n            # Trang báo cáo tách riêng: chỉ phục vụ tệp nằm trong web/story.\n            candidate=(WEB/path.lstrip('/')).resolve()\n            if WEB in candidate.parents and candidate.is_file(): p=candidate\n",
+    "launch_ASSETS": [
+      "index.html",
+      "app.js",
+      "problem.js",
+      "styles.css",
+      "academy.js",
+      "controls.js",
+      "playback.js",
+      "simulation-view.js",
+      "story.html",
+      "story/story.css",
+      "story/main.js",
+      "story/copy.js",
+      "story/charts.js"
+    ],
+    "launch_story_open": [
+      "                webbrowser.open(url + '/story')",
+      "    print('Open this address in your browser: ' + url + '/story', flush=True)",
+      "            webbrowser.open(url + '/story')"
+    ],
+    "index_story_link": "<a class=\"story-link\" href=\"/story\" title=\"Mở bản báo cáo ba chương dành cho hội đồng\" style=\"font-size:12px;color:#baffef;border:1px solid rgba(73,214,187,.4);background:rgba(73,214,187,.1);border-radius:7px;padding:7px 11px;white-space:nowrap;text-decoration:none\">Ba chương ↗</a>",
+    "README_step_3": "3. Trình duyệt mở URL localhost in trong cửa sổ lệnh. Giữ cửa sổ đó khi dùng, Ctrl+C để dừng. Launcher mở thẳng **`/story`** — trang báo cáo ba chương; bản kỹ thuật sáu tab vẫn ở `/` (xem [hướng dẫn trang báo cáo](docs/STORY_3CHUONG.md)).",
+    "CHANGELOG_story": "## 0.1.4-story — 19/10/2026, lớp trình bày ba chương (chưa cắt bản)\n\nThêm `/story`: trang báo cáo ba chương cho hội đồng — vấn đề (nhu cầu và slot), quy trình (ba pha), kết quả và đánh đổi (so với Rate/Need*), rồi bằng chứng. Cả trang đọc từ đúng một response `/api/run`; không có phép tính nào trong trình duyệt.\n\nKhông đổi `model.py`, `solver.py`, `verifier.py`, `scenarios.py`, kết quả sáu fixture, `app_version` hay trang `/` (bản lab). Vì vậy 55 test cũ giữ nguyên; thêm 25 test cho lớp trình bày (id, câu chữ sinh từ hồ sơ, chặn số hard-code, render bằng DOM shim với HTTP thật). Tổng 80 test đạt.\n\nBa điểm nội dung được chốt trong lần này: nhãn ba pha theo đúng việc chúng làm (DP chia năng lực, không phải tối ưu CTOT); chương 1 kể chuyện **năng lực suy giảm** chứ không phải “nhu cầu vượt năng lực bình thường”; chương 3 lấy **phần trăm thay đổi** làm số chính, chi phí tuyệt đối để cỡ nhỏ vì paper không quy định tiền tệ.\n\nẢnh chụp Edge headless 1920×1080 và 1366×768 nằm ở `evidence/story-v1/`; đã sửa các lỗi chỉ ảnh mới thấy: chữ “undefined phút”, tiêu đề treo chữ cuối, thanh phân bổ không vẽ (span inline), nhãn Rate/Need* chồng nhau, và chương 1 tràn màn hình 768px.\n"
+  },
+  "content_sha256": "16347187376981f37ac5cb0ead1c6f83ea49c370ab6407b44439bf17338c70c9"
+}

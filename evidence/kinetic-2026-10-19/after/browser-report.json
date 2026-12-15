@@ -1,0 +1,634 @@
+{
+  "started_at": "2026-10-19T16:26:36.563Z",
+  "base": "http://127.0.0.1:8880",
+  "browser": "Microsoft Edge (headless)",
+  "source_sha256": {
+    "model.py": "9e82e4f473de3fcf721d4e1d6666e9c96dc0d9aac408dc80dc8812762778b6de",
+    "solver.py": "b6d810f914b9aa1943b4fc54a9cc463acb2d8ca08e30f4d271a29d4f70709b1e",
+    "verifier.py": "ee80db968a1f872cc558e6f7a613c6a94322a1ffaf8ba9a9029774880b1d305a",
+    "scenarios.py": "60917c7aedafdd324004656ae4edcdff5cdbaf4245cda2cc2437452c511812c0",
+    "teaching.py": "dfa4283c5af39f4447456dc85092755711ae8d973e9c8ffb69ecbd3b43522cd6",
+    "server.py": "cd0e9981e46bf5ff2ce1c91ef89e6869e0cf7301ccb6e0718b54690e808977ae",
+    "launch.py": "d322e1438ecf6d46d4a6932c341e648199197ff130cd82d7491540b2ad50b79b",
+    "web/story.html": "2f58c01387155b7f742b044b7c8dd609ca6fb35fb9fbb7786954120dbaead59b",
+    "web/story/main.js": "8b0e127f7912a64d3ca94602eb7b04b7c66c210d0132f1d65cf97d7f8d59377a",
+    "web/story/copy.js": "f05955ad995cce30e60f777e2a8aa1bab34b3b3aca721d612f640225e65a81e6",
+    "web/story/charts.js": "9687e610ba4c4ff2f752542f82b3cc87a637612876f4370882b2f44d47dad748",
+    "web/story/story.css": "675754aca802c83b033ccb60d036c93f6f6c2264f9e89f938fb3bbfb8cf2dc9f",
+    "web/academy.js": "8a67e4524030113a8a77d4ccc0a74dbe8933a07e00ea7562c015232ba7a75004",
+    "web/app.js": "83511a31475315911079253dc227cfc5ef6b167eb53a042f03a8ef4d5e04b4f7",
+    "web/controls.js": "9047e8b134a0ea4550aec0ee0edb022d7e2235df5782fd4a348e827a3f1b9877",
+    "web/index.html": "8d43a8e1684b439e65d57efb9c472abcad6796615a9996a370ac4e1277f07870",
+    "web/playback.js": "afd3afc2e6b74315b3b316f97c9c77dc351a2d9cf37d5850e6a73fb4761697f5",
+    "web/problem.js": "e2bfdcbf1ce9ff8e6ed9e48cab3416494f3e2e692d0b90223e37e525b366c36e",
+    "web/simulation-view.js": "09b6f3ee7a26affb3651666d44ed30d32ab7650338d71137b9025a41dd0e3265",
+    "web/styles.css": "638ed60bb869e96689c445a399ce8698303ee240535c019e31814c2ee536d61a"
+  },
+  "checks": [
+    {
+      "name": "Initial S02 auto-runs once and preserves every accepted scientific result and input SHA",
+      "passed": true,
+      "sha": "e59e27fa659be40c2cd2ff70df4ac6b7be5a8d959dd0b8dbb7f8ed46cc7fff9e",
+      "metrics": {
+        "cost": 506.1333333333333,
+        "td": 146,
+        "af": 3,
+        "ad": 48.666666666666664,
+        "load": 8,
+        "objective": 514.1333333333333,
+        "cost_exact": "7592/15",
+        "objective_exact": "7712/15",
+        "served": 5,
+        "backlog_end": 0,
+        "recovery_schedule": [
+          1,
+          1
+        ],
+        "recovery_count": [
+          1,
+          1
+        ],
+        "t_rec": 1,
+        "t_fc": 2
+      }
+    },
+    {
+      "name": "Radar starts with all five real IDs, actual quota/slot/MIT values",
+      "passed": true
+    },
+    {
+      "name": "Capacity slider3→2 posts a fresh unchanged five-flight input to Python and synchronizes new quota, cost, delay and card",
+      "passed": true,
+      "sha": "2a9352fc9331a8eae16aefa541da4b7f023cc7440fae995d3e975c5eab89a435",
+      "quotas": [
+        [
+          1
+        ],
+        [
+          1
+        ]
+      ],
+      "metrics": {
+        "cost": 662.1333333333333,
+        "td": 191,
+        "af": 3,
+        "ad": 63.666666666666664,
+        "load": 13,
+        "objective": 675.1333333333333,
+        "cost_exact": "9932/15",
+        "objective_exact": "10127/15",
+        "served": 5,
+        "backlog_end": 0,
+        "recovery_schedule": [
+          1,
+          1
+        ],
+        "recovery_count": [
+          1,
+          1
+        ],
+        "t_rec": 1,
+        "t_fc": 2
+      }
+    },
+    {
+      "name": "Flight slider5→4 posts the actual unique subset and synchronizes radar, queue, table and schedule",
+      "passed": true,
+      "sha": "e7806e4d53bdd1b1d6927b544a6aa5a793069838e32f5d766a6760424d8f8575",
+      "ids": [
+        "A01",
+        "A02",
+        "B01",
+        "B02"
+      ]
+    },
+    {
+      "name": "Blank numeric drafts submit no request, hide stale output, and keep controls visible so the user can correct them",
+      "passed": true
+    },
+    {
+      "name": "A real aircraft click synchronizes radar, linked queue, detailed table, timeline and graph marker",
+      "passed": true
+    },
+    {
+      "name": "Lượt tiếp selects the actual next CTOT flight, starts its six-minute approach at labeled60× and never rewinds an in-progress approach",
+      "passed": true,
+      "from_start": 24.2,
+      "from_minute27": 27.2
+    },
+    {
+      "name": "A02 travels a substantial route during minute24→30 and completes at exact Python CTOT without recomputing results",
+      "passed": true,
+      "hold": {
+        "x": 442.60443115234375,
+        "y": 111.24925231933594,
+        "class": "plane kinetic-plane flight-selected",
+        "aria": "A02: Chờ CTOT, CTOT 20:30",
+        "state": "waiting",
+        "progress": "0",
+        "box": {
+          "x": 620.2198486328125,
+          "y": -21.673316955566406,
+          "width": 62.92083740234375,
+          "height": 131.45895385742188
+        }
+      },
+      "mid": {
+        "x": 559.9463500976562,
+        "y": 149.02772521972656,
+        "class": "plane kinetic-plane flight-selected",
+        "aria": "A02: Sắp tới CTOT, CTOT 20:30",
+        "state": "moving",
+        "progress": "0.5",
+        "box": {
+          "x": 760.6143798828125,
+          "y": 23.516090393066406,
+          "width": 62.88702392578125,
+          "height": 131.45895385742188
+        }
+      },
+      "approaching": {
+        "x": 647.6800537109375,
+        "y": 166.97569274902344,
+        "class": "plane kinetic-plane flight-selected",
+        "aria": "A02: Sắp tới CTOT, CTOT 20:30",
+        "state": "moving",
+        "progress": "0.9833333333333331",
+        "box": {
+          "x": 869.4706420898438,
+          "y": 44.98487854003906,
+          "width": 58.9749755859375,
+          "height": 131.45896911621094
+        }
+      },
+      "at": {
+        "x": 650.1787719726562,
+        "y": 167,
+        "class": "plane kinetic-plane flight-selected",
+        "aria": "A02: Đã tới CTOT, CTOT 20:30",
+        "state": "assigned",
+        "progress": "1",
+        "box": {
+          "x": 872.822265625,
+          "y": 45.01396179199219,
+          "width": 58.61224365234375,
+          "height": 131.45896911621094
+        }
+      },
+      "current_counts": "3CTOT LŨY KẾ ĐẾN 20:302CHUYẾN ĐANG CHỜ SLOT"
+    },
+    {
+      "name": "Graph cursor moves within a period; five series toggles change actual SVG visibility and preserve solver result, selection and SHA",
+      "passed": true
+    },
+    {
+      "name": "1× uses real seconds; Pause freezes time, aircraft position and graph cursor",
+      "passed": true,
+      "elapsed_ms": 1474,
+      "advanced_display_seconds": 1
+    },
+    {
+      "name": "Scrub at schedule horizon stays completed without automatic replay or fake aircraft respawn",
+      "passed": true
+    },
+    {
+      "name": "S03 graph responds to comparison-method choice; true lower Cost / higher TD tradeoff remains visible",
+      "passed": true,
+      "emit": {
+        "cost": 13706.2,
+        "td": 347,
+        "af": 7,
+        "ad": 49.57142857142857,
+        "load": 6,
+        "objective": 13712.2,
+        "cost_exact": "68531/5",
+        "objective_exact": "68561/5",
+        "served": 10,
+        "backlog_end": 0,
+        "recovery_schedule": [
+          0,
+          1
+        ],
+        "recovery_count": [
+          0,
+          1
+        ],
+        "t_rec": 1,
+        "t_fc": 3
+      },
+      "rate": {
+        "cost": 20921.533333333333,
+        "td": 237,
+        "af": 8,
+        "ad": 29.625,
+        "load": 6,
+        "objective": 20927.533333333333,
+        "cost_exact": "313823/15",
+        "objective_exact": "313913/15",
+        "served": 10,
+        "backlog_end": 0,
+        "recovery_schedule": [
+          1,
+          1
+        ],
+        "recovery_count": [
+          1,
+          1
+        ],
+        "t_rec": 1,
+        "t_fc": 3
+      }
+    },
+    {
+      "name": "S01 retains unfavorable E-MIT objective result",
+      "passed": true
+    },
+    {
+      "name": "S05 still separates empty E-MIT candidates from a globally feasible scenario",
+      "passed": true
+    },
+    {
+      "name": "S06 remains explicitly synthetic, uses only real solver IDs, and graph period selection synchronizes recovery cards/radar",
+      "passed": true
+    },
+    {
+      "name": "Both requested viewport sizes have correct pointer/keyboard aircraft hitboxes and all six tabs avoid horizontal document overflow",
+      "passed": true,
+      "hitboxes": [
+        {
+          "viewport": {
+            "width": 1920,
+            "height": 1080
+          },
+          "id": "A01",
+          "x": 650.1787719726562,
+          "y": 167,
+          "class": "plane kinetic-plane flight-selected",
+          "aria": "A01: Đã tới CTOT, CTOT 20:00",
+          "state": "assigned",
+          "progress": "1",
+          "box": {
+            "x": 872.822265625,
+            "y": 683.0139770507812,
+            "width": 58.61224365234375,
+            "height": 131.45892333984375
+          }
+        },
+        {
+          "viewport": {
+            "width": 1920,
+            "height": 1080
+          },
+          "id": "A02",
+          "x": 442.60443115234375,
+          "y": 111.24925231933594,
+          "class": "plane kinetic-plane flight-selected",
+          "aria": "A02: Chưa tới ETOT, CTOT 20:30",
+          "state": "future",
+          "progress": "0",
+          "box": {
+            "x": 620.2198486328125,
+            "y": 616.32666015625,
+            "width": 62.92083740234375,
+            "height": 131.458984375
+          }
+        },
+        {
+          "viewport": {
+            "width": 1920,
+            "height": 1080
+          },
+          "id": "A03",
+          "x": 374.65081787109375,
+          "y": 92.1856460571289,
+          "class": "plane kinetic-plane flight-selected",
+          "aria": "A03: Chưa tới ETOT, CTOT 21:00",
+          "state": "future",
+          "progress": "0",
+          "box": {
+            "x": 539.51708984375,
+            "y": 593.5233764648438,
+            "width": 64.2918701171875,
+            "height": 131.458984375
+          }
+        },
+        {
+          "viewport": {
+            "width": 1920,
+            "height": 1080
+          },
+          "id": "B01",
+          "x": 650.1787719726562,
+          "y": 253,
+          "class": "plane kinetic-plane flight-selected",
+          "aria": "B01: Đã tới CTOT, CTOT 20:00",
+          "state": "assigned",
+          "progress": "1",
+          "box": {
+            "x": 872.822265625,
+            "y": 785.8843994140625,
+            "width": 58.61224365234375,
+            "height": 131.458984375
+          }
+        },
+        {
+          "viewport": {
+            "width": 1920,
+            "height": 1080
+          },
+          "id": "B02",
+          "x": 442.60443115234375,
+          "y": 308.7507629394531,
+          "class": "plane kinetic-plane flight-selected",
+          "aria": "B02: Chưa tới ETOT, CTOT 21:00",
+          "state": "future",
+          "progress": "0",
+          "box": {
+            "x": 620.2198486328125,
+            "y": 852.5717163085938,
+            "width": 64.873046875,
+            "height": 131.45892333984375
+          }
+        },
+        {
+          "viewport": {
+            "width": 1366,
+            "height": 768
+          },
+          "id": "A01",
+          "x": 650.1787719726562,
+          "y": 167,
+          "class": "plane kinetic-plane flight-selected",
+          "aria": "A01: Đã tới CTOT, CTOT 20:00",
+          "state": "assigned",
+          "progress": "1",
+          "box": {
+            "x": 574.6751098632812,
+            "y": 337.06976318359375,
+            "width": 42.140380859375,
+            "height": 94.5406494140625
+          }
+        },
+        {
+          "viewport": {
+            "width": 1366,
+            "height": 768
+          },
+          "id": "A02",
+          "x": 442.60443115234375,
+          "y": 111.24925231933594,
+          "class": "plane kinetic-plane flight-selected",
+          "aria": "A02: Chưa tới ETOT, CTOT 20:30",
+          "state": "future",
+          "progress": "0",
+          "box": {
+            "x": 393.0619201660156,
+            "y": 289.1236877441406,
+            "width": 45.23809814453125,
+            "height": 94.54067993164062
+          }
+        },
+        {
+          "viewport": {
+            "width": 1366,
+            "height": 768
+          },
+          "id": "A03",
+          "x": 374.65081787109375,
+          "y": 92.1856460571289,
+          "class": "plane kinetic-plane flight-selected",
+          "aria": "A03: Chưa tới ETOT, CTOT 21:00",
+          "state": "future",
+          "progress": "0",
+          "box": {
+            "x": 335.0390930175781,
+            "y": 272.7288513183594,
+            "width": 46.2037353515625,
+            "height": 94.54067993164062
+          }
+        },
+        {
+          "viewport": {
+            "width": 1366,
+            "height": 768
+          },
+          "id": "B01",
+          "x": 650.1787719726562,
+          "y": 253,
+          "class": "plane kinetic-plane flight-selected",
+          "aria": "B01: Đã tới CTOT, CTOT 20:00",
+          "state": "assigned",
+          "progress": "1",
+          "box": {
+            "x": 574.6751098632812,
+            "y": 411.0303955078125,
+            "width": 42.140380859375,
+            "height": 94.5406494140625
+          }
+        },
+        {
+          "viewport": {
+            "width": 1366,
+            "height": 768
+          },
+          "id": "B02",
+          "x": 442.60443115234375,
+          "y": 308.7507629394531,
+          "class": "plane kinetic-plane flight-selected",
+          "aria": "B02: Chưa tới ETOT, CTOT 21:00",
+          "state": "future",
+          "progress": "0",
+          "box": {
+            "x": 393.0619201660156,
+            "y": 458.9764709472656,
+            "width": 46.62152099609375,
+            "height": 94.54061889648438
+          }
+        }
+      ]
+    },
+    {
+      "name": "Core, teaching, server, launch and story assets remain byte-identical; all five locked story points preserved; no JS errors or external page requests",
+      "passed": true
+    }
+  ],
+  "runs": [
+    {
+      "id": "hand",
+      "status": 200,
+      "sha": "e59e27fa659be40c2cd2ff70df4ac6b7be5a8d959dd0b8dbb7f8ed46cc7fff9e",
+      "input_file": "api-01-hand-input.json",
+      "response_file": "api-01-hand-response.json"
+    },
+    {
+      "id": "hand",
+      "status": 200,
+      "sha": "2a9352fc9331a8eae16aefa541da4b7f023cc7440fae995d3e975c5eab89a435",
+      "input_file": "api-02-hand-input.json",
+      "response_file": "api-02-hand-response.json"
+    },
+    {
+      "id": "hand",
+      "status": 200,
+      "sha": "e59e27fa659be40c2cd2ff70df4ac6b7be5a8d959dd0b8dbb7f8ed46cc7fff9e",
+      "input_file": "api-03-hand-input.json",
+      "response_file": "api-03-hand-response.json"
+    },
+    {
+      "id": "hand",
+      "status": 200,
+      "sha": "e7806e4d53bdd1b1d6927b544a6aa5a793069838e32f5d766a6760424d8f8575",
+      "input_file": "api-04-hand-input.json",
+      "response_file": "api-04-hand-response.json"
+    },
+    {
+      "id": "hand",
+      "status": 200,
+      "sha": "009aae98095857b6975a00f3e2390369f5d91b6b200aa727c774cf5313bb67ec",
+      "input_file": "api-05-hand-input.json",
+      "response_file": "api-05-hand-response.json"
+    },
+    {
+      "id": "hand",
+      "status": 200,
+      "sha": "e59e27fa659be40c2cd2ff70df4ac6b7be5a8d959dd0b8dbb7f8ed46cc7fff9e",
+      "input_file": "api-06-hand-input.json",
+      "response_file": "api-06-hand-response.json"
+    },
+    {
+      "id": "recovery",
+      "status": 200,
+      "sha": "e4b11ebfc8a0a04490b45f11d8d92dd6f14082e1ffd0ffea11292e42d24bc834",
+      "input_file": "api-07-recovery-input.json",
+      "response_file": "api-07-recovery-response.json"
+    },
+    {
+      "id": "balanced",
+      "status": 200,
+      "sha": "aff2fbd288e191de58578781384c2b977743c0e9dab74cea0c3c606b973d9b1b",
+      "input_file": "api-08-balanced-input.json",
+      "response_file": "api-08-balanced-response.json"
+    },
+    {
+      "id": "baffle-empty",
+      "status": 200,
+      "sha": "400e05c6132f159e9b0b4e2a0a35aad8fb35bc91a8f432f22b06d72bacb6aad5",
+      "input_file": "api-09-baffle-empty-input.json",
+      "response_file": "api-09-baffle-empty-response.json"
+    },
+    {
+      "id": "huang",
+      "status": 200,
+      "sha": "afb8c4191f8e7d2997a26d04572b194d63fa07d56544ea31254f7cae4357a767",
+      "input_file": "api-10-huang-input.json",
+      "response_file": "api-10-huang-response.json"
+    },
+    {
+      "id": "hand",
+      "status": 200,
+      "sha": "e59e27fa659be40c2cd2ff70df4ac6b7be5a8d959dd0b8dbb7f8ed46cc7fff9e",
+      "input_file": "api-11-hand-input.json",
+      "response_file": "api-11-hand-response.json"
+    }
+  ],
+  "screenshots": [
+    "edge-capacity2-fiveflights.png",
+    "edge-motion-t24-hold.png",
+    "edge-motion-t27-mid.png",
+    "edge-motion-t30-ctot.png",
+    "edge-s03-tradeoff.png",
+    "edge-s05-empty-candidates.png",
+    "edge-s06-synthetic-recovery.png",
+    "edge-s06-stage.png",
+    "edge-s06-chart.png",
+    "edge-1920x1080-final-top.png",
+    "edge-1920x1080-final-full.png",
+    "edge-1920x1080-stage.png",
+    "edge-1920x1080-chart.png",
+    "edge-1366x768-final-top.png",
+    "edge-1366x768-final-full.png",
+    "edge-1366x768-stage.png",
+    "edge-1366x768-chart.png"
+  ],
+  "page_errors": [],
+  "console_errors": [],
+  "external_requests": [],
+  "limitations": [
+    "Headless installed Edge uses the real rendering engine; this is automated acceptance and visual evidence, not a live human presentation sign-off.",
+    "Only loopback page requests are permitted. Browser background and operating-system network traffic are not audited."
+  ],
+  "browser_version": "155.0.4283.45",
+  "protected_comparison": {
+    "model.py": {
+      "before": "9e82e4f473de3fcf721d4e1d6666e9c96dc0d9aac408dc80dc8812762778b6de",
+      "after": "9e82e4f473de3fcf721d4e1d6666e9c96dc0d9aac408dc80dc8812762778b6de",
+      "unchanged": true
+    },
+    "solver.py": {
+      "before": "b6d810f914b9aa1943b4fc54a9cc463acb2d8ca08e30f4d271a29d4f70709b1e",
+      "after": "b6d810f914b9aa1943b4fc54a9cc463acb2d8ca08e30f4d271a29d4f70709b1e",
+      "unchanged": true
+    },
+    "verifier.py": {
+      "before": "ee80db968a1f872cc558e6f7a613c6a94322a1ffaf8ba9a9029774880b1d305a",
+      "after": "ee80db968a1f872cc558e6f7a613c6a94322a1ffaf8ba9a9029774880b1d305a",
+      "unchanged": true
+    },
+    "scenarios.py": {
+      "before": "60917c7aedafdd324004656ae4edcdff5cdbaf4245cda2cc2437452c511812c0",
+      "after": "60917c7aedafdd324004656ae4edcdff5cdbaf4245cda2cc2437452c511812c0",
+      "unchanged": true
+    },
+    "teaching.py": {
+      "before": "dfa4283c5af39f4447456dc85092755711ae8d973e9c8ffb69ecbd3b43522cd6",
+      "after": "dfa4283c5af39f4447456dc85092755711ae8d973e9c8ffb69ecbd3b43522cd6",
+      "unchanged": true
+    },
+    "server.py": {
+      "before": "cd0e9981e46bf5ff2ce1c91ef89e6869e0cf7301ccb6e0718b54690e808977ae",
+      "after": "cd0e9981e46bf5ff2ce1c91ef89e6869e0cf7301ccb6e0718b54690e808977ae",
+      "unchanged": true
+    },
+    "launch.py": {
+      "before": "d322e1438ecf6d46d4a6932c341e648199197ff130cd82d7491540b2ad50b79b",
+      "after": "d322e1438ecf6d46d4a6932c341e648199197ff130cd82d7491540b2ad50b79b",
+      "unchanged": true
+    },
+    "web/story.html": {
+      "before": "2f58c01387155b7f742b044b7c8dd609ca6fb35fb9fbb7786954120dbaead59b",
+      "after": "2f58c01387155b7f742b044b7c8dd609ca6fb35fb9fbb7786954120dbaead59b",
+      "unchanged": true
+    },
+    "web/story/main.js": {
+      "before": "8b0e127f7912a64d3ca94602eb7b04b7c66c210d0132f1d65cf97d7f8d59377a",
+      "after": "8b0e127f7912a64d3ca94602eb7b04b7c66c210d0132f1d65cf97d7f8d59377a",
+      "unchanged": true
+    },
+    "web/story/copy.js": {
+      "before": "f05955ad995cce30e60f777e2a8aa1bab34b3b3aca721d612f640225e65a81e6",
+      "after": "f05955ad995cce30e60f777e2a8aa1bab34b3b3aca721d612f640225e65a81e6",
+      "unchanged": true
+    },
+    "web/story/charts.js": {
+      "before": "9687e610ba4c4ff2f752542f82b3cc87a637612876f4370882b2f44d47dad748",
+      "after": "9687e610ba4c4ff2f752542f82b3cc87a637612876f4370882b2f44d47dad748",
+      "unchanged": true
+    },
+    "web/story/story.css": {
+      "before": "675754aca802c83b033ccb60d036c93f6f6c2264f9e89f938fb3bbfb8cf2dc9f",
+      "after": "675754aca802c83b033ccb60d036c93f6f6c2264f9e89f938fb3bbfb8cf2dc9f",
+      "unchanged": true
+    }
+  },
+  "story_locked_fields": {
+    "server_story_routes": true,
+    "server_story_branch": true,
+    "launch_ASSETS": true,
+    "launch_story_open": true,
+    "index_story_link": true,
+    "README_step_3": true,
+    "CHANGELOG_story": true
+  },
+  "passed": true,
+  "finished_at": "2026-10-19T16:26:47.894Z"
+}

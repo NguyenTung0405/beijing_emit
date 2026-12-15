@@ -1,0 +1,58 @@
+{
+  "independent_reference": {
+    "quotas": [
+      [
+        2
+      ],
+      [
+        1
+      ]
+    ],
+    "flights": [
+      {
+        "id": "A01",
+        "etot": 0,
+        "ctot": 0,
+        "delay": 0,
+        "cost_exact": "0"
+      },
+      {
+        "id": "A02",
+        "etot": 1,
+        "ctot": 30,
+        "delay": 29,
+        "cost_exact": "1508/15"
+      },
+      {
+        "id": "A03",
+        "etot": 2,
+        "ctot": 60,
+        "delay": 58,
+        "cost_exact": "3016/15"
+      },
+      {
+        "id": "B01",
+        "etot": 0,
+        "ctot": 0,
+        "delay": 0,
+        "cost_exact": "0"
+      },
+      {
+        "id": "B02",
+        "etot": 1,
+        "ctot": 60,
+        "delay": 59,
+        "cost_exact": "3068/15"
+      }
+    ],
+    "td": 146,
+    "af": 3,
+    "cost_exact": "7592/15",
+    "cost": 506.1333333333333,
+    "load": 8,
+    "objective_exact": "7712/15",
+    "backlog_end_reduced_period": 2,
+    "basis": "Fixed slots 0/30 and 0, next recovery at 60; (29+58+59)*208/60; (4-2)^2+(3-1)^2."
+  },
+  "matches_live_api": true
+}

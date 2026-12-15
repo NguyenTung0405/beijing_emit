@@ -1,0 +1,128 @@
+{
+  "health": {
+    "status": "ok",
+    "model_version": "equations-v1 / 0.1.2"
+  },
+  "runs": [
+    {
+      "scenario": "balanced",
+      "model_version": "equations-v1 / 0.1.2",
+      "input_sha256": "aff2fbd288e191de58578781384c2b977743c0e9dab74cea0c3c606b973d9b1b",
+      "elapsed_seconds": 0.0043,
+      "methods": [
+        {
+          "name": "E-MIT",
+          "status": "pass"
+        },
+        {
+          "name": "Rate-based",
+          "status": "pass"
+        },
+        {
+          "name": "Need-based",
+          "status": "pass"
+        }
+      ]
+    },
+    {
+      "scenario": "hand",
+      "model_version": "equations-v1 / 0.1.2",
+      "input_sha256": "e59e27fa659be40c2cd2ff70df4ac6b7be5a8d959dd0b8dbb7f8ed46cc7fff9e",
+      "elapsed_seconds": 0.0054,
+      "methods": [
+        {
+          "name": "E-MIT",
+          "status": "pass"
+        },
+        {
+          "name": "Rate-based",
+          "status": "pass"
+        },
+        {
+          "name": "Need-based",
+          "status": "pass"
+        }
+      ]
+    },
+    {
+      "scenario": "recovery",
+      "model_version": "equations-v1 / 0.1.2",
+      "input_sha256": "e4b11ebfc8a0a04490b45f11d8d92dd6f14082e1ffd0ffea11292e42d24bc834",
+      "elapsed_seconds": 0.011,
+      "methods": [
+        {
+          "name": "E-MIT",
+          "status": "pass"
+        },
+        {
+          "name": "Rate-based",
+          "status": "pass"
+        },
+        {
+          "name": "Need-based",
+          "status": "pass"
+        }
+      ]
+    },
+    {
+      "scenario": "zero",
+      "model_version": "equations-v1 / 0.1.2",
+      "input_sha256": "722542b3c5357a7ec21836ad7060e94500e95681d1f809af30b5d78438973baa",
+      "elapsed_seconds": 0.0032,
+      "methods": [
+        {
+          "name": "E-MIT",
+          "status": "pass"
+        },
+        {
+          "name": "Rate-based",
+          "status": "pass"
+        },
+        {
+          "name": "Need-based",
+          "status": "pass"
+        }
+      ]
+    },
+    {
+      "scenario": "baffle-empty",
+      "model_version": "equations-v1 / 0.1.2",
+      "input_sha256": "400e05c6132f159e9b0b4e2a0a35aad8fb35bc91a8f432f22b06d72bacb6aad5",
+      "elapsed_seconds": 0.0019,
+      "methods": [
+        {
+          "name": "E-MIT",
+          "status": "unknown"
+        },
+        {
+          "name": "Rate-based",
+          "status": "pass"
+        },
+        {
+          "name": "Need-based",
+          "status": "pass"
+        }
+      ]
+    },
+    {
+      "scenario": "huang",
+      "model_version": "equations-v1 / 0.1.2",
+      "input_sha256": "b43ecdedc8adaedf13c153b0ba41422278cc05c8497e4fa756fc1675457cba76",
+      "elapsed_seconds": 0.6978,
+      "methods": [
+        {
+          "name": "E-MIT",
+          "status": "pass"
+        },
+        {
+          "name": "Rate-based",
+          "status": "pass"
+        },
+        {
+          "name": "Need-based",
+          "status": "pass"
+        }
+      ]
+    }
+  ]
+}

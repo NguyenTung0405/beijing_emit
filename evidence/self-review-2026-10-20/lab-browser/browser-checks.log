@@ -1,0 +1,29 @@
+Microsoft Edge 155.0.4283.62 (headless)
+Started: 2026-10-20T15:21:44.747Z; finished: 2026-10-20T15:22:00.610Z
+2026-10-20T15:21:46.105Z PASS S02 initial automatic live solve, quotas, exact metrics and all five labeled flights
+2026-10-20T15:21:46.424Z PASS Explicit Tính lại performs a fresh POST and computation for unchanged input with the same SHA and unchanged scientific result
+2026-10-20T15:21:47.030Z PASS Slider 5→4 immediately invalidates and automatically posts the actual subset
+2026-10-20T15:21:47.628Z PASS Capacity 3→2 automatically recomputes quota, CTOT, cost and backlog
+2026-10-20T15:21:48.559Z PASS JSON type edit posts current data and preserves editable text
+2026-10-20T15:21:49.296Z PASS JSON ordinary edit posts current data and preserves editable text
+2026-10-20T15:21:50.040Z PASS JSON important edit posts current data and preserves editable text
+2026-10-20T15:21:50.802Z PASS JSON etot edit posts current data and preserves editable text
+2026-10-20T15:21:51.583Z PASS Invalid JSON removes results and sends no solver request
+2026-10-20T15:21:53.100Z PASS A delayed genuine request cannot publish after an input revision; only latest queued data runs
+2026-10-20T15:21:54.722Z PASS Rapid slider edits debounce into one real latest-input request with at most one run transport
+2026-10-20T15:21:55.399Z PASS Blank numeric draft stays invalid and is not coerced to zero or posted
+2026-10-20T15:21:55.526Z PASS S03 keeps real pooled phase-one cost and exposes Cost/TD tradeoff
+2026-10-20T15:21:55.762Z PASS S01 preserves E-MIT objective worse than a baseline
+2026-10-20T15:21:55.799Z PASS S04 zero capacity closes slots and still schedules recovery
+2026-10-20T15:21:55.988Z PASS S05 reports empty E-MIT candidate set while oracle and baseline prove global feasibility
+2026-10-20T15:21:57.436Z PASS S06 four corridors and recovery period synchronise radar, cards, chart and backend ledger
+2026-10-20T15:21:57.601Z PASS Queue and schedule table select the same flight in radar and inspector
+2026-10-20T15:21:58.891Z PASS Flight selection, method switch, period selection, scrub and real-time playback stay linked
+2026-10-20T15:21:59.625Z PASS Chart visibility toggles preserve data and next-slot starts actual linked motion
+2026-10-20T15:21:59.724Z PASS Manual sandbox calls Python independently and preserves the accepted solver bundle
+2026-10-20T15:22:00.605Z PASS Both presentation modes keep the active simulation and controls consistent
+2026-10-20T15:22:00.606Z PASS Installed Edge renders both required viewports without horizontal document overflow, script errors or external page network dependencies
+Result: PASS; checks=23; real API runs=20; max HTTP transports=1
+LIMITATION: Headless Microsoft Edge uses the installed rendering engine; no visible desktop window or human visual approval is implied.
+LIMITATION: Page resource requests are restricted to the loopback server. This verifies operation without external web assets; it does not disable or audit operating-system or browser background network traffic.
+LIMITATION: The deliberate race delays delivery of one real request. The backend response and all displayed schedules are computed by the production Python API.

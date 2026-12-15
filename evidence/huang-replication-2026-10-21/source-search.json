@@ -1,0 +1,467 @@
+{
+  "schema_version": "huang-source-search-v1",
+  "checked_on_local": "2026-10-21",
+  "timezone": "Asia/Saigon",
+  "assembled_at_local": "2026-10-21T20:32:44.860200+07:00",
+  "paper": {
+    "doi": "10.1155/2019/6059608",
+    "title": "Generalized Method of Modeling Minute-in-Trail Strategy for Air Traffic Flow Management",
+    "primary_url": "https://onlinelibrary.wiley.com/doi/10.1155/2019/6059608",
+    "availability_section": "Data Availability",
+    "availability_summary_vi": "Bài báo hướng dẫn yêu cầu dữ liệu từ tác giả liên hệ; không nêu kho tải công khai trong phần Data Availability.",
+    "benchmark_description_vi": "Mục 6.1 mô tả bộ benchmark được xây dựng tham chiếu ngày vận hành điển hình sector 06; không đủ cơ sở gọi mọi bản ghi là dữ liệu vận hành thực.",
+    "implementation_language_published": "C",
+    "local_pdf_file": "beijing_emit\\docs\\references\\v013\\pdf_download_F9D5DCA3-93E0-4B2F-AD15-BB3AA4C78590.pdf",
+    "local_pdf_sha256": "a584e9b387920e97b5d12830bc31a53b86267cafb0c76c8bfcce2e7b4375be89",
+    "local_text_locations": {
+      "correspondence": "beijing_emit/docs/paper-extracted.txt:20",
+      "experiment_setup": "beijing_emit/docs/paper-extracted.txt:580-597",
+      "availability": "beijing_emit/docs/paper-extracted.txt:827-830"
+    }
+  },
+  "public_artifact_status": "not_found_in_checks",
+  "public_flight_level_data_found": false,
+  "author_source_code_found": false,
+  "verified_dataset_or_code_urls": [],
+  "does_not_prove_absence": true,
+  "external_correspondence_sent": false,
+  "search_summary_vi": "Chưa tìm thấy bộ dữ liệu từng chuyến hoặc mã tác giả được xác thực qua các nguồn và truy vấn đã ghi. Không suy ra dữ liệu không tồn tại hoặc tác giả không thể cung cấp.",
+  "primary_api_checks": [
+    {
+      "name": "crossref-main",
+      "requested_url": "https://api.crossref.org/works/10.1155%2F2019%2F6059608",
+      "checked_at_utc": "2026-10-21T13:27:37.142305+00:00",
+      "method": "GET public metadata; no authentication or correspondence",
+      "outcome": "accessible_json",
+      "http_status": 200,
+      "final_url": "https://api.crossref.org/works/10.1155%2F2019%2F6059608",
+      "content_type": "application/json",
+      "body_sha256": "4b928f0b1557c1f131a47a7eac19cd2c8926f02ca4a8055b1944cb351c505644",
+      "raw_response_file": "beijing_emit\\evidence\\huang-replication-2026-10-21\\source-metadata\\crossref-main.json",
+      "finding": {
+        "doi": "10.1155/2019/6059608",
+        "title": [
+          "Generalized Method of Modeling Minute‐in‐Trail Strategy for Air Traffic Flow Management"
+        ],
+        "relation": {},
+        "links": [
+          {
+            "URL": "http://downloads.hindawi.com/journals/mpe/2019/6059608.pdf",
+            "content-type": "application/pdf",
+            "content-version": "vor",
+            "intended-application": "text-mining"
+          },
+          {
+            "URL": "http://downloads.hindawi.com/journals/mpe/2019/6059608.xml",
+            "content-type": "application/xml",
+            "content-version": "vor",
+            "intended-application": "text-mining"
+          },
+          {
+            "URL": "https://onlinelibrary.wiley.com/doi/pdf/10.1155/2019/6059608",
+            "content-type": "unspecified",
+            "content-version": "vor",
+            "intended-application": "similarity-checking"
+          }
+        ],
+        "qualification": "No dataset/software relation was deposited in the returned record; this does not prove no artifact exists elsewhere."
+      }
+    },
+    {
+      "name": "crossref-dp",
+      "requested_url": "https://api.crossref.org/works/10.1109%2FCCDC.2019.8832720",
+      "checked_at_utc": "2026-10-21T13:27:37.143043+00:00",
+      "method": "GET public metadata; no authentication or correspondence",
+      "outcome": "accessible_json",
+      "http_status": 200,
+      "final_url": "https://api.crossref.org/works/10.1109%2FCCDC.2019.8832720",
+      "content_type": "application/json",
+      "body_sha256": "d6a987881e79dee4d0e245390e71d1ae6587a550c50935250b56696f86ecdd07",
+      "raw_response_file": "beijing_emit\\evidence\\huang-replication-2026-10-21\\source-metadata\\crossref-dp.json",
+      "finding": {
+        "doi": "10.1109/ccdc.2019.8832720",
+        "title": [
+          "A Dynamical Programming-Based Method to Generate Control Strategy for Air Traffic Flow"
+        ],
+        "relation": {},
+        "links": [
+          {
+            "URL": "http://xplorestaging.ieee.org/ielx7/8822348/8832328/08832720.pdf?arnumber=8832720",
+            "content-type": "unspecified",
+            "content-version": "vor",
+            "intended-application": "similarity-checking"
+          }
+        ],
+        "qualification": "No dataset/software relation was deposited in the returned record; this does not prove no artifact exists elsewhere."
+      }
+    },
+    {
+      "name": "crossref-two-phase",
+      "requested_url": "https://api.crossref.org/works/10.23919%2FChiCC.2019.8866406",
+      "checked_at_utc": "2026-10-21T13:27:37.143471+00:00",
+      "method": "GET public metadata; no authentication or correspondence",
+      "outcome": "accessible_json",
+      "http_status": 200,
+      "final_url": "https://api.crossref.org/works/10.23919%2FChiCC.2019.8866406",
+      "content_type": "application/json",
+      "body_sha256": "b4c615365c813f6250472b5350b76440757e6eec250cbbb158ed6f4577b8936e",
+      "raw_response_file": "beijing_emit\\evidence\\huang-replication-2026-10-21\\source-metadata\\crossref-two-phase.json",
+      "finding": {
+        "doi": "10.23919/chicc.2019.8866406",
+        "title": [
+          "A Two-Phase Optimization Method of Generating Control Strategy for Air Traffic Flow"
+        ],
+        "relation": {},
+        "links": [
+          {
+            "URL": "http://xplorestaging.ieee.org/ielx7/8844507/8865119/08866406.pdf?arnumber=8866406",
+            "content-type": "unspecified",
+            "content-version": "vor",
+            "intended-application": "similarity-checking"
+          }
+        ],
+        "qualification": "No dataset/software relation was deposited in the returned record; this does not prove no artifact exists elsewhere."
+      }
+    },
+    {
+      "name": "orcid-record",
+      "requested_url": "https://pub.orcid.org/v3.0/0000-0003-4256-5643/record",
+      "checked_at_utc": "2026-10-21T13:27:37.985905+00:00",
+      "method": "GET public metadata; no authentication or correspondence",
+      "outcome": "accessible_json",
+      "http_status": 200,
+      "final_url": "https://pub.orcid.org/v3.0/0000-0003-4256-5643/record",
+      "content_type": "application/json;charset=UTF-8",
+      "body_sha256": "a56878d8dc91f8ba9afbdf03438afc97580d0b1565b52fe03e407afd08fb2538",
+      "raw_response_file": "beijing_emit\\evidence\\huang-replication-2026-10-21\\source-metadata\\orcid-record.json",
+      "finding": {
+        "researcher_urls": [],
+        "public_external_identifiers": [],
+        "work_titles": [
+          "Task Modules Partitioning, Scheduling and Floorplanning for Partially Dynamically Reconfigurable Systems with Heterogeneous Resources",
+          "Memory-aware Partitioning, Scheduling, and Floorplanning for Partially Dynamically Reconfigurable Systems",
+          "Generalized Fault-Tolerance Topology Generation for Application-Specific Network-on-Chips",
+          "Integrated Optimization of Partitioning, Scheduling, and Floorplanning for Partially Dynamically Reconfigurable Systems",
+          "Generalized Method of Modeling Minute‐in‐Trail Strategy for Air Traffic Flow Management"
+        ],
+        "qualification": "No public code/data URL in this returned profile; identity is linked by publisher/Crossref ORCID, not inferred from same-name repositories."
+      }
+    },
+    {
+      "name": "datacite-main",
+      "requested_url": "https://api.datacite.org/dois?query=10.1155%2F2019%2F6059608&page%5Bsize%5D=25",
+      "checked_at_utc": "2026-10-21T13:27:38.064506+00:00",
+      "method": "GET public metadata; no authentication or correspondence",
+      "outcome": "accessible_json",
+      "http_status": 200,
+      "final_url": "https://api.datacite.org/dois?query=10.1155%2F2019%2F6059608&page%5Bsize%5D=25",
+      "content_type": "application/json; charset=utf-8",
+      "body_sha256": "7daa76643e35f00d77366c90d0b71ffabae65023af3f6b17d8dc248e05f1e353",
+      "raw_response_file": "beijing_emit\\evidence\\huang-replication-2026-10-21\\source-metadata\\datacite-main.json",
+      "finding": {
+        "returned_total": 0,
+        "qualification": "Zero results for this literal query in this index, not absence from all repositories."
+      }
+    },
+    {
+      "name": "zenodo-main",
+      "requested_url": "https://zenodo.org/api/records?q=%2210.1155%2F2019%2F6059608%22&size=25",
+      "checked_at_utc": "2026-10-21T13:27:38.404972+00:00",
+      "method": "GET public metadata; no authentication or correspondence",
+      "outcome": "accessible_json",
+      "http_status": 200,
+      "final_url": "https://zenodo.org/api/records?q=%2210.1155%2F2019%2F6059608%22&size=25",
+      "content_type": "application/json",
+      "body_sha256": "b1a317249638bf815cb6a52d2469fe1c86556d4d6110aa0ec5646d37fec72914",
+      "raw_response_file": "beijing_emit\\evidence\\huang-replication-2026-10-21\\source-metadata\\zenodo-main.json",
+      "finding": {
+        "returned_total": 0,
+        "qualification": "Zero results for this literal query in this repository."
+      }
+    },
+    {
+      "name": "publisher-xml",
+      "requested_url": "https://downloads.hindawi.com/journals/mpe/2019/6059608.xml",
+      "checked_at_utc": "2026-10-21T13:27:38.437870+00:00",
+      "method": "GET public metadata; no authentication or correspondence",
+      "outcome": "http_error",
+      "http_status": 403,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "name": "publisher-supinfo",
+      "requested_url": "https://onlinelibrary.wiley.com/doi/suppl/10.1155/2019/6059608/supinfo",
+      "checked_at_utc": "2026-10-21T13:27:38.881415+00:00",
+      "method": "GET public metadata; no authentication or correspondence",
+      "outcome": "http_error",
+      "http_status": 403,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "name": "archive-downloads-index",
+      "requested_url": "https://web.archive.org/cdx/search/cdx?url=downloads.hindawi.com%2Fjournals%2Fmpe%2F2019%2F6059608*&output=json&filter=statuscode%3A200&collapse=urlkey",
+      "checked_at_utc": "2026-10-21T13:27:39.017728+00:00",
+      "method": "GET public metadata; no authentication or correspondence",
+      "outcome": "accessible_json",
+      "http_status": 200,
+      "final_url": "https://web.archive.org/cdx/search/cdx?url=downloads.hindawi.com%2Fjournals%2Fmpe%2F2019%2F6059608*&output=json&filter=statuscode%3A200&collapse=urlkey",
+      "content_type": "application/json",
+      "body_sha256": "833bf5679bfa7147e4e454a10c68b9d3ee6ead27ea4d63aa4fe6293a6a3ae50d",
+      "raw_response_file": "beijing_emit\\evidence\\huang-replication-2026-10-21\\source-metadata\\archive-downloads-index.json",
+      "finding": {
+        "rows": [
+          [
+            "urlkey",
+            "timestamp",
+            "original",
+            "mimetype",
+            "statuscode",
+            "digest",
+            "length"
+          ],
+          [
+            "com,hindawi,downloads)/journals/mpe/2019/6059608.pdf",
+            "20200212053640",
+            "http://downloads.hindawi.com/journals/mpe/2019/6059608.pdf",
+            "application/pdf",
+            "200",
+            "CTSYIQSYCTESIPPL4VLRKIHCENSGVXRI",
+            "1355075"
+          ]
+        ],
+        "qualification": "The matching archived download prefix shows one paper PDF. Other paths or unarchived artifacts are not excluded."
+      }
+    },
+    {
+      "name": "archive-publisher-index",
+      "requested_url": "https://web.archive.org/cdx/search/cdx?url=www.hindawi.com%2Fjournals%2Fmpe%2F2019%2F6059608%2F*&output=json&filter=statuscode%3A200&collapse=urlkey",
+      "checked_at_utc": "2026-10-21T13:27:39.199084+00:00",
+      "method": "GET public metadata; no authentication or correspondence",
+      "outcome": "inaccessible",
+      "error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "name": "datacite-title",
+      "requested_url": "https://api.datacite.org/dois?query=%22Generalized%20Method%20of%20Modeling%20Minute%22&page%5Bsize%5D=25",
+      "checked_at_utc": "2026-10-21T13:29:35.983606+00:00",
+      "method": "GET public metadata; no authentication or correspondence",
+      "outcome": "accessible_json",
+      "http_status": 200,
+      "final_url": "https://api.datacite.org/dois?query=%22Generalized%20Method%20of%20Modeling%20Minute%22&page%5Bsize%5D=25",
+      "content_type": "application/json; charset=utf-8",
+      "body_sha256": "cba77e47a6908abd96496d9eceb290e335f14e3dc2c4069dc6186532d74b129b",
+      "raw_response_file": "beijing_emit\\evidence\\huang-replication-2026-10-21\\source-metadata\\datacite-title.json",
+      "finding": {
+        "returned_total": 0,
+        "qualification": "Zero results for this literal query in this index, not absence from all repositories."
+      }
+    },
+    {
+      "name": "zenodo-title",
+      "requested_url": "https://zenodo.org/api/records?q=%22Minute-in-Trail%22&size=25",
+      "checked_at_utc": "2026-10-21T13:29:35.984285+00:00",
+      "method": "GET public metadata; no authentication or correspondence",
+      "outcome": "accessible_json",
+      "http_status": 200,
+      "final_url": "https://zenodo.org/api/records?q=%22Minute-in-Trail%22&size=25",
+      "content_type": "application/json",
+      "body_sha256": "4eaea276d9d5ca1c46e17fbed8bd4d47068574201d4b000290983bdd8ceccf44",
+      "raw_response_file": "beijing_emit\\evidence\\huang-replication-2026-10-21\\source-metadata\\zenodo-title.json",
+      "finding": {
+        "returned_total": 0,
+        "qualification": "Zero results for this literal query in this repository."
+      }
+    },
+    {
+      "name": "github-doi-readme",
+      "requested_url": "https://api.github.com/search/repositories?q=%226059608%22%20in%3Areadme&per_page=25",
+      "checked_at_utc": "2026-10-21T13:29:35.984725+00:00",
+      "method": "GET public metadata; no authentication or correspondence",
+      "outcome": "accessible_json",
+      "http_status": 200,
+      "final_url": "https://api.github.com/search/repositories?q=%226059608%22%20in%3Areadme&per_page=25",
+      "content_type": "application/json; charset=utf-8",
+      "body_sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+      "raw_response_file": "beijing_emit\\evidence\\huang-replication-2026-10-21\\source-metadata\\github-doi-readme.json",
+      "finding": {
+        "total_count": 0,
+        "incomplete_results": false,
+        "qualification": "Repository README search only, not authenticated global source-code search."
+      }
+    },
+    {
+      "name": "github-title-readme",
+      "requested_url": "https://api.github.com/search/repositories?q=%22Generalized%20Method%20of%20Modeling%20Minute%22%20in%3Areadme&per_page=25",
+      "checked_at_utc": "2026-10-21T13:29:36.553057+00:00",
+      "method": "GET public metadata; no authentication or correspondence",
+      "outcome": "accessible_json",
+      "http_status": 200,
+      "final_url": "https://api.github.com/search/repositories?q=%22Generalized%20Method%20of%20Modeling%20Minute%22%20in%3Areadme&per_page=25",
+      "content_type": "application/json; charset=utf-8",
+      "body_sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+      "raw_response_file": "beijing_emit\\evidence\\huang-replication-2026-10-21\\source-metadata\\github-title-readme.json",
+      "finding": {
+        "total_count": 0,
+        "incomplete_results": false,
+        "qualification": "Repository README search only, not authenticated global source-code search."
+      }
+    },
+    {
+      "name": "archive-publisher-prefix",
+      "requested_url": "https://web.archive.org/cdx/search/cdx?url=hindawi.com%2Fjournals%2Fmpe%2F2019%2F6059608&matchType=prefix&output=json&filter=statuscode%3A200&collapse=urlkey&limit=100",
+      "checked_at_utc": "2026-10-21T13:29:37.011378+00:00",
+      "method": "GET public metadata; no authentication or correspondence",
+      "outcome": "inaccessible",
+      "error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "name": "figshare-doi",
+      "requested_url": "https://api.figshare.com/v2/articles/search",
+      "checked_at_utc": "2026-10-21T13:29:55.495487+00:00",
+      "method": "POST search only; no record creation or correspondence",
+      "outcome": "accessible_json",
+      "http_status": 200,
+      "body_sha256": "2e88ed812506de5c96123cc886710f1d33824426f322630bae0bd6d7609b9a9f",
+      "raw_response_file": "beijing_emit\\evidence\\huang-replication-2026-10-21\\source-metadata\\figshare-doi.json",
+      "query": {
+        "search_for": "\"10.1155/2019/6059608\"",
+        "limit": 100
+      },
+      "finding": {
+        "returned_records": 100,
+        "verified_matching_artifacts": 0,
+        "search_result_trust": "inconclusive",
+        "qualification": "The documented POST search returned 100 unrelated newest records. Do not interpret this response as a reliable empty exact-DOI search."
+      }
+    }
+  ],
+  "web_checks": [
+    {
+      "url": "https://onlinelibrary.wiley.com/doi/10.1155/2019/6059608",
+      "outcome": "article_text_accessible",
+      "observed": "Data Availability directs readers to corresponding author; no Supplement or Supporting Information text was found in extracted page."
+    },
+    {
+      "url": "https://ieeexplore.ieee.org/document/8832720",
+      "outcome": "inaccessible_to_web_tool",
+      "qualification": "No 404 conclusion. Official Crossref record was retrieved separately."
+    },
+    {
+      "url": "https://ieeexplore.ieee.org/document/8866406",
+      "outcome": "inaccessible_to_web_tool",
+      "qualification": "No 404 conclusion. Official Crossref record was retrieved separately."
+    },
+    {
+      "url": "https://docs.figshare.com/v2/",
+      "outcome": "documentation_accessible",
+      "observed": "Confirmed search_for JSON body is documented; actual DOI search response remains inconclusive."
+    }
+  ],
+  "search_engine_queries": [
+    {
+      "query": "\"10.1155/2019/6059608\" data code github",
+      "outcome": "no_verified_matching_artifact"
+    },
+    {
+      "query": "\"Generalized Method of Modeling Minute-in-Trail\" dataset code",
+      "outcome": "no_verified_matching_artifact"
+    },
+    {
+      "query": "\"6059608\" \"supplementary\"",
+      "outcome": "no_verified_matching_artifact"
+    },
+    {
+      "query": "\"6059608\"",
+      "domains": [
+        "github.com"
+      ],
+      "outcome": "no_verified_matching_artifact"
+    },
+    {
+      "query": "\"Generalized Method of Modeling Minute\"",
+      "domains": [
+        "github.com",
+        "gitee.com",
+        "gitlab.com"
+      ],
+      "outcome": "no_verified_matching_artifact"
+    },
+    {
+      "query": "\"6059608\" dataset",
+      "domains": [
+        "zenodo.org",
+        "figshare.com",
+        "data.mendeley.com",
+        "osf.io"
+      ],
+      "outcome": "no_verified_matching_artifact"
+    },
+    {
+      "query": "\"Jinglei Huang\" \"traffic\" code",
+      "domains": [
+        "github.com",
+        "gitee.com",
+        "ustc.edu.cn",
+        "cetc.com.cn"
+      ],
+      "outcome": "no_verified_matching_artifact"
+    },
+    {
+      "query": "\"huangjl@mail.ustc.edu.cn\" github",
+      "outcome": "no_verified_matching_artifact"
+    },
+    {
+      "query": "\"huangjl@mail.ustc.edu.cn\"",
+      "domains": [
+        "ustc.edu.cn"
+      ],
+      "outcome": "empty_search_results"
+    },
+    {
+      "query": "\"Jinglei Huang\" \"air traffic\" data",
+      "domains": [
+        "ustc.edu.cn",
+        "cetc.com.cn"
+      ],
+      "outcome": "empty_search_results"
+    },
+    {
+      "query": "\"6059608\"",
+      "domains": [
+        "ustc.edu.cn",
+        "cetc.com.cn"
+      ],
+      "outcome": "empty_search_results"
+    },
+    {
+      "query": "\"10.1109/CCDC.2019.8832720\" data code",
+      "outcome": "no_verified_matching_artifact"
+    },
+    {
+      "query": "\"10.23919/ChiCC.2019.8866406\" dataset code",
+      "outcome": "no_verified_matching_artifact"
+    }
+  ],
+  "author_contact_as_published": {
+    "name": "Jinglei Huang",
+    "email": "huangjl@mail.ustc.edu.cn",
+    "source": "Original paper first page, local extracted text line20",
+    "publication_year": 2019,
+    "current_delivery_validated": false,
+    "request_should_seek": [
+      "Original experimental benchmark, potentially anonymized",
+      "Alternatively exact generator, parameters and seed",
+      "Original C implementation if shareable",
+      "Clarification of Fctl, weights, rounding, ties, quota/ILP domain and L recovery"
+    ]
+  },
+  "minimum_dataset_acceptance": [
+    "Provenance tied to author or verified article supplement; preserve original artifact and hash.",
+    "Per-flight identifier, corridor, original time input, aircraft class and passenger counts/types.",
+    "Confirm time origin and midnight interpretation; do not infer missing records from published output metrics.",
+    "Match all Table4 corridor-period counts, not only total184.",
+    "Confirm experiment parameters and conventions before quantitative Table5 acceptance.",
+    "An alternate quota requires justified equal-objective evidence under the same data and conventions."
+  ],
+  "implementation_decision": "Prepare import/provenance/comparison workflow, but keep numerical author-reproduction unconfirmed until original data and conventions are verified. Never generate or tune flights to make Table5 targets match."
+}

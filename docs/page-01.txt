@@ -1,0 +1,103 @@
+Hindawi
+Mathematical Problems in Engineering
+Volume 2019, Article ID 6059608, 14 pages
+https://doi.org/10.1155/2019/6059608
+Research Article
+Generalized Method of Modeling
+Traffic Flow Management
+Jinglei Huang , Qiucheng Xu, Yongjie Ya
+StateKeyLaboratoryofAir TrafficManagementSysteman
+e28th ResearchInstituteof ChinaElectronicsTechnology
+CorrespondenceshouldbeaddressedtoJingleiHuang;hua
+Received 11 August 2019; Revised 19 November 2019; Acce
+AcademicEditor:MahmoudMesbah
+Copyright©2019JingleiHuangetal.'isisanopenaccess
+whichpermitsunrestricteduse,distribution,andreprodu
+With the rapidly increasing air traffic demand, the deman
+minute-in-trail/miles-in-trail(MIT)isaneffectivestrategyt
+theMITstrategygenerationproblemforthesituationthata
+timeperiods.GiventhesectorcapacityCt,t�1,...,T
+w imb
+frameworktogenerateE-MITstrategytoachievethedem
+periodsunderconvectionweatherasawhole,thatis,􏽐T imbC
+allocate􏽐T imbCt forNCcorridorssuchthatthecapacit
+t
+y
+�1
+res
+t�1 w
+Second,a0-1combinationalgorithmisusedtoallocatethe
+suchthatthecandidatestrategiessetCSi ofeachcorridor
+numbersandeachnumberrepresentsthemaximumallowed
+Finally,amodifiedshortestpathalgorithmbasedonthebac
+NCcorridorssuchthatthetotaldelaycostandairtrafficco
+basedmethodisproposedtogenerateE-MITstrategyforth
+convectionweatherarethesame,thatis,C1 �C2 �···�CT
+w w w
+alsothesame.Experimentalresultsshowthatcomparedwit
+and need-based method will spend more 8.1% and 6.3%
+experimentalresultsshowthatcomparedwiththeproposed
+need-basedmethod willspendmore 10.2%and7.5%ofd
+1.Introduction
+With the rapidly growing air traffic demands, air traffic
+control load [1] is increased, and the air traffic problems
+[2–4], such as air traffic congestion, the demand-capacity
+imbalance problem [5], and flight delays [6], are surfaced
+gradually.And,thedemand-capacityimbalanceproblemis
+oftenoccurred,particularlywhencapacityhasbeenreduced
+due to the convection weather.
+Generally,thedemand-capacityimbalanceproblemcan
+bedealtwithintwoways[7].Oneisthelong-termstrategy
+through the construction of infrastructure, such as new
+airports and runways to enlarge capacity. However, this
+procedure would take a long time and high cost.
+g Minute-in-Trail Strategy for Air
+an , Hui Ding, and Jing Tian
+ndTechnology,
+yGroupCorporation,Nanjing 210007,China
+angjl@mail.ustc.edu.cn
+epted 10 December 2019; Published 26 December 2019
+articledistributedundertheCreativeCommonsAttributionLicense,
+uctioninanymedium,providedtheoriginalworkisproperlycited.
+nd-capacity imbalance problem of sector is surfaced gradually. And,
+tobalancethetrafficdemandsandcapacity.Inthiswork,weconsider
+asectorwithNCcorridorsisaffectedbyconvectionweatherforT
+imb
+,underconvectionweather,weproposeathree-phaseoptimization
+b
+mand-capacitybalance.First,wetakethesectorcapacityofT time
+imb
+Ct,andthenadynamicalprogramming-basedmethodisproposedto
+w
+sourcesAi ofeachcorridorCOR,i�1,...,NC,canbedetermined.
+w i
+capacityresourcesAi intoT timeperiodsforeachcorridorCOR
+w imb i
+canbedetermined,whereastrategysoli ∈CSi isanarraywithT
+j imb
+dnumberofflightsenteringintosectorfromCOR inonetimeperiod.
+i
+cktrackingmethodistakentoselecttheoptimalstrategyfromCSifor
+ontrolloadareminimized.Additionally,adynamicalprogramming-
+hespecialcasethatthesectorcapacitiesofdifferenttimeperiodsunder
+T wimb,andthegeneratedstrategiesofT
+imb
+timeperiodsforacorridorare
+ththeproposedthree-phaseoptimizationmethod,rate-basedmethod
+of delay cost, respectively. When considering the special case, the
+ddynamicalprogramming-basedmethod,therate-basedmethodand
+delay cost, respectively.
+'esecondwayistoregulatethetrafficflowbyusingthe
+traffic management initiatives (TMIs) [8], such that the
+limited capacity can be used efficiently and the impact of
+unavoidabledelayswouldbereduced[9].And,theTMIscan
+beclassifiedintotwocategories:(1)strategicactions,which
+arethestrategiesthattakenbeforetheaircrafthasbeentaken
+off,includinggrounddelayprogram[10],groundstop[11],
+airspaceflowprogram[12],minute-in-trailormiles-in-trail
+[13],andCollaborativeTrajectoryOptionsProgram[14]and
+(2)tacticalactions,whicharethestrategiesthattakenafter
+the aircraft is airborne, consisting of rerouting [15], speed
+adjustment, airborne holding [16], and fix balancing.
+Amongthesestrategies,theminute-in-trail/miles-in-trail
+isthemostfrequentlyusedTMIbecauseofitssimplicityand

@@ -1,0 +1,128 @@
+[
+  {
+    "scenario": "balanced",
+    "version": "equations-v1 / 0.1.1",
+    "status": "ok",
+    "hash": "aff2fbd288e191de58578781384c2b977743c0e9dab74cea0c3c606b973d9b1b",
+    "seconds": 0.0036,
+    "checks": [
+      [
+        "E-MIT",
+        "pass"
+      ],
+      [
+        "Rate-based",
+        "pass"
+      ],
+      [
+        "Need-based",
+        "pass"
+      ]
+    ]
+  },
+  {
+    "scenario": "hand",
+    "version": "equations-v1 / 0.1.1",
+    "status": "ok",
+    "hash": "e59e27fa659be40c2cd2ff70df4ac6b7be5a8d959dd0b8dbb7f8ed46cc7fff9e",
+    "seconds": 0.004,
+    "checks": [
+      [
+        "E-MIT",
+        "pass"
+      ],
+      [
+        "Rate-based",
+        "pass"
+      ],
+      [
+        "Need-based",
+        "pass"
+      ]
+    ]
+  },
+  {
+    "scenario": "recovery",
+    "version": "equations-v1 / 0.1.1",
+    "status": "ok",
+    "hash": "e4b11ebfc8a0a04490b45f11d8d92dd6f14082e1ffd0ffea11292e42d24bc834",
+    "seconds": 0.0077,
+    "checks": [
+      [
+        "E-MIT",
+        "pass"
+      ],
+      [
+        "Rate-based",
+        "pass"
+      ],
+      [
+        "Need-based",
+        "pass"
+      ]
+    ]
+  },
+  {
+    "scenario": "zero",
+    "version": "equations-v1 / 0.1.1",
+    "status": "ok",
+    "hash": "722542b3c5357a7ec21836ad7060e94500e95681d1f809af30b5d78438973baa",
+    "seconds": 0.0026,
+    "checks": [
+      [
+        "E-MIT",
+        "pass"
+      ],
+      [
+        "Rate-based",
+        "pass"
+      ],
+      [
+        "Need-based",
+        "pass"
+      ]
+    ]
+  },
+  {
+    "scenario": "baffle-empty",
+    "version": "equations-v1 / 0.1.1",
+    "status": "infeasible_candidates",
+    "hash": "400e05c6132f159e9b0b4e2a0a35aad8fb35bc91a8f432f22b06d72bacb6aad5",
+    "seconds": 0.0021,
+    "checks": [
+      [
+        "E-MIT",
+        "unknown"
+      ],
+      [
+        "Rate-based",
+        "pass"
+      ],
+      [
+        "Need-based",
+        "pass"
+      ]
+    ]
+  },
+  {
+    "scenario": "huang",
+    "version": "equations-v1 / 0.1.1",
+    "status": "ok",
+    "hash": "b43ecdedc8adaedf13c153b0ba41422278cc05c8497e4fa756fc1675457cba76",
+    "seconds": 0.4162,
+    "checks": [
+      [
+        "E-MIT",
+        "pass"
+      ],
+      [
+        "Rate-based",
+        "pass"
+      ],
+      [
+        "Need-based",
+        "pass"
+      ]
+    ]
+  }
+]

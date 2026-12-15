@@ -1,0 +1,16 @@
+{
+  "command": "python -m unittest discover -s beijing_emit/tests -v",
+  "python": "3.14.7",
+  "run": 55,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "elapsed_seconds": 13.049,
+  "initial_environment_issue": {
+    "runtime": ".venv Scripts Python 3.12.14",
+    "run": 55,
+    "failures": 1,
+    "errors": 5,
+    "reason": "All 6 JavaScript subprocess tests: Node exited 3221225794, DLL initialization. System Python 3.14.7 runs Node and all tests normally; no source change to suppress failures."
+  }
+}

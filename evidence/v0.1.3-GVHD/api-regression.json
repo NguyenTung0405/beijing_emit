@@ -1,0 +1,122 @@
+[
+  {
+    "scenario": "balanced",
+    "full_results_equal_v012_ui": true,
+    "input_sha256": "aff2fbd288e191de58578781384c2b977743c0e9dab74cea0c3c606b973d9b1b",
+    "emit_status": "ok",
+    "verification": [
+      {
+        "name": "E-MIT",
+        "status": "pass"
+      },
+      {
+        "name": "Rate-based",
+        "status": "pass"
+      },
+      {
+        "name": "Need-based",
+        "status": "pass"
+      }
+    ]
+  },
+  {
+    "scenario": "hand",
+    "full_results_equal_v012_ui": true,
+    "input_sha256": "e59e27fa659be40c2cd2ff70df4ac6b7be5a8d959dd0b8dbb7f8ed46cc7fff9e",
+    "emit_status": "ok",
+    "verification": [
+      {
+        "name": "E-MIT",
+        "status": "pass"
+      },
+      {
+        "name": "Rate-based",
+        "status": "pass"
+      },
+      {
+        "name": "Need-based",
+        "status": "pass"
+      }
+    ]
+  },
+  {
+    "scenario": "recovery",
+    "full_results_equal_v012_ui": true,
+    "input_sha256": "e4b11ebfc8a0a04490b45f11d8d92dd6f14082e1ffd0ffea11292e42d24bc834",
+    "emit_status": "ok",
+    "verification": [
+      {
+        "name": "E-MIT",
+        "status": "pass"
+      },
+      {
+        "name": "Rate-based",
+        "status": "pass"
+      },
+      {
+        "name": "Need-based",
+        "status": "pass"
+      }
+    ]
+  },
+  {
+    "scenario": "zero",
+    "full_results_equal_v012_ui": true,
+    "input_sha256": "722542b3c5357a7ec21836ad7060e94500e95681d1f809af30b5d78438973baa",
+    "emit_status": "ok",
+    "verification": [
+      {
+        "name": "E-MIT",
+        "status": "pass"
+      },
+      {
+        "name": "Rate-based",
+        "status": "pass"
+      },
+      {
+        "name": "Need-based",
+        "status": "pass"
+      }
+    ]
+  },
+  {
+    "scenario": "baffle-empty",
+    "full_results_equal_v012_ui": true,
+    "input_sha256": "400e05c6132f159e9b0b4e2a0a35aad8fb35bc91a8f432f22b06d72bacb6aad5",
+    "emit_status": "infeasible_candidates",
+    "verification": [
+      {
+        "name": "E-MIT",
+        "status": "unknown"
+      },
+      {
+        "name": "Rate-based",
+        "status": "pass"
+      },
+      {
+        "name": "Need-based",
+        "status": "pass"
+      }
+    ]
+  },
+  {
+    "scenario": "huang",
+    "full_results_equal_v012_ui": true,
+    "input_sha256": "b43ecdedc8adaedf13c153b0ba41422278cc05c8497e4fa756fc1675457cba76",
+    "emit_status": "ok",
+    "verification": [
+      {
+        "name": "E-MIT",
+        "status": "pass"
+      },
+      {
+        "name": "Rate-based",
+        "status": "pass"
+      },
+      {
+        "name": "Need-based",
+        "status": "pass"
+      }
+    ]
+  }
+]

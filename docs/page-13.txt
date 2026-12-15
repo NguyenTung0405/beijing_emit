@@ -1,0 +1,163 @@
+MathematicalProblemsinEngineering
+Table 7: C
+DP-basedmethod
+C1 C2
+w w T.Cost A.Flight T.Delay A.Delay
+29 29 843689 112 3835 34.2
+30 30 778042 105 3526 33.6
+31 31 714465 104 3236 31.1
+32 32 651009 103 2982 29.0
+33 33 587866 101 2695 26.7
+34 34 526066 98 2454 25.0
+35 35 476363 94 2180 23.2
+Average 1.0 121 5263.7 41.9
+this experiment, the sector capacities C1 and C2 are set to
+w w
+thesamevalues,whicharerangingfrom15to35flightsper
+hour. As shown in Table 7, compared with the DP-based
+method, the proposed three-phase method can save 2%
+delay cost because it could explore larger solution space,
+while the DP-based method assumes that the generated
+strategiesofdifferenttimeperiodsforacorridortobesame;
+thus,theairtrafficcontrolloadiszeroasshowninTable7.
+7.Conclusion
+In this work, we consider the MIT strategy generation
+problem for the situation that a sector with NC corridors is
+affectedbyconvectionweatherforT timeperiods.Given
+imb
+the sector capacity Ct , t�1,...,T , under convection
+w imb
+weather,weproposeathree-phaseoptimizationframeworkto
+generate E-MIT strategy to achieve the demand-capacity
+balance. Firstly, we take the sector capacity of T time
+imb
+periodsunderconvectionweatherasawhole,thatis,􏽐T imbCt ,
+t�1 w
+and then a dynamical programming-based method is pro-
+posed to allocate 􏽐T imbCt for NC corridors such that the
+t�1 w
+capacityresourcesAi ofeachcorridorCOR,i�1,...,NC,
+w i
+canbedetermined.Secondly,a0-1combinationalgorithmis
+used to allocate the capacity resources Ai into T time
+w imb
+periods for each corridor COR such that the candidate
+i
+strategiessetCSiofeachcorridorcanbedetermined,wherea
+strategy soli ∈CSi is an array with T numbers, and each
+j imb
+number represents the maximum allowed number of flights
+enteringintosectorfromCOR inonetimeperiod.Finally,a
+i
+modified shortest path algorithm based on the backtracking
+methodistakentoselecttheoptimalstrategyfromCSiforNC
+corridorssuchthatthetotaldelaycostandairtrafficcontrol
+loadareminimized.Additionally,adynamicalprogramming-
+basedmethodisproposedtogeneratetheE-MITstrategyfor
+the special case that the sector capacities of different time
+periodsunderconvectionweatherarethesame,thatis,C1 �
+w
+C2
+w
+� ···�CT wimb, and the generated strategies of T
+imb
+time
+periodsforacorridorarealsothesame.Experimentalresults
+show that compared with the proposed three-phase opti-
+mizationmethod,rate-basedmethodandneed-basedmethod
+will spend more 8.1% and 6.3% of delay cost, respectively.
+When considering the special case, the experimental results
+show that compared with the proposed dynamical pro-
+gramming-based method, the rate-based method and need-
+basedmethodwillspendmore10.2%and7.5%ofdelaycost,
+respectively.
+13
+Continued.
+'ree-phasemethod
+Load T.Cost A.Flight T.Delay A.Delay Load
+0 848398 106 3785 35.7 111
+0 775967 104 3511 33.8 108
+0 708205 103 3251 31.6 101
+0 643665 102 2974 29.2 104
+0 578850 101 2691 26.6 87
+0 518742 98 2390 24.4 108
+0 468282 96 2139 22.3 69
+0 0.98 117 5243.7 43.2 249.5
+Data Availability
+'e data used to support the findings of this study are
+available from the corresponding author upon request.
+Disclosure
+'ismanuscriptisanextensionofourpreviouspublications
+[32, 33].
+Conflicts of Interest
+'e authors declare that there are no conflicts of interest
+regarding the publication of this paper.
+Acknowledgments
+'is work was partially supported by the National Natural
+Science Foundation of China (NSFC) under grant no.
+61903346 and Jiangsu Provincial Natural Science Founda-
+tion (BK20170157).
+References
+[1] J.-C. Sperandio, “'e regulation of working methods as a
+function of work-load among air traffic controllers,” Ergo-
+nomics, vol. 21, no.3, pp.195–202,1978.
+[2] A. R. Odoni, “'e flow management problem in air traffic
+control,”inFlowControlofCongestedNetworks,pp.269–288,
+Springer,Berlin, Germany,1987.
+[3] G. Lulli and A. Odoni, “'e european air traffic flow man-
+agement problem,” Transportation Science, vol. 41, no. 4,
+pp. 431–443,2007.
+[4] Y. Yan and G. Cao, “Operational concepts and key tech-
+nologies of next generation air traffic mangement system,”
+CommandInformationSystemandTechnology,vol.9,no.3,
+pp. 8–17,2018.
+[5] T. Myers and D. Kierstead, “Network model to address ca-
+pacity/demandimbalancesinthenationalairspacesystem,”in
+Proceedings of the AIAA Guidance, Navigation and Control
+ConferenceandExhibit,p.6518,Honolulu,HI,USA,August
+2008.
+[6] M. Ball, C. Barnhart, M. Dresner et al., Total Delay Impact
+Study:AComprehensiveAssessmentoftheCostsandImpacts
+ofFlightDelayintheUnitedStates,UniversityofCalifornia,
+Berkeley,CA, USA,2010.
+[7] D.BertsimasandA.Odoni,“Acriticalsurveyofoptimization
+models for tactical and strategic aspects of air traffic flow
+2629,
+2019,
+1,
+Downloaded
+from
+https://onlinelibrary.wiley.com/doi/10.1155/2019/6059608
+by
+Readcube
+(Labtiva
+Inc.),
+Wiley
+Online
+Library
+on
+[10/09/2026].
+See
+the
+Terms
+and
+Conditions
+(https://onlinelibrary.wiley.com/terms-and-conditions)
+on
+Wiley
+Online
+Library
+for
+rules
+of
+use;
+OA
+articles
+are
+governed
+by
+the
+applicable
+Creative
+Commons
+License

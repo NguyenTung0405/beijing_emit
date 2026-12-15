@@ -1,0 +1,55 @@
+{
+  "phase": "final",
+  "started_at": "2026-10-19T15:56:21.726Z",
+  "url": "http://127.0.0.1:8880/lab",
+  "protected_sha256": {
+    "web/story.html": "2f58c01387155b7f742b044b7c8dd609ca6fb35fb9fbb7786954120dbaead59b",
+    "web/story/main.js": "8b0e127f7912a64d3ca94602eb7b04b7c66c210d0132f1d65cf97d7f8d59377a",
+    "web/story/copy.js": "f05955ad995cce30e60f777e2a8aa1bab34b3b3aca721d612f640225e65a81e6",
+    "web/story/charts.js": "9687e610ba4c4ff2f752542f82b3cc87a637612876f4370882b2f44d47dad748",
+    "web/story/story.css": "675754aca802c83b033ccb60d036c93f6f6c2264f9e89f938fb3bbfb8cf2dc9f",
+    "model.py": "9e82e4f473de3fcf721d4e1d6666e9c96dc0d9aac408dc80dc8812762778b6de",
+    "solver.py": "b6d810f914b9aa1943b4fc54a9cc463acb2d8ca08e30f4d271a29d4f70709b1e",
+    "verifier.py": "ee80db968a1f872cc558e6f7a613c6a94322a1ffaf8ba9a9029774880b1d305a",
+    "scenarios.py": "60917c7aedafdd324004656ae4edcdff5cdbaf4245cda2cc2437452c511812c0"
+  },
+  "snapshots": [
+    {
+      "body_visible_words": 558,
+      "simulation_visible_words": 417,
+      "body_characters": 2331,
+      "simulation_characters": 1715,
+      "body_text": "✈\nE-MIT\nBEIJING · GVHD\nKhám phá & học\nNghiên cứu & kiểm chứng\nBa chương ↗\nv0.1.3-GVHD  Python local\nMô phỏng điều tiết luồng bay\nKịch bản\n01 · Ít chuyến, không quá tải\n02 · Một kỳ, kiểm tra bằng tay\n03 · Hai kỳ suy giảm và hồi phục\n04 · Một kỳ năng lực bằng 0\n05 · Tập ứng viên rỗng theo Hình 6\n06 · Bốn hành lang tham chiếu Huang\n5\nCHUYẾN\n1\nKỲ SUY GIẢM\n60\nPHÚT / KỲ\nTính lại\nĐã kiểm chứng Dữ liệu kiểm thử\nNguồn & hồ sơ\n01 Mô phỏng\n02 Học ba pha\n03 Đối chứng & đánh đổi\n04 Đầu vào\n05 Kiểm chứng\n06 Đối chiếu Huang\nBài toán\nKỳ đang xét\nKỳ 1 · 20:00–21:00\nKỳ 2 · 21:00–22:00\nNăng lực bình thường\n\n7\nchuyến/kỳ\n\nNhu cầu mới\n\n5\nchuyến/kỳ\n\nNăng lực hiện tại\n\n3\nchuyến/kỳ\n\nThiếu hụt\n\n+2\nchuyến\n\nTồn cuối kỳ\n\n2\nchuyến\n\nChỉnh đầu vào\nTự tính lại\nLịch E-MIT\nPhương án\nE-MIT\nRate-based\nNeed-based*\n↓ JSON\nHành lang → phân khu\n20:00\nPHÂN KHU\n3\nlượt năng lực / kỳ\nCOR1\nQuota 2 lượt\nSlot 30′\nMIT ≥ 15′\nA01\n20:00\nK1\nA02\n20:30\nK1\nA03\n21:00\nK2 · dời kỳ\nCOR2\nQuota 1 lượt\nSlot 60′\nMIT ≥ 30′\nB01\n20:00\nK1\nB02\n21:00\nK2 · dời kỳ\n\nSang kỳ sau: A03, B02\n\n Chưa tới ETOT\n Chờ CTOT\n Sắp tới CTOT\n Đã tới CTOT\n\nMinh họa CTOT · không phải giờ vào phân khu.\n\n▶ Phát\n↺ Reset\n1×\n5×\n15×\n30×\nNhảy đến\nChọn mốc…\nĐầu suy giảm\nNăng lực hồi phục\nTồn cuối kỳ lớn nhất\nCTOT chuyến chọn\nChọn chuyến\nChuyến bay\nKỳ 1 · Suy giảm\nDanh sách\n5 chuyến\nCOR1\nA01\nĐã tới CTOT\n20:00 · K1\nA02\nChưa tới ETOT\n20:30 · K1\nA03\nChưa tới ETOT\n21:00 · K2\n→ kỳ sau\nCOR2\nB01\nĐã tới CTOT\n20:00 · K1\nB02\nChưa tới ETOT\n21:00 · K2\n→ kỳ sau\nChi tiết phân bổ\nDiễn biến theo kỳ\nNhu cầu mới\nNăng lực\nCTOT\nTồn đầu kỳ ┄\nTồn cuối kỳ ─\nNăng lực thường ┄\nCHUYẾN\nSuy giảm\nPhục hồi\n0\n2\n4\n6\n8\n5\n3\n3\nKỳ 1\n20:00\n0\n7\n2\nKỳ 2\n21:00\nK1 · 20:00\nK2 · 21:00\nSổ kỳ\nKết quả Toàn kịch bản\nĐối chứng ↗\nChi phí · Cost\n506,13\nĐƠN VỊ CHI PHÍ\nTổng chậm · TD\n146\nPHÚT\nChuyến chậm · AF\n3\nCHUYẾN\nBiến động · L\n8\nMục tiêu · J\n514,13\nHồi phục\n1\nKỲ\n\nBa phương pháp đồng hạng.\n\nLịch chuyến & chi phí\nChuyến\tHành lang / loại\tETOT\tCTOT\tKỳ / slot\tDelay (phút)\tChi phí\tHành khách thường / quan trọng\nA01\tCOR1 / L\t20:00\t20:00\t1 / 1\t0\t0\t0 / 0\nB01\tCOR2 / L\t20:00\t20:00\t1 / 1\t0\t0\t0 / 0\nA02\tCOR1 / L\t20:01\t20:30\t1 / 2\t29\t100,53\t0 / 0\nA03\tCOR1 / L\t20:02\t21:00\t2 / 1\t58\t201,07\t0 / 0\nB02\tCOR2 / L\t20:01\t21:00\t2 / 1\t59\t204,53\t0 / 0\n\n5/5 chuyến\n\nE-MIT Beijing v0.1.3-GVHD · lõi equations-v1 / 0.1.2 bất biến\nHồ sơ nghiệm thu · Checklist kiểm tra",
+      "simulation_text": "Bài toán\nKỳ đang xét\nKỳ 1 · 20:00–21:00\nKỳ 2 · 21:00–22:00\nNăng lực bình thường\n\n7\nchuyến/kỳ\n\nNhu cầu mới\n\n5\nchuyến/kỳ\n\nNăng lực hiện tại\n\n3\nchuyến/kỳ\n\nThiếu hụt\n\n+2\nchuyến\n\nTồn cuối kỳ\n\n2\nchuyến\n\nChỉnh đầu vào\nTự tính lại\nLịch E-MIT\nPhương án\nE-MIT\nRate-based\nNeed-based*\n↓ JSON\nHành lang → phân khu\n20:00\nPHÂN KHU\n3\nlượt năng lực / kỳ\nCOR1\nQuota 2 lượt\nSlot 30′\nMIT ≥ 15′\nA01\n20:00\nK1\nA02\n20:30\nK1\nA03\n21:00\nK2 · dời kỳ\nCOR2\nQuota 1 lượt\nSlot 60′\nMIT ≥ 30′\nB01\n20:00\nK1\nB02\n21:00\nK2 · dời kỳ\n\nSang kỳ sau: A03, B02\n\n Chưa tới ETOT\n Chờ CTOT\n Sắp tới CTOT\n Đã tới CTOT\n\nMinh họa CTOT · không phải giờ vào phân khu.\n\n▶ Phát\n↺ Reset\n1×\n5×\n15×\n30×\nNhảy đến\nChọn mốc…\nĐầu suy giảm\nNăng lực hồi phục\nTồn cuối kỳ lớn nhất\nCTOT chuyến chọn\nChọn chuyến\nChuyến bay\nKỳ 1 · Suy giảm\nDanh sách\n5 chuyến\nCOR1\nA01\nĐã tới CTOT\n20:00 · K1\nA02\nChưa tới ETOT\n20:30 · K1\nA03\nChưa tới ETOT\n21:00 · K2\n→ kỳ sau\nCOR2\nB01\nĐã tới CTOT\n20:00 · K1\nB02\nChưa tới ETOT\n21:00 · K2\n→ kỳ sau\nChi tiết phân bổ\nDiễn biến theo kỳ\nNhu cầu mới\nNăng lực\nCTOT\nTồn đầu kỳ ┄\nTồn cuối kỳ ─\nNăng lực thường ┄\nCHUYẾN\nSuy giảm\nPhục hồi\n0\n2\n4\n6\n8\n5\n3\n3\nKỳ 1\n20:00\n0\n7\n2\nKỳ 2\n21:00\nK1 · 20:00\nK2 · 21:00\nSổ kỳ\nKết quả Toàn kịch bản\nĐối chứng ↗\nChi phí · Cost\n506,13\nĐƠN VỊ CHI PHÍ\nTổng chậm · TD\n146\nPHÚT\nChuyến chậm · AF\n3\nCHUYẾN\nBiến động · L\n8\nMục tiêu · J\n514,13\nHồi phục\n1\nKỲ\n\nBa phương pháp đồng hạng.\n\nLịch chuyến & chi phí\nChuyến\tHành lang / loại\tETOT\tCTOT\tKỳ / slot\tDelay (phút)\tChi phí\tHành khách thường / quan trọng\nA01\tCOR1 / L\t20:00\t20:00\t1 / 1\t0\t0\t0 / 0\nB01\tCOR2 / L\t20:00\t20:00\t1 / 1\t0\t0\t0 / 0\nA02\tCOR1 / L\t20:01\t20:30\t1 / 2\t29\t100,53\t0 / 0\nA03\tCOR1 / L\t20:02\t21:00\t2 / 1\t58\t201,07\t0 / 0\nB02\tCOR2 / L\t20:01\t21:00\t2 / 1\t59\t204,53\t0 / 0\n\n5/5 chuyến",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "document_width": 1920,
+      "collapsed_details": 43,
+      "top": "edge-1920x1080-s02-top.png",
+      "full": "edge-1920x1080-s02-full.png"
+    },
+    {
+      "body_visible_words": 558,
+      "simulation_visible_words": 417,
+      "body_characters": 2331,
+      "simulation_characters": 1715,
+      "body_text": "✈\nE-MIT\nBEIJING · GVHD\nKhám phá & học\nNghiên cứu & kiểm chứng\nBa chương ↗\nv0.1.3-GVHD  Python local\nMô phỏng điều tiết luồng bay\nKịch bản\n01 · Ít chuyến, không quá tải\n02 · Một kỳ, kiểm tra bằng tay\n03 · Hai kỳ suy giảm và hồi phục\n04 · Một kỳ năng lực bằng 0\n05 · Tập ứng viên rỗng theo Hình 6\n06 · Bốn hành lang tham chiếu Huang\n5\nCHUYẾN\n1\nKỲ SUY GIẢM\n60\nPHÚT / KỲ\nTính lại\nĐã kiểm chứng Dữ liệu kiểm thử\nNguồn & hồ sơ\n01 Mô phỏng\n02 Học ba pha\n03 Đối chứng & đánh đổi\n04 Đầu vào\n05 Kiểm chứng\n06 Đối chiếu Huang\nBài toán\nKỳ đang xét\nKỳ 1 · 20:00–21:00\nKỳ 2 · 21:00–22:00\nNăng lực bình thường\n\n7\nchuyến/kỳ\n\nNhu cầu mới\n\n5\nchuyến/kỳ\n\nNăng lực hiện tại\n\n3\nchuyến/kỳ\n\nThiếu hụt\n\n+2\nchuyến\n\nTồn cuối kỳ\n\n2\nchuyến\n\nChỉnh đầu vào\nTự tính lại\nLịch E-MIT\nPhương án\nE-MIT\nRate-based\nNeed-based*\n↓ JSON\nHành lang → phân khu\n20:00\nPHÂN KHU\n3\nlượt năng lực / kỳ\nCOR1\nQuota 2 lượt\nSlot 30′\nMIT ≥ 15′\nA01\n20:00\nK1\nA02\n20:30\nK1\nA03\n21:00\nK2 · dời kỳ\nCOR2\nQuota 1 lượt\nSlot 60′\nMIT ≥ 30′\nB01\n20:00\nK1\nB02\n21:00\nK2 · dời kỳ\n\nSang kỳ sau: A03, B02\n\n Chưa tới ETOT\n Chờ CTOT\n Sắp tới CTOT\n Đã tới CTOT\n\nMinh họa CTOT · không phải giờ vào phân khu.\n\n▶ Phát\n↺ Reset\n1×\n5×\n15×\n30×\nNhảy đến\nChọn mốc…\nĐầu suy giảm\nNăng lực hồi phục\nTồn cuối kỳ lớn nhất\nCTOT chuyến chọn\nChọn chuyến\nChuyến bay\nKỳ 1 · Suy giảm\nDanh sách\n5 chuyến\nCOR1\nA01\nĐã tới CTOT\n20:00 · K1\nA02\nChưa tới ETOT\n20:30 · K1\nA03\nChưa tới ETOT\n21:00 · K2\n→ kỳ sau\nCOR2\nB01\nĐã tới CTOT\n20:00 · K1\nB02\nChưa tới ETOT\n21:00 · K2\n→ kỳ sau\nChi tiết phân bổ\nDiễn biến theo kỳ\nNhu cầu mới\nNăng lực\nCTOT\nTồn đầu kỳ ┄\nTồn cuối kỳ ─\nNăng lực thường ┄\nCHUYẾN\nSuy giảm\nPhục hồi\n0\n2\n4\n6\n8\n5\n3\n3\nKỳ 1\n20:00\n0\n7\n2\nKỳ 2\n21:00\nK1 · 20:00\nK2 · 21:00\nSổ kỳ\nKết quả Toàn kịch bản\nĐối chứng ↗\nChi phí · Cost\n506,13\nĐƠN VỊ CHI PHÍ\nTổng chậm · TD\n146\nPHÚT\nChuyến chậm · AF\n3\nCHUYẾN\nBiến động · L\n8\nMục tiêu · J\n514,13\nHồi phục\n1\nKỲ\n\nBa phương pháp đồng hạng.\n\nLịch chuyến & chi phí\nChuyến\tHành lang / loại\tETOT\tCTOT\tKỳ / slot\tDelay (phút)\tChi phí\tHành khách thường / quan trọng\nA01\tCOR1 / L\t20:00\t20:00\t1 / 1\t0\t0\t0 / 0\nB01\tCOR2 / L\t20:00\t20:00\t1 / 1\t0\t0\t0 / 0\nA02\tCOR1 / L\t20:01\t20:30\t1 / 2\t29\t100,53\t0 / 0\nA03\tCOR1 / L\t20:02\t21:00\t2 / 1\t58\t201,07\t0 / 0\nB02\tCOR2 / L\t20:01\t21:00\t2 / 1\t59\t204,53\t0 / 0\n\n5/5 chuyến\n\nE-MIT Beijing v0.1.3-GVHD · lõi equations-v1 / 0.1.2 bất biến\nHồ sơ nghiệm thu · Checklist kiểm tra",
+      "simulation_text": "Bài toán\nKỳ đang xét\nKỳ 1 · 20:00–21:00\nKỳ 2 · 21:00–22:00\nNăng lực bình thường\n\n7\nchuyến/kỳ\n\nNhu cầu mới\n\n5\nchuyến/kỳ\n\nNăng lực hiện tại\n\n3\nchuyến/kỳ\n\nThiếu hụt\n\n+2\nchuyến\n\nTồn cuối kỳ\n\n2\nchuyến\n\nChỉnh đầu vào\nTự tính lại\nLịch E-MIT\nPhương án\nE-MIT\nRate-based\nNeed-based*\n↓ JSON\nHành lang → phân khu\n20:00\nPHÂN KHU\n3\nlượt năng lực / kỳ\nCOR1\nQuota 2 lượt\nSlot 30′\nMIT ≥ 15′\nA01\n20:00\nK1\nA02\n20:30\nK1\nA03\n21:00\nK2 · dời kỳ\nCOR2\nQuota 1 lượt\nSlot 60′\nMIT ≥ 30′\nB01\n20:00\nK1\nB02\n21:00\nK2 · dời kỳ\n\nSang kỳ sau: A03, B02\n\n Chưa tới ETOT\n Chờ CTOT\n Sắp tới CTOT\n Đã tới CTOT\n\nMinh họa CTOT · không phải giờ vào phân khu.\n\n▶ Phát\n↺ Reset\n1×\n5×\n15×\n30×\nNhảy đến\nChọn mốc…\nĐầu suy giảm\nNăng lực hồi phục\nTồn cuối kỳ lớn nhất\nCTOT chuyến chọn\nChọn chuyến\nChuyến bay\nKỳ 1 · Suy giảm\nDanh sách\n5 chuyến\nCOR1\nA01\nĐã tới CTOT\n20:00 · K1\nA02\nChưa tới ETOT\n20:30 · K1\nA03\nChưa tới ETOT\n21:00 · K2\n→ kỳ sau\nCOR2\nB01\nĐã tới CTOT\n20:00 · K1\nB02\nChưa tới ETOT\n21:00 · K2\n→ kỳ sau\nChi tiết phân bổ\nDiễn biến theo kỳ\nNhu cầu mới\nNăng lực\nCTOT\nTồn đầu kỳ ┄\nTồn cuối kỳ ─\nNăng lực thường ┄\nCHUYẾN\nSuy giảm\nPhục hồi\n0\n2\n4\n6\n8\n5\n3\n3\nKỳ 1\n20:00\n0\n7\n2\nKỳ 2\n21:00\nK1 · 20:00\nK2 · 21:00\nSổ kỳ\nKết quả Toàn kịch bản\nĐối chứng ↗\nChi phí · Cost\n506,13\nĐƠN VỊ CHI PHÍ\nTổng chậm · TD\n146\nPHÚT\nChuyến chậm · AF\n3\nCHUYẾN\nBiến động · L\n8\nMục tiêu · J\n514,13\nHồi phục\n1\nKỲ\n\nBa phương pháp đồng hạng.\n\nLịch chuyến & chi phí\nChuyến\tHành lang / loại\tETOT\tCTOT\tKỳ / slot\tDelay (phút)\tChi phí\tHành khách thường / quan trọng\nA01\tCOR1 / L\t20:00\t20:00\t1 / 1\t0\t0\t0 / 0\nB01\tCOR2 / L\t20:00\t20:00\t1 / 1\t0\t0\t0 / 0\nA02\tCOR1 / L\t20:01\t20:30\t1 / 2\t29\t100,53\t0 / 0\nA03\tCOR1 / L\t20:02\t21:00\t2 / 1\t58\t201,07\t0 / 0\nB02\tCOR2 / L\t20:01\t21:00\t2 / 1\t59\t204,53\t0 / 0\n\n5/5 chuyến",
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "document_width": 1366,
+      "collapsed_details": 43,
+      "top": "edge-1366x768-s02-top.png",
+      "full": "edge-1366x768-s02-full.png"
+    }
+  ],
+  "errors": [],
+  "external": [],
+  "browser_version": "155.0.4283.45",
+  "passed": true,
+  "finished_at": "2026-10-19T15:56:23.416Z"
+}

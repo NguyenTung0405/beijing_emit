@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="referrer" content="no-referrer">
+  <title>TSN · Phát lại kết quả nghiên cứu</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#replay">Đến bảng phát lại</a>
+  <div class="page-shell">
+    <header class="masthead">
+      <div class="brand-mark" aria-hidden="true">TSN<span>ARR</span></div>
+      <div class="masthead-copy"><p class="eyebrow">HỒ SƠ NGHIÊN CỨU · BẢN XEM CỤC BỘ</p><p>Kết quả đóng băng / 27.10.2026</p></div>
+      <span class="scope-pill">DRAFT · Thảo luận với GVHD</span>
+    </header>
+    <main>
+      <section class="hero" aria-labelledby="page-title">
+        <div><p class="eyebrow">SYNTHETIC TSN ARR RESEARCH MODEL</p><h1 id="page-title">Đọc kết quả.<br><span>Theo từng kỳ.</span></h1><p class="hero-description">Khám phá phân bổ quota, số chuyến được nhận và tồn đọng của năm nhóm trong hai kịch bản nghiên cứu TSN.</p></div>
+        <div class="hero-aside"><span class="status-dot" aria-hidden="true"></span><strong>Phát lại dữ liệu đã tính</strong><p>12 kỳ · 5 nhóm · 3 phương pháp</p><p>Chỉ đọc từ kết quả nguồn.<br>Không chạy lại bài toán.</p></div>
+      </section>
+      <aside class="warning-panel" aria-label="Giới hạn nghiên cứu">
+        <div><span class="warning-icon" aria-hidden="true">!</span><h2>EXPLORATORY_NOT_FINAL</h2><span class="warning-scope">DRAFT_SUPERVISOR_DISCUSSION_ONLY</span></div>
+        <ul id="warnings">
+          <li>Không phải hệ thống điều hành bay thực tế.</li>
+          <li>Không mô phỏng phân cách an toàn hoặc CTOT thực.</li>
+          <li>E-MIT restricted không được chứng minh tối ưu toàn cục.</li>
+        </ul>
+      </aside>
+      <div id="load-status" class="load-status" role="status" aria-live="polite">Đang kiểm tra SHA-256 và cấu trúc dữ liệu đóng băng…</div>
+      <noscript><p class="load-status error">Cần bật JavaScript để kiểm tra và xem dữ liệu. Không có dữ liệu chưa xác minh được hiển thị.</p></noscript>
+      <div id="dashboard" hidden>
+        <section id="replay" class="panel replay-controls" aria-labelledby="replay-title">
+          <div class="section-heading"><div><p class="eyebrow">01 / PHÁT LẠI</p><h2 id="replay-title">Chọn kết quả để đọc</h2></div><span class="read-only-tag">CHỈ ĐỌC</span></div>
+          <div class="control-grid">
+            <label for="scenario">Kịch bản<select id="scenario" disabled></select></label>
+            <label for="method">Phương pháp<select id="method" disabled></select></label>
+          </div>
+          <div class="period-control"><div class="period-label"><label for="period">Kỳ đang chọn</label><output id="period-output" for="period">0 / 11</output></div><input id="period" type="range" min="0" max="11" step="1" value="0" disabled aria-label="Kỳ phát lại, từ 0 đến 11"><div class="period-axis" aria-hidden="true"><span>0</span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>10</span><span>11</span></div><div class="period-actions"><button id="previous" type="button" disabled>← Kỳ trước</button><p id="period-announcement" aria-live="polite"></p><button id="next" type="button" disabled>Kỳ tiếp →</button></div></div>
+          <p class="control-note">Thanh trượt chỉ đổi kỳ quan sát. Nhu cầu, năng lực, trọng số và lịch nguồn được cố định.</p>
+        </section>
+        <div class="view-controls"><label for="group">Biểu đồ nhóm<select id="group"><option value="all">Tất cả 5 nhóm</option><option>G1</option><option>G2</option><option>G3</option><option>G4</option><option>G5</option></select></label><label for="compare-metric">Chỉ số biểu đồ so sánh<select id="compare-metric"><option value="TD_all_min">TD_all · phút</option><option value="Cost_all">Cost_all · đơn vị proxy</option><option value="L">L · quota²</option><option value="J">J · đơn vị hỗn hợp</option></select></label></div>
+        <div id="results"></div>
+        <section class="panel provenance" aria-labelledby="provenance-title"><p class="eyebrow">05 / TRUY VẾT</p><h2 id="provenance-title">Nguồn & tính toàn vẹn</h2><p>Dữ liệu chỉ được hiển thị sau khi khớp SHA-256 với manifest cục bộ. Kiểm tra này xác nhận tệp khớp bản đóng băng; không xác nhận tính đúng đắn khoa học của mô hình.</p><div id="provenance"></div></section>
+      </div>
+    </main>
+    <footer><p>TSN · Mô hình nghiên cứu tổng hợp</p><p>Bản nháp phục vụ trao đổi với giảng viên hướng dẫn.</p></footer>
+  </div>
+</body>
+</html>

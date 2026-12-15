@@ -1,0 +1,72 @@
+{
+  "recorded_at_utc": "2026-10-20T15:13:06.296428+00:00",
+  "unit_tests": {
+    "command": "python -m unittest discover -s beijing_emit/tests -q",
+    "tests": 116,
+    "seconds": 19.529,
+    "exit_code": 0,
+    "result": "OK",
+    "evidence": "Observed final console output in the implementation session."
+  },
+  "browser": {
+    "passed": true,
+    "checks": 15,
+    "version": "155.0.4283.62",
+    "screenshots": [
+      "main-huang-1920.png",
+      "capacity-cost-1920.png",
+      "duration-limits-1920.png",
+      "oracle-1920.png",
+      "huang-1366.png"
+    ],
+    "console_errors": [],
+    "page_errors": [],
+    "external_page_requests": [],
+    "report": "browser/browser-report.json"
+  },
+  "preservation": {
+    "passed": true,
+    "checks": 22,
+    "report": "preservation.json"
+  },
+  "suite": {
+    "cases": 16,
+    "status": "completed_with_limits",
+    "emit_schedules": 14,
+    "fully_verified": 13,
+    "resource_limited": 2
+  },
+  "benchmark": {
+    "status": "pass",
+    "matrices": 406800,
+    "examined": 406800,
+    "best": 930971.8790706026,
+    "gap_exact": "262481/1040",
+    "emit_globally_optimal": false
+  },
+  "source_sha256": {
+    "server.py": "56621938faae10022354d0c43972b2ac9acd068abd128c066eb2f06ba3e15d86",
+    "launch.py": "7091728e090ad48491c9ab92dd57328fb7655be3d30a5cd81714e5d2b9235c3b",
+    "huang_jobs.py": "a3f4597ea5172ced507e7cc3f5395eefb01564cbe192941e07eba827aede0277",
+    "huang_experiments.py": "5ff72942bd2578eb1796254dbb56963174c0bd64c13e93f4468e081db21b7514",
+    "huang_benchmark.py": "b6611eb8dcd766cff0232d692fbd9cc172aca5f239530431d230c96c717cf4b3",
+    "model.py": "9e82e4f473de3fcf721d4e1d6666e9c96dc0d9aac408dc80dc8812762778b6de",
+    "solver.py": "b6d810f914b9aa1943b4fc54a9cc463acb2d8ca08e30f4d271a29d4f70709b1e",
+    "verifier.py": "ee80db968a1f872cc558e6f7a613c6a94322a1ffaf8ba9a9029774880b1d305a",
+    "scenarios.py": "60917c7aedafdd324004656ae4edcdff5cdbaf4245cda2cc2437452c511812c0",
+    "web/app.js": "908351d7a56234baa582680101ef12529d735901b64eea98446f6482f9381388",
+    "web/index.html": "ba4a0048a3f9c16cc7267eaac9655a87dbada0d7a86e7ba38dbdea4f7de69269",
+    "web/styles.css": "732595babf825283d9f15cc36f6864a8f282428f292af6bdffec511da5e80757",
+    "web/huang.js": "09fb82ff80bf30a4c2fc2e6ecff960e2c8f6bc7f4db56ebc0fd90ba25b5569a9",
+    "tests/test_huang_api.py": "fd8901d7077230b9f44812623f0e78782174a43efb681976ba8be8529969a6fd",
+    "tests/test_huang_experiments.py": "b916d0bc741370ba5616e4d624b7f1a5a4cb5eb88c3ed8667c6e66ddcb272e0d",
+    "tests/test_huang_benchmark.py": "89e23ff86087710ae36f2641ffbce9f2234b1dcca2a0678b692973f932249f13",
+    "tests/test_huang_view.py": "cacfaad8403e08e30f954027de2147dba293428a5209161152c868db9ce1fa5a",
+    "tests/browser_huang.cjs": "bf6681d6b78682e69579e6c25a7c54e64b45254acc71fe230f59bfc79ede79f6"
+  },
+  "limitations": [
+    "Per-flight data remain synthetic; no quantitative reproduction of original Table 5.",
+    "Special-case DP and original ILP reproduction remain separate future work.",
+    "Headless Edge acceptance does not imply human approval of presentation experience."
+  ]
+}

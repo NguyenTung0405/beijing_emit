@@ -1,0 +1,536 @@
+{
+  "status": "ok",
+  "message-type": "work",
+  "message-version": "1.0.0",
+  "message": {
+    "indexed": {
+      "date-parts": [
+        [
+          2025,
+          10,
+          19
+        ]
+      ],
+      "date-time": "2025-10-19T16:06:15Z",
+      "timestamp": 1760889975844,
+      "version": "3.41.2"
+    },
+    "reference-count": 33,
+    "publisher": "Wiley",
+    "issue": "1",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2019,
+              12,
+              26
+            ]
+          ],
+          "date-time": "2019-12-26T00:00:00Z",
+          "timestamp": 1577318400000
+        },
+        "content-version": "vor",
+        "delay-in-days": 359,
+        "URL": "http://creativecommons.org/licenses/by/4.0/"
+      }
+    ],
+    "funder": [
+      {
+        "DOI": "10.13039/501100001809",
+        "name": "National Natural Science Foundation of China",
+        "doi-asserted-by": "publisher",
+        "award": [
+          "61903346"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "61903346"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "10.13039/501100001809",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      },
+      {
+        "DOI": "10.13039/501100004608",
+        "name": "Natural Science Foundation of Jiangsu Province",
+        "doi-asserted-by": "publisher",
+        "award": [
+          "BK20170157"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "BK20170157"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "10.13039/501100004608",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      }
+    ],
+    "content-domain": {
+      "domain": [
+        "onlinelibrary.wiley.com"
+      ],
+      "crossmark-restriction": true
+    },
+    "short-container-title": [
+      "Mathematical Problems in Engineering"
+    ],
+    "published-print": {
+      "date-parts": [
+        [
+          2019,
+          1
+        ]
+      ]
+    },
+    "abstract": "<jats:p>With the rapidly increasing air traffic demand, the demand‐capacity imbalance problem of sector is surfaced gradually. And, minute‐in‐trail/miles‐in‐trail (MIT) is an effective strategy to balance the traffic demands and capacity. In this work, we consider the MIT strategy generation problem for the situation that a sector with NC corridors is affected by convection weather for <jats:italic>T</jats:italic><jats:sub>imb</jats:sub> time periods. Given the sector capacity , <jats:italic>t</jats:italic> = 1, …, <jats:italic>T</jats:italic><jats:sub>imb</jats:sub>, under convection weather, we propose a three‐phase optimization framework to generate <jats:italic>E</jats:italic>‐<jats:italic>M</jats:italic><jats:italic>I</jats:italic><jats:italic>T</jats:italic> strategy to achieve the demand‐capacity balance. First, we take the sector capacity of <jats:italic>T</jats:italic><jats:sub>imb</jats:sub> time periods under convection weather as a whole, that is, , and then a dynamical programming‐based method is proposed to allocate  for NC corridors such that the capacity resources  of each corridor COR<jats:sub><jats:italic>i</jats:italic></jats:sub>, <jats:italic>i</jats:italic> = 1, …, NC, can be determined. Second, a 0‐1 combination algorithm is used to allocate the capacity resources  into <jats:italic>T</jats:italic><jats:sub>imb</jats:sub> time periods for each corridor COR<jats:sub><jats:italic>i</jats:italic></jats:sub> such that the candidate strategies set CS<jats:sup><jats:italic>i</jats:italic></jats:sup> of each corridor can be determined, where a strategy  is an array with <jats:italic>T</jats:italic><jats:sub>imb</jats:sub> numbers and each number represents the maximum allowed number of flights entering into sector from COR<jats:sub><jats:italic>i</jats:italic></jats:sub> in one time period. Finally, a modified shortest path algorithm based on the backtracking method is taken to select the optimal strategy from CS<jats:sup><jats:italic>i</jats:italic></jats:sup> for NC corridors such that the total delay cost and air traffic control load are minimized. Additionally, a dynamical programming‐based method is proposed to generate <jats:italic>E</jats:italic>‐<jats:italic>M</jats:italic><jats:italic>I</jats:italic><jats:italic>T</jats:italic> strategy for the special case that the sector capacities of different time periods under convection weather are the same, that is, , and the generated strategies of <jats:italic>T</jats:italic><jats:sub>imb</jats:sub> time periods for a corridor are also the same. Experimental results show that compared with the proposed three‐phase optimization method, rate‐based method and need‐based method will spend more 8.1% and 6.3% of delay cost, respectively. When considering the special case, the experimental results show that compared with the proposed dynamical programming‐based method, the rate‐based method and need‐based method will spend more 10.2% and 7.5% of delay cost, respectively.</jats:p>",
+    "DOI": "10.1155/2019/6059608",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2019,
+          12,
+          26
+        ]
+      ],
+      "date-time": "2019-12-26T23:31:00Z",
+      "timestamp": 1577403060000
+    },
+    "update-policy": "https://doi.org/10.1002/crossmark_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 5,
+    "title": [
+      "Generalized Method of Modeling Minute‐in‐Trail Strategy for Air Traffic Flow Management"
+    ],
+    "prefix": "10.1155",
+    "volume": "2019",
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0000-0003-4256-5643",
+        "authenticated-orcid": false,
+        "given": "Jinglei",
+        "family": "Huang",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Qiucheng",
+        "family": "Xu",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-2271-7534",
+        "authenticated-orcid": false,
+        "given": "Yongjie",
+        "family": "Yan",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Hui",
+        "family": "Ding",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Jing",
+        "family": "Tian",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      }
+    ],
+    "member": "311",
+    "published-online": {
+      "date-parts": [
+        [
+          2019,
+          12,
+          26
+        ]
+      ]
+    },
+    "reference": [
+      {
+        "key": "e_1_2_12_1_2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1080/00140137808931713"
+      },
+      {
+        "key": "e_1_2_12_2_2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/978-3-642-86726-2_17"
+      },
+      {
+        "key": "e_1_2_12_3_2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1287/trsc.1070.0214"
+      },
+      {
+        "key": "e_1_2_12_4_2",
+        "first-page": "8",
+        "article-title": "Operational concepts and key technologies of next generation air traffic mangement system",
+        "volume": "9",
+        "author": "Yan Y.",
+        "year": "2018",
+        "journal-title": "Command Information System and Technology"
+      },
+      {
+        "key": "e_1_2_12_5_2",
+        "doi-asserted-by": "crossref",
+        "unstructured": "MyersT.andKiersteadD. Network model to address capacity/demand imbalances in the national airspace system Proceedings of the AIAA Guidance Navigation and Control Conference and Exhibit August 2008 Honolulu HI USA https://doi.org/10.2514/6.2008-6518.",
+        "DOI": "10.2514/6.2008-6518"
+      },
+      {
+        "volume-title": "Total Delay Impact Study: A Comprehensive Assessment of the Costs and Impacts of Flight Delay in the United States",
+        "year": "2010",
+        "author": "Ball M.",
+        "key": "e_1_2_12_6_2"
+      },
+      {
+        "key": "e_1_2_12_7_2",
+        "unstructured": "BertsimasD.andOdoniA. A critical survey of optimization models for tactical and strategic aspects of air traffic flow management 1997 NASA Washington DC USA Technical report."
+      },
+      {
+        "volume-title": "Traffic Flow Management in the National Airspace System",
+        "year": "2009",
+        "key": "e_1_2_12_8_2"
+      },
+      {
+        "key": "e_1_2_12_9_2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.tre.2016.12.001"
+      },
+      {
+        "key": "e_1_2_12_10_2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1287/trsc.1090.0289"
+      },
+      {
+        "key": "e_1_2_12_11_2",
+        "doi-asserted-by": "crossref",
+        "unstructured": "WangY. Analysis and prediction of weather impacted ground stop operations Proceedings of the 2014 IEEE/AIAA 33rd Digital Avionics Systems Conference (DASC) October 2014 Colorado Springs CO USA IEEE https://doi.org/10.1109/DASC.2014.6979510 2-s2.0-84919796587.",
+        "DOI": "10.1109/DASC.2014.6979510"
+      },
+      {
+        "key": "e_1_2_12_12_2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.2514/atcq.14.3.203"
+      },
+      {
+        "key": "e_1_2_12_13_2",
+        "doi-asserted-by": "crossref",
+        "unstructured": "WangP. T. WankeC. R. andWielandF. P. Modeling time and space metering of flights in the national airspace system Proceedings of the 36th Conference on Winter Simulation December 2004 Washington DC USA 1299–1304 https://doi.org/10.1109/WSC.2004.1371463.",
+        "DOI": "10.1109/WSC.2004.1371463"
+      },
+      {
+        "key": "e_1_2_12_14_2",
+        "doi-asserted-by": "crossref",
+        "unstructured": "RodionovaO. ArnesonH. SridharB. andEvansA. Efficient trajectory options allocation for the collaborative trajectory options program Proceedings of the 2017 IEEE/AIAA 36th Digital Avionics Systems Conference (DASC) September 2017 St. Petersburg FL USA IEEE 1–10 https://doi.org/10.1109/DASC.2017.8101997 2-s2.0-85040988681.",
+        "DOI": "10.1109/DASC.2017.8101997"
+      },
+      {
+        "key": "e_1_2_12_15_2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.tre.2017.12.002"
+      },
+      {
+        "key": "e_1_2_12_16_2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.trc.2017.05.012"
+      },
+      {
+        "key": "e_1_2_12_17_2",
+        "doi-asserted-by": "crossref",
+        "unstructured": "KopardekarP. GreenS. RohertyT. andAstonJ. Miles-in-trail operations: a perspective Proceedings of the AIAA 3rd Annual Aviation Technology Integration and Operations (ATIO) Conference November 2003 Denver CO USA https://doi.org/10.2514/6.2003-6700.",
+        "DOI": "10.2514/6.2003-6700"
+      },
+      {
+        "key": "e_1_2_12_18_2",
+        "doi-asserted-by": "crossref",
+        "unstructured": "OstwaldP. TopiwalaT. andDeArmonJ. The miles-in-trail impact assessment capability Proceedings of the 6th AIAA Aviation Technology Integration and Operations Conference (ATIO) September 2006 Wichita KS USA 77–80 https://doi.org/10.2514/6.2006-7780.",
+        "DOI": "10.2514/6.2006-7780"
+      },
+      {
+        "key": "e_1_2_12_19_2",
+        "doi-asserted-by": "crossref",
+        "unstructured": "ShethK. Gutierrez-NolascoS. andPetersenJ. Analysis and modeling of miles-in-trail restrictions in the national airspace system Proceedings of the 2013 Aviation Technology Integration and Operations Conference August 2013 Los Angeles CA USA 42–47 https://doi.org/10.2514/6.2013-4247.",
+        "DOI": "10.2514/6.2013-4247"
+      },
+      {
+        "key": "e_1_2_12_20_2",
+        "doi-asserted-by": "crossref",
+        "unstructured": "ShethK.andGutierrez-NolascoS. Development of miles-in-trail passback restrictions for air traffic management Proceedings of the 2014 IEEE/AIAA 33rd Digital Avionics Systems Conference (DASC) December 2014 Colorado Springs CO USA IEEE https://doi.org/10.1109/DASC.2014.6979414 2-s2.0-84919789265.",
+        "DOI": "10.1109/DASC.2014.6979414"
+      },
+      {
+        "key": "e_1_2_12_21_2",
+        "article-title": "Research of miles-in-trail strategy in sector boundary based on genetic algorithm",
+        "volume": "6",
+        "author": "Sun H.",
+        "year": "2010",
+        "journal-title": "Journal of Transportation Systems Engineering and Information Technology"
+      },
+      {
+        "key": "e_1_2_12_22_2",
+        "doi-asserted-by": "crossref",
+        "unstructured": "YuanhuaG.andZhangW. Modeling to area air traffic flow control Proceedings of the International Conference on Transportation Engineering July 2009 Chengdu China 2602–2607 https://doi.org/10.1061/41039(345)429 2-s2.0-72949097618.",
+        "DOI": "10.1061/41039(345)429"
+      },
+      {
+        "key": "e_1_2_12_23_2",
+        "unstructured": "BloemM. HattawayD. andBambosN. Evaluation of algorithms for a miles-in-trail decision support tool Proceedings of the International Conference on Research in Air Transportation May 2012 Berkeley CA USA."
+      },
+      {
+        "key": "e_1_2_12_24_2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.4271/2013-01-2301"
+      },
+      {
+        "key": "e_1_2_12_25_2",
+        "first-page": "9",
+        "article-title": "Terminal area capacity assessment based on taam",
+        "volume": "24",
+        "author": "Wen Y. Y.",
+        "year": "2013",
+        "journal-title": "Journal of Civil Aviation Flight University of China"
+      },
+      {
+        "key": "e_1_2_12_26_2",
+        "doi-asserted-by": "crossref",
+        "unstructured": "SunF. HanS. QianG. andShenZ. A novel multi-objective optimization model for minute-in-trail strategy based on sector workload restriction Proceedings of the 2015 3rd International Conference on Artificial Intelligence Modelling and Simulation (AIMS) December 2015 Kota Kinabalu Malaysia IEEE 65–70 https://doi.org/10.1109/AIMS.2015.21 2-s2.0-84997113360.",
+        "DOI": "10.1109/AIMS.2015.21"
+      },
+      {
+        "key": "e_1_2_12_27_2",
+        "doi-asserted-by": "crossref",
+        "unstructured": "GuptaG. MalikW. andJungY. A mixed integer linear program for airport departure scheduling Proceedings of the 9th AIAA Aviation Technology Integration and Operations Conference (ATIO) and Aircraft Noise and Emissions Reduction Symposium (ANERS) September 2009 Hilton Head SC USA https://doi.org/10.2514/6.2009-6933.",
+        "DOI": "10.2514/6.2009-6933"
+      },
+      {
+        "key": "e_1_2_12_28_2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1287/inte.31.1.57.9689"
+      },
+      {
+        "key": "e_1_2_12_29_2",
+        "first-page": "115",
+        "article-title": "Cost analysis of flight delays and simulation in ground-holding model",
+        "volume": "38",
+        "author": "Xu X.",
+        "year": "2006",
+        "journal-title": "Journal of Nanjing University of Aeronautics & Astronautics"
+      },
+      {
+        "key": "e_1_2_12_30_2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.vlsi.2017.10.011"
+      },
+      {
+        "key": "e_1_2_12_31_2",
+        "unstructured": "I. Gurobi Optimization Gurobi optimizer reference manual 2015 http://www.gurobi.com."
+      },
+      {
+        "key": "e_1_2_12_32_2",
+        "doi-asserted-by": "crossref",
+        "unstructured": "HuangJ. XuQ. TianJ. andYanY. A dynamical programming-based method to generate control strategy for air traffic flow Proceedings of the 31th Chinese Control and Decision Conference June 2019 Nanchang China 1–6 https://doi.org/10.1109/CCDC.2019.8832720 2-s2.0-85073117226.",
+        "DOI": "10.1109/CCDC.2019.8832720"
+      },
+      {
+        "key": "e_1_2_12_33_2",
+        "doi-asserted-by": "crossref",
+        "unstructured": "HuangJ. XuQ. TianJ. andYanY. A two-phase optimization method of generating control strategy for air traffic flow Proceedings of the 38th Chinese Control Conference (CCC2019) July 2019 Guangzhou China 1–5 https://doi.org/10.23919/ChiCC.2019.8866406.",
+        "DOI": "10.23919/ChiCC.2019.8866406"
+      }
+    ],
+    "container-title": [
+      "Mathematical Problems in Engineering"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+      {
+        "URL": "http://downloads.hindawi.com/journals/mpe/2019/6059608.pdf",
+        "content-type": "application/pdf",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "http://downloads.hindawi.com/journals/mpe/2019/6059608.xml",
+        "content-type": "application/xml",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://onlinelibrary.wiley.com/doi/pdf/10.1155/2019/6059608",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2024,
+          8,
+          9
+        ]
+      ],
+      "date-time": "2024-08-09T20:23:19Z",
+      "timestamp": 1723234999000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://onlinelibrary.wiley.com/doi/10.1155/2019/6059608"
+      }
+    },
+    "subtitle": [],
+    "editor": [
+      {
+        "given": "Mahmoud",
+        "family": "Mesbah",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "editor",
+            "vocabulary": "crossref"
+          }
+        ]
+      }
+    ],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2019,
+          1
+        ]
+      ]
+    },
+    "references-count": 33,
+    "journal-issue": {
+      "issue": "1",
+      "published-print": {
+        "date-parts": [
+          [
+            2019,
+            1
+          ]
+        ]
+      }
+    },
+    "alternative-id": [
+      "10.1155/2019/6059608"
+    ],
+    "URL": "https://doi.org/10.1155/2019/6059608",
+    "archive": [
+      "Portico"
+    ],
+    "relation": {},
+    "ISSN": [
+      "1024-123X",
+      "1563-5147"
+    ],
+    "issn-type": [
+      {
+        "type": "print",
+        "value": "1024-123X"
+      },
+      {
+        "type": "electronic",
+        "value": "1563-5147"
+      }
+    ],
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2019,
+          1
+        ]
+      ]
+    },
+    "assertion": [
+      {
+        "value": "2019-08-11",
+        "order": 0,
+        "name": "received",
+        "label": "Received",
+        "group": {
+          "name": "publication_history",
+          "label": "Publication History"
+        }
+      },
+      {
+        "value": "2019-12-10",
+        "order": 2,
+        "name": "accepted",
+        "label": "Accepted",
+        "group": {
+          "name": "publication_history",
+          "label": "Publication History"
+        }
+      },
+      {
+        "value": "2019-12-26",
+        "order": 3,
+        "name": "published",
+        "label": "Published",
+        "group": {
+          "name": "publication_history",
+          "label": "Publication History"
+        }
+      }
+    ],
+    "article-number": "6059608"
+  }
+}

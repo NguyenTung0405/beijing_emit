@@ -1,0 +1,435 @@
+{
+  "base": "http://127.0.0.1:8893",
+  "started_at": "2026-10-21T13:41:01.659Z",
+  "checks": [
+    {
+      "name": "S02 unchanged and default comparison explicitly uses synthetic S06",
+      "passed": true
+    },
+    {
+      "name": "Real solver and fixed published-quota evaluation remain separate; original-source gate stays blocked",
+      "passed": true,
+      "gates": {
+        "input": {
+          "status": "pass",
+          "detail": "Qua validator mô hình đã chốt; không điền, sinh hoặc chuẩn hóa dữ liệu."
+        },
+        "table4": {
+          "status": "pass",
+          "detail": "Khớp cấu hình và từng ô Bảng 4; chưa chứng minh dữ liệu từng chuyến tương đương.",
+          "checks": {
+            "corridor_order": true,
+            "normal": true,
+            "normal_capacity": true,
+            "capacities": true,
+            "tau": true,
+            "start_hour": true,
+            "data_periods": true,
+            "flight_count": true
+          },
+          "actual_counts": [
+            [
+              16,
+              14,
+              20,
+              6
+            ],
+            [
+              17,
+              13,
+              16,
+              6
+            ],
+            [
+              10,
+              5,
+              7,
+              2
+            ],
+            [
+              9,
+              3,
+              5,
+              2
+            ],
+            [
+              5,
+              4,
+              6,
+              2
+            ],
+            [
+              5,
+              4,
+              6,
+              1
+            ]
+          ],
+          "expected_counts": [
+            [
+              16,
+              14,
+              20,
+              6
+            ],
+            [
+              17,
+              13,
+              16,
+              6
+            ],
+            [
+              10,
+              5,
+              7,
+              2
+            ],
+            [
+              9,
+              3,
+              5,
+              2
+            ],
+            [
+              5,
+              4,
+              6,
+              2
+            ],
+            [
+              5,
+              4,
+              6,
+              1
+            ]
+          ],
+          "mismatches": [],
+          "corridor_mapping": "COR1, COR2, COR3, COR4 đúng thứ tự; không suy đoán hoặc tự ánh xạ tên khác"
+        },
+        "source": {
+          "status": "blocked",
+          "detail": "Phát hiện đúng các bản ghi chuyến tổng hợp S06, dù tên hoặc khai báo nguồn đã đổi.",
+          "detected_synthetic": true,
+          "declared_kind": "synthetic",
+          "trusted_registry_matches": 0
+        },
+        "conventions": {
+          "status": "unknown",
+          "detail": "Chưa xác nhận tương đương quy ước tác giả.",
+          "items": [
+            {
+              "id": "fctl",
+              "label": "Tập chuyến Fctl và chân trời tính chi phí",
+              "current": "Mọi chuyến nhập; đuôi nhu cầu 0"
+            },
+            {
+              "id": "weights",
+              "label": "Trọng số alpha/beta",
+              "current": "Dùng đúng giá trị khai báo trong scenario"
+            },
+            {
+              "id": "load",
+              "label": "L và bước hồi phục",
+              "current": "Có chuyển từ quota cuối về năng lực bình thường"
+            },
+            {
+              "id": "quota",
+              "label": "Miền quota",
+              "current": "Số nguyên 0 <= K_w < K_n"
+            },
+            {
+              "id": "baffles",
+              "label": "Baffles, bound và khởi tạo DP",
+              "current": "Giữ thuật toán đã chốt; không mở miền"
+            },
+            {
+              "id": "tie_break",
+              "label": "Đồng hạng và thứ tự chuyến",
+              "current": "ETOT rồi ID; tie solver giữ quy tắc hiện hữu"
+            },
+            {
+              "id": "baselines",
+              "label": "Đối chứng và làm tròn",
+              "current": "Need-based* bổ sung; ILP nguyên bản chưa chạy"
+            }
+          ]
+        },
+        "internal": {
+          "status": "pass",
+          "detail": "Lịch và lựa chọn được kiểm chứng trong tập ứng viên ba pha; không phải chứng nhận tái lập tác giả.",
+          "solver_status": "ok",
+          "verification_status": "pass",
+          "checks": [
+            {
+              "key": "Bảo toàn danh tính chuyến",
+              "status": "pass",
+              "detail": "Mỗi chuyến nhập được cấp đúng một CTOT; không mất/trùng chuyến."
+            },
+            {
+              "key": "Số học hữu tỷ / binary64 / lịch từng chuyến",
+              "status": "pass",
+              "detail": "1849 giá trị được đối chiếu; 0 sai khác. Không dùng dung sai tương đối theo độ lớn Cost/CTOT.",
+              "mismatches": [],
+              "mismatch_count": 0
+            },
+            {
+              "key": "Quota (7)",
+              "status": "pass",
+              "detail": "Σ quota từng kỳ = C_w; 0 ≤ K_w < K_n."
+            },
+            {
+              "key": "CTOT / RBS / slot (8)",
+              "status": "pass",
+              "detail": "Oracle tự dựng lịch slot và chọn slot đầu tiên chưa dùng ≥ ETOT; không làm tròn thời gian."
+            },
+            {
+              "key": "Delay / đơn vị / chi phí (9–11)",
+              "status": "pass",
+              "detail": "Chi phí = (CTOT−ETOT)/60 × (hệ số H/M/L + 50 khách thường + 100 khách quan trọng)."
+            },
+            {
+              "key": "Chỉ tiêu (6), (12), (15)",
+              "status": "pass",
+              "detail": "Tính độc lập Cost, TD, AF, AD, L có bước hồi phục và objective. AD=0 khi AF=0."
+            },
+            {
+              "key": "MIT (5) / Table 2",
+              "status": "pass",
+              "detail": "Ceiling chỉ áp dụng τ/(2K); trailing là hàng, leading là cột; MIT trong kỳ và wake cả qua biên."
+            },
+            {
+              "key": "Năng lực / phục vụ",
+              "status": "pass",
+              "detail": "Lượt CTOT trong kỳ không vượt quota hành lang và năng lực sector."
+            },
+            {
+              "key": "Sổ kỳ / tồn đọng / MIT hiển thị",
+              "status": "pass",
+              "detail": "Oracle tính từ từng ETOT/CTOT; backlog cuối kỳ là chuyến ETOT trước biên và CTOT chưa trước biên."
+            },
+            {
+              "key": "Hồi phục (1–4) và lịch",
+              "status": "pass",
+              "detail": "Kiểm tra riêng r nhỏ nhất theo tổng số đếm và kỳ đầu sạch backlog theo lịch slot."
+            },
+            {
+              "key": "DP: chi phí và lựa chọn độc lập",
+              "status": "pass",
+              "detail": "Liệt kê 4378 phân bổ scalar; min=918943.162724. Đây là mục tiêu surrogate §4.1."
+            },
+            {
+              "key": "0–1: tập ứng viên độc lập",
+              "status": "pass",
+              "detail": "Tạo quota trực tiếp bằng số nguyên có tổng A_w; kỳ giữa ≥1; so toàn bộ tập, không gọi Algorithm 2."
+            },
+            {
+              "key": "Đường chọn / A_w / trace",
+              "status": "pass",
+              "detail": "Quota đầu ra thuộc đúng tập node và A_w đã chọn; đường backtracking có cùng quota và chỉ số node."
+            },
+            {
+              "key": "Pha 3: tối ưu tập ứng viên độc lập",
+              "status": "pass",
+              "detail": "Liệt kê 4719 đường, 289 khả thi; objective nhỏ nhất 931224.264648."
+            },
+            {
+              "key": "Số học trace DP / node / đường",
+              "status": "pass",
+              "detail": "444 giá trị được đối chiếu; 0 sai khác. Không dùng dung sai tương đối theo độ lớn Cost/CTOT.",
+              "mismatches": [],
+              "mismatch_count": 0
+            }
+          ]
+        }
+      },
+      "numeric": {
+        "status": "compared",
+        "rows": [
+          {
+            "key": "cost",
+            "label": "Chi phí chậm",
+            "published": 1069118,
+            "computed": 930942.2646475257,
+            "computed_exact": "2178404899275210092297059/2340000000000000000",
+            "computed_reported": "930942",
+            "computed_delta_exact": "-323331220724789907702941/2340000000000000000",
+            "match_at_reported_precision": false,
+            "replay": 948941.8143658629,
+            "replay_exact": "626301597481469513211991/660000000000000000",
+            "replay_reported": "948942",
+            "replay_delta_exact": "-79316282518530486788009/660000000000000000",
+            "replay_match_at_reported_precision": false
+          },
+          {
+            "key": "td",
+            "label": "Tổng chậm TD",
+            "published": 4852,
+            "computed": 7339.25,
+            "computed_exact": "7339249999999999987/1000000000000000",
+            "computed_reported": "7339",
+            "computed_delta_exact": "2487249999999999987/1000000000000000",
+            "match_at_reported_precision": false,
+            "replay": 7477.5,
+            "replay_exact": "7477499999999999987/1000000000000000",
+            "replay_reported": "7477",
+            "replay_delta_exact": "2625499999999999987/1000000000000000",
+            "replay_match_at_reported_precision": false
+          },
+          {
+            "key": "af",
+            "label": "Chuyến bị chậm AF",
+            "published": 118,
+            "computed": 164,
+            "computed_exact": "164",
+            "computed_reported": "164",
+            "computed_delta_exact": "46",
+            "match_at_reported_precision": false,
+            "replay": 162,
+            "replay_exact": "162",
+            "replay_reported": "162",
+            "replay_delta_exact": "44",
+            "replay_match_at_reported_precision": false
+          },
+          {
+            "key": "ad",
+            "label": "Chậm trung bình AD",
+            "published": 41.1,
+            "computed": 44.7515243902439,
+            "computed_exact": "7339249999999999987/164000000000000000",
+            "computed_reported": "44.8",
+            "computed_delta_exact": "598849999999999987/164000000000000000",
+            "match_at_reported_precision": false,
+            "replay": 46.157407407407405,
+            "replay_exact": "7477499999999999987/162000000000000000",
+            "replay_reported": "46.2",
+            "replay_delta_exact": "819299999999999987/162000000000000000",
+            "replay_match_at_reported_precision": false
+          }
+        ],
+        "quotas_published": [
+          [
+            8,
+            5
+          ],
+          [
+            4,
+            9
+          ],
+          [
+            9,
+            11
+          ],
+          [
+            3,
+            3
+          ]
+        ],
+        "quotas_computed": [
+          [
+            8,
+            10
+          ],
+          [
+            1,
+            9
+          ],
+          [
+            13,
+            5
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "quotas_match": false,
+        "all_metrics_match_at_reported_precision": false,
+        "rule_note": "So ở độ chính xác Bảng 5: Cost/TD 0 chữ số thập phân, AD 1, AF nguyên chính xác. Phép hiển thị dùng half-up hữu tỷ; tác giả chưa xác nhận quy tắc làm tròn. Không dùng ngưỡng phần trăm; khớp hiển thị không xác nhận dữ liệu gốc hoặc quy ước tương đương.",
+        "ties_note": "Quota khác chưa được coi là đồng hạng. Cần bằng chứng cùng dữ liệu, quy ước và mục tiêu; không tự đổi quota hoặc nhận đồng hạng chỉ vì Cost/TD/AF/AD khớp."
+      }
+    },
+    {
+      "name": "Report and both templates export exact data; author intake invents no flights or weights",
+      "passed": true
+    },
+    {
+      "name": "Replay opens actual solver bundle rather than replacing it with paper quotas",
+      "passed": true
+    },
+    {
+      "name": "BOM CRLF file SHA preserved; forged author flags and uploaded metrics cannot confer reproduction",
+      "passed": true
+    },
+    {
+      "name": "Table4 cell mismatch is reported without silently repairing or solving altered data",
+      "passed": true
+    },
+    {
+      "name": "Missing passenger input is rejected; no default values are invented",
+      "passed": true
+    },
+    {
+      "name": "Changing input while real request is in flight prevents obsolete result publication",
+      "passed": true
+    },
+    {
+      "name": "Comparison layout fits1920 1366 and800px",
+      "passed": true
+    },
+    {
+      "name": "Real resource-limited phase3 is described as unfinished rather than infeasible",
+      "passed": true
+    },
+    {
+      "name": "No JavaScript console or external page network errors",
+      "passed": true
+    }
+  ],
+  "requests": [
+    {
+      "status": 200,
+      "request_file": "comparison-01-request.json",
+      "report_file": "comparison-01-report.json"
+    },
+    {
+      "status": 200,
+      "request_file": "comparison-02-request.json",
+      "report_file": "comparison-02-report.json"
+    },
+    {
+      "status": 200,
+      "request_file": "comparison-03-request.json",
+      "report_file": "comparison-03-report.json"
+    },
+    {
+      "status": 200,
+      "request_file": "comparison-04-request.json",
+      "report_file": "comparison-04-report.json"
+    },
+    {
+      "status": 200,
+      "request_file": "comparison-05-request.json",
+      "report_file": "comparison-05-report.json"
+    },
+    {
+      "status": 200,
+      "request_file": "comparison-06-request.json",
+      "report_file": "comparison-06-report.json"
+    }
+  ],
+  "page_errors": [],
+  "console_errors": [],
+  "external": [],
+  "screenshots": [
+    "table5-current-comparison.png",
+    "replication-1366.png",
+    "phase3-resource-limit-corrected.png"
+  ],
+  "limitations": [
+    "Installed Edge headless; no human presentation acceptance is implied.",
+    "Source authenticity is not established by filenames, metadata, hashes or matching output numbers."
+  ],
+  "browser_version": "155.0.4283.62",
+  "passed": true,
+  "finished_at": "2026-10-21T13:41:20.442Z"
+}

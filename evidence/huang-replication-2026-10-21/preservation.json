@@ -1,0 +1,93 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "name": "story_route_keys",
+      "pass": true
+    },
+    {
+      "name": "story_static_branch",
+      "pass": true
+    },
+    {
+      "name": "header_story_link",
+      "pass": true
+    },
+    {
+      "name": "readme_step3",
+      "pass": true
+    },
+    {
+      "name": "changelog_story",
+      "pass": true
+    },
+    {
+      "name": "web\\story.html",
+      "pass": true
+    },
+    {
+      "name": "web\\story\\charts.js",
+      "pass": true
+    },
+    {
+      "name": "web\\story\\copy.js",
+      "pass": true
+    },
+    {
+      "name": "web\\story\\main.js",
+      "pass": true
+    },
+    {
+      "name": "web\\story\\story.css",
+      "pass": true
+    },
+    {
+      "name": "launch_assets",
+      "pass": true
+    },
+    {
+      "name": "launch_story_opens",
+      "pass": true
+    },
+    {
+      "name": "verifier.py frozen",
+      "pass": true
+    },
+    {
+      "name": "solver.py frozen",
+      "pass": true
+    },
+    {
+      "name": "model.py frozen",
+      "pass": true
+    },
+    {
+      "name": "scenarios.py frozen",
+      "pass": true
+    },
+    {
+      "name": "balanced full result unchanged",
+      "pass": true
+    },
+    {
+      "name": "hand full result unchanged",
+      "pass": true
+    },
+    {
+      "name": "recovery full result unchanged",
+      "pass": true
+    },
+    {
+      "name": "zero full result unchanged",
+      "pass": true
+    },
+    {
+      "name": "baffle-empty full result unchanged",
+      "pass": true
+    },
+    {
+      "name": "huang full result unchanged",
+      "pass": true
+    }
+  ]
+}

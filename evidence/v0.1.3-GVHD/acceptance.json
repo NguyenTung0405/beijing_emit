@@ -1,0 +1,59 @@
+{
+  "app_version": "0.1.3-GVHD",
+  "baseline_version": "v0.1.2-ui",
+  "scientific_core_sha256_unchanged": true,
+  "tests": {
+    "run": 55,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "six_full_results_equal_baseline": true,
+  "method_period_states": 53,
+  "automated_status": "pass",
+  "visual_acceptance": "pending_user_edge_checklist",
+  "browser_automation_used": false,
+  "manual_required": [
+    "Edge1920x1080",
+    "Edge1366x768",
+    "radar motion and click targets",
+    "chart/legend and tooltips",
+    "keyboard focus",
+    "offline real browser",
+    "console and import/export downloads"
+  ],
+  "release_status": "packaged_for_manual_acceptance; not fully accepted",
+  "computed_at_unix": 1792409744.3908765,
+  "version": "v0.1.3-GVHD",
+  "baseline_tag_unchanged": "0386eb140c0bf8ccfd9697a4349a7ab160f7e069",
+  "baseline_zip_sha256_unchanged": "11422ad5fcab8b2258ae95ca8ccc0e30000a349f5b3987c5bf82307aa5b38448",
+  "core_sha256": {
+    "model.py": "9e82e4f473de3fcf721d4e1d6666e9c96dc0d9aac408dc80dc8812762778b6de",
+    "solver.py": "b6d810f914b9aa1943b4fc54a9cc463acb2d8ca08e30f4d271a29d4f70709b1e",
+    "verifier.py": "ee80db968a1f872cc558e6f7a613c6a94322a1ffaf8ba9a9029774880b1d305a",
+    "scenarios.py": "60917c7aedafdd324004656ae4edcdff5cdbaf4245cda2cc2437452c511812c0"
+  },
+  "source_manifest_sha256": "9443f9f4abfd54b1013a09214165dfb6872186a5edbd282538487eb77609dada",
+  "source_manifest_files": 63,
+  "runtime_requirements": "Python3.10+ standard library; Node only for tests",
+  "P0": "implemented and automated checks passed; visual acceptance pending",
+  "P1_implemented": [
+    "manual-quota backend sandbox",
+    "fixed-quota load post-evaluation and small oracle"
+  ],
+  "not_implemented": [
+    "synthetic generator beyond fixture",
+    "multi-point sensitivity",
+    "large ILP",
+    "reoptimization with different L",
+    "quiz/theme switch"
+  ],
+  "manual_checklist": "docs/CHECKLIST_EDGE_V013.md",
+  "browser_acceptance_claimed": false,
+  "new_browser_screenshots": 0,
+  "workspace_shortcuts_sha256": {
+    "MO_WEB.cmd": "3473253357e4e19491b47881d44eb16532f30f1a4071e376e79ce8946797ada6",
+    "CONG_CU/mo_web.py": "37330ab1507c5c39a59bc7a645e7b32d60a2ae633b16034ea709eef55e798a46",
+    "BAT_DAU_O_DAY.txt": "27f2f606dd1793cbd38748f8dead0c376e3da4690bc9d63a023cd1670f28adaa"
+  }
+}

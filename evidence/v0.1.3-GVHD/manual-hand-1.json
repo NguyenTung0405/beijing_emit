@@ -1,0 +1,248 @@
+{
+  "result": {
+    "name": "Quota thủ công",
+    "quotas": [
+      [
+        2
+      ],
+      [
+        1
+      ]
+    ],
+    "flights": [
+      {
+        "id": "A01",
+        "corridor": "COR1",
+        "etot": 0,
+        "type": "L",
+        "ordinary": 0,
+        "important": 0,
+        "ctot": 0.0,
+        "delay": 0.0,
+        "cost": 0.0,
+        "period": 0,
+        "slot_index": 0,
+        "quota": 2,
+        "slot_span": 30.0,
+        "ctot_exact": "0",
+        "delay_exact": "0",
+        "cost_exact": "0"
+      },
+      {
+        "id": "B01",
+        "corridor": "COR2",
+        "etot": 0,
+        "type": "L",
+        "ordinary": 0,
+        "important": 0,
+        "ctot": 0.0,
+        "delay": 0.0,
+        "cost": 0.0,
+        "period": 0,
+        "slot_index": 0,
+        "quota": 1,
+        "slot_span": 60.0,
+        "ctot_exact": "0",
+        "delay_exact": "0",
+        "cost_exact": "0"
+      },
+      {
+        "id": "A02",
+        "corridor": "COR1",
+        "etot": 1,
+        "type": "L",
+        "ordinary": 0,
+        "important": 0,
+        "ctot": 30.0,
+        "delay": 29.0,
+        "cost": 100.53333333333333,
+        "period": 0,
+        "slot_index": 1,
+        "quota": 2,
+        "slot_span": 30.0,
+        "ctot_exact": "30",
+        "delay_exact": "29",
+        "cost_exact": "1508/15"
+      },
+      {
+        "id": "A03",
+        "corridor": "COR1",
+        "etot": 2,
+        "type": "L",
+        "ordinary": 0,
+        "important": 0,
+        "ctot": 60.0,
+        "delay": 58.0,
+        "cost": 201.06666666666666,
+        "period": 1,
+        "slot_index": 0,
+        "quota": 4,
+        "slot_span": 15.0,
+        "ctot_exact": "60",
+        "delay_exact": "58",
+        "cost_exact": "3016/15"
+      },
+      {
+        "id": "B02",
+        "corridor": "COR2",
+        "etot": 1,
+        "type": "L",
+        "ordinary": 0,
+        "important": 0,
+        "ctot": 60.0,
+        "delay": 59.0,
+        "cost": 204.53333333333333,
+        "period": 1,
+        "slot_index": 0,
+        "quota": 3,
+        "slot_span": 20.0,
+        "ctot_exact": "60",
+        "delay_exact": "59",
+        "cost_exact": "3068/15"
+      }
+    ],
+    "periods": [
+      {
+        "period": 0,
+        "capacity": 3,
+        "quota": 3,
+        "demand": 5,
+        "scheduled": 3,
+        "backlog": 2,
+        "corridors": [
+          {
+            "id": "COR1",
+            "quota": 2,
+            "slot_span": 30.0,
+            "mit": 15.0,
+            "demand": 3,
+            "scheduled": 2,
+            "backlog": 1
+          },
+          {
+            "id": "COR2",
+            "quota": 1,
+            "slot_span": 60.0,
+            "mit": 30.0,
+            "demand": 2,
+            "scheduled": 1,
+            "backlog": 1
+          }
+        ]
+      },
+      {
+        "period": 1,
+        "capacity": 7,
+        "quota": 7,
+        "demand": 0,
+        "scheduled": 2,
+        "backlog": 0,
+        "corridors": [
+          {
+            "id": "COR1",
+            "quota": 4,
+            "slot_span": 15.0,
+            "mit": 8.0,
+            "demand": 0,
+            "scheduled": 1,
+            "backlog": 0
+          },
+          {
+            "id": "COR2",
+            "quota": 3,
+            "slot_span": 20.0,
+            "mit": 10.0,
+            "demand": 0,
+            "scheduled": 1,
+            "backlog": 0
+          }
+        ]
+      }
+    ],
+    "metrics": {
+      "cost": 506.1333333333333,
+      "td": 146.0,
+      "af": 3,
+      "ad": 48.666666666666664,
+      "load": 8,
+      "objective": 514.1333333333333,
+      "cost_exact": "7592/15",
+      "objective_exact": "7712/15",
+      "served": 5,
+      "backlog_end": 0,
+      "recovery_schedule": [
+        1,
+        1
+      ],
+      "recovery_count": [
+        1,
+        1
+      ],
+      "t_rec": 1,
+      "t_fc": 2
+    },
+    "status": "ok"
+  },
+  "verification": {
+    "checks": [
+      {
+        "key": "Bảo toàn danh tính chuyến",
+        "status": "pass",
+        "detail": "Mỗi chuyến nhập được cấp đúng một CTOT; không mất/trùng chuyến."
+      },
+      {
+        "key": "Số học hữu tỷ / binary64 / lịch từng chuyến",
+        "status": "pass",
+        "detail": "59 giá trị được đối chiếu; 0 sai khác. Không dùng dung sai tương đối theo độ lớn Cost/CTOT.",
+        "mismatches": [],
+        "mismatch_count": 0
+      },
+      {
+        "key": "Quota (7)",
+        "status": "pass",
+        "detail": "Σ quota từng kỳ = C_w; 0 ≤ K_w < K_n."
+      },
+      {
+        "key": "CTOT / RBS / slot (8)",
+        "status": "pass",
+        "detail": "Oracle tự dựng lịch slot và chọn slot đầu tiên chưa dùng ≥ ETOT; không làm tròn thời gian."
+      },
+      {
+        "key": "Delay / đơn vị / chi phí (9–11)",
+        "status": "pass",
+        "detail": "Chi phí = (CTOT−ETOT)/60 × (hệ số H/M/L + 50 khách thường + 100 khách quan trọng)."
+      },
+      {
+        "key": "Chỉ tiêu (6), (12), (15)",
+        "status": "pass",
+        "detail": "Tính độc lập Cost, TD, AF, AD, L có bước hồi phục và objective. AD=0 khi AF=0."
+      },
+      {
+        "key": "MIT (5) / Table 2",
+        "status": "pass",
+        "detail": "Ceiling chỉ áp dụng τ/(2K); trailing là hàng, leading là cột; MIT trong kỳ và wake cả qua biên."
+      },
+      {
+        "key": "Năng lực / phục vụ",
+        "status": "pass",
+        "detail": "Lượt CTOT trong kỳ không vượt quota hành lang và năng lực sector."
+      },
+      {
+        "key": "Sổ kỳ / tồn đọng / MIT hiển thị",
+        "status": "pass",
+        "detail": "Oracle tính từ từng ETOT/CTOT; backlog cuối kỳ là chuyến ETOT trước biên và CTOT chưa trước biên."
+      },
+      {
+        "key": "Hồi phục (1–4) và lịch",
+        "status": "pass",
+        "detail": "Kiểm tra riêng r nhỏ nhất theo tổng số đếm và kỳ đầu sạch backlog theo lịch slot."
+      }
+    ],
+    "status": "pass"
+  },
+  "scope": "Đánh giá quota người dùng chỉ định bằng RBS/chi phí baseline. Không phải nghiệm E-MIT và không tuyên bố tối ưu.",
+  "app_version": "0.1.3-GVHD",
+  "input_sha256": "e59e27fa659be40c2cd2ff70df4ac6b7be5a8d959dd0b8dbb7f8ed46cc7fff9e",
+  "quota_sha256": "671fbbc84d3181a2577d78f623afaaba12e2a26e2e3a6a2f4c55650011b13e95",
+  "computed_at_unix": 1792409728.9244626
+}

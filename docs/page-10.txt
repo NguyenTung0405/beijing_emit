@@ -1,0 +1,179 @@
+10
+Table4: Informationof
+Corridor
+NOC(flights/h)
+20:00-21:00
+21:00-22:00
+22:00-23:00
+Trafficflow(flightnumber)
+23:00-24:00
+00:00-01:00
+01:00-02:00
+Table 5:Comparison withthe rate-andneed-base
+— Rate-basedmethod Need-basedmetho
+T : 8 (4min/flight),T : 9 T : 6 (5min/flight),T
+0 1 0
+(3min/flight) (3min/flight)
+COR T :16 (2min/flight),T :16 T :16 (2min/flight),T
+1 2 3 2
+(2min/flight) (2min/flight)
+T :16(2min/flight) T :16(2min/fligh
+4 4
+T : 7 (4min/flight),T : 8 T : 7 (4min/flight),T
+0 1 0
+(4min/flight) (4min/flight)
+COR T :12 (3min/flight),T :12 T :12 (3min/flight),T
+2 2 3 2
+(3min/flight) (3min/flight)
+T :12(3min/flight) T :12(3min/fligh
+Strat. 4 4
+T : 7 (4min/flight),T : 9 T : 8 (4min/flight),T
+0 1 0
+(2min/flight) (4min/flight)
+COR T :15 (2min/flight),T :15 T :15 (2min/flight),T
+3 2 3 2
+(2min/flight) (2min/flight)
+T :15(2min/flight) T :15(2min/fligh
+4 4
+T : 2 (15min/flight), T : 2 T : 3(10min/flight),
+0 1 0
+(15min/flight) (10min/flight)
+COR T : 5 (6min/flight),T : 5 T : 5 (6min/flight),T
+4 2 3 2
+(6min/flight) (6min/flight)
+T : 5 (6min/flight) T : 5 (6min/flight
+4 4
+Totalcost 1156187 (1.081) 1136662(1.063)
+AF 121 121
+TD (min.) 4981 4899
+AD(min.) 41.2 40.5
+AF
+TD�􏽘ti. (15)
+d
+i�1
+And, the average delay time AD is defined as
+AD�TD/AF.
+AsshowninTable5,comparedwiththeproposedthree-
+phase optimization method, the rate-based method and
+need-basedmethodwillspendmore8.1%and6.3%ofdelay
+cost, respectively, which shows the effectiveness of the
+proposed method. In addition, the proposed three-phase
+optimizationmethodcanreducetheaffectedflightsAFof3
+aircraftand3aircraftonaveragewhencomparedtotherate-
+based method and need-based method, respectively.
+In Table 5, the delay cost obtained by the proposed
+methodisalitterhigher(1.5%)thanthebaselinesituation
+of “ILP,” which demonstrates the effectiveness of the
+proposed method.
+Table5alsoliststhestrategygeneratedbytheproposed
+three-phase method for each directions to control the
+maximumallowednumberofflightsandtheminimaltime
+interval between every two adjacent flights in different
+MathematicalProblemsinEngineering
+fsector andtrafficflows.
+COR COR COR COR
+1 2 3 4
+16 12 15 5
+16 14 20 6
+17 13 16 6
+10 5 7 2
+9 3 5 2
+5 4 6 2
+5 4 6 1
+ed methods underT �2 (C1 �24 andC2 �28).
+imb w w
+od 'ree-phase method “ILP”
+T :9 T : 8 (4min/flight),T :5 T : 9 (3min/flight),T :16
+1 0 1 0 1
+(6min/flight) (2min/flight)
+T :16 T :16 (2min/flight),T :16 T :16 (2min/flight), T :16
+3 2 3 2 3
+(2min/flight) (2min/flight)
+ht) T :16(2min/flight) T :16(2min/flight)
+4 4
+T :8 T : 4 (8min/flight),T :9 T : 4 (8min/flight), T :6
+1 0 1 0 1
+(3min/flight) (5min/flight)
+T :12 T :12 (3min/flight),T :12 T :12 (3min/flight), T :12 3 2 3 2 3
+(3min/flight) (3min/flight)
+ht) T :12(3min/flight) T :12(3min/flight)
+4 4
+T :8 T : 9 (3min/flight),T :11 T : 8 (4min/flight), T :4
+1 0 1 0 1
+(3min/flight) (8min/flight)
+T :15 T :15 (2min/flight),T :15 T :15 (2min/flight), T :15
+3 2 3 2 3
+(2min/flight) (2min/flight)
+ht) T :15(2min/flight) T :15(2min/flight)
+4 4
+T : 3 T : 3(10min/flight),T : 3 T : 3(10min/flight),T : 2
+1 0 1 0 1
+(10min/flight) (15min/flight)
+T :5 T : 5 (6min/flight),T :5 T : 5 (6min/flight), T :5
+3 2 3 2 3
+(6min/flight) (6min/flight)
+t) T : 5 (6min/flight) T : 5(6min/flight)
+4 4
+1069118 (1.0) 1053433(0.985)
+118 123
+4852 4830
+41.1 39.3
+time periods, and the minimal interval between every
+adjacent flights is determined according to formula (5).
+Here,wetakecorridor2,forexample,whoseflowcontrol
+timeisfivehoursandthestrategiesarelistedasfollowsin
+detail:
+(i) 20:00 to 21:00: the maximum allowed number of
+flights is 4 flights/h, and the minimal time interval
+between adjacent flights is 8 minutes
+(ii) 21:00 to 22:00: the maximum allowed number of
+flights is 9 flights/h, and the minimal interval be-
+tween adjacent flights is 3 minutes
+(iii) 22:00 to 23:00: the maximum allowed number of
+flights is 12 flights/h, and the minimal interval
+between adjacent flights is 3 minutes
+(iv) 23:00 to 00:00: the maximum allowed number of
+flights is 12 flights/h, and the minimal interval
+between adjacent flights is 3 minutes
+(v) 00:00 to 01:00: the maximum allowed number of
+flights is 12 flights/h, and the minimal interval
+between adjacent flights is 3 minutes
+2629,
+2019,
+1,
+Downloaded
+from
+https://onlinelibrary.wiley.com/doi/10.1155/2019/6059608
+by
+Readcube
+(Labtiva
+Inc.),
+Wiley
+Online
+Library
+on
+[10/09/2026].
+See
+the
+Terms
+and
+Conditions
+(https://onlinelibrary.wiley.com/terms-and-conditions)
+on
+Wiley
+Online
+Library
+for
+rules
+of
+use;
+OA
+articles
+are
+governed
+by
+the
+applicable
+Creative
+Commons
+License

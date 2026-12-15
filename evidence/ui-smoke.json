@@ -1,0 +1,94 @@
+[
+  {
+    "test": "edit invalidates output",
+    "pass": true,
+    "status": "Đầu vào hiện tại chưa được tính. Kết quả cũ đã mất hiệu lực."
+  },
+  {
+    "test": "edited input recomputed",
+    "cost": [
+      "1.313",
+      "196",
+      "4",
+      "49",
+      "10",
+      "1"
+    ],
+    "status": "Tính mới 0.0029s · E-MIT: Đạt · 7f5eed3ab7a9 · 22:46:05"
+  },
+  {
+    "test": "empty baffles visible",
+    "status": "E-MIT: Pha 2 có tập ứng viên rỗng; không thay đổi A_w hay mở rộng baffles tự động. · Các đối chứng và trace vẫn có thể xem.",
+    "selected": "Rate-based"
+  },
+  {
+    "test": "Huang live run",
+    "status": "Tính mới 0.4077s · E-MIT: Đạt · afb8c4191f8e · 22:48:45",
+    "metrics": [
+      "930.942",
+      "7.339,3",
+      "164",
+      "44,8",
+      "282",
+      "3"
+    ]
+  },
+  {
+    "test": "export JSON",
+    "path": "C:\\Users\\Tung Nguyen\\Downloads\\emit-huang-afb8c419.json"
+  },
+  {
+    "test": "export includes live evidence",
+    "pass": true
+  },
+  {
+    "test": "import fixture",
+    "pass": true,
+    "stale": true
+  },
+  {
+    "test": "invalid strict quota surfaced",
+    "status": "C_w vượt Σ(K_n − 1), không thỏa bất đẳng thức nghiêm ngặt (7).",
+    "pass": true
+  },
+  {
+    "test": "switch baseline",
+    "pass": true
+  },
+  {
+    "test": "flight search and details",
+    "detail": "A02 · COR1 · LETOT 20:01 → CTOT 20:30Delay 29 phút · Cost 100,530 khách thường + 0 khách quan trọngSlot 2 / quota 2 · kỳ 1CTOT chính xác: 30 phút từ mốc."
+  },
+  {
+    "test": "reset time",
+    "pass": true
+  },
+  {
+    "test": "horizontal page overflow",
+    "value": {
+      "page": 698,
+      "viewport": 698
+    }
+  },
+  {
+    "test": "plane click matches schedule",
+    "pass": true,
+    "detail": {
+      "selectedA03": "A03 · COR1 · LETOT 20:02 → CTOT 21:00Delay 58 phút · Cost 201,070 khách thường + 0 khách quan trọngSlot 1 / quota 4 · kỳ 2CTOT chính xác: 60 phút từ mốc.",
+      "selectedA02": "A02 · COR1 · LETOT 20:01 → CTOT 20:30Delay 29 phút · Cost 100,530 khách thường + 0 khách quan trọngSlot 2 / quota 2 · kỳ 1CTOT chính xác: 30 phút từ mốc."
+    }
+  },
+  {
+    "test": "ceiling MIT corrected in final live UI",
+    "pass": true,
+    "detail": "COR116 nhu cầu toàn kỳQUOTA8MIT ≥4′CTOT KỲ / QUOTA1/8ĐANG CHỜ0Slot 7,5 phút · cuối kỳ: 8 lượt, 8 tồn.COR214 nhu cầu toàn kỳQUOTA1MIT ≥30′CTOT KỲ / QUOTA1/1ĐANG CHỜ0Slot 60 phút · cuối kỳ: 1 lượt, 13 tồn.COR320 nhu cầu toàn kỳQUOTA13MIT ≥3′CTOT KỲ / QUOTA1/13ĐANG CHỜ0Slot 4,62 phút · cuối kỳ: 13 lượt, 7 tồn.COR46 nhu cầu toàn kỳQUOTA2MIT ≥15′CTOT KỲ / QUOTA1/2ĐANG CHỜ0Slot 30 phút · cuối kỳ: 2 lượt, 4 tồn."
+  },
+  {
+    "test": "independent baseline choice check shown",
+    "pass": true
+  },
+  {
+    "test": "Huang plane selection after spacing fix",
+    "pass": true
+  }
+]

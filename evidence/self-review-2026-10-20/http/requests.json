@@ -1,0 +1,822 @@
+[
+  {
+    "case": "balanced",
+    "status": 200,
+    "input_sha256": "aff2fbd288e191de58578781384c2b977743c0e9dab74cea0c3c606b973d9b1b",
+    "http_body_sha256": "00e6d78954f104725e9842e1201b784e50f64ef364eadf1555f7fc09257aa7b0",
+    "results_sha256": "d7a6affb9c8636c9ad4426babc844bfd3b0d6e939a2039627c344aee2a38078a",
+    "computed_at_unix": 1792509475.740343,
+    "elapsed_seconds": 0.0049,
+    "production_call_counts": {
+      "run": 1,
+      "phase1": 1,
+      "phase2": 1,
+      "phase3": 1,
+      "verifier": 1
+    },
+    "provenance": "fixture_unchanged",
+    "matches_accepted_results": true,
+    "flight_count": 3,
+    "emit_status": "ok",
+    "emit_quotas": [
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "emit_metrics": {
+      "cost": 0.0,
+      "td": 0.0,
+      "af": 0,
+      "ad": 0,
+      "load": 10,
+      "objective": 10.0,
+      "cost_exact": "0",
+      "objective_exact": "10",
+      "served": 3,
+      "backlog_end": 0,
+      "recovery_schedule": [
+        0,
+        0
+      ],
+      "recovery_count": [
+        0,
+        0
+      ],
+      "t_rec": 0,
+      "t_fc": 1
+    },
+    "verification": [
+      {
+        "name": "E-MIT",
+        "status": "pass"
+      },
+      {
+        "name": "Rate-based",
+        "status": "pass"
+      },
+      {
+        "name": "Need-based",
+        "status": "pass"
+      }
+    ]
+  },
+  {
+    "case": "hand",
+    "status": 200,
+    "input_sha256": "e59e27fa659be40c2cd2ff70df4ac6b7be5a8d959dd0b8dbb7f8ed46cc7fff9e",
+    "http_body_sha256": "470c0aa9c48e4418571cc6e031c4b71bc7f229674f4cc2a94a2494cf64ba0676",
+    "results_sha256": "f82ec9010bc0b782146505c9ba7496402c46632876e2bab56f31a52c4b83db0b",
+    "computed_at_unix": 1792509475.750464,
+    "elapsed_seconds": 0.0058,
+    "production_call_counts": {
+      "run": 1,
+      "phase1": 1,
+      "phase2": 1,
+      "phase3": 1,
+      "verifier": 1
+    },
+    "provenance": "fixture_unchanged",
+    "matches_accepted_results": true,
+    "flight_count": 5,
+    "emit_status": "ok",
+    "emit_quotas": [
+      [
+        2
+      ],
+      [
+        1
+      ]
+    ],
+    "emit_metrics": {
+      "cost": 506.1333333333333,
+      "td": 146.0,
+      "af": 3,
+      "ad": 48.666666666666664,
+      "load": 8,
+      "objective": 514.1333333333333,
+      "cost_exact": "7592/15",
+      "objective_exact": "7712/15",
+      "served": 5,
+      "backlog_end": 0,
+      "recovery_schedule": [
+        1,
+        1
+      ],
+      "recovery_count": [
+        1,
+        1
+      ],
+      "t_rec": 1,
+      "t_fc": 2
+    },
+    "verification": [
+      {
+        "name": "E-MIT",
+        "status": "pass"
+      },
+      {
+        "name": "Rate-based",
+        "status": "pass"
+      },
+      {
+        "name": "Need-based",
+        "status": "pass"
+      }
+    ]
+  },
+  {
+    "case": "recovery",
+    "status": 200,
+    "input_sha256": "e4b11ebfc8a0a04490b45f11d8d92dd6f14082e1ffd0ffea11292e42d24bc834",
+    "http_body_sha256": "4dd070efa647948fe6c9c0f10d204fa59f63c859b1b8b008a8ebb9cf6fae2082",
+    "results_sha256": "fb29f25166ae37998ce3dfaa80129590a332548276c55c52db1bce58339776e7",
+    "computed_at_unix": 1792509475.7664165,
+    "elapsed_seconds": 0.0109,
+    "production_call_counts": {
+      "run": 1,
+      "phase1": 1,
+      "phase2": 1,
+      "phase3": 1,
+      "verifier": 1
+    },
+    "provenance": "fixture_unchanged",
+    "matches_accepted_results": true,
+    "flight_count": 10,
+    "emit_status": "ok",
+    "emit_quotas": [
+      [
+        3,
+        3
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "emit_metrics": {
+      "cost": 13706.2,
+      "td": 347.0,
+      "af": 7,
+      "ad": 49.57142857142857,
+      "load": 6,
+      "objective": 13712.2,
+      "cost_exact": "68531/5",
+      "objective_exact": "68561/5",
+      "served": 10,
+      "backlog_end": 0,
+      "recovery_schedule": [
+        0,
+        1
+      ],
+      "recovery_count": [
+        0,
+        1
+      ],
+      "t_rec": 1,
+      "t_fc": 3
+    },
+    "verification": [
+      {
+        "name": "E-MIT",
+        "status": "pass"
+      },
+      {
+        "name": "Rate-based",
+        "status": "pass"
+      },
+      {
+        "name": "Need-based",
+        "status": "pass"
+      }
+    ]
+  },
+  {
+    "case": "zero",
+    "status": 200,
+    "input_sha256": "722542b3c5357a7ec21836ad7060e94500e95681d1f809af30b5d78438973baa",
+    "http_body_sha256": "4adac993bd32cda659f049d5049ef80be98589d8260c57965d03b66d0658169c",
+    "results_sha256": "e801c1730bd6932907deb484b15a07e0fabf30b797b38417a6779da9edfeb042",
+    "computed_at_unix": 1792509475.7747083,
+    "elapsed_seconds": 0.0031,
+    "production_call_counts": {
+      "run": 1,
+      "phase1": 1,
+      "phase2": 1,
+      "phase3": 1,
+      "verifier": 1
+    },
+    "provenance": "fixture_unchanged",
+    "matches_accepted_results": true,
+    "flight_count": 2,
+    "emit_status": "ok",
+    "emit_quotas": [
+      [
+        0
+      ],
+      [
+        0
+      ]
+    ],
+    "emit_metrics": {
+      "cost": 19104.0,
+      "td": 105.0,
+      "af": 2,
+      "ad": 52.5,
+      "load": 25,
+      "objective": 19129.0,
+      "cost_exact": "19104",
+      "objective_exact": "19129",
+      "served": 2,
+      "backlog_end": 0,
+      "recovery_schedule": [
+        1,
+        1
+      ],
+      "recovery_count": [
+        1,
+        1
+      ],
+      "t_rec": 1,
+      "t_fc": 2
+    },
+    "verification": [
+      {
+        "name": "E-MIT",
+        "status": "pass"
+      },
+      {
+        "name": "Rate-based",
+        "status": "pass"
+      },
+      {
+        "name": "Need-based",
+        "status": "pass"
+      }
+    ]
+  },
+  {
+    "case": "baffle-empty",
+    "status": 200,
+    "input_sha256": "400e05c6132f159e9b0b4e2a0a35aad8fb35bc91a8f432f22b06d72bacb6aad5",
+    "http_body_sha256": "b4be88eeb3841d1c13304c874584861794eb53a1007b5d9f36a1ac8fb5574ee9",
+    "results_sha256": "f5359f614983fbef57b2f61044745cf309dbc5c9e9023edb2df317dab84f8b83",
+    "computed_at_unix": 1792509475.7815642,
+    "elapsed_seconds": 0.0028,
+    "production_call_counts": {
+      "run": 1,
+      "phase1": 1,
+      "phase2": 1,
+      "phase3": 1,
+      "verifier": 1
+    },
+    "provenance": "fixture_unchanged",
+    "matches_accepted_results": true,
+    "flight_count": 1,
+    "emit_status": "infeasible_candidates",
+    "emit_quotas": null,
+    "emit_metrics": null,
+    "verification": [
+      {
+        "name": "E-MIT",
+        "status": "unknown"
+      },
+      {
+        "name": "Rate-based",
+        "status": "pass"
+      },
+      {
+        "name": "Need-based",
+        "status": "pass"
+      }
+    ]
+  },
+  {
+    "case": "huang",
+    "status": 200,
+    "input_sha256": "b43ecdedc8adaedf13c153b0ba41422278cc05c8497e4fa756fc1675457cba76",
+    "http_body_sha256": "7d03d30fbbad403394347f147c620435ea2f9fe8186d127bc7d9ef8be3653257",
+    "results_sha256": "60320a139e9a9d4c6c66832eb14320c6d7d79ab913c8df07d91a9064eb3c33f9",
+    "computed_at_unix": 1792509476.475834,
+    "elapsed_seconds": 0.6896,
+    "production_call_counts": {
+      "run": 1,
+      "phase1": 1,
+      "phase2": 1,
+      "phase3": 1,
+      "verifier": 1
+    },
+    "provenance": "fixture_unchanged",
+    "matches_accepted_results": true,
+    "flight_count": 184,
+    "emit_status": "ok",
+    "emit_quotas": [
+      [
+        8,
+        10
+      ],
+      [
+        1,
+        9
+      ],
+      [
+        13,
+        5
+      ],
+      [
+        2,
+        4
+      ]
+    ],
+    "emit_metrics": {
+      "cost": 930942.2646475257,
+      "td": 7339.25,
+      "af": 164,
+      "ad": 44.7515243902439,
+      "load": 282,
+      "objective": 931224.2646475257,
+      "cost_exact": "2178404899275210092297059/2340000000000000000",
+      "objective_exact": "2179064779275210092297059/2340000000000000000",
+      "served": 184,
+      "backlog_end": 0,
+      "recovery_schedule": [
+        3,
+        3,
+        2,
+        2
+      ],
+      "recovery_count": [
+        3,
+        3,
+        2,
+        2
+      ],
+      "t_rec": 3,
+      "t_fc": 5
+    },
+    "verification": [
+      {
+        "name": "E-MIT",
+        "status": "pass"
+      },
+      {
+        "name": "Rate-based",
+        "status": "pass"
+      },
+      {
+        "name": "Need-based",
+        "status": "pass"
+      }
+    ]
+  },
+  {
+    "case": "hand-subset-4",
+    "status": 200,
+    "input_sha256": "d4e348a4dbbb7adacdc7a41daa8adfec5b23ea39c07ce73d9a36658f2e38404d",
+    "http_body_sha256": "36db45abd757449b305faa3bb63c7a372bce363a54c98d473a7074938d05579d",
+    "results_sha256": "4281dab0933b0207f334f4aae07e88149acac6b043fedcb424dc958ff75225f7",
+    "computed_at_unix": 1792509476.5054395,
+    "elapsed_seconds": 0.005,
+    "production_call_counts": {
+      "run": 1,
+      "phase1": 1,
+      "phase2": 1,
+      "phase3": 1,
+      "verifier": 1
+    },
+    "provenance": "modified_fixture",
+    "matches_accepted_results": null,
+    "flight_count": 4,
+    "emit_status": "ok",
+    "emit_quotas": [
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "emit_metrics": {
+      "cost": 305.06666666666666,
+      "td": 88.0,
+      "af": 2,
+      "ad": 44.0,
+      "load": 10,
+      "objective": 315.06666666666666,
+      "cost_exact": "4576/15",
+      "objective_exact": "4726/15",
+      "served": 4,
+      "backlog_end": 0,
+      "recovery_schedule": [
+        1,
+        0
+      ],
+      "recovery_count": [
+        1,
+        0
+      ],
+      "t_rec": 1,
+      "t_fc": 2
+    },
+    "verification": [
+      {
+        "name": "E-MIT",
+        "status": "pass"
+      },
+      {
+        "name": "Rate-based",
+        "status": "pass"
+      },
+      {
+        "name": "Need-based",
+        "status": "pass"
+      }
+    ]
+  },
+  {
+    "case": "hand-capacity-2",
+    "status": 200,
+    "input_sha256": "07c3fc3fbdd470094e6b69c2e1eeae3d91376449124f37826e08efc3fa53154c",
+    "http_body_sha256": "45ba531eca731a2b8baa81daa874dcb3b42cc08d2725ce4b67b648b2304e7a53",
+    "results_sha256": "e233c291de2ee7714c72013e2f3b04f5b2000657c6d5d59628942e909559b80f",
+    "computed_at_unix": 1792509476.514372,
+    "elapsed_seconds": 0.0049,
+    "production_call_counts": {
+      "run": 1,
+      "phase1": 1,
+      "phase2": 1,
+      "phase3": 1,
+      "verifier": 1
+    },
+    "provenance": "modified_fixture",
+    "matches_accepted_results": null,
+    "flight_count": 5,
+    "emit_status": "ok",
+    "emit_quotas": [
+      [
+        1
+      ],
+      [
+        1
+      ]
+    ],
+    "emit_metrics": {
+      "cost": 662.1333333333333,
+      "td": 191.0,
+      "af": 3,
+      "ad": 63.666666666666664,
+      "load": 13,
+      "objective": 675.1333333333333,
+      "cost_exact": "9932/15",
+      "objective_exact": "10127/15",
+      "served": 5,
+      "backlog_end": 0,
+      "recovery_schedule": [
+        1,
+        1
+      ],
+      "recovery_count": [
+        1,
+        1
+      ],
+      "t_rec": 1,
+      "t_fc": 2
+    },
+    "verification": [
+      {
+        "name": "E-MIT",
+        "status": "pass"
+      },
+      {
+        "name": "Rate-based",
+        "status": "pass"
+      },
+      {
+        "name": "Need-based",
+        "status": "pass"
+      }
+    ]
+  },
+  {
+    "case": "hand-aircraft-H",
+    "status": 200,
+    "input_sha256": "10da23fa4b341a54c8628bfb94c0fab6140f2f9ceeef5ee172f847d0c8bbc035",
+    "http_body_sha256": "83ad436a3389776fb278917fc87de050f763974520b94a0414ab4a4b50b31cf4",
+    "results_sha256": "7071160c51297bf0989484c95b87d48354fd9bb346103b46ac9c35c6d088b430",
+    "computed_at_unix": 1792509476.5235775,
+    "elapsed_seconds": 0.0051,
+    "production_call_counts": {
+      "run": 1,
+      "phase1": 1,
+      "phase2": 1,
+      "phase3": 1,
+      "verifier": 1
+    },
+    "provenance": "modified_fixture",
+    "matches_accepted_results": null,
+    "flight_count": 5,
+    "emit_status": "ok",
+    "emit_quotas": [
+      [
+        3
+      ],
+      [
+        0
+      ]
+    ],
+    "emit_metrics": {
+      "cost": 1933.15,
+      "td": 196.0,
+      "af": 4,
+      "ad": 49.0,
+      "load": 10,
+      "objective": 1943.15,
+      "cost_exact": "38663/20",
+      "objective_exact": "38863/20",
+      "served": 5,
+      "backlog_end": 0,
+      "recovery_schedule": [
+        0,
+        1
+      ],
+      "recovery_count": [
+        0,
+        1
+      ],
+      "t_rec": 1,
+      "t_fc": 2
+    },
+    "verification": [
+      {
+        "name": "E-MIT",
+        "status": "pass"
+      },
+      {
+        "name": "Rate-based",
+        "status": "pass"
+      },
+      {
+        "name": "Need-based",
+        "status": "pass"
+      }
+    ]
+  },
+  {
+    "case": "hand-ordinary-20",
+    "status": 200,
+    "input_sha256": "a3e985d629c1a1f36c428cf0575334011a62b03c6fae1f1c65ec22ac1c93c1ce",
+    "http_body_sha256": "3be3c5a49ca9d7bf277b413622bb91b7ea28fb172fb8d3534419c7cb1b568f1e",
+    "results_sha256": "0f2bdee7c519026fda2142657ec87173498c251f13dce6993314defa215b9504",
+    "computed_at_unix": 1792509476.5445833,
+    "elapsed_seconds": 0.0056,
+    "production_call_counts": {
+      "run": 1,
+      "phase1": 1,
+      "phase2": 1,
+      "phase3": 1,
+      "verifier": 1
+    },
+    "provenance": "modified_fixture",
+    "matches_accepted_results": null,
+    "flight_count": 5,
+    "emit_status": "ok",
+    "emit_quotas": [
+      [
+        2
+      ],
+      [
+        1
+      ]
+    ],
+    "emit_metrics": {
+      "cost": 989.4666666666667,
+      "td": 146.0,
+      "af": 3,
+      "ad": 48.666666666666664,
+      "load": 8,
+      "objective": 997.4666666666667,
+      "cost_exact": "14842/15",
+      "objective_exact": "14962/15",
+      "served": 5,
+      "backlog_end": 0,
+      "recovery_schedule": [
+        1,
+        1
+      ],
+      "recovery_count": [
+        1,
+        1
+      ],
+      "t_rec": 1,
+      "t_fc": 2
+    },
+    "verification": [
+      {
+        "name": "E-MIT",
+        "status": "pass"
+      },
+      {
+        "name": "Rate-based",
+        "status": "pass"
+      },
+      {
+        "name": "Need-based",
+        "status": "pass"
+      }
+    ]
+  },
+  {
+    "case": "hand-important-20",
+    "status": 200,
+    "input_sha256": "7f5eed3ab7a9ce07f6d08b012b50f3a94d8cf0c5bba457288ea7f42181cd3601",
+    "http_body_sha256": "e97e2131eec11e2227cdebf10d5a1ae06e02aa37878ddf2bfb5ef7e7e6798d83",
+    "results_sha256": "4fb39eea9daf6312427925fbda4b51a0bfa4ad714d6abdd0655ea8a69dde09d0",
+    "computed_at_unix": 1792509476.553708,
+    "elapsed_seconds": 0.0053,
+    "production_call_counts": {
+      "run": 1,
+      "phase1": 1,
+      "phase2": 1,
+      "phase3": 1,
+      "verifier": 1
+    },
+    "provenance": "modified_fixture",
+    "matches_accepted_results": null,
+    "flight_count": 5,
+    "emit_status": "ok",
+    "emit_quotas": [
+      [
+        3
+      ],
+      [
+        0
+      ]
+    ],
+    "emit_metrics": {
+      "cost": 1312.8,
+      "td": 196.0,
+      "af": 4,
+      "ad": 49.0,
+      "load": 10,
+      "objective": 1322.8,
+      "cost_exact": "6564/5",
+      "objective_exact": "6614/5",
+      "served": 5,
+      "backlog_end": 0,
+      "recovery_schedule": [
+        0,
+        1
+      ],
+      "recovery_count": [
+        0,
+        1
+      ],
+      "t_rec": 1,
+      "t_fc": 2
+    },
+    "verification": [
+      {
+        "name": "E-MIT",
+        "status": "pass"
+      },
+      {
+        "name": "Rate-based",
+        "status": "pass"
+      },
+      {
+        "name": "Need-based",
+        "status": "pass"
+      }
+    ]
+  },
+  {
+    "case": "hand-etot-31",
+    "status": 200,
+    "input_sha256": "f14fc38d4034ddf6b9997c17942118a952aa94beed953a743eaf49f50e1b2f6f",
+    "http_body_sha256": "938af1afe3f71c1bf9715a104f745fde9d4eb4c3ffb300a7ad60bfd95ce31dc7",
+    "results_sha256": "3f25bcb3a346784d3c6279ab8fefa7785e3562b0bb4cb98fa9a7eb0e1b45cf09",
+    "computed_at_unix": 1792509476.5626268,
+    "elapsed_seconds": 0.0052,
+    "production_call_counts": {
+      "run": 1,
+      "phase1": 1,
+      "phase2": 1,
+      "phase3": 1,
+      "verifier": 1
+    },
+    "provenance": "modified_fixture",
+    "matches_accepted_results": null,
+    "flight_count": 5,
+    "emit_status": "ok",
+    "emit_quotas": [
+      [
+        2
+      ],
+      [
+        1
+      ]
+    ],
+    "emit_metrics": {
+      "cost": 402.1333333333333,
+      "td": 116.0,
+      "af": 3,
+      "ad": 38.666666666666664,
+      "load": 8,
+      "objective": 410.1333333333333,
+      "cost_exact": "6032/15",
+      "objective_exact": "6152/15",
+      "served": 5,
+      "backlog_end": 0,
+      "recovery_schedule": [
+        1,
+        1
+      ],
+      "recovery_count": [
+        1,
+        1
+      ],
+      "t_rec": 1,
+      "t_fc": 2
+    },
+    "verification": [
+      {
+        "name": "E-MIT",
+        "status": "pass"
+      },
+      {
+        "name": "Rate-based",
+        "status": "pass"
+      },
+      {
+        "name": "Need-based",
+        "status": "pass"
+      }
+    ]
+  },
+  {
+    "case": "hand-repeat-identical-input",
+    "status": 200,
+    "input_sha256": "e59e27fa659be40c2cd2ff70df4ac6b7be5a8d959dd0b8dbb7f8ed46cc7fff9e",
+    "http_body_sha256": "f162497575e80981be5373f26f5df3f72dbf4dc38c277842440995bca87b8b7c",
+    "results_sha256": "f82ec9010bc0b782146505c9ba7496402c46632876e2bab56f31a52c4b83db0b",
+    "computed_at_unix": 1792509476.5712204,
+    "elapsed_seconds": 0.005,
+    "production_call_counts": {
+      "run": 1,
+      "phase1": 1,
+      "phase2": 1,
+      "phase3": 1,
+      "verifier": 1
+    },
+    "provenance": "fixture_unchanged",
+    "matches_accepted_results": null,
+    "flight_count": 5,
+    "emit_status": "ok",
+    "emit_quotas": [
+      [
+        2
+      ],
+      [
+        1
+      ]
+    ],
+    "emit_metrics": {
+      "cost": 506.1333333333333,
+      "td": 146.0,
+      "af": 3,
+      "ad": 48.666666666666664,
+      "load": 8,
+      "objective": 514.1333333333333,
+      "cost_exact": "7592/15",
+      "objective_exact": "7712/15",
+      "served": 5,
+      "backlog_end": 0,
+      "recovery_schedule": [
+        1,
+        1
+      ],
+      "recovery_count": [
+        1,
+        1
+      ],
+      "t_rec": 1,
+      "t_fc": 2
+    },
+    "verification": [
+      {
+        "name": "E-MIT",
+        "status": "pass"
+      },
+      {
+        "name": "Rate-based",
+        "status": "pass"
+      },
+      {
+        "name": "Need-based",
+        "status": "pass"
+      }
+    ]
+  }
+]

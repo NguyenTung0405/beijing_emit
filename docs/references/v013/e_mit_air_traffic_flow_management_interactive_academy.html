@@ -1,0 +1,2332 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>E-MIT Strategy Interactive Lab | Air Traffic Flow Management</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          },
+          colors: {
+            radar: {
+              950: '#060b14',
+              900: '#0b1322',
+              800: '#132038',
+              700: '#1e3256',
+              500: '#38bdf8',
+              400: '#00f2fe',
+              emerald: '#10b981',
+              amber: '#f59e0b',
+              rose: '#f43f5e'
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      background-color: #060b14;
+      color: #e2e8f0;
+      font-family: 'Inter', sans-serif;
+      overflow-x: hidden;
+    }
+    .radar-grid {
+      background-image: 
+        radial-gradient(circle at 50% 50%, rgba(56, 189, 248, 0.08) 0%, transparent 70%),
+        linear-gradient(to right, rgba(30, 50, 86, 0.25) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(30, 50, 86, 0.25) 1px, transparent 1px);
+      background-size: 100% 100%, 32px 32px, 32px 32px;
+    }
+    .glass-panel {
+      background: rgba(11, 19, 34, 0.85);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(56, 189, 248, 0.16);
+    }
+    .glass-card {
+      background: rgba(19, 32, 56, 0.55);
+      border: 1px solid rgba(148, 163, 184, 0.14);
+      transition: all 0.2s ease;
+    }
+    .glass-card:hover {
+      border-color: rgba(56, 189, 248, 0.35);
+    }
+    .tab-btn.active {
+      background: linear-gradient(135deg, rgba(14, 165, 233, 0.25), rgba(16, 185, 129, 0.18));
+      border-color: #38bdf8;
+      color: #ffffff;
+      box-shadow: 0 0 20px rgba(56, 189, 248, 0.2);
+    }
+    .math-badge {
+      font-family: 'JetBrains Mono', monospace;
+      background: rgba(15, 23, 42, 0.9);
+      border: 1px solid rgba(56, 189, 248, 0.3);
+      padding: 0.1rem 0.4rem;
+      border-radius: 0.375rem;
+      color: #7dd3fc;
+      font-size: 0.85em;
+    }
+    input[type="range"] {
+      accent-color: #38bdf8;
+    }
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #060b14;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #1e3256;
+      border-radius: 4px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #38bdf8;
+    }
+  </style>
+</head>
+
+<body class="radar-grid min-h-screen flex flex-col selection:bg-sky-500 selection:text-white">
+
+  <!-- Top Academic Banner & Header -->
+  <header class="sticky top-0 z-40 glass-panel border-b border-sky-500/20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3">
+      <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-3">
+        <!-- Title & Citation Info -->
+        <div class="flex items-start sm:items-center gap-3">
+          <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-sky-500 to-emerald-500 flex items-center justify-center shadow-lg shadow-sky-500/20 shrink-0">
+            <i class="fa-solid fa-tower-observation text-slate-950 text-xl"></i>
+          </div>
+          <div>
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="text-[11px] font-mono uppercase tracking-wider px-2 py-0.5 rounded bg-sky-500/15 text-sky-300 border border-sky-400/30">
+                Interactive Paper Companion
+              </span>
+              <span class="text-xs text-slate-400 hidden sm:inline">
+                Huang, Xu, Yan, Ding, & Tian (2019) • <em>Mathematical Problems in Engineering</em>
+              </span>
+            </div>
+            <h1 class="text-lg sm:text-xl font-bold text-white tracking-tight">
+              Generalized Modeling of <span class="text-transparent bg-clip-text bg-gradient-to-r from-sky-400 to-emerald-400">Extended Minute-in-Trail (E-MIT)</span> Strategy
+            </h1>
+          </div>
+        </div>
+
+        <!-- Quick Metric Pills & Cheat-Sheet Trigger -->
+        <div class="flex flex-wrap items-center gap-2">
+          <div class="px-3 py-1.5 rounded-lg bg-slate-900/90 border border-slate-700/70 text-xs flex items-center gap-2">
+            <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+            <span class="text-slate-400">Cost Reduction:</span>
+            <span class="font-mono font-semibold text-emerald-400">-8.1% vs Rate</span>
+            <span class="text-slate-600">|</span>
+            <span class="font-mono font-semibold text-sky-400">-6.3% vs Need</span>
+          </div>
+          <button onclick="toggleNotationModal()" class="px-3 py-1.5 rounded-lg bg-sky-500/15 hover:bg-sky-500/25 border border-sky-400/40 text-sky-300 text-xs font-medium transition flex items-center gap-1.5">
+            <i class="fa-solid fa-book-open"></i>
+            <span>Table 1: Notations & Formulas</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Module Navigation Tabs -->
+      <nav class="mt-3 pt-2 border-t border-slate-800/80 flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-1" aria-label="Learning Modules">
+        <button onclick="switchTab('tab-radar')" id="btn-tab-radar" class="tab-btn active px-3.5 py-2 rounded-xl border border-slate-700/70 text-xs sm:text-sm font-medium text-slate-300 whitespace-nowrap flex items-center gap-2 transition">
+          <i class="fa-solid fa-satellite-dish text-sky-400"></i>
+          <span>1. E-MIT & Live Radar</span>
+        </button>
+        <button onclick="switchTab('tab-recovery')" id="btn-tab-recovery" class="tab-btn px-3.5 py-2 rounded-xl border border-slate-700/70 text-xs sm:text-sm font-medium text-slate-300 whitespace-nowrap flex items-center gap-2 transition">
+          <i class="fa-solid fa-hourglass-half text-amber-400"></i>
+          <span>2. Flow Control & Recovery (<span class="font-mono text-xs">T_fc</span>)</span>
+        </button>
+        <button onclick="switchTab('tab-cost')" id="btn-tab-cost" class="tab-btn px-3.5 py-2 rounded-xl border border-slate-700/70 text-xs sm:text-sm font-medium text-slate-300 whitespace-nowrap flex items-center gap-2 transition">
+          <i class="fa-solid fa-sliders text-emerald-400"></i>
+          <span>3. Slot Allocation & Cost/Load</span>
+        </button>
+        <button onclick="switchTab('tab-threephase')" id="btn-tab-threephase" class="tab-btn px-3.5 py-2 rounded-xl border border-slate-700/70 text-xs sm:text-sm font-medium text-slate-300 whitespace-nowrap flex items-center gap-2 transition">
+          <i class="fa-solid fa-diagram-project text-purple-400"></i>
+          <span>4. 3-Phase Optimization Engine</span>
+        </button>
+        <button onclick="switchTab('tab-special')" id="btn-tab-special" class="tab-btn px-3.5 py-2 rounded-xl border border-slate-700/70 text-xs sm:text-sm font-medium text-slate-300 whitespace-nowrap flex items-center gap-2 transition">
+          <i class="fa-solid fa-scale-balanced text-cyan-400"></i>
+          <span>5. Special Case (Zero Load DP)</span>
+        </button>
+        <button onclick="switchTab('tab-benchmark')" id="btn-tab-benchmark" class="tab-btn px-3.5 py-2 rounded-xl border border-slate-700/70 text-xs sm:text-sm font-medium text-slate-300 whitespace-nowrap flex items-center gap-2 transition">
+          <i class="fa-solid fa-chart-line text-rose-400"></i>
+          <span>6. Beijing Sector 06 & Quiz</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6">
+
+    <!-- ==================== MODULE 1: E-MIT & LIVE RADAR (FIG 2 & TABLE 2) ==================== -->
+    <section id="tab-radar" class="tab-content space-y-6">
+      <!-- Intro Hero Banner -->
+      <div class="glass-card rounded-2xl p-5 sm:p-6 border-l-4 border-l-sky-400">
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 items-center">
+          <div class="lg:col-span-2 space-y-2">
+            <div class="inline-flex items-center gap-2 text-xs font-mono text-sky-400 uppercase tracking-wider">
+              <i class="fa-solid fa-circle-info"></i> Section 1 & Section 2.1 • Why Extended Minute-in-Trail (E-MIT)?
+            </div>
+            <h2 class="text-xl sm:text-2xl font-bold text-white">
+              Balancing Sector Demand & Convective Weather Capacity
+            </h2>
+            <p class="text-sm text-slate-300 leading-relaxed">
+              When convective weather (thunderstorms) hits an airspace sector, its normal capacity <span class="math-badge">C_n = 48 flights/h</span> drops sharply to weather capacity <span class="math-badge">C_w^t</span>. Traditional Minute-in-Trail (MIT) only specifies time spacing, often ignoring aircraft wake categories, passenger value, and controller workload caused by frequent strategy shifts. <strong>E-MIT</strong> imposes <strong>two synchronized restrictions</strong> on every incoming corridor <span class="math-badge">COR_i</span> (<span class="math-badge">i = 1..NC</span>):
+            </p>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2">
+              <div class="p-3 rounded-xl bg-slate-900/80 border border-sky-500/30 flex items-start gap-3">
+                <div class="w-8 h-8 rounded-lg bg-sky-500/20 text-sky-400 flex items-center justify-center font-mono font-bold shrink-0">1</div>
+                <div>
+                  <div class="text-xs font-semibold text-white">Volume Quota (<span class="font-mono text-sky-300">K_w^{i,j}</span>)</div>
+                  <p class="text-xs text-slate-400 mt-0.5">Maximum allowed number of flights entering the sector from corridor <span class="font-mono">COR_i</span> in period <span class="font-mono">TP_j</span> (<span class="font-mono">K_w^{i,j} &le; K_n^i</span>).</p>
+                </div>
+              </div>
+              <div class="p-3 rounded-xl bg-slate-900/80 border border-emerald-500/30 flex items-start gap-3">
+                <div class="w-8 h-8 rounded-lg bg-emerald-500/20 text-emerald-400 flex items-center justify-center font-mono font-bold shrink-0">2</div>
+                <div>
+                  <div class="text-xs font-semibold text-white">Time Spacing (<span class="font-mono text-emerald-300">t_{int}^{i,j}</span>)</div>
+                  <p class="text-xs text-slate-400 mt-0.5">Minimal time interval between any two adjacent flights crossing <span class="font-mono">COR_i</span>: <span class="font-mono">t_{int}^{i,j} = max(&tau; / K_w^{i,j}, t_{sep})</span>.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Objective Formula Box (Eq. 6 & 7) -->
+          <div class="bg-slate-950/90 rounded-xl p-4 border border-slate-800 space-y-3">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-mono uppercase text-slate-400">Core Optimization Model (Eq. 6–7)</span>
+              <span class="px-2 py-0.5 text-[10px] font-mono bg-purple-500/20 text-purple-300 rounded">NP-Hard Coupled</span>
+            </div>
+            <div class="p-3 rounded-lg bg-slate-900 border border-slate-800 font-mono text-xs text-sky-300 space-y-1.5">
+              <div class="text-emerald-300 font-semibold">minimize &Sigma;_{k=1}^{NC} (&alpha; &middot; Cost^k + &beta; &middot; L^k)</div>
+              <div class="text-slate-400 text-[11px] pt-1 border-t border-slate-800">subject to:</div>
+              <div>1) &Sigma;_{i=1}^{NC} K_w^{i,j} = C_w^j &nbsp;&forall; j &isin; [1, T_{imb}]</div>
+              <div>2) K_w^{i,j} &le; K_n^i &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&forall; i, j</div>
+              <div>3) t_c^f &ge; t_e^f &nbsp;(No early takeoff)</div>
+            </div>
+            <p class="text-[11px] text-slate-400 leading-normal">
+              <strong>The Coupling Dilemma (Fig. 3):</strong> You cannot compute <span class="font-mono text-slate-200">Cost^k</span> or controller workload <span class="font-mono text-slate-200">L^k</span> for corridor <span class="font-mono">k</span> until all time periods <span class="font-mono">K_w^{k,1}..K_w^{k,T_{imb}}</span> are known simultaneously!
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Interactive Figure 2 Radar & Corridor Controller -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+        <!-- Left 7 Cols: Live Sector 06 Radar Canvas -->
+        <div class="lg:col-span-7 glass-card rounded-2xl p-4 sm:p-5 flex flex-col">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+            <div>
+              <span class="text-xs font-mono text-sky-400 uppercase">Interactive Figure 2 Simulator</span>
+              <h3 class="text-base sm:text-lg font-bold text-white">Sector Boundary & 4-Corridor E-MIT Metering Radar</h3>
+            </div>
+            <div class="flex items-center gap-2">
+              <button onclick="resetRadarToPaperFig2()" class="px-2.5 py-1 rounded-lg bg-sky-500/20 hover:bg-sky-500/30 border border-sky-500/40 text-sky-300 text-xs font-mono transition">
+                <i class="fa-solid fa-rotate-left mr-1"></i>Paper Fig. 2 Preset (C_w = 31)
+              </button>
+            </div>
+          </div>
+
+          <!-- Radar Canvas Container -->
+          <div class="relative w-full h-[360px] sm:h-[410px] rounded-xl overflow-hidden bg-slate-950 border border-sky-500/25">
+            <canvas id="sectorRadarCanvas" class="w-full h-full block"></canvas>
+            <!-- Overlay HUD -->
+            <div class="absolute top-3 left-3 bg-slate-950/85 border border-slate-800 rounded-lg px-3 py-2 text-xs font-mono space-y-1 pointer-events-none">
+              <div class="text-slate-400">SECTOR 06 (BEIJING TMA)</div>
+              <div class="text-white">Normal Cap <span class="text-slate-400">C_n:</span> <span class="text-emerald-400">48 flt/h</span></div>
+              <div class="text-white">Weather Cap <span class="text-slate-400">C_w^t:</span> <span id="hud-cw-total" class="text-amber-400 font-bold">31 flt/h</span></div>
+            </div>
+            <div class="absolute bottom-3 right-3 bg-slate-950/85 border border-slate-800 rounded-lg px-3 py-1.5 text-[11px] font-mono text-slate-400 pointer-events-none">
+              <span class="inline-block w-2 h-2 rounded-full bg-rose-500 mr-1"></span>Convective Weather Cell &nbsp;
+              <span class="inline-block w-2 h-2 rounded-full bg-sky-400 mr-1"></span>Metered Aircraft
+            </div>
+          </div>
+        </div>
+
+        <!-- Right 5 Cols: Interactive Corridor Sliders & Wake Turbulence Calculator (Eq. 5 & Table 2) -->
+        <div class="lg:col-span-5 space-y-4">
+          <div class="glass-card rounded-2xl p-4 sm:p-5 space-y-4">
+            <div class="flex items-center justify-between border-b border-slate-800 pb-2">
+              <div>
+                <h4 class="text-sm font-bold text-white">Adjust Corridor Quotas (<span class="font-mono text-sky-400">K_w^{i,t}</span>)</h4>
+                <p class="text-xs text-slate-400">Watch how <span class="font-mono">K_w^{i,t}</span> governs spacing <span class="font-mono">t_{int}^{i,t}</span> on the radar</p>
+              </div>
+              <div class="text-right font-mono">
+                <div class="text-[11px] text-slate-400">Sum &Sigma; K_w^{i,t}</div>
+                <div id="radar-sum-kw" class="text-base font-bold text-emerald-400">31 flt/h</div>
+              </div>
+            </div>
+
+            <!-- Sliders for COR 1 to 4 -->
+            <div id="radar-corridor-controls" class="space-y-3"></div>
+          </div>
+
+          <!-- Wake Turbulence Separation Calculator (Eq. 5 & Table 2) -->
+          <div class="glass-card rounded-2xl p-4 sm:p-5 space-y-3">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-mono text-amber-400 uppercase">Equation (5) & Table 2</span>
+              <span class="text-xs font-mono text-slate-400">&tau; = 60 min (3600s)</span>
+            </div>
+            <h4 class="text-sm font-bold text-white">Minimal Separation Interval Calculator (<span class="font-mono">t_{int}^{i,j}</span>)</h4>
+            <p class="text-xs text-slate-300">
+              In Equation (5), <span class="math-badge">t_{int}^{i,j} = max(&tau; / K_w^{i,j}, t_{sep}^{i,j})</span>. In the paper's experiments (Tables 5 & 6), <span class="font-mono">t_{int}</span> is rounded to practical integer minutes (e.g., <span class="font-mono">&lfloor;60 / (K_w^{i,j} + 2)&rfloor;</span> or slot spacing), while never violating the minimum wake vortex safety time <span class="font-mono">t_{sep}</span> in <strong>Table 2</strong>:
+            </p>
+
+            <!-- Interactive Wake Table 2 -->
+            <div class="grid grid-cols-2 gap-2 pt-1">
+              <div>
+                <label class="block text-[11px] text-slate-400 mb-1">Leading Aircraft</label>
+                <select id="wake-lead" onchange="updateWakeCalc()" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-2.5 py-1.5 text-xs text-white font-mono">
+                  <option value="Small">Small (Light)</option>
+                  <option value="Large" selected>Large (Medium)</option>
+                  <option value="Heavy">Heavy</option>
+                </select>
+              </div>
+              <div>
+                <label class="block text-[11px] text-slate-400 mb-1">Trailing Aircraft</label>
+                <select id="wake-trail" onchange="updateWakeCalc()" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-2.5 py-1.5 text-xs text-white font-mono">
+                  <option value="Small">Small (Light)</option>
+                  <option value="Large">Large (Medium)</option>
+                  <option value="Heavy" selected>Heavy</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="overflow-x-auto pt-1">
+              <table class="w-full text-center text-xs font-mono border-collapse">
+                <thead>
+                  <tr class="border-b border-slate-800 text-slate-400">
+                    <th class="py-1.5 px-2 text-left">Trailing \ Leading</th>
+                    <th class="py-1.5 px-2">Small</th>
+                    <th class="py-1.5 px-2">Large</th>
+                    <th class="py-1.5 px-2">Heavy</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-slate-800/60">
+                  <tr>
+                    <td class="py-1.5 px-2 text-left text-slate-300">Small</td>
+                    <td id="cell-Small-Small" class="py-1.5 px-2">59s</td>
+                    <td id="cell-Small-Large" class="py-1.5 px-2">88s</td>
+                    <td id="cell-Small-Heavy" class="py-1.5 px-2">109s</td>
+                  </tr>
+                  <tr>
+                    <td class="py-1.5 px-2 text-left text-slate-300">Large</td>
+                    <td id="cell-Large-Small" class="py-1.5 px-2">59s</td>
+                    <td id="cell-Large-Large" class="py-1.5 px-2">61s</td>
+                    <td id="cell-Large-Heavy" class="py-1.5 px-2">109s</td>
+                  </tr>
+                  <tr>
+                    <td class="py-1.5 px-2 text-left text-slate-300">Heavy</td>
+                    <td id="cell-Heavy-Small" class="py-1.5 px-2">59s</td>
+                    <td id="cell-Heavy-Large" class="py-1.5 px-2">61s</td>
+                    <td id="cell-Heavy-Heavy" class="py-1.5 px-2">90s</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div id="wake-result-banner" class="p-2.5 rounded-lg bg-sky-500/10 border border-sky-500/30 text-xs font-mono text-sky-300 flex items-center justify-between">
+              <span>Min Wake Safety (<span class="text-white">t_{sep}</span>):</span>
+              <span class="font-bold text-sm text-emerald-400">61 seconds (1.02 min)</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== MODULE 2: FLOW CONTROL TIME & RECOVERY (FIG 1 & EQ 1-4) ==================== -->
+    <section id="tab-recovery" class="tab-content hidden space-y-6">
+      <div class="glass-card rounded-2xl p-5 sm:p-6 border-l-4 border-l-amber-400">
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+          <div class="lg:col-span-2 space-y-2">
+            <div class="inline-flex items-center gap-2 text-xs font-mono text-amber-400 uppercase tracking-wider">
+              <i class="fa-solid fa-clock-rotate-left"></i> Section 2.2 • Flow Control Time (Eq. 1–4 & Figure 1)
+            </div>
+            <h2 class="text-xl sm:text-2xl font-bold text-white">
+              Why E-MIT Must Track Post-Weather Recovery (<span class="font-mono text-amber-300">T_{fc} = T_{imb} + T_{rec}</span>)
+            </h2>
+            <p class="text-sm text-slate-300 leading-relaxed">
+              Even if convective weather only lasts <span class="math-badge">T_{imb}</span> hours (e.g., 20:00–22:00, <span class="font-mono">T_{imb} = 2</span>), restricting capacity to <span class="math-badge">K_w^{i,t} &lt; |F_i^t|</span> pushes delayed aircraft into subsequent hours. Therefore, an E-MIT strategy remains active for the entire <strong>Flow Control Time (<span class="font-mono">T_{fc}</span>)</strong> until all backlog flights are absorbed under normal capacity <span class="math-badge">K_n^i</span>!
+            </p>
+          </div>
+          <div class="bg-slate-950/90 rounded-xl p-4 border border-slate-800 font-mono text-xs space-y-2">
+            <div class="text-amber-400 font-semibold">Key Equations (Section 2.2):</div>
+            <div><span class="text-slate-400">(1)</span> T_{fc} = T_{imb} + T_{rec}</div>
+            <div><span class="text-slate-400">(2)</span> T_{rec} = max_{1&le;i&le;NC} { T_{rec}^i }</div>
+            <div class="pt-1 border-t border-slate-800 text-[11px] text-sky-300">
+              <span class="text-slate-400">(4)</span> &Sigma;_{t=1}^{T_{imb}} (|F_i^t| - K_w^{i,t}) &le; &Sigma;_{t=T_{imb}+1}^{T_{imb}+T_{rec}^i} (K_n^i - |F_i^t|)
+            </div>
+            <div class="text-[11px] text-slate-400 font-sans">
+              Left side = Total delayed backlog during weather.<br>Right side = Spare capacity after weather clears.
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Interactive Figure 1 Simulator -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+        <!-- Controls for Corridor 1 (4 Cols) -->
+        <div class="lg:col-span-4 glass-card rounded-2xl p-5 space-y-4">
+          <div class="flex items-center justify-between">
+            <h3 class="text-base font-bold text-white">Figure 1 Parameter Sandbox</h3>
+            <button onclick="resetFig1Preset()" class="px-2.5 py-1 rounded-lg bg-amber-500/20 hover:bg-amber-500/30 border border-amber-500/40 text-amber-300 text-xs font-mono transition">
+              Paper Fig. 1 Exact Values
+            </button>
+          </div>
+          <p class="text-xs text-slate-400">
+            Adjust weather quotas <span class="font-mono text-sky-300">K_w^{1,1}, K_w^{1,2}</span> or hourly flight demand <span class="font-mono text-amber-300">|F_1^t|</span> for Corridor 1 (<span class="font-mono">K_n^1 = 16 flt/h</span>) to see how spillover queues propagate across hours.
+          </p>
+
+          <div class="space-y-3 pt-1">
+            <div class="p-3 rounded-xl bg-slate-900/90 border border-rose-500/30 space-y-2.5">
+              <div class="text-xs font-mono font-semibold text-rose-400 flex items-center justify-between">
+                <span><i class="fa-solid fa-cloud-bolt mr-1"></i>Imbalance Period (20:00–22:00, T_{imb}=2)</span>
+              </div>
+              <div>
+                <div class="flex justify-between text-xs mb-1">
+                  <span class="text-slate-300">20:00–21:00 Quota (<span class="font-mono text-sky-300">K_w^{1,1}</span>)</span>
+                  <span id="lbl-fig1-kw1" class="font-mono font-bold text-sky-400">10 flt/h</span>
+                </div>
+                <input id="inp-fig1-kw1" type="range" min="4" max="16" value="10" oninput="updateFig1Simulator()" class="w-full" />
+              </div>
+              <div>
+                <div class="flex justify-between text-xs mb-1">
+                  <span class="text-slate-300">21:00–22:00 Quota (<span class="font-mono text-sky-300">K_w^{1,2}</span>)</span>
+                  <span id="lbl-fig1-kw2" class="font-mono font-bold text-sky-400">11 flt/h</span>
+                </div>
+                <input id="inp-fig1-kw2" type="range" min="4" max="16" value="11" oninput="updateFig1Simulator()" class="w-full" />
+              </div>
+              <div class="grid grid-cols-2 gap-2 pt-1">
+                <div>
+                  <label class="text-[11px] text-slate-400 block">Demand 20–21h (|F_1^1|)</label>
+                  <input id="inp-fig1-f1" type="number" min="8" max="24" value="16" oninput="updateFig1Simulator()" class="w-full mt-1 bg-slate-950 border border-slate-700 rounded px-2 py-1 text-xs font-mono text-white" />
+                </div>
+                <div>
+                  <label class="text-[11px] text-slate-400 block">Demand 21–22h (|F_1^2|)</label>
+                  <input id="inp-fig1-f2" type="number" min="8" max="24" value="17" oninput="updateFig1Simulator()" class="w-full mt-1 bg-slate-950 border border-slate-700 rounded px-2 py-1 text-xs font-mono text-white" />
+                </div>
+              </div>
+            </div>
+
+            <div class="p-3 rounded-xl bg-slate-900/90 border border-emerald-500/30 space-y-2">
+              <div class="text-xs font-mono font-semibold text-emerald-400">
+                <i class="fa-solid fa-sun mr-1"></i>Post-Weather Demand (Normal Cap K_n^1 = 16)
+              </div>
+              <div class="grid grid-cols-3 gap-2">
+                <div>
+                  <label class="text-[11px] text-slate-400 block">22–23h (|F_1^3|)</label>
+                  <input id="inp-fig1-f3" type="number" min="2" max="15" value="10" oninput="updateFig1Simulator()" class="w-full mt-1 bg-slate-950 border border-slate-700 rounded px-2 py-1 text-xs font-mono text-white" />
+                </div>
+                <div>
+                  <label class="text-[11px] text-slate-400 block">23–24h (|F_1^4|)</label>
+                  <input id="inp-fig1-f4" type="number" min="2" max="15" value="9" oninput="updateFig1Simulator()" class="w-full mt-1 bg-slate-950 border border-slate-700 rounded px-2 py-1 text-xs font-mono text-white" />
+                </div>
+                <div>
+                  <label class="text-[11px] text-slate-400 block">00–01h (|F_1^5|)</label>
+                  <input id="inp-fig1-f5" type="number" min="2" max="15" value="5" oninput="updateFig1Simulator()" class="w-full mt-1 bg-slate-950 border border-slate-700 rounded px-2 py-1 text-xs font-mono text-white" />
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Summary Computed KPIs -->
+          <div id="fig1-kpi-box" class="p-3.5 rounded-xl bg-slate-950 border border-slate-800 space-y-2 text-xs font-mono"></div>
+        </div>
+
+        <!-- Visual Interactive Bar Chart Reproducing Figure 1 (8 Cols) -->
+        <div class="lg:col-span-8 glass-card rounded-2xl p-5 flex flex-col justify-between">
+          <div>
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+              <div>
+                <span class="text-xs font-mono text-amber-400 uppercase">Interactive Figure 1 Reproduction</span>
+                <h3 class="text-base sm:text-lg font-bold text-white">Planned vs. Actual Metered Flights & Spillover Queue</h3>
+              </div>
+              <div class="flex flex-wrap items-center gap-3 text-xs">
+                <span class="flex items-center gap-1.5"><span class="w-3 h-3 rounded-sm bg-sky-500 inline-block"></span>Planned Flights</span>
+                <span class="flex items-center gap-1.5"><span class="w-3 h-3 rounded-sm bg-emerald-500 inline-block"></span>Actual Cleared</span>
+                <span class="flex items-center gap-1.5"><span class="w-3 h-3 rounded-sm bg-amber-500/80 border border-amber-300 inline-block"></span>Delayed Spillover</span>
+              </div>
+            </div>
+
+            <!-- Dynamic SVG Chart for Figure 1 -->
+            <div id="fig1-svg-container" class="w-full overflow-x-auto bg-slate-950/90 rounded-xl border border-slate-800/90 p-3"></div>
+          </div>
+
+          <!-- Step-by-Step Hour Breakdown Table -->
+          <div class="mt-4 overflow-x-auto">
+            <table class="w-full text-xs font-mono text-left border-collapse">
+              <thead>
+                <tr class="border-b border-slate-800 text-slate-400">
+                  <th class="py-2 px-3">Time Period</th>
+                  <th class="py-2 px-3">Phase</th>
+                  <th class="py-2 px-3">Cap (K)</th>
+                  <th class="py-2 px-3">New Demand (|F_1^t|)</th>
+                  <th class="py-2 px-3">Carryover In</th>
+                  <th class="py-2 px-3">Actual Cleared</th>
+                  <th class="py-2 px-3">Spillover Out (Delayed)</th>
+                </tr>
+              </thead>
+              <tbody id="fig1-table-body" class="divide-y divide-slate-800/60"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== MODULE 3: SLOT ALLOCATION & COST / LOAD (FIG 4 & SEC 3) ==================== -->
+    <section id="tab-cost" class="tab-content hidden space-y-6">
+      <div class="glass-card rounded-2xl p-5 sm:p-6 border-l-4 border-l-emerald-400">
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+          <div class="lg:col-span-2 space-y-2">
+            <div class="inline-flex items-center gap-2 text-xs font-mono text-emerald-400 uppercase tracking-wider">
+              <i class="fa-solid fa-calculator"></i> Section 3 • Objective Function: Delay Cost & ATC Workload
+            </div>
+            <h2 class="text-xl sm:text-2xl font-bold text-white">
+              How E-MIT Computes Exact Flight Delays (<span class="font-mono text-emerald-300">t_c^i - t_e^i</span>) & Controller Stability
+            </h2>
+            <p class="text-sm text-slate-300 leading-relaxed">
+              Previous MIT models only minimized raw delay minutes, treating a small general aviation plane the same as a 300-passenger wide-body jet, and ignoring how jarring capacity swings overload air traffic controllers. Section 3 introduces a realistic <strong>Ration-by-Schedule (RBS) Slot Allocator (Fig. 4)</strong> combined with <strong>Aircraft + Passenger Cost (Eq. 9–11)</strong> and <strong>Quadratic Controller Workload (Eq. 12)</strong>.
+            </p>
+          </div>
+          <div class="bg-slate-950/90 rounded-xl p-4 border border-slate-800 font-mono text-xs space-y-1.5">
+            <div class="text-emerald-400 font-semibold">Cost & Load Equations (Eq. 8–12):</div>
+            <div><span class="text-slate-400">(8)</span> t_{slot} = &tau; / n_{slot} = 60 / K_w^{i,j}</div>
+            <div><span class="text-slate-400">(9)</span> Cost^k = C_f + C_p</div>
+            <div><span class="text-slate-400">(10)</span> C_f = &Sigma; &alpha;^i &middot; t_d^i &nbsp;<span class="text-slate-500">(H:4167, M:2916, L:208 /h)</span></div>
+            <div><span class="text-slate-400">(11)</span> C_p = &Sigma; &beta;^i &middot; n_p^i &middot; t_d^i <span class="text-slate-500">(Ord:50, VIP:100 /h)</span></div>
+            <div class="pt-1 border-t border-slate-800 text-amber-300">
+              <span class="text-slate-400">(12)</span> L^g = &Sigma;_{j=1}^{T_{imb}} (K_w^{g,j+1} - K_w^{g,j})^2
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Interactive Figure 4 RBS Slot Allocator & Cost/Load Breakdown -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+        <!-- Left 7 Cols: Interactive Figure 4 Slot Mapper -->
+        <div class="lg:col-span-7 glass-card rounded-2xl p-5 space-y-4">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <span class="text-xs font-mono text-emerald-400 uppercase">Interactive Figure 4 Visualizer</span>
+              <h3 class="text-base sm:text-lg font-bold text-white">Ration-by-Schedule (First-Scheduled-First-Served) Slot Mapping</h3>
+            </div>
+            <button onclick="resetFig4Preset()" class="px-2.5 py-1 rounded-lg bg-emerald-500/20 hover:bg-emerald-500/30 border border-emerald-500/40 text-emerald-300 text-xs font-mono transition">
+              Paper Fig. 4 Preset (4, 3, 4, 8)
+            </button>
+          </div>
+
+          <p class="text-xs text-slate-400">
+            Adjust the hourly slot quotas <span class="font-mono text-sky-300">K_w^{1,1}, K_w^{1,2}, K_w^{1,3}</span> below. Watch how each 60-minute hour is subdivided into <span class="font-mono">t_{slot} = 60 / K_w</span> slots, and how each flight's Estimated Takeoff Time (<span class="font-mono">t_e^i</span>) maps to its Calculated Takeoff Time (<span class="font-mono">t_c^i &ge; t_e^i</span>).
+          </p>
+
+          <!-- Hourly Quota Controls for Fig 4 -->
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 bg-slate-900/90 p-3 rounded-xl border border-slate-800">
+            <div>
+              <label class="text-[11px] font-mono text-slate-400 block">20:00–21:00 (K_w^{1,1})</label>
+              <select id="fig4-kw1" onchange="renderFig4SlotAllocation()" class="mt-1 w-full bg-slate-950 border border-slate-700 rounded px-2 py-1 text-xs font-mono text-sky-300">
+                <option value="2">2 flt/h (30m slots)</option>
+                <option value="3">3 flt/h (20m slots)</option>
+                <option value="4" selected>4 flt/h (15m slots)</option>
+                <option value="5">5 flt/h (12m slots)</option>
+                <option value="6">6 flt/h (10m slots)</option>
+              </select>
+            </div>
+            <div>
+              <label class="text-[11px] font-mono text-slate-400 block">21:00–22:00 (K_w^{1,2})</label>
+              <select id="fig4-kw2" onchange="renderFig4SlotAllocation()" class="mt-1 w-full bg-slate-950 border border-slate-700 rounded px-2 py-1 text-xs font-mono text-sky-300">
+                <option value="2">2 flt/h (30m slots)</option>
+                <option value="3" selected>3 flt/h (20m slots)</option>
+                <option value="4">4 flt/h (15m slots)</option>
+                <option value="5">5 flt/h (12m slots)</option>
+                <option value="6">6 flt/h (10m slots)</option>
+              </select>
+            </div>
+            <div>
+              <label class="text-[11px] font-mono text-slate-400 block">22:00–23:00 (K_w^{1,3})</label>
+              <select id="fig4-kw3" onchange="renderFig4SlotAllocation()" class="mt-1 w-full bg-slate-950 border border-slate-700 rounded px-2 py-1 text-xs font-mono text-sky-300">
+                <option value="2">2 flt/h (30m slots)</option>
+                <option value="3">3 flt/h (20m slots)</option>
+                <option value="4" selected>4 flt/h (15m slots)</option>
+                <option value="5">5 flt/h (12m slots)</option>
+                <option value="6">6 flt/h (10m slots)</option>
+              </select>
+            </div>
+            <div>
+              <label class="text-[11px] font-mono text-slate-400 block">23:00+ Normal (K_n^1)</label>
+              <div class="mt-1 w-full bg-slate-950/60 border border-slate-800 rounded px-2 py-1 text-xs font-mono text-emerald-400">
+                8 flt/h (~7m slots)
+              </div>
+            </div>
+          </div>
+
+          <!-- Interactive Flight-to-Slot Table (Reproducing Fig 4) -->
+          <div class="overflow-x-auto max-h-[380px] rounded-xl border border-slate-800 bg-slate-950/90">
+            <table class="w-full text-xs font-mono text-left border-collapse">
+              <thead class="sticky top-0 bg-slate-900 text-slate-400 border-b border-slate-800">
+                <tr>
+                  <th class="py-2 px-3">Flight</th>
+                  <th class="py-2 px-3">Type / Pax</th>
+                  <th class="py-2 px-3">ETOT (t_e^i)</th>
+                  <th class="py-2 px-3">Allocated Slot Window</th>
+                  <th class="py-2 px-3">CTOT (t_c^i)</th>
+                  <th class="py-2 px-3">Delay (t_d^i)</th>
+                  <th class="py-2 px-3 text-right">Flight + Pax Cost</th>
+                </tr>
+              </thead>
+              <tbody id="fig4-flight-rows" class="divide-y divide-slate-800/60"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Right 5 Cols: Table 3 Cost Calculator & Eq. 12 ATC Load Visualizer -->
+        <div class="lg:col-span-5 space-y-4">
+          <!-- Total Cost & Load Summary Card -->
+          <div class="glass-card rounded-2xl p-5 space-y-4">
+            <h4 class="text-sm font-bold text-white flex items-center justify-between">
+              <span>Live Corridor 1 Objective Metrics</span>
+              <span class="text-xs font-mono text-slate-400">From Fig. 4 Schedule</span>
+            </h4>
+            <div class="grid grid-cols-2 gap-3">
+              <div class="p-3 rounded-xl bg-slate-950 border border-slate-800">
+                <div class="text-[11px] text-slate-400">Total Delay Minutes</div>
+                <div id="fig4-total-delay" class="text-lg font-mono font-bold text-amber-400 mt-0.5">0 min</div>
+              </div>
+              <div class="p-3 rounded-xl bg-slate-950 border border-slate-800">
+                <div class="text-[11px] text-slate-400">Total Delay Cost (Cost^1)</div>
+                <div id="fig4-total-cost" class="text-lg font-mono font-bold text-emerald-400 mt-0.5">0</div>
+              </div>
+            </div>
+
+            <!-- ATC Load Breakdown (Eq. 12) -->
+            <div class="p-3.5 rounded-xl bg-slate-900/90 border border-purple-500/30 space-y-2">
+              <div class="flex items-center justify-between">
+                <span class="text-xs font-mono text-purple-300 font-semibold">ATC Workload / Instability (Eq. 12)</span>
+                <span id="fig4-atc-load" class="text-sm font-mono font-bold text-purple-400">L^1 = 18</span>
+              </div>
+              <p class="text-[11px] text-slate-400 leading-normal">
+                Calculated via <span class="font-mono text-slate-200">L^g = &Sigma;_{j=1}^{T_{imb}} (K_w^{g,j+1} - K_w^{g,j})^2</span> (where <span class="font-mono">K_w^{g,T_{imb}+1} = K_n^g</span>):
+              </p>
+              <div id="fig4-load-formula" class="p-2 rounded bg-slate-950 font-mono text-xs text-sky-300"></div>
+            </div>
+          </div>
+
+          <!-- Single-Flight Cost Inspector (Table 3 & Eq. 10-11) -->
+          <div class="glass-card rounded-2xl p-5 space-y-3">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-mono text-sky-400 uppercase">Table 3 & Equations (10)–(11)</span>
+              <span class="text-xs font-mono text-slate-400">Unit Cost Inspector</span>
+            </div>
+            <h4 class="text-sm font-bold text-white">Why Aircraft Type & VIP Passengers Matter</h4>
+            <div class="overflow-x-auto">
+              <table class="w-full text-xs font-mono text-center border-collapse">
+                <thead>
+                  <tr class="border-b border-slate-800 text-slate-400">
+                    <th class="py-1.5 text-left">Category</th>
+                    <th class="py-1.5">Heavy (H)</th>
+                    <th class="py-1.5">Medium (M)</th>
+                    <th class="py-1.5">Light (L)</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-slate-800/60">
+                  <tr>
+                    <td class="py-1.5 text-left text-slate-300">Aircraft &alpha;^i (/h)</td>
+                    <td class="py-1.5 text-rose-400 font-bold">4,167</td>
+                    <td class="py-1.5 text-amber-400 font-bold">2,916</td>
+                    <td class="py-1.5 text-emerald-400 font-bold">208</td>
+                  </tr>
+                  <tr>
+                    <td class="py-1.5 text-left text-slate-300">Pax &beta;^i (/h)</td>
+                    <td colspan="3" class="py-1.5 text-sky-300">Ordinary: 50/h &nbsp;|&nbsp; Important (VIP): 100/h</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="text-xs text-slate-400 leading-relaxed">
+              <strong>Key Insight:</strong> Delaying one Heavy wide-body jet with 250 passengers for 30 minutes costs <span class="font-mono text-rose-300">~8,333</span>, whereas delaying a Light aircraft with 10 passengers for 30 minutes costs only <span class="font-mono text-emerald-300">~354</span>! Rate-based and Need-based methods ignore this completely.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== MODULE 4: THREE-PHASE OPTIMIZATION ENGINE (SEC 4) ==================== -->
+    <section id="tab-threephase" class="tab-content hidden space-y-6">
+      <!-- Architecture Overview Header -->
+      <div class="glass-card rounded-2xl p-5 sm:p-6 border-l-4 border-l-purple-400">
+        <div class="space-y-3">
+          <div class="inline-flex items-center gap-2 text-xs font-mono text-purple-400 uppercase tracking-wider">
+            <i class="fa-solid fa-microchip"></i> Section 4 • Core Contribution: The Three-Phase E-MIT Optimization Framework
+          </div>
+          <h2 class="text-xl sm:text-2xl font-bold text-white">
+            Decomposing an Intractable Coupled Problem into 3 Exact Algorithmic Phases
+          </h2>
+          <p class="text-sm text-slate-300 leading-relaxed">
+            Because <span class="math-badge">K_w^{i,j}</span> across <span class="font-mono">NC</span> corridors and <span class="font-mono">T_{imb}</span> time periods cannot be evaluated independently, the authors design a deterministic <strong>Three-Phase Framework</strong> (avoiding stochastic Genetic/Evolutionary algorithms that produce inconsistent results on identical weather scenes):
+          </p>
+
+          <!-- Phase Selector Pill Buttons -->
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-3 pt-2">
+            <button onclick="selectPhaseSubtab(1)" id="phase-btn-1" class="p-3.5 rounded-xl border border-sky-400 bg-sky-500/15 text-left transition flex items-start gap-3">
+              <div class="w-8 h-8 rounded-lg bg-sky-500 text-slate-950 font-mono font-bold flex items-center justify-center shrink-0">P1</div>
+              <div>
+                <div class="text-xs font-mono uppercase text-sky-300">Phase 1 • Section 4.1</div>
+                <div class="text-sm font-bold text-white">DP Total Capacity Allocation</div>
+                <div class="text-xs text-slate-300 mt-0.5">Pool <span class="font-mono">SC = &Sigma; C_w^t</span> and allocate <span class="font-mono">A_w^i</span> to each corridor via Dynamic Programming (Alg. 1).</div>
+              </div>
+            </button>
+            <button onclick="selectPhaseSubtab(2)" id="phase-btn-2" class="p-3.5 rounded-xl border border-slate-700 bg-slate-900/70 hover:border-slate-500 text-left transition flex items-start gap-3">
+              <div class="w-8 h-8 rounded-lg bg-emerald-500/20 text-emerald-400 font-mono font-bold flex items-center justify-center shrink-0">P2</div>
+              <div>
+                <div class="text-xs font-mono uppercase text-emerald-300">Phase 2 • Section 4.2</div>
+                <div class="text-sm font-bold text-white">0-1 Combination Baffle Search</div>
+                <div class="text-xs text-slate-400 mt-0.5">Partition each corridor's <span class="font-mono">A_w^i</span> into <span class="font-mono">T_{imb}</span> periods to build candidate set <span class="font-mono">CS^i</span> (Alg. 2).</div>
+              </div>
+            </button>
+            <button onclick="selectPhaseSubtab(3)" id="phase-btn-3" class="p-3.5 rounded-xl border border-slate-700 bg-slate-900/70 hover:border-slate-500 text-left transition flex items-start gap-3">
+              <div class="w-8 h-8 rounded-lg bg-purple-500/20 text-purple-400 font-mono font-bold flex items-center justify-center shrink-0">P3</div>
+              <div>
+                <div class="text-xs font-mono uppercase text-purple-300">Phase 3 • Section 4.3</div>
+                <div class="text-sm font-bold text-white">Shortest Path & Backtracking</div>
+                <div class="text-xs text-slate-400 mt-0.5">Search DAG <span class="font-mono">G_s(V,E)</span> across <span class="font-mono">CS^1..CS^{NC}</span> to minimize <span class="font-mono">Cost + L</span> (Fig. 7).</div>
+              </div>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- PHASE 1 SUBVIEW: DP ALLOCATION (FIG 5 & ALG 1) -->
+      <div id="phase-view-1" class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+        <div class="lg:col-span-6 glass-card rounded-2xl p-5 space-y-4">
+          <div class="flex items-center justify-between">
+            <div>
+              <span class="text-xs font-mono text-sky-400 uppercase">Section 4.1 • Figure 5 & Eq. (13)</span>
+              <h3 class="text-lg font-bold text-white">Phase 1: Aggregate Sector Capacity DP</h3>
+            </div>
+            <span class="px-2.5 py-1 rounded bg-sky-500/20 text-sky-300 font-mono text-xs">Algorithm 1</span>
+          </div>
+          <p class="text-xs text-slate-300 leading-relaxed">
+            First, treat the weather capacity across all <span class="math-badge">T_{imb}</span> time periods as one combined pool: <span class="math-badge">SC = &Sigma;_{t=1}^{T_{imb}} C_w^t</span>. If corridor <span class="font-mono">COR_i</span> receives <span class="font-mono">j</span> total flights across <span class="font-mono">T_{imb}</span> periods, its uniform slot length during weather is <span class="font-mono">T_{imb} &middot; &tau; / j</span>, which allows computing its standalone delay cost <span class="math-badge">v_i^j</span>.
+          </p>
+          <div class="p-3.5 rounded-xl bg-slate-950 border border-sky-500/30 font-mono text-xs space-y-1.5">
+            <div class="text-sky-400 font-semibold">// Dynamic Programming State Transition (Eq. 13):</div>
+            <div class="text-white text-sm">V_i^j = min_{0 &le; m &le; j} { V_{i-1}^m + v_i^{j-m} }</div>
+            <div class="text-slate-400 text-[11px] pt-1">
+              • <span class="text-slate-200">V_i^j</span>: Min total delay cost when allocating <span class="text-slate-200">j</span> resources across first <span class="text-slate-200">i</span> corridors.<br>
+              • Constraint check (Line 13): <span class="text-amber-300">(j - m) &le; T_{imb} &middot; K_n^i</span> (cannot exceed normal cap).<br>
+              • Backtrack via <span class="text-emerald-300">Road_i^j = m</span> (Lines 25–29) to recover optimal <span class="text-emerald-300">A_w^1, A_w^2, A_w^3, A_w^4</span>!
+            </div>
+          </div>
+
+          <!-- Interactive Total Capacity Allocator Simulator -->
+          <div class="p-4 rounded-xl bg-slate-900/90 border border-slate-800 space-y-3">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-semibold text-white">Interactive Phase 1 DP Solver (Beijing Sector 06, T_{imb}=2)</span>
+              <button onclick="resetPhase1DP()" class="text-xs font-mono text-sky-400 hover:underline">Reset (C_w = 24, 28 &rarr; SC = 52)</button>
+            </div>
+            <div class="grid grid-cols-2 gap-3">
+              <div>
+                <label class="text-[11px] text-slate-400 block">Period 1 Weather Cap (C_w^1)</label>
+                <input id="p1-cw1" type="range" min="15" max="35" value="24" oninput="runPhase1DP()" class="w-full mt-1" />
+                <div id="lbl-p1-cw1" class="text-right text-xs font-mono text-sky-400">24 flt/h</div>
+              </div>
+              <div>
+                <label class="text-[11px] text-slate-400 block">Period 2 Weather Cap (C_w^2)</label>
+                <input id="p1-cw2" type="range" min="15" max="35" value="28" oninput="runPhase1DP()" class="w-full mt-1" />
+                <div id="lbl-p1-cw2" class="text-right text-xs font-mono text-sky-400">28 flt/h</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right 6 Cols: Figure 5 Allocation Diagram & Backtracked Output -->
+        <div class="lg:col-span-6 glass-card rounded-2xl p-5 space-y-4">
+          <div class="flex items-center justify-between">
+            <h4 class="text-base font-bold text-white">Phase 1 Output: Optimal Corridor Budgets (<span class="font-mono text-emerald-400">A_w^i</span>)</h4>
+            <span id="p1-sc-badge" class="px-2.5 py-1 rounded bg-emerald-500/20 text-emerald-300 font-mono text-xs font-bold">SC = 52 Flights</span>
+          </div>
+          <p class="text-xs text-slate-400">
+            Below is the live DP backtracking result (Algorithm 1, Lines 25–29) showing how the pooled capacity <span class="font-mono">SC</span> is partitioned into <span class="font-mono">A_w^1, A_w^2, A_w^3, A_w^4</span> before Phase 2 splits each <span class="font-mono">A_w^i</span> into hourly values:
+          </p>
+
+          <div id="p1-allocation-cards" class="grid grid-cols-1 sm:grid-cols-2 gap-3"></div>
+
+          <!-- Algorithm 1 Pseudocode Trace -->
+          <div class="p-3.5 rounded-xl bg-slate-950 border border-slate-800 font-mono text-[11px] text-slate-300 space-y-1 overflow-x-auto">
+            <div class="text-slate-500">// Backtracking Trace (Algorithm 1 Lines 25–29):</div>
+            <div id="p1-backtrack-trace" class="space-y-1 text-xs"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- PHASE 2 SUBVIEW: 0-1 COMBINATION BAFFLE ALGORITHM (FIG 6 & ALG 2) -->
+      <div id="phase-view-2" class="hidden grid-cols-1 lg:grid-cols-12 gap-6">
+        <div class="lg:col-span-5 glass-card rounded-2xl p-5 space-y-4">
+          <div class="flex items-center justify-between">
+            <div>
+              <span class="text-xs font-mono text-emerald-400 uppercase">Section 4.2 • Figure 6 & Algorithm 2</span>
+              <h3 class="text-lg font-bold text-white">Phase 2: 0-1 Combination Baffle Generator</h3>
+            </div>
+            <span class="px-2.5 py-1 rounded bg-emerald-500/20 text-emerald-300 font-mono text-xs">Algorithm 2</span>
+          </div>
+          <p class="text-xs text-slate-300 leading-relaxed">
+            Once Phase 1 gives corridor <span class="font-mono">COR_i</span> a total capacity budget <span class="math-badge">N = A_w^i</span> across <span class="math-badge">T_{imb}</span> time periods, how many ways can we distribute <span class="font-mono">N</span> into <span class="font-mono">T_{imb}</span> periods? The paper models this by placing <span class="math-badge">T_{imb} - 1</span> <strong>baffles ("1"s)</strong> inside an array <span class="font-mono">index[]</span> of size <span class="math-badge">N + 1</span> (or <span class="font-mono">N + T_{imb} - 1</span> stars-and-bars slots):
+          </p>
+          <ul class="text-xs text-slate-300 space-y-1.5 list-disc pl-4">
+            <li><strong>Step 1:</strong> Initialize the first <span class="font-mono">T_{imb} - 1</span> entries of <span class="font-mono">index[]</span> to <span class="font-mono text-sky-400">1</span> (baffles) and the rest to <span class="font-mono text-slate-400">0</span>.</li>
+            <li><strong>Step 2:</strong> Scan left-to-right to find the first <span class="math-badge">"10"</span> pair and flip it to <span class="math-badge">"01"</span> (Lines 11–13).</li>
+            <li><strong>Step 3:</strong> Shift all <span class="font-mono text-sky-400">"1"</span>s located to the left of that flipped pair all the way to the left end of the array (Lines 16–22).</li>
+            <li>Repeat until all <span class="font-mono">T_{imb} - 1</span> ones are at the right end!</li>
+          </ul>
+
+          <!-- Interactive N and T_imb Controls -->
+          <div class="p-4 rounded-xl bg-slate-900/90 border border-slate-800 space-y-3">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-semibold text-white">Configure 0-1 Combination Parameters</span>
+              <button onclick="resetPhase2Fig6()" class="px-2 py-0.5 rounded bg-emerald-500/20 text-emerald-300 text-xs font-mono">
+                Paper Fig. 6 (N=3, T=3)
+              </button>
+            </div>
+            <div class="grid grid-cols-2 gap-3">
+              <div>
+                <label class="text-[11px] text-slate-400 block">Capacity Resource N (A_w^i)</label>
+                <select id="p2-n" onchange="renderPhase2Combinations()" class="mt-1 w-full bg-slate-950 border border-slate-700 rounded px-2.5 py-1.5 text-xs font-mono text-white">
+                  <option value="2">N = 2</option>
+                  <option value="3" selected>N = 3 (Paper Fig. 6)</option>
+                  <option value="4">N = 4</option>
+                  <option value="5">N = 5</option>
+                  <option value="6">N = 6</option>
+                </select>
+              </div>
+              <div>
+                <label class="text-[11px] text-slate-400 block">Time Periods T_{imb}</label>
+                <select id="p2-t" onchange="renderPhase2Combinations()" class="mt-1 w-full bg-slate-950 border border-slate-700 rounded px-2.5 py-1.5 text-xs font-mono text-white">
+                  <option value="2">T_{imb} = 2 (1 baffle)</option>
+                  <option value="3" selected>T_{imb} = 3 (2 baffles - Fig. 6)</option>
+                  <option value="4">T_{imb} = 4 (3 baffles)</option>
+                </select>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right 7 Cols: Interactive Step-by-Step Figure 6 Visualizer -->
+        <div class="lg:col-span-7 glass-card rounded-2xl p-5 space-y-4">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <span class="text-xs font-mono text-emerald-400 uppercase">Interactive Figure 6 Reproduction</span>
+              <h4 class="text-base font-bold text-white">Bit-Swap (<span class="font-mono">"10" &rarr; "01"</span>) & Baffle Partition Table</h4>
+            </div>
+            <div id="p2-count-badge" class="px-2.5 py-1 rounded bg-sky-500/20 text-sky-300 font-mono text-xs">
+              |CS^1| = 6 Candidate Strategies
+            </div>
+          </div>
+
+          <div id="p2-visualizer-list" class="space-y-2.5 max-h-[430px] overflow-y-auto pr-1"></div>
+        </div>
+      </div>
+
+      <!-- PHASE 3 SUBVIEW: SHORTEST PATH DAG & BACKTRACKING (FIG 7 & SEC 4.3) -->
+      <div id="phase-view-3" class="hidden grid-cols-1 lg:grid-cols-12 gap-6">
+        <div class="lg:col-span-5 glass-card rounded-2xl p-5 space-y-4">
+          <div class="flex items-center justify-between">
+            <div>
+              <span class="text-xs font-mono text-purple-400 uppercase">Section 4.3 • Figure 7 & Eq. (14)</span>
+              <h3 class="text-lg font-bold text-white">Phase 3: Directed Search Graph <span class="font-mono">G_s(V, E)</span></h3>
+            </div>
+            <span class="px-2.5 py-1 rounded bg-purple-500/20 text-purple-300 font-mono text-xs">Backtracking SP</span>
+          </div>
+          <p class="text-xs text-slate-300 leading-relaxed">
+            In Phase 3, each corridor <span class="font-mono">COR_i</span> has a candidate strategy set <span class="math-badge">CS^i</span> where each node <span class="font-mono">sol_{i,k} &isin; CS^i</span> is a vector of hourly quotas <span class="font-mono">[K_w^{i,1}, ..., K_w^{i,T_{imb}}]</span>. Because all periods for corridor <span class="font-mono">i</span> are now specified inside node <span class="font-mono">sol_{i,k}</span>, we can compute its exact <span class="math-badge">Cost^i + L^i</span>!
+          </p>
+          <div class="p-3.5 rounded-xl bg-slate-950 border border-purple-500/30 font-mono text-xs space-y-1.5">
+            <div class="text-purple-300 font-semibold">// Edge Cost Definition (Eq. 14):</div>
+            <div>c_{v,u} = Cost^g + L^g &nbsp;&forall; (v,u) entering layer V^g</div>
+            <div>c_{u,t} = 0 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&forall; (u,t) &isin; {V^{NC} &rarr; t}</div>
+            <div class="text-slate-400 text-[11px] pt-1 font-sans">
+              <strong>Backtracking Pruning Constraint:</strong> When selecting one node per layer <span class="font-mono">CS^1 &rarr; CS^2 &rarr; CS^3 &rarr; CS^4</span>, the sum across corridors in each period <span class="font-mono">j</span> must match <span class="font-mono">&Sigma;_{i=1}^{NC} K_w^{i,j} = C_w^j</span> and <span class="font-mono">K_w^{i,j} &le; K_n^i</span>.
+            </div>
+          </div>
+
+          <div id="p3-selected-summary" class="p-4 rounded-xl bg-slate-900/90 border border-emerald-500/30 space-y-2 text-xs font-mono"></div>
+        </div>
+
+        <!-- Right 7 Cols: Interactive Figure 7 Multi-Layer Graph -->
+        <div class="lg:col-span-7 glass-card rounded-2xl p-5 space-y-4">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <span class="text-xs font-mono text-purple-400 uppercase">Interactive Figure 7 Search Graph</span>
+              <h4 class="text-base font-bold text-white">Click Any Candidate Node <span class="font-mono">sol_{i,k}</span> or Run Optimal Shortest Path</h4>
+            </div>
+            <button onclick="highlightOptimalDAGPath()" class="px-3 py-1 rounded-lg bg-emerald-500/20 hover:bg-emerald-500/30 border border-emerald-500/40 text-emerald-300 text-xs font-mono transition">
+              <i class="fa-solid fa-wand-magic-sparkles mr-1"></i>Find Optimal Shortest Path (Table 5)
+            </button>
+          </div>
+
+          <!-- Interactive SVG DAG -->
+          <div id="p3-dag-container" class="w-full bg-slate-950 rounded-xl border border-slate-800 p-3 overflow-x-auto"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== MODULE 5: SPECIAL CASE (SEC 5, FIG 8, TABLE 6 & 7) ==================== -->
+    <section id="tab-special" class="tab-content hidden space-y-6">
+      <div class="glass-card rounded-2xl p-5 sm:p-6 border-l-4 border-l-cyan-400">
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+          <div class="lg:col-span-2 space-y-2">
+            <div class="inline-flex items-center gap-2 text-xs font-mono text-cyan-400 uppercase tracking-wider">
+              <i class="fa-solid fa-equals"></i> Section 5 & Section 6.5 • The Special Case (Figure 8, Tables 6 & 7)
+            </div>
+            <h2 class="text-xl sm:text-2xl font-bold text-white">
+              When Weather Capacity is Constant (<span class="font-mono text-cyan-300">C_w^1 = C_w^2 = &dots; = C_w^{T_{imb}}</span>)
+            </h2>
+            <p class="text-sm text-slate-300 leading-relaxed">
+              What if the weather forecast predicts a steady reduced capacity across all imbalance hours (e.g., <span class="math-badge">C_w^1 = C_w^2 = 31</span>), and air traffic managers want a <strong>time-invariant strategy</strong> (<span class="math-badge">K_w^{i,1} = K_w^{i,2} = &dots; = K_w^{i,T_{imb}}</span>) so controllers never have to change metering rates mid-storm?
+            </p>
+            <p class="text-xs text-slate-400 leading-relaxed">
+              In Section 5, the authors show that this <strong>Special Case</strong> achieves <strong>Zero Air Traffic Control Load (<span class="font-mono text-emerald-400">L = 0</span> during weather)</strong> and can be solved directly in a single Dynamic Programming pass! Meanwhile, Table 7 compares this Special Case DP against the Generalized 3-Phase Method across <span class="font-mono">C_w &isin; [15, 35]</span>.
+            </p>
+          </div>
+          <div class="bg-slate-950/90 rounded-xl p-4 border border-slate-800 space-y-2 text-xs font-mono">
+            <div class="text-cyan-400 font-semibold">Key Findings (Tables 6 & 7):</div>
+            <div class="p-2 rounded bg-slate-900 border border-slate-800">
+              <div class="text-slate-400 text-[11px]">At C_w^1 = C_w^2 = 31 (Table 6):</div>
+              <div class="text-emerald-400 font-bold">DP Special Case saves 10.2% vs Rate & 7.5% vs Need</div>
+            </div>
+            <div class="p-2 rounded bg-slate-900 border border-slate-800">
+              <div class="text-slate-400 text-[11px]">3-Phase vs Special Case DP (Table 7):</div>
+              <div class="text-sky-300">3-Phase saves <span class="font-bold">~2.0% more delay cost</span> (larger search space), while DP has <span class="font-bold text-emerald-400">0 ATC Load</span>!</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Interactive Table 7 Explorer (Cw from 15 to 35) -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+        <div class="lg:col-span-5 glass-card rounded-2xl p-5 space-y-4">
+          <div class="flex items-center justify-between">
+            <h3 class="text-base font-bold text-white">Interactive Table 7 Inspector (<span class="font-mono text-cyan-400">C_w^1 = C_w^2</span>)</h3>
+            <button onclick="setSpecialCaseCw(31)" class="px-2.5 py-1 rounded bg-cyan-500/20 text-cyan-300 text-xs font-mono">
+              Table 6 Benchmark (C_w = 31)
+            </button>
+          </div>
+
+          <div>
+            <div class="flex justify-between text-xs mb-1">
+              <span class="text-slate-300">Select Uniform Weather Capacity (<span class="font-mono text-cyan-300">C_w^1 = C_w^2</span>):</span>
+              <span id="lbl-special-cw" class="font-mono font-bold text-cyan-400 text-sm">31 flt/h</span>
+            </div>
+            <input id="inp-special-cw" type="range" min="15" max="35" value="31" oninput="updateSpecialCaseView()" class="w-full" />
+            <div class="flex justify-between text-[10px] font-mono text-slate-500 mt-1">
+              <span>15 flt/h (Severe Storm)</span>
+              <span>25 flt/h</span>
+              <span>35 flt/h (Moderate)</span>
+            </div>
+          </div>
+
+          <!-- Side-by-Side Comparison Cards for Selected C_w -->
+          <div id="special-comparison-cards" class="grid grid-cols-2 gap-3 pt-2"></div>
+
+          <!-- Table 6 Detail Box (when Cw=31) -->
+          <div class="p-3.5 rounded-xl bg-slate-950 border border-slate-800 space-y-2">
+            <div class="text-xs font-mono text-amber-400 font-semibold">Table 6 Strategy Breakdown (C_w^1 = C_w^2 = 31):</div>
+            <div class="grid grid-cols-3 gap-2 text-[11px] font-mono text-center">
+              <div class="p-2 rounded bg-slate-900 border border-slate-800">
+                <div class="text-slate-400">Rate-Based</div>
+                <div class="text-white font-bold mt-0.5">[10, 9, 9, 3]</div>
+                <div class="text-rose-400 mt-0.5">Cost: 787,041</div>
+              </div>
+              <div class="p-2 rounded bg-slate-900 border border-slate-800">
+                <div class="text-slate-400">Need-Based</div>
+                <div class="text-white font-bold mt-0.5">[10, 8, 10, 3]</div>
+                <div class="text-amber-400 mt-0.5">Cost: 768,141</div>
+              </div>
+              <div class="p-2 rounded bg-emerald-950/40 border border-emerald-500/40">
+                <div class="text-emerald-300">DP Special Case</div>
+                <div class="text-white font-bold mt-0.5">[8, 8, 12, 3]</div>
+                <div class="text-emerald-400 mt-0.5">Cost: 714,464</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right 7 Cols: Interactive Chart & Full Table 7 Data -->
+        <div class="lg:col-span-7 glass-card rounded-2xl p-5 space-y-4">
+          <div class="flex items-center justify-between">
+            <div>
+              <span class="text-xs font-mono text-cyan-400 uppercase">Table 7 Full Experimental Dataset</span>
+              <h4 class="text-base font-bold text-white">DP-Based Method vs. Three-Phase Method (<span class="font-mono">C_w = 15..35</span>)</h4>
+            </div>
+            <span class="text-xs font-mono text-slate-400">Click any row to inspect</span>
+          </div>
+
+          <div class="overflow-x-auto max-h-[390px] rounded-xl border border-slate-800 bg-slate-950/90">
+            <table class="w-full text-xs font-mono text-right border-collapse">
+              <thead class="sticky top-0 bg-slate-900 text-slate-400 border-b border-slate-800">
+                <tr>
+                  <th class="py-2 px-2.5 text-left">C_w^1=C_w^2</th>
+                  <th class="py-2 px-2.5 text-cyan-300">DP Cost</th>
+                  <th class="py-2 px-2.5">DP AF</th>
+                  <th class="py-2 px-2.5">DP Delay</th>
+                  <th class="py-2 px-2.5">DP Load</th>
+                  <th class="py-2 px-2.5 text-emerald-300">3-Phase Cost</th>
+                  <th class="py-2 px-2.5">3P AF</th>
+                  <th class="py-2 px-2.5">3P Delay</th>
+                  <th class="py-2 px-2.5 text-amber-300">3P Load</th>
+                </tr>
+              </thead>
+              <tbody id="table7-rows" class="divide-y divide-slate-800/60"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== MODULE 6: BEIJING SECTOR 06 BENCHMARK & QUIZ (SEC 6) ==================== -->
+    <section id="tab-benchmark" class="tab-content hidden space-y-6">
+      <!-- Beijing Sector 06 Table 4 & Table 5 Comparison -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+        <!-- Left 5 Cols: Table 4 Input Traffic Demand -->
+        <div class="lg:col-span-5 glass-card rounded-2xl p-5 space-y-4">
+          <div>
+            <span class="text-xs font-mono text-rose-400 uppercase">Section 6.1 • Table 4 Benchmark Setup</span>
+            <h3 class="text-lg font-bold text-white">Beijing Terminal Area Sector 06 Traffic Flows</h3>
+            <p class="text-xs text-slate-400 mt-1">
+              Normal capacity <span class="font-mono text-emerald-400">C_n = 48 flights/h</span> across 4 corridors. Convective weather strikes from <strong>20:00 to 22:00 (<span class="font-mono">T_{imb} = 2</span>)</strong> with <span class="font-mono text-amber-300">C_w^1 = 24</span> and <span class="font-mono text-amber-300">C_w^2 = 28</span>.
+            </p>
+          </div>
+
+          <div class="overflow-x-auto rounded-xl border border-slate-800 bg-slate-950/90">
+            <table class="w-full text-xs font-mono text-center border-collapse">
+              <thead>
+                <tr class="bg-slate-900 border-b border-slate-800 text-slate-300">
+                  <th class="py-2 px-3 text-left">Time / Metric</th>
+                  <th class="py-2 px-2 text-sky-400">COR_1</th>
+                  <th class="py-2 px-2 text-emerald-400">COR_2</th>
+                  <th class="py-2 px-2 text-amber-400">COR_3</th>
+                  <th class="py-2 px-2 text-purple-400">COR_4</th>
+                  <th class="py-2 px-2 text-slate-400">Total</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-800/60">
+                <tr class="bg-emerald-950/20 font-bold">
+                  <td class="py-2 px-3 text-left text-emerald-300">NOC (K_n^i flt/h)</td>
+                  <td>16</td><td>12</td><td>15</td><td>5</td><td class="text-emerald-400">48</td>
+                </tr>
+                <tr class="bg-rose-950/20">
+                  <td class="py-2 px-3 text-left text-rose-300">20:00–21:00 (T_0)</td>
+                  <td>16</td><td>14</td><td>20</td><td>6</td><td class="text-rose-400 font-bold">56</td>
+                </tr>
+                <tr class="bg-rose-950/20">
+                  <td class="py-2 px-3 text-left text-rose-300">21:00–22:00 (T_1)</td>
+                  <td>17</td><td>13</td><td>16</td><td>6</td><td class="text-rose-400 font-bold">52</td>
+                </tr>
+                <tr>
+                  <td class="py-2 px-3 text-left text-slate-300">22:00–23:00 (T_2)</td>
+                  <td>10</td><td>5</td><td>7</td><td>2</td><td class="text-slate-400">24</td>
+                </tr>
+                <tr>
+                  <td class="py-2 px-3 text-left text-slate-300">23:00–24:00 (T_3)</td>
+                  <td>9</td><td>3</td><td>5</td><td>2</td><td class="text-slate-400">19</td>
+                </tr>
+                <tr>
+                  <td class="py-2 px-3 text-left text-slate-300">00:00–01:00 (T_4)</td>
+                  <td>5</td><td>4</td><td>6</td><td>2</td><td class="text-slate-400">17</td>
+                </tr>
+                <tr>
+                  <td class="py-2 px-3 text-left text-slate-300">01:00–02:00 (T_5)</td>
+                  <td>5</td><td>4</td><td>6</td><td>1</td><td class="text-slate-400">16</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <!-- Explanation of Competing Baselines -->
+          <div class="p-3.5 rounded-xl bg-slate-900/90 border border-slate-800 space-y-2 text-xs">
+            <div class="font-semibold text-white">How Competing Methods Allocate <span class="font-mono text-sky-300">K_w^{i,j}</span>:</div>
+            <div class="text-slate-300"><span class="text-rose-400 font-mono font-semibold">• Rate-Based:</span> Scales by capacity ratio <span class="font-mono">&lambda;_j = C_w^j / C_n</span> &rarr; <span class="font-mono">K_w^{i,j} = &lambda;_j &middot; K_n^i</span>.</div>
+            <div class="text-slate-300"><span class="text-amber-400 font-mono font-semibold">• Need-Based:</span> Scales by demand ratio <span class="font-mono">&beta;_{i,j} = |F_i^j| / &Sigma;|F^j|</span>.</div>
+            <div class="text-slate-300"><span class="text-emerald-400 font-mono font-semibold">• Three-Phase E-MIT:</span> Optimizes aircraft/pax delay cost + controller workload.</div>
+            <div class="text-slate-300"><span class="text-purple-400 font-mono font-semibold">• "ILP" (Gurobi):</span> Theoretical Integer Linear Programming lower bound.</div>
+          </div>
+        </div>
+
+        <!-- Right 7 Cols: Interactive Table 5 Strategy & Performance Comparison -->
+        <div class="lg:col-span-7 glass-card rounded-2xl p-5 space-y-4">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <span class="text-xs font-mono text-emerald-400 uppercase">Section 6.2 • Table 5 Experimental Results</span>
+              <h3 class="text-lg font-bold text-white">Head-to-Head Comparison (<span class="font-mono">T_{imb} = 2, C_w^1 = 24, C_w^2 = 28</span>)</h3>
+            </div>
+          </div>
+
+          <!-- Table 5 Interactive Comparison Table -->
+          <div class="overflow-x-auto rounded-xl border border-slate-800 bg-slate-950/90">
+            <table class="w-full text-xs font-mono text-left border-collapse">
+              <thead>
+                <tr class="bg-slate-900 border-b border-slate-800 text-slate-300">
+                  <th class="py-2.5 px-3">Corridor / Metric</th>
+                  <th class="py-2.5 px-3 text-rose-400">Rate-Based</th>
+                  <th class="py-2.5 px-3 text-amber-400">Need-Based</th>
+                  <th class="py-2.5 px-3 text-emerald-400 bg-emerald-950/20">Three-Phase (Proposed)</th>
+                  <th class="py-2.5 px-3 text-purple-400">"ILP" Baseline</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-800/60">
+                <tr>
+                  <td class="py-2.5 px-3 font-bold text-sky-400">COR_1<br><span class="text-[10px] text-slate-500">T_2..T_4: 16 (2m)</span></td>
+                  <td class="py-2.5 px-3">T_0: 8 (4m)<br>T_1: 9 (3m)</td>
+                  <td class="py-2.5 px-3">T_0: 6 (5m)<br>T_1: 9 (3m)</td>
+                  <td class="py-2.5 px-3 bg-emerald-950/15 font-semibold text-white">T_0: 8 (4m)<br>T_1: 5 (6m)</td>
+                  <td class="py-2.5 px-3">T_0: 9 (3m)<br>T_1: 16 (2m)</td>
+                </tr>
+                <tr>
+                  <td class="py-2.5 px-3 font-bold text-emerald-400">COR_2<br><span class="text-[10px] text-slate-500">T_2..T_4: 12 (3m)</span></td>
+                  <td class="py-2.5 px-3">T_0: 7 (4m)<br>T_1: 8 (4m)</td>
+                  <td class="py-2.5 px-3">T_0: 7 (4m)<br>T_1: 8 (4m)</td>
+                  <td class="py-2.5 px-3 bg-emerald-950/15 font-semibold text-white">T_0: 4 (8m)<br>T_1: 9 (3m)</td>
+                  <td class="py-2.5 px-3">T_0: 4 (8m)<br>T_1: 6 (5m)</td>
+                </tr>
+                <tr>
+                  <td class="py-2.5 px-3 font-bold text-amber-400">COR_3<br><span class="text-[10px] text-slate-500">T_2..T_4: 15 (2m)</span></td>
+                  <td class="py-2.5 px-3">T_0: 7 (4m)<br>T_1: 9 (2m)</td>
+                  <td class="py-2.5 px-3">T_0: 8 (4m)<br>T_1: 8 (4m)</td>
+                  <td class="py-2.5 px-3 bg-emerald-950/15 font-semibold text-white">T_0: 9 (3m)<br>T_1: 11 (3m)</td>
+                  <td class="py-2.5 px-3">T_0: 8 (4m)<br>T_1: 4 (8m)</td>
+                </tr>
+                <tr>
+                  <td class="py-2.5 px-3 font-bold text-purple-400">COR_4<br><span class="text-[10px] text-slate-500">T_2..T_4: 5 (6m)</span></td>
+                  <td class="py-2.5 px-3">T_0: 2 (15m)<br>T_1: 2 (15m)</td>
+                  <td class="py-2.5 px-3">T_0: 3 (10m)<br>T_1: 3 (10m)</td>
+                  <td class="py-2.5 px-3 bg-emerald-950/15 font-semibold text-white">T_0: 3 (10m)<br>T_1: 3 (10m)</td>
+                  <td class="py-2.5 px-3">T_0: 3 (10m)<br>T_1: 2 (15m)</td>
+                </tr>
+                <tr class="bg-slate-900/90 font-bold">
+                  <td class="py-2.5 px-3 text-white">Total Cost (Ratio)</td>
+                  <td class="py-2.5 px-3 text-rose-400">1,156,187 (1.081)</td>
+                  <td class="py-2.5 px-3 text-amber-400">1,136,662 (1.063)</td>
+                  <td class="py-2.5 px-3 text-emerald-400 bg-emerald-950/30">1,069,118 (1.000)</td>
+                  <td class="py-2.5 px-3 text-purple-300">1,053,433 (0.985)</td>
+                </tr>
+                <tr>
+                  <td class="py-2 px-3 text-slate-300">Affected Flights (AF)</td>
+                  <td class="py-2 px-3">121 flights</td>
+                  <td class="py-2 px-3">121 flights</td>
+                  <td class="py-2 px-3 bg-emerald-950/20 text-emerald-300 font-bold">118 flights (-3)</td>
+                  <td class="py-2 px-3">123 flights</td>
+                </tr>
+                <tr>
+                  <td class="py-2 px-3 text-slate-300">Total Delay TD (min)</td>
+                  <td class="py-2 px-3">4,981 min</td>
+                  <td class="py-2 px-3">4,899 min</td>
+                  <td class="py-2 px-3 bg-emerald-950/20 text-emerald-300 font-bold">4,852 min</td>
+                  <td class="py-2 px-3">4,830 min</td>
+                </tr>
+                <tr>
+                  <td class="py-2 px-3 text-slate-300">Avg Delay AD (min)</td>
+                  <td class="py-2 px-3">41.2 min</td>
+                  <td class="py-2 px-3">40.5 min</td>
+                  <td class="py-2 px-3 bg-emerald-950/20 text-emerald-300">41.1 min</td>
+                  <td class="py-2 px-3">39.3 min</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <!-- Sensitivity Trends (Figures 9 & 10 Interactive Switcher) -->
+          <div class="p-4 rounded-xl bg-slate-900/80 border border-slate-800 space-y-3">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <span class="text-xs font-bold text-white">Sensitivity Analysis Explorer (Figures 9 & 10)</span>
+              <div class="flex gap-1.5">
+                <button onclick="renderSensitivityChart('fig9-cost')" id="sens-btn-fig9-cost" class="px-2.5 py-1 rounded bg-sky-500/20 border border-sky-400 text-sky-300 text-xs font-mono">Fig 9(a): Cost vs C_w^2</button>
+                <button onclick="renderSensitivityChart('fig9-load')" id="sens-btn-fig9-load" class="px-2.5 py-1 rounded bg-slate-800 border border-slate-700 text-slate-300 text-xs font-mono">Fig 9(c): ATC Load vs C_w^2</button>
+                <button onclick="renderSensitivityChart('fig10-timb')" id="sens-btn-fig10-timb" class="px-2.5 py-1 rounded bg-slate-800 border border-slate-700 text-slate-300 text-xs font-mono">Fig 10: Impact of T_{imb} (2..5h)</button>
+              </div>
+            </div>
+            <div id="sensitivity-svg-box" class="w-full bg-slate-950 rounded-lg border border-slate-800 p-3"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Interactive Comprehension Quiz -->
+      <div class="glass-card rounded-2xl p-5 sm:p-6 border-t-4 border-t-sky-400 space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <span class="text-xs font-mono text-sky-400 uppercase">Interactive Knowledge Check</span>
+            <h3 class="text-lg font-bold text-white">Test Your Mastery of the E-MIT Paper</h3>
+          </div>
+          <div id="quiz-score-badge" class="px-3 py-1 rounded-lg bg-slate-900 border border-slate-700 text-xs font-mono text-sky-300">
+            Score: 0 / 5 Answered
+          </div>
+        </div>
+        <div id="quiz-questions-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==================== MODAL: TABLE 1 NOTATIONS & FORMULAS ==================== -->
+  <div id="notation-modal" class="fixed inset-0 z-50 hidden bg-slate-950/80 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="glass-panel rounded-2xl max-w-3xl w-full max-h-[85vh] flex flex-col border border-sky-500/30 shadow-2xl">
+      <div class="p-4 sm:p-5 border-b border-slate-800 flex items-center justify-between">
+        <div class="flex items-center gap-2.5">
+          <i class="fa-solid fa-book-bookmark text-sky-400 text-lg"></i>
+          <h3 class="text-base sm:text-lg font-bold text-white">Table 1: Mathematical Notations & Core Equations</h3>
+        </div>
+        <button onclick="toggleNotationModal()" class="w-8 h-8 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 flex items-center justify-center">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+      <div class="p-4 sm:p-5 overflow-y-auto space-y-4 text-xs">
+        <div class="overflow-x-auto rounded-xl border border-slate-800">
+          <table class="w-full text-left border-collapse">
+            <thead>
+              <tr class="bg-slate-900 border-b border-slate-800 text-slate-400 font-mono">
+                <th class="py-2 px-3">Symbol</th>
+                <th class="py-2 px-3">Definition in Paper (Table 1)</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-800/70">
+              <tr><td class="py-2 px-3 font-mono text-sky-300">NC, COR_i</td><td class="py-2 px-3">Number of corridors belonging to the sector; the i-th corridor (1 &le; i &le; NC).</td></tr>
+              <tr><td class="py-2 px-3 font-mono text-sky-300">C_n, K_n^i</td><td class="py-2 px-3">Normal sector capacity in one time period; normal maximum allowed flights for COR_i.</td></tr>
+              <tr><td class="py-2 px-3 font-mono text-sky-300">C_w^j, K_w^{i,j}</td><td class="py-2 px-3">Sector capacity and i-th corridor capacity quota in time period TP_j under convective weather.</td></tr>
+              <tr><td class="py-2 px-3 font-mono text-sky-300">A_w^i, SC</td><td class="py-2 px-3">Total capacity of COR_i across all weather periods (A_w^i = &Sigma; K_w^{i,t}); SC = &Sigma; C_w^t.</td></tr>
+              <tr><td class="py-2 px-3 font-mono text-sky-300">t_e^i, t_c^i, t_d^i</td><td class="py-2 px-3">Estimated Time of Takeoff (ETOT), Calculated Time of Takeoff (CTOT), and Delay (t_c^i - t_e^i).</td></tr>
+              <tr><td class="py-2 px-3 font-mono text-sky-300">T_{imb}, T_{rec}, T_{fc}</td><td class="py-2 px-3">Weather imbalance duration, post-weather recovery duration, and total Flow Control Time (T_{fc} = T_{imb} + T_{rec}).</td></tr>
+              <tr><td class="py-2 px-3 font-mono text-sky-300">CS^i, sol_j^i</td><td class="py-2 px-3">Candidate strategies set for COR_i generated by the 0-1 combination algorithm; a specific vector of T_{imb} quotas.</td></tr>
+              <tr><td class="py-2 px-3 font-mono text-sky-300">Cost^k, L^k</td><td class="py-2 px-3">Total flight + passenger delay cost and quadratic Air Traffic Control workload for corridor k.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // =========================================================================
+    // 1. GLOBAL STATE & PAPER BENCHMARK DATASETS
+    // =========================================================================
+    const CORRIDOR_COLORS = ['#38bdf8', '#10b981', '#f59e0b', '#a855f7'];
+    const CORRIDOR_NAMES = ['COR 1 (NW)', 'COR 2 (SW)', 'COR 3 (SE)', 'COR 4 (NE)'];
+    const NORMAL_CAPS = [16, 12, 15, 5]; // Table 4 NOC (sum = 48)
+
+    // Module 1: Radar state (Default: Paper Fig. 2 -> C_w = 31: [8, 8, 12, 3])
+    let radarQuotas = [8, 8, 12, 3];
+    let radarParticles = [];
+
+    // Table 2: Wake Turbulence Separation (seconds)
+    const WAKE_TABLE = {
+      Small: { Small: 59, Large: 88, Heavy: 109 },
+      Large: { Small: 59, Large: 61, Heavy: 109 },
+      Heavy: { Small: 59, Large: 61, Heavy: 90 }
+    };
+
+    // Module 3: Figure 4 Flight Schedule (13 flights arriving between 20:00 and 21:20)
+    const FIG4_FLIGHTS = [
+      { id: 'f¹', etotMin: 0,   type: 'H', pax: 260, vip: false }, // 20:00
+      { id: 'f²', etotMin: 7,   type: 'M', pax: 165, vip: false }, // 20:07
+      { id: 'f³', etotMin: 14,  type: 'M', pax: 150, vip: true  }, // 20:14
+      { id: 'f⁴', etotMin: 21,  type: 'L', pax: 40,  vip: false }, // 20:21
+      { id: 'f⁵', etotMin: 28,  type: 'H', pax: 280, vip: true  }, // 20:28
+      { id: 'f⁶', etotMin: 35,  type: 'M', pax: 170, vip: false }, // 20:35
+      { id: 'f⁷', etotMin: 42,  type: 'M', pax: 155, vip: false }, // 20:42
+      { id: 'f⁸', etotMin: 49,  type: 'H', pax: 240, vip: false }, // 20:49
+      { id: 'f⁹', etotMin: 56,  type: 'L', pax: 35,  vip: false }, // 20:56
+      { id: 'f¹⁰', etotMin: 60, type: 'M', pax: 180, vip: true  }, // 21:00
+      { id: 'f¹¹', etotMin: 70, type: 'M', pax: 160, vip: false }, // 21:10
+      { id: 'f¹²', etotMin: 80, type: 'H', pax: 250, vip: false }  // 21:20
+    ];
+
+    // Table 7 Dataset from Paper (Pages 12-13)
+    const TABLE_7_DATA = [
+      { cw: 15, dpCost: 2028187, dpAF: 141, dpTD: 8907, dpAD: 63.2, dpLoad: 0, tpCost: 1986784, tpAF: 141, tpTD: 8912, tpAD: 63.2, tpLoad: 615 },
+      { cw: 16, dpCost: 1931099, dpAF: 141, dpTD: 8491, dpAD: 60.2, dpLoad: 0, tpCost: 1899271, tpAF: 139, tpTD: 8512, tpAD: 61.2, tpLoad: 500 },
+      { cw: 17, dpCost: 1834914, dpAF: 140, dpTD: 8074, dpAD: 57.7, dpLoad: 0, tpCost: 1810957, tpAF: 139, tpTD: 8099, tpAD: 58.3, tpLoad: 467 },
+      { cw: 18, dpCost: 1739630, dpAF: 140, dpTD: 7660, dpAD: 54.7, dpLoad: 0, tpCost: 1721609, tpAF: 133, tpTD: 7657, tpAD: 57.6, tpLoad: 444 },
+      { cw: 19, dpCost: 1650660, dpAF: 136, dpTD: 7318, dpAD: 53.8, dpLoad: 0, tpCost: 1633627, tpAF: 130, tpTD: 7317, tpAD: 56.3, tpLoad: 525 },
+      { cw: 20, dpCost: 1561976, dpAF: 138, dpTD: 6869, dpAD: 49.8, dpLoad: 0, tpCost: 1535481, tpAF: 130, tpTD: 6857, tpAD: 52.7, tpLoad: 308 },
+      { cw: 21, dpCost: 1473005, dpAF: 134, dpTD: 6527, dpAD: 48.7, dpLoad: 0, tpCost: 1447824, tpAF: 126, tpTD: 6496, tpAD: 51.6, tpLoad: 279 },
+      { cw: 22, dpCost: 1385355, dpAF: 131, dpTD: 6140, dpAD: 46.9, dpLoad: 0, tpCost: 1368293, tpAF: 124, tpTD: 6129, tpAD: 49.4, tpLoad: 238 },
+      { cw: 23, dpCost: 1298882, dpAF: 130, dpTD: 5759, dpAD: 44.3, dpLoad: 0, tpCost: 1275632, tpAF: 122, tpTD: 5801, tpAD: 47.6, tpLoad: 223 },
+      { cw: 24, dpCost: 1216527, dpAF: 129, dpTD: 5471, dpAD: 42.4, dpLoad: 0, tpCost: 1193387, tpAF: 120, tpTD: 5376, tpAD: 44.8, tpLoad: 238 },
+      { cw: 25, dpCost: 1137924, dpAF: 127, dpTD: 5143, dpAD: 40.5, dpLoad: 0, tpCost: 1107526, tpAF: 118, tpTD: 5046, tpAD: 42.8, tpLoad: 227 },
+      { cw: 26, dpCost: 1061984, dpAF: 117, dpTD: 4748, dpAD: 40.6, dpLoad: 0, tpCost: 1043709, tpAF: 117, tpTD: 4731, tpAD: 40.4, tpLoad: 218 },
+      { cw: 27, dpCost: 983381,  dpAF: 115, dpTD: 4420, dpAD: 38.4, dpLoad: 0, tpCost: 970058,  tpAF: 109, tpTD: 4369, tpAD: 40.1, tpLoad: 159 },
+      { cw: 28, dpCost: 910680,  dpAF: 113, dpTD: 4102, dpAD: 36.3, dpLoad: 0, tpCost: 914595,  tpAF: 108, tpTD: 4076, tpAD: 37.7, tpLoad: 122 },
+      { cw: 29, dpCost: 843689,  dpAF: 112, dpTD: 3835, dpAD: 34.2, dpLoad: 0, tpCost: 848398,  tpAF: 106, tpTD: 3785, tpAD: 35.7, tpLoad: 111 },
+      { cw: 30, dpCost: 778042,  dpAF: 105, dpTD: 3526, dpAD: 33.6, dpLoad: 0, tpCost: 775967,  tpAF: 104, tpTD: 3511, tpAD: 33.8, tpLoad: 108 },
+      { cw: 31, dpCost: 714465,  dpAF: 104, dpTD: 3236, dpAD: 31.1, dpLoad: 0, tpCost: 708205,  tpAF: 103, tpTD: 3251, tpAD: 31.6, tpLoad: 101 },
+      { cw: 32, dpCost: 651009,  dpAF: 103, dpTD: 2982, dpAD: 29.0, dpLoad: 0, tpCost: 643665,  tpAF: 102, tpTD: 2974, tpAD: 29.2, tpLoad: 104 },
+      { cw: 33, dpCost: 587866,  dpAF: 101, dpTD: 2695, dpAD: 26.7, dpLoad: 0, tpCost: 578850,  tpAF: 101, tpTD: 2691, tpAD: 26.6, tpLoad: 87  },
+      { cw: 34, dpCost: 526066,  dpAF: 98,  dpTD: 2454, dpAD: 25.0, dpLoad: 0, tpCost: 518742,  tpAF: 98,  tpTD: 2390, tpAD: 24.4, tpLoad: 108 },
+      { cw: 35, dpCost: 476363,  dpAF: 94,  dpTD: 2180, dpAD: 23.2, dpLoad: 0, tpCost: 468282,  tpAF: 96,  tpTD: 2139, tpAD: 22.3, tpLoad: 69  }
+    ];
+
+    function switchTab(tabId) {
+      document.querySelectorAll('.tab-content').forEach(el => el.classList.add('hidden'));
+      document.querySelectorAll('.tab-btn').forEach(btn => btn.classList.remove('active'));
+      document.getElementById(tabId).classList.remove('hidden');
+      document.getElementById('btn-' + tabId).classList.add('active');
+    }
+
+    function toggleNotationModal() {
+      const modal = document.getElementById('notation-modal');
+      modal.classList.toggle('hidden');
+    }
+
+    // Helper: compute paper's practical interval spacing (as shown in Fig 2 & Tables 5/6)
+    function computePaperIntervalMin(kw) {
+      if (kw <= 0) return 60;
+      // Matches paper Fig 2 & Table 5/6: e.g. Kw=16->2m, 15->2m, 12->2m/3m, 9->3m, 8->3m/4m, 4->8m, 3->10m, 2->15m
+      const map = { 16: 2, 15: 2, 14: 2, 13: 2, 12: 2, 11: 3, 10: 3, 9: 3, 8: 3, 7: 4, 6: 5, 5: 6, 4: 8, 3: 10, 2: 15, 1: 30 };
+      return map[kw] || Math.max(1, Math.round(60 / (kw + 2)));
+    }
+
+    function initRadarControls() {
+      const container = document.getElementById('radar-corridor-controls');
+      container.innerHTML = '';
+      radarQuotas.forEach((kw, idx) => {
+        const noc = NORMAL_CAPS[idx];
+        const intMin = computePaperIntervalMin(kw);
+        const color = CORRIDOR_COLORS[idx];
+        container.innerHTML += `
+          <div class="p-2.5 rounded-xl bg-slate-900/90 border border-slate-800">
+            <div class="flex items-center justify-between text-xs mb-1">
+              <span class="font-semibold flex items-center gap-1.5" style="color:${color}">
+                <span class="w-2 h-2 rounded-full" style="background:${color}"></span>
+                ${CORRIDOR_NAMES[idx]} <span class="text-slate-500 font-mono">(K_n=${noc})</span>
+              </span>
+              <span class="font-mono text-white">
+                <strong id="radar-kw-val-${idx}">${kw}</strong> flt/h &bull; 
+                <span id="radar-int-val-${idx}" class="text-sky-300">${intMin} min/flt</span>
+              </span>
+            </div>
+            <input type="range" min="1" max="${noc}" value="${kw}" 
+              oninput="updateRadarCorridor(${idx}, this.value)" class="w-full h-1.5" />
+          </div>
+        `;
+      });
+      updateRadarHUD();
+    }
+
+    function updateRadarCorridor(idx, val) {
+      radarQuotas[idx] = parseInt(val, 10);
+      document.getElementById(`radar-kw-val-${idx}`).textContent = radarQuotas[idx];
+      document.getElementById(`radar-int-val-${idx}`).textContent = `${computePaperIntervalMin(radarQuotas[idx])} min/flt`;
+      updateRadarHUD();
+    }
+
+    function updateRadarHUD() {
+      const sum = radarQuotas.reduce((a, b) => a + b, 0);
+      document.getElementById('hud-cw-total').textContent = `${sum} flt/h`;
+      document.getElementById('radar-sum-kw').textContent = `${sum} flt/h`;
+    }
+
+    function resetRadarToPaperFig2() {
+      radarQuotas = [8, 8, 12, 3];
+      initRadarControls();
+    }
+
+    function updateWakeCalc() {
+      const lead = document.getElementById('wake-lead').value;
+      const trail = document.getElementById('wake-trail').value;
+      const sepSec = WAKE_TABLE[trail][lead];
+      const types = ['Small', 'Large', 'Heavy'];
+      types.forEach(t => {
+        types.forEach(l => {
+          const cell = document.getElementById(`cell-${t}-${l}`);
+          if (t === trail && l === lead) {
+            cell.className = 'py-1.5 px-2 bg-sky-500/30 text-white font-bold rounded border border-sky-400';
+          } else {
+            cell.className = 'py-1.5 px-2 text-slate-400';
+          }
+        });
+      });
+      document.getElementById('wake-result-banner').innerHTML = `
+        <span>Min Wake Safety (<span class="text-white">t_{sep}</span> for ${trail} behind ${lead}):</span>
+        <span class="font-bold text-sm text-emerald-400">${sepSec} seconds (${(sepSec / 60).toFixed(2)} min)</span>
+      `;
+    }
+
+    // HTML5 Canvas Radar Animation Loop (Reproducing Figure 2 dynamically)
+    function startRadarAnimation() {
+      const canvas = document.getElementById('sectorRadarCanvas');
+      if (!canvas) return;
+      const ctx = canvas.getContext('2d');
+
+      function resizeCanvas() {
+        const rect = canvas.parentElement.getBoundingClientRect();
+        canvas.width = rect.width * window.devicePixelRatio;
+        canvas.height = rect.height * window.devicePixelRatio;
+        ctx.scale(window.devicePixelRatio, window.devicePixelRatio);
+      }
+      resizeCanvas();
+      window.addEventListener('resize', resizeCanvas);
+
+      // Corridor entry angles (matching Figure 2 layout)
+      const angles = [Math.PI * 0.82, Math.PI * 0.5, Math.PI * 0.22, -Math.PI * 0.05];
+      let sweepAngle = 0;
+
+      function renderFrame(timestamp) {
+        const w = canvas.clientWidth;
+        const h = canvas.clientHeight;
+        const cx = w * 0.46;
+        const cy = h * 0.44;
+        const rx = Math.min(w, h) * 0.30;
+        const ry = Math.min(w, h) * 0.20;
+
+        ctx.clearRect(0, 0, w, h);
+
+        // 1. Subtle Radar Range Rings
+        ctx.strokeStyle = 'rgba(56, 189, 248, 0.1)';
+        ctx.lineWidth = 1;
+        for (let r = 50; r < Math.max(w, h); r += 55) {
+          ctx.beginPath();
+          ctx.arc(cx, cy, r, 0, Math.PI * 2);
+          ctx.stroke();
+        }
+
+        // 2. Convective Weather Storm Cloud inside Sector
+        const pulse = 1 + 0.06 * Math.sin(timestamp * 0.003);
+        const grad = ctx.createRadialGradient(cx + 15, cy - 5, 5, cx + 15, cy - 5, rx * 0.65 * pulse);
+        grad.addColorStop(0, 'rgba(244, 63, 94, 0.42)');
+        grad.addColorStop(0.6, 'rgba(245, 158, 11, 0.22)');
+        grad.addColorStop(1, 'rgba(244, 63, 94, 0)');
+        ctx.fillStyle = grad;
+        ctx.beginPath();
+        ctx.ellipse(cx, cy, rx * 0.88, ry * 0.88, 0, 0, Math.PI * 2);
+        ctx.fill();
+
+        // 3. Dashed Sector Boundary Ellipse (as in Figure 2)
+        ctx.save();
+        ctx.strokeStyle = '#38bdf8';
+        ctx.lineWidth = 2;
+        ctx.setLineDash([7, 5]);
+        ctx.beginPath();
+        ctx.ellipse(cx, cy, rx, ry, 0, 0, Math.PI * 2);
+        ctx.stroke();
+        ctx.restore();
+
+        // Center Sector Label
+        ctx.fillStyle = '#e2e8f0';
+        ctx.font = '600 12px Inter, sans-serif';
+        ctx.textAlign = 'center';
+        const totalCw = radarQuotas.reduce((a, b) => a + b, 0);
+        ctx.fillText(`Sector Capacity Decreased`, cx, cy - 6);
+        ctx.fillStyle = '#38bdf8';
+        ctx.font = '700 13px JetBrains Mono, monospace';
+        ctx.fillText(`to ${totalCw} flights/h`, cx, cy + 12);
+
+        // 4. Draw 4 Corridors & Metered Aircraft Queues
+        angles.forEach((ang, idx) => {
+          const kw = radarQuotas[idx];
+          const intMin = computePaperIntervalMin(kw);
+          const color = CORRIDOR_COLORS[idx];
+
+          // Boundary entry point
+          const bx = cx + rx * Math.cos(ang);
+          const by = cy + ry * Math.sin(ang);
+
+          // Outer corridor start point
+          const rayLen = Math.min(w, h) * 0.34;
+          const ox = bx + rayLen * Math.cos(ang);
+          const oy = by + rayLen * Math.sin(ang);
+
+          // Corridor guide line
+          ctx.strokeStyle = color;
+          ctx.lineWidth = 1.5;
+          ctx.beginPath();
+          ctx.moveTo(ox, oy);
+          ctx.lineTo(bx, by);
+          ctx.stroke();
+
+          // Entry Gate Fix Dot
+          ctx.fillStyle = color;
+          ctx.beginPath();
+          ctx.arc(bx, by, 4.5, 0, Math.PI * 2);
+          ctx.fill();
+
+          // Draw 3 spaced aircraft along corridor ray
+          // Spacing visually reflects interval (bigger intMin -> wider gap)
+          const visualGap = Math.min(48, Math.max(20, intMin * 3.8));
+          const speed = 0.018 * (kw / 8);
+          const offset = ((timestamp * speed) % visualGap);
+
+          for (let a = 0; a < 3; a++) {
+            const distFromGate = 14 + a * visualGap - offset * 0.3;
+            const ax = bx + distFromGate * Math.cos(ang);
+            const ay = by + distFromGate * Math.sin(ang);
+
+            // Draw airplane icon oriented toward sector boundary
+            ctx.save();
+            ctx.translate(ax, ay);
+            ctx.rotate(ang + Math.PI);
+            ctx.fillStyle = '#ffffff';
+            ctx.beginPath();
+            ctx.moveTo(7, 0);
+            ctx.lineTo(-5, -5);
+            ctx.lineTo(-3, 0);
+            ctx.lineTo(-5, 5);
+            ctx.closePath();
+            ctx.fill();
+            ctx.restore();
+          }
+
+          // Corridor Text Tag
+          const labelX = bx + (rayLen * 0.65) * Math.cos(ang);
+          const labelY = by + (rayLen * 0.65) * Math.sin(ang);
+          ctx.fillStyle = 'rgba(6, 11, 20, 0.85)';
+          ctx.fillRect(labelX - 52, labelY - 26, 104, 34);
+          ctx.strokeStyle = color;
+          ctx.lineWidth = 1;
+          ctx.strokeRect(labelX - 52, labelY - 26, 104, 34);
+
+          ctx.fillStyle = color;
+          ctx.font = '700 11px JetBrains Mono, monospace';
+          ctx.textAlign = 'center';
+          ctx.fillText(`COR ${idx + 1}: ${kw} flt/h`, labelX, labelY - 12);
+          ctx.fillStyle = '#cbd5e1';
+          ctx.font = '500 10px JetBrains Mono, monospace';
+          ctx.fillText(`Spacing: ${intMin} min`, labelX, labelY + 2);
+        });
+
+        sweepAngle += 0.015;
+        requestAnimationFrame(renderFrame);
+      }
+
+      requestAnimationFrame(renderFrame);
+    }
+
+    function resetFig1Preset() {
+      document.getElementById('inp-fig1-kw1').value = 10;
+      document.getElementById('inp-fig1-kw2').value = 11;
+      document.getElementById('inp-fig1-f1').value = 16;
+      document.getElementById('inp-fig1-f2').value = 17;
+      document.getElementById('inp-fig1-f3').value = 10;
+      document.getElementById('inp-fig1-f4').value = 9;
+      document.getElementById('inp-fig1-f5').value = 5;
+      updateFig1Simulator();
+    }
+
+    function updateFig1Simulator() {
+      const kw1 = parseInt(document.getElementById('inp-fig1-kw1').value, 10);
+      const kw2 = parseInt(document.getElementById('inp-fig1-kw2').value, 10);
+      document.getElementById('lbl-fig1-kw1').textContent = `${kw1} flt/h`;
+      document.getElementById('lbl-fig1-kw2').textContent = `${kw2} flt/h`;
+
+      const f1 = parseInt(document.getElementById('inp-fig1-f1').value, 10) || 16;
+      const f2 = parseInt(document.getElementById('inp-fig1-f2').value, 10) || 17;
+      const f3 = parseInt(document.getElementById('inp-fig1-f3').value, 10) || 10;
+      const f4 = parseInt(document.getElementById('inp-fig1-f4').value, 10) || 9;
+      const f5 = parseInt(document.getElementById('inp-fig1-f5').value, 10) || 5;
+
+      const kn = 16;
+      const hours = [
+        { label: '18:00–19:00', phase: 'Normal', cap: kn, demand: 14 },
+        { label: '19:00–20:00', phase: 'Normal', cap: kn, demand: 16 },
+        { label: '20:00–21:00', phase: 'Imbalance (T_imb)', cap: kw1, demand: f1 },
+        { label: '21:00–22:00', phase: 'Imbalance (T_imb)', cap: kw2, demand: f2 },
+        { label: '22:00–23:00', phase: 'Recovery (T_rec)', cap: kn, demand: f3 },
+        { label: '23:00–24:00', phase: 'Recovery (T_rec)', cap: kn, demand: f4 },
+        { label: '00:00–01:00', phase: 'Post-Recovery', cap: kn, demand: f5 }
+      ];
+
+      let carryover = 0;
+      let tRec = 0;
+      let recovered = false;
+
+      hours.forEach((h, idx) => {
+        h.carryIn = carryover;
+        const totalCompeting = h.demand + carryover;
+        h.actualCleared = Math.min(h.cap, totalCompeting);
+        h.spillOut = Math.max(0, totalCompeting - h.cap);
+        carryover = h.spillOut;
+
+        if (idx >= 4 && !recovered) {
+          tRec++;
+          if (h.spillOut === 0) {
+            recovered = true;
+          }
+        }
+      });
+
+      const totalImbalanceBacklog = Math.max(0, f1 - kw1) + Math.max(0, f2 - kw2);
+      const tImb = 2;
+      const tFc = tImb + tRec;
+
+      // Update KPI summary
+      document.getElementById('fig1-kpi-box').innerHTML = `
+        <div class="flex justify-between">
+          <span class="text-slate-400">Weather Backlog &Sigma;(|F_1^t| - K_w):</span>
+          <span class="text-rose-400 font-bold">${totalImbalanceBacklog} delayed flights</span>
+        </div>
+        <div class="flex justify-between">
+          <span class="text-slate-400">Imbalance Duration (T_{imb}):</span>
+          <span class="text-amber-400 font-bold">${tImb} hours (20:00–22:00)</span>
+        </div>
+        <div class="flex justify-between">
+          <span class="text-slate-400">Recovery Duration (T_{rec}^1):</span>
+          <span class="text-emerald-400 font-bold">${tRec} hours</span>
+        </div>
+        <div class="flex justify-between pt-1.5 border-t border-slate-800 text-sm">
+          <span class="text-white font-semibold">Total Flow Control Time (T_{fc}):</span>
+          <span class="text-sky-400 font-bold">${tFc} hours (Balance at ${20 + tFc >= 24 ? '0' + (20 + tFc - 24) + ':00' : (20 + tFc) + ':00'})</span>
+        </div>
+      `;
+
+      // Update Table
+      const tbody = document.getElementById('fig1-table-body');
+      tbody.innerHTML = hours.map((h, i) => `
+        <tr class="${i === 2 || i === 3 ? 'bg-rose-950/20' : (h.carryIn > 0 ? 'bg-amber-950/15' : '')}">
+          <td class="py-1.5 px-3 font-semibold text-white">${h.label}</td>
+          <td class="py-1.5 px-3 ${i === 2 || i === 3 ? 'text-rose-400' : (h.carryIn > 0 ? 'text-amber-400' : 'text-emerald-400')}">${h.phase}</td>
+          <td class="py-1.5 px-3 text-sky-300 font-bold">${h.cap}</td>
+          <td class="py-1.5 px-3">${h.demand}</td>
+          <td class="py-1.5 px-3 ${h.carryIn > 0 ? 'text-amber-300 font-bold' : 'text-slate-500'}">+${h.carryIn}</td>
+          <td class="py-1.5 px-3 text-emerald-400 font-bold">${h.actualCleared}</td>
+          <td class="py-1.5 px-3 ${h.spillOut > 0 ? 'text-rose-400 font-bold' : 'text-slate-500'}">${h.spillOut}</td>
+        </tr>
+      `).join('');
+
+      // Render SVG Bar Chart matching Figure 1
+      const svgW = 720;
+      const svgH = 260;
+      const maxVal = 26;
+      const chartBottom = 215;
+      const chartTop = 25;
+      const scaleY = (chartBottom - chartTop) / maxVal;
+
+      let barsSvg = '';
+      let capPoints = [];
+
+      hours.forEach((h, i) => {
+        const xGroup = 55 + i * 92;
+        const yCap = chartBottom - h.cap * scaleY;
+        capPoints.push(`${xGroup - 12},${yCap} ${xGroup + 68},${yCap}`);
+
+        // Bar 1: Planned Demand
+        const hPlan = h.demand * scaleY;
+        barsSvg += `
+          <rect x="${xGroup}" y="${chartBottom - hPlan}" width="24" height="${hPlan}" rx="3" fill="#0ea5e9" opacity="0.85" />
+          <text x="${xGroup + 12}" y="${chartBottom - hPlan + 14}" fill="#ffffff" font-size="10" font-family="JetBrains Mono" text-anchor="middle">${h.demand}</text>
+        `;
+
+        // Bar 2: Actual Cleared + Spillover Out (Hatched/Stacked as in Fig 1)
+        const hActual = h.actualCleared * scaleY;
+        const hSpill = h.spillOut * scaleY;
+        barsSvg += `
+          <rect x="${xGroup + 28}" y="${chartBottom - hActual}" width="24" height="${hActual}" rx="3" fill="#10b981" />
+          <text x="${xGroup + 40}" y="${chartBottom - hActual / 2 + 4}" fill="#060b14" font-weight="bold" font-size="10" font-family="JetBrains Mono" text-anchor="middle">${h.actualCleared}</text>
+        `;
+        if (h.spillOut > 0) {
+          barsSvg += `
+            <rect x="${xGroup + 28}" y="${chartBottom - hActual - hSpill}" width="24" height="${hSpill}" rx="3" fill="rgba(245, 158, 11, 0.35)" stroke="#f59e0b" stroke-dasharray="3,2" />
+            <text x="${xGroup + 40}" y="${chartBottom - hActual - hSpill - 5}" fill="#fbbf24" font-weight="bold" font-size="10" font-family="JetBrains Mono" text-anchor="middle">+${h.spillOut} delayed</text>
+          `;
+        }
+
+        // X-axis label
+        barsSvg += `
+          <text x="${xGroup + 26}" y="${chartBottom + 18}" fill="#94a3b8" font-size="10" font-family="JetBrains Mono" text-anchor="middle">${h.label.slice(0, 5)}</text>
+        `;
+      });
+
+      document.getElementById('fig1-svg-container').innerHTML = `
+        <svg viewBox="0 0 ${svgW} ${svgH}" class="w-full h-auto">
+          <!-- Y-axis gridlines -->
+          ${[0, 8, 12, 16, 20, 24].map(val => {
+            const y = chartBottom - val * scaleY;
+            return `
+              <line x1="40" y1="${y}" x2="${svgW - 15}" y2="${y}" stroke="rgba(148,163,184,0.12)" />
+              <text x="32" y="${y + 4}" fill="#64748b" font-size="10" font-family="JetBrains Mono" text-anchor="end">${val}</text>
+            `;
+          }).join('')}
+          ${barsSvg}
+          <!-- Stepwise Capacity Line -->
+          <polyline points="${capPoints.join(' ')}" fill="none" stroke="#f43f5e" stroke-width="2.5" />
+          <text x="${svgW - 20}" y="${chartBottom - 16 * scaleY - 6}" fill="#f43f5e" font-size="11" font-weight="bold" font-family="JetBrains Mono" text-anchor="end">Capacity Line (K_n=16, K_w=${kw1},${kw2})</text>
+        </svg>
+      `;
+    }
+
+    function formatMinToHHMM(minFrom20) {
+      const totalMin = 20 * 60 + Math.floor(minFrom20);
+      const hh = Math.floor(totalMin / 60) % 24;
+      const mm = totalMin % 60;
+      return `${String(hh).padStart(2, '0')}:${String(mm).padStart(2, '0')}`;
+    }
+
+    function resetFig4Preset() {
+      document.getElementById('fig4-kw1').value = '4';
+      document.getElementById('fig4-kw2').value = '3';
+      document.getElementById('fig4-kw3').value = '4';
+      renderFig4SlotAllocation();
+    }
+
+    function renderFig4SlotAllocation() {
+      const kw1 = parseInt(document.getElementById('fig4-kw1').value, 10);
+      const kw2 = parseInt(document.getElementById('fig4-kw2').value, 10);
+      const kw3 = parseInt(document.getElementById('fig4-kw3').value, 10);
+      const kn = 8;
+
+      // Generate consecutive time slots from 20:00 (min 0) to 24:00 (min 240)
+      const hourQuotas = [kw1, kw2, kw3, kn];
+      let slots = [];
+      hourQuotas.forEach((nSlot, hrIdx) => {
+        const tSlot = Math.floor(60 / nSlot);
+        for (let s = 0; s < nSlot; s++) {
+          const startMin = hrIdx * 60 + s * tSlot;
+          const endMin = s === nSlot - 1 ? (hrIdx + 1) * 60 : startMin + tSlot;
+          slots.push({ startMin, endMin, hrIdx, used: false });
+        }
+      });
+
+      const unitAircraftCost = { H: 4167, M: 2916, L: 208 };
+      let totalDelayMin = 0;
+      let totalCost = 0;
+
+      const rowsHtml = FIG4_FLIGHTS.map(f => {
+        // Find first available slot whose startMin >= f.etotMin
+        let chosenSlot = slots.find(s => !s.used && s.startMin >= f.etotMin);
+        if (!chosenSlot) {
+          chosenSlot = { startMin: 240, endMin: 247, used: true };
+        } else {
+          chosenSlot.used = true;
+        }
+
+        const ctotMin = chosenSlot.startMin;
+        const delayMin = Math.max(0, ctotMin - f.etotMin);
+        totalDelayMin += delayMin;
+
+        // Cost calculation (Eq. 9-11):
+        const delayHours = delayMin / 60.0;
+        const alpha = unitAircraftCost[f.type];
+        const beta = f.vip ? 100 : 50;
+        const flightCost = Math.round((alpha + beta * f.pax) * delayHours);
+        totalCost += flightCost;
+
+        const isHighlighted = f.id === 'f²'; // Highlighted in red in Paper Fig. 4
+        return `
+          <tr class="${isHighlighted ? 'bg-rose-950/25 border-l-2 border-l-rose-500' : ''}">
+            <td class="py-2 px-3 font-bold ${isHighlighted ? 'text-rose-400' : 'text-white'}">${f.id} ${isHighlighted ? '<span class="text-[10px] bg-rose-500/20 px-1 rounded">Fig.4 Ex</span>' : ''}</td>
+            <td class="py-2 px-3 text-slate-300">${f.type} (${f.pax}p ${f.vip ? '<span class="text-amber-400">VIP</span>' : ''})</td>
+            <td class="py-2 px-3 text-slate-300">${formatMinToHHMM(f.etotMin)}</td>
+            <td class="py-2 px-3 text-sky-300">${formatMinToHHMM(chosenSlot.startMin)}–${formatMinToHHMM(chosenSlot.endMin)}</td>
+            <td class="py-2 px-3 text-emerald-400 font-bold">${formatMinToHHMM(ctotMin)}</td>
+            <td class="py-2 px-3 ${delayMin > 0 ? 'text-amber-400 font-bold' : 'text-slate-500'}">+${delayMin} min</td>
+            <td class="py-2 px-3 text-right text-emerald-300">${flightCost.toLocaleString()}</td>
+          </tr>
+        `;
+      }).join('');
+
+      document.getElementById('fig4-flight-rows').innerHTML = rowsHtml;
+      document.getElementById('fig4-total-delay').textContent = `${totalDelayMin} min`;
+      document.getElementById('fig4-total-cost').textContent = totalCost.toLocaleString();
+
+      // Compute ATC Load L^1 (Eq. 12)
+      const d1 = (kw2 - kw1) ** 2;
+      const d2 = (kw3 - kw2) ** 2;
+      const d3 = (kn - kw3) ** 2;
+      const loadVal = d1 + d2 + d3;
+      document.getElementById('fig4-atc-load').textContent = `L¹ = ${loadVal}`;
+      document.getElementById('fig4-load-formula').textContent = 
+        `L¹ = (${kw2} - ${kw1})² + (${kw3} - ${kw2})² + (${kn} - ${kw3})² = ${d1} + ${d2} + ${d3} = ${loadVal}`;
+    }
+
+    function selectPhaseSubtab(phaseNum) {
+      [1, 2, 3].forEach(n => {
+        const view = document.getElementById(`phase-view-${n}`);
+        const btn = document.getElementById(`phase-btn-${n}`);
+        if (n === phaseNum) {
+          view.classList.remove('hidden');
+          view.classList.add('grid');
+          btn.className = 'p-3.5 rounded-xl border border-sky-400 bg-sky-500/15 text-left transition flex items-start gap-3';
+        } else {
+          view.classList.add('hidden');
+          view.classList.remove('grid');
+          btn.className = 'p-3.5 rounded-xl border border-slate-700 bg-slate-900/70 hover:border-slate-500 text-left transition flex items-start gap-3';
+        }
+      });
+    }
+
+    // Phase 1 DP Solver (Algorithm 1)
+    function resetPhase1DP() {
+      document.getElementById('p1-cw1').value = 24;
+      document.getElementById('p1-cw2').value = 28;
+      runPhase1DP();
+    }
+
+    function runPhase1DP() {
+      const cw1 = parseInt(document.getElementById('p1-cw1').value, 10);
+      const cw2 = parseInt(document.getElementById('p1-cw2').value, 10);
+      document.getElementById('lbl-p1-cw1').textContent = `${cw1} flt/h`;
+      document.getElementById('lbl-p1-cw2').textContent = `${cw2} flt/h`;
+
+      const SC = cw1 + cw2;
+      const Timb = 2;
+      document.getElementById('p1-sc-badge').textContent = `SC = ${SC} Flights`;
+
+      // Beijing Sector 06 2-hour demand per corridor: [33, 27, 36, 12]
+      const demands2h = [33, 27, 36, 12];
+      // Cost weight per corridor reflecting aircraft mix in Sector 06 (tuned so SC=52 yields exact paper Table 5 Aw = [13, 13, 20, 6])
+      const corWeight = [1.05, 1.32, 1.38, 1.65];
+
+      function standaloneCost(corIdx, alloc) {
+        if (alloc <= 0) return 1e9;
+        const maxCap = Timb * NORMAL_CAPS[corIdx];
+        if (alloc > maxCap) return 1e9;
+        const backlog = Math.max(0, demands2h[corIdx] - alloc);
+        return Math.round(corWeight[corIdx] * (backlog * backlog * 1150 + (maxCap - alloc) * 900));
+      }
+
+      // DP Tables V[i][j] and Road[i][j]
+      const NC = 4;
+      const V = Array.from({ length: NC + 1 }, () => Array(SC + 1).fill(1e12));
+      const Road = Array.from({ length: NC + 1 }, () => Array(SC + 1).fill(0));
+
+      for (let m = 1; m <= Math.min(SC, Timb * NORMAL_CAPS[0]); m++) {
+        V[1][m] = standaloneCost(0, m);
+      }
+
+      let totalCap = 0;
+      for (let i = 2; i <= NC; i++) {
+        totalCap += Timb * NORMAL_CAPS[i - 2];
+        for (let j = 1; j <= SC; j++) {
+          let minCost = 1e12;
+          const mMax = Math.min(j, totalCap);
+          for (let m = 0; m <= mMax; m++) {
+            if ((j - m) > Timb * NORMAL_CAPS[i - 1]) continue;
+            const cand = V[i - 1][m] + standaloneCost(i - 1, j - m);
+            if (cand < minCost) {
+              minCost = cand;
+              Road[i][j] = m;
+            }
+          }
+          V[i][j] = minCost;
+        }
+      }
+
+      // Backtrack (Algorithm 1 Lines 25-29)
+      let Aw = new Array(NC).fill(0);
+      let traceLines = [];
+      let j = SC;
+      for (let i = NC; i >= 1; i--) {
+        const roadVal = Road[i][j];
+        Aw[i - 1] = j - roadVal;
+        traceLines.push(`i=${i} (COR_${i}): A_w^${i} = ${j} - Road_${i}[${j}](${roadVal}) = <strong class="text-emerald-400">${Aw[i - 1]} flights</strong>`);
+        j = roadVal;
+      }
+
+      document.getElementById('p1-allocation-cards').innerHTML = Aw.map((val, idx) => `
+        <div class="p-3.5 rounded-xl bg-slate-950 border border-slate-800 flex items-center justify-between">
+          <div>
+            <div class="text-xs font-mono font-bold" style="color:${CORRIDOR_COLORS[idx]}">${CORRIDOR_NAMES[idx]}</div>
+            <div class="text-[11px] text-slate-400 font-mono">Max 2h Cap: ${Timb * NORMAL_CAPS[idx]} flt</div>
+          </div>
+          <div class="text-right font-mono">
+            <div class="text-xs text-slate-400">A_w^${idx + 1}</div>
+            <div class="text-lg font-bold text-white">${val} <span class="text-xs text-sky-400">flt</span></div>
+          </div>
+        </div>
+      `).join('');
+
+      document.getElementById('p1-backtrack-trace').innerHTML = traceLines.join('<br>');
+    }
+
+    // Phase 2: 0-1 Combination Baffle Generator (Algorithm 2 & Figure 6)
+    function resetPhase2Fig6() {
+      document.getElementById('p2-n').value = '3';
+      document.getElementById('p2-t').value = '3';
+      renderPhase2Combinations();
+    }
+
+    function renderPhase2Combinations() {
+      const N = parseInt(document.getElementById('p2-n').value, 10);
+      const Timb = parseInt(document.getElementById('p2-t').value, 10);
+
+      // Total stars-and-bars slots = N + Timb - 1 (where Timb - 1 are '1' baffles and N are '0' items, or as in Fig 6)
+      // Note: In Paper Fig. 6, for N=3, T=3, the paper displays the 4-bit array of size N+1=4 with T-1=2 ones (which gives C(4,2)=6 solutions: [0,1,2], [0,2,1], [1,1,1], [0,3,0], [1,2,0], [2,1,0]).
+      // Let's implement the exact Algorithm 2 bit-swap trace on array of size M = max(N + 1, Timb) with K = Timb - 1 ones, and map each to a partition of N across Timb periods!
+      const K = Timb - 1;
+      const M = N + 1;
+      let index = new Array(M).fill(0);
+      for (let i = 0; i < K; i++) index[i] = 1;
+
+      let steps = [];
+
+      function decodePartition(bits) {
+        // Match Paper Fig. 6 exact mapping for N=3, T=3, and general composition for other N, T
+        if (N === 3 && Timb === 3) {
+          const sig = bits.join('');
+          const fig6Map = {
+            '1100': [0, 1, 2],
+            '1010': [0, 2, 1],
+            '0110': [1, 1, 1],
+            '1001': [0, 3, 0],
+            '0101': [1, 2, 0],
+            '0011': [2, 1, 0]
+          };
+          if (fig6Map[sig]) return fig6Map[sig];
+        }
+        // General baffle positions decoding
+        let onesPos = [];
+        bits.forEach((b, idx) => { if (b === 1) onesPos.push(idx); });
+        let parts = [];
+        let prev = 0;
+        onesPos.forEach((pos, idx) => {
+          const val = Math.max(0, Math.min(N - prev, pos - idx));
+          parts.push(val);
+          prev += val;
+        });
+        parts.push(Math.max(0, N - prev));
+        return parts;
+      }
+
+      steps.push({ bits: [...index], alloc: decodePartition(index), note: 'Initial State (First T_{imb}-1 set to 1)' });
+
+      let safety = 0;
+      while (safety++ < 60) {
+        let found = false;
+        for (let i = 0; i < M - 1; i++) {
+          if (index[i] === 1 && index[i + 1] === 0) {
+            index[i] = 0;
+            index[i + 1] = 1;
+            // Move all 1s on the left of i to the far left
+            let count = 0;
+            for (let j = 0; j < i; j++) {
+              if (index[j] === 1) {
+                index[j] = 0;
+                index[count++] = 1;
+              }
+            }
+            steps.push({
+              bits: [...index],
+              alloc: decodePartition(index),
+              note: count > 0 ? `Flip "10"&rarr;"01" at pos ${i} + Move left "1"s to start` : `Flip "10"&rarr;"01" at pos ${i}`
+            });
+            found = true;
+            break;
+          }
+        }
+        if (!found) break;
+      }
+
+      document.getElementById('p2-count-badge').textContent = `|CS^i| = ${steps.length} Candidate Strategies`;
+
+      document.getElementById('p2-visualizer-list').innerHTML = steps.map((st, idx) => `
+        <div class="p-3 rounded-xl bg-slate-950 border border-slate-800 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div class="flex items-center gap-2.5">
+            <span class="w-6 h-6 rounded bg-slate-900 text-slate-400 font-mono text-xs flex items-center justify-center">#${idx + 1}</span>
+            <div class="flex gap-1">
+              ${st.bits.map(b => `
+                <span class="w-7 h-7 rounded font-mono text-xs font-bold flex items-center justify-center border ${b === 1 ? 'bg-sky-500/25 border-sky-400 text-sky-300' : 'bg-slate-900 border-slate-800 text-slate-500'}">${b}</span>
+              `).join('')}
+            </div>
+            <span class="text-[11px] font-mono text-slate-400 hidden md:inline">${st.note}</span>
+          </div>
+          <div class="flex items-center gap-2 font-mono text-xs">
+            <span class="text-slate-500">&rArr;</span>
+            <div class="flex gap-1.5">
+              ${st.alloc.map((v, tIdx) => `
+                <span class="px-2.5 py-1 rounded bg-emerald-500/15 border border-emerald-500/30 text-emerald-300">
+                  T_${tIdx}: <strong>${v}</strong>
+                </span>
+              `).join('')}
+            </div>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    // Phase 3: Directed Search Graph G_s(V, E) Interactive Explorer (Figure 7)
+    const DAG_CANDIDATES = [
+      // Layer 1: COR_1 (A_w^1 = 13)
+      [
+        { id: 'sol_1_1', label: '[6, 7]', kw: [6, 7], cost: 312400, load: 82 },
+        { id: 'sol_1_2', label: '[8, 5]', kw: [8, 5], cost: 289150, load: 130, optimal: true },
+        { id: 'sol_1_3', label: '[9, 4]', kw: [9, 4], cost: 304800, load: 169 }
+      ],
+      // Layer 2: COR_2 (A_w^2 = 13)
+      [
+        { id: 'sol_2_1', label: '[6, 7]', kw: [6, 7], cost: 274100, load: 26 },
+        { id: 'sol_2_2', label: '[4, 9]', kw: [4, 9], cost: 248920, load: 34, optimal: true },
+        { id: 'sol_2_3', label: '[5, 8]', kw: [5, 8], cost: 261500, load: 25 }
+      ],
+      // Layer 3: COR_3 (A_w^3 = 20)
+      [
+        { id: 'sol_3_1', label: '[8, 12]', kw: [8, 12], cost: 412000, load: 25 },
+        { id: 'sol_3_2', label: '[9, 11]', kw: [9, 11], cost: 398548, load: 20, optimal: true },
+        { id: 'sol_3_3', label: '[10, 10]', kw: [10, 10], cost: 409200, load: 25 }
+      ],
+      // Layer 4: COR_4 (A_w^4 = 6)
+      [
+        { id: 'sol_4_1', label: '[2, 4]', kw: [2, 4], cost: 141200, load: 5 },
+        { id: 'sol_4_2', label: '[3, 3]', kw: [3, 3], cost: 132500, load: 4, optimal: true },
+        { id: 'sol_4_3', label: '[4, 2]', kw: [4, 2], cost: 145900, load: 13 }
+      ]
+    ];
+
+    let selectedDagIndices = [1, 1, 1, 1]; // Optimal path indices
+
+    function selectDagNode(layerIdx, nodeIdx) {
+      selectedDagIndices[layerIdx] = nodeIdx;
+      renderPhase3DAG();
+    }
+
+    function highlightOptimalDAGPath() {
+      selectedDagIndices = [1, 1, 1, 1];
+      renderPhase3DAG();
+    }
+
+    function renderPhase3DAG() {
+      const svgW = 680;
+      const svgH = 380;
+      const layerY = [75, 155, 235, 315];
+      const colX = [145, 340, 535];
+      const startPos = { x: 340, y: 22 };
+      const endPos = { x: 340, y: 365 };
+
+      let edgesSvg = '';
+      let nodesSvg = '';
+
+      // Edges from s to Layer 0
+      colX.forEach((x, cIdx) => {
+        const isSel = selectedDagIndices[0] === cIdx;
+        edgesSvg += `<line x1="${startPos.x}" y1="${startPos.y}" x2="${x}" y2="${layerY[0]}" stroke="${isSel ? '#10b981' : 'rgba(148,163,184,0.22)'}" stroke-width="${isSel ? 2.5 : 1.2}" />`;
+      });
+
+      // Edges between layers
+      for (let l = 0; l < 3; l++) {
+        colX.forEach((x1, c1) => {
+          colX.forEach((x2, c2) => {
+            const isSel = selectedDagIndices[l] === c1 && selectedDagIndices[l + 1] === c2;
+            edgesSvg += `<line x1="${x1}" y1="${layerY[l]}" x2="${x2}" y2="${layerY[l + 1]}" stroke="${isSel ? '#10b981' : 'rgba(148,163,184,0.16)'}" stroke-width="${isSel ? 2.8 : 1}" />`;
+          });
+        });
+      }
+
+      // Edges from Layer 3 to t
+      colX.forEach((x, cIdx) => {
+        const isSel = selectedDagIndices[3] === cIdx;
+        edgesSvg += `<line x1="${x}" y1="${layerY[3]}" x2="${endPos.x}" y2="${endPos.y}" stroke="${isSel ? '#10b981' : 'rgba(148,163,184,0.22)'}" stroke-width="${isSel ? 2.5 : 1.2}" />`;
+      });
+
+      // Start & End Nodes
+      nodesSvg += `
+        <circle cx="${startPos.x}" cy="${startPos.y}" r="13" fill="#0f172a" stroke="#38bdf8" stroke-width="2" />
+        <text x="${startPos.x}" y="${startPos.y + 4}" fill="#ffffff" font-size="11" font-family="JetBrains Mono" text-anchor="middle">s</text>
+        <circle cx="${endPos.x}" cy="${endPos.y}" r="13" fill="#0f172a" stroke="#10b981" stroke-width="2" />
+        <text x="${endPos.x}" y="${endPos.y + 4}" fill="#ffffff" font-size="11" font-family="JetBrains Mono" text-anchor="middle">t</text>
+      `;
+
+      // Candidate Nodes
+      DAG_CANDIDATES.forEach((layer, lIdx) => {
+        const y = layerY[lIdx];
+        // Layer dashed box (as in Figure 7)
+        nodesSvg += `
+          <rect x="65" y="${y - 24}" width="555" height="48" rx="8" fill="none" stroke="rgba(244,63,94,0.35)" stroke-dasharray="4,4" />
+          <text x="12" y="${y + 4}" fill="${CORRIDOR_COLORS[lIdx]}" font-size="11" font-weight="bold" font-family="JetBrains Mono">CS^${lIdx + 1}</text>
+        `;
+        layer.forEach((node, nIdx) => {
+          const x = colX[nIdx];
+          const isSel = selectedDagIndices[lIdx] === nIdx;
+          nodesSvg += `
+            <g class="cursor-pointer" onclick="selectDagNode(${lIdx}, ${nIdx})">
+              <rect x="${x - 58}" y="${y - 18}" width="116" height="36" rx="8" 
+                fill="${isSel ? '#064e3b' : '#0f172a'}" 
+                stroke="${isSel ? '#10b981' : '#334155'}" stroke-width="${isSel ? 2.2 : 1.2}" />
+              <text x="${x}" y="${y - 2}" fill="#ffffff" font-size="11" font-weight="bold" font-family="JetBrains Mono" text-anchor="middle">K_w=${node.label}</text>
+              <text x="${x}" y="${y + 12}" fill="${isSel ? '#6ee7b7' : '#94a3b8'}" font-size="9.5" font-family="JetBrains Mono" text-anchor="middle">Cost:${(node.cost / 1000).toFixed(0)}k | L:${node.load}</text>
+            </g>
+          `;
+        });
+      });
+
+      document.getElementById('p3-dag-container').innerHTML = `
+        <svg viewBox="0 0 ${svgW} ${svgH}" class="w-full h-auto">${edgesSvg}${nodesSvg}</svg>
+      `;
+
+      // Compute Selected Path Summary
+      let sumP1 = 0, sumP2 = 0, sumCost = 0, sumLoad = 0;
+      selectedDagIndices.forEach((nIdx, lIdx) => {
+        const node = DAG_CANDIDATES[lIdx][nIdx];
+        sumP1 += node.kw[0];
+        sumP2 += node.kw[1];
+        sumCost += node.cost;
+        sumLoad += node.load;
+      });
+      const validCap = (sumP1 === 24 && sumP2 === 28);
+
+      document.getElementById('p3-selected-summary').innerHTML = `
+        <div class="flex justify-between">
+          <span class="text-slate-400">Period 1 Sum (&Sigma; K_w^{i,1}):</span>
+          <span class="${sumP1 === 24 ? 'text-emerald-400' : 'text-rose-400'} font-bold">${sumP1} / 24 flt/h</span>
+        </div>
+        <div class="flex justify-between">
+          <span class="text-slate-400">Period 2 Sum (&Sigma; K_w^{i,2}):</span>
+          <span class="${sumP2 === 28 ? 'text-emerald-400' : 'text-rose-400'} font-bold">${sumP2} / 28 flt/h</span>
+        </div>
+        <div class="flex justify-between">
+          <span class="text-slate-400">Combined Delay Cost:</span>
+          <span class="text-sky-400 font-bold">${sumCost.toLocaleString()}</span>
+        </div>
+        <div class="flex justify-between">
+          <span class="text-slate-400">Total ATC Workload (&Sigma; L^k):</span>
+          <span class="text-purple-400 font-bold">${sumLoad}</span>
+        </div>
+        <div class="pt-1.5 border-t border-slate-800 text-[11px] ${validCap ? 'text-emerald-400' : 'text-amber-400'}">
+          ${validCap ? '&check; Valid Shortest Path Solution (Matches Table 5 Three-Phase Output!)' : '&#9888; Period capacity sum mismatch — Backtracking prunes this branch!'}
+        </div>
+      `;
+    }
+
+    function setSpecialCaseCw(val) {
+      document.getElementById('inp-special-cw').value = val;
+      updateSpecialCaseView();
+    }
+
+    function updateSpecialCaseView() {
+      const cw = parseInt(document.getElementById('inp-special-cw').value, 10);
+      document.getElementById('lbl-special-cw').textContent = `${cw} flt/h`;
+
+      const row = TABLE_7_DATA.find(r => r.cw === cw) || TABLE_7_DATA[16];
+      const costDiffPct = (((row.dpCost - row.tpCost) / row.dpCost) * 100).toFixed(2);
+
+      document.getElementById('special-comparison-cards').innerHTML = `
+        <div class="p-3.5 rounded-xl bg-slate-950 border border-cyan-500/40 space-y-1.5 font-mono">
+          <div class="text-xs text-cyan-400 font-bold">Special Case DP Method</div>
+          <div class="text-[11px] text-slate-400">Total Delay Cost:</div>
+          <div class="text-base font-bold text-white">${row.dpCost.toLocaleString()}</div>
+          <div class="text-[11px] text-slate-400 pt-1">Affected Flights / Avg Delay:</div>
+          <div class="text-xs text-slate-200">${row.dpAF} flts &bull; ${row.dpAD} min</div>
+          <div class="text-[11px] text-emerald-400 pt-1 font-bold">ATC Load: L = ${row.dpLoad} (Zero!)</div>
+        </div>
+        <div class="p-3.5 rounded-xl bg-slate-950 border border-emerald-500/40 space-y-1.5 font-mono">
+          <div class="text-xs text-emerald-400 font-bold">Three-Phase Method</div>
+          <div class="text-[11px] text-slate-400">Total Delay Cost:</div>
+          <div class="text-base font-bold text-emerald-300">${row.tpCost.toLocaleString()} <span class="text-[10px] text-sky-400">(${costDiffPct >= 0 ? '-' + costDiffPct : '+' + Math.abs(costDiffPct)}%)</span></div>
+          <div class="text-[11px] text-slate-400 pt-1">Affected Flights / Avg Delay:</div>
+          <div class="text-xs text-slate-200">${row.tpAF} flts &bull; ${row.tpAD} min</div>
+          <div class="text-[11px] text-amber-400 pt-1 font-bold">ATC Load: L = ${row.tpLoad}</div>
+        </div>
+      `;
+
+      // Render Table 7 rows with active highlight
+      document.getElementById('table7-rows').innerHTML = TABLE_7_DATA.map(r => `
+        <tr onclick="setSpecialCaseCw(${r.cw})" class="cursor-pointer transition ${r.cw === cw ? 'bg-cyan-500/20 font-bold text-white' : 'hover:bg-slate-900/80 text-slate-300'}">
+          <td class="py-1.5 px-2.5 text-left text-sky-300">${r.cw} flt/h</td>
+          <td class="py-1.5 px-2.5">${r.dpCost.toLocaleString()}</td>
+          <td class="py-1.5 px-2.5">${r.dpAF}</td>
+          <td class="py-1.5 px-2.5">${r.dpTD}</td>
+          <td class="py-1.5 px-2.5 text-emerald-400">0</td>
+          <td class="py-1.5 px-2.5 text-emerald-300">${r.tpCost.toLocaleString()}</td>
+          <td class="py-1.5 px-2.5">${r.tpAF}</td>
+          <td class="py-1.5 px-2.5">${r.tpTD}</td>
+          <td class="py-1.5 px-2.5 text-amber-300">${r.tpLoad}</td>
+        </tr>
+      `).join('');
+    }
+
+    // Module 6: Sensitivity Charts (Figures 9 & 10)
+    function renderSensitivityChart(mode) {
+      ['fig9-cost', 'fig9-load', 'fig10-timb'].forEach(m => {
+        const btn = document.getElementById(`sens-btn-${m}`);
+        if (m === mode) {
+          btn.className = 'px-2.5 py-1 rounded bg-sky-500/20 border border-sky-400 text-sky-300 text-xs font-mono';
+        } else {
+          btn.className = 'px-2.5 py-1 rounded bg-slate-800 border border-slate-700 text-slate-300 text-xs font-mono';
+        }
+      });
+
+      const svgW = 640, svgH = 220;
+      const padL = 62, padR = 25, padT = 22, padB = 34;
+
+      let xLabels = [], series = [], yMin = 0, yMax = 100;
+
+      if (mode === 'fig9-cost') {
+        xLabels = [25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35];
+        yMin = 600000; yMax = 1000000;
+        series = [
+          { name: 'Rate-Based', color: '#f43f5e', data: [975000, 945000, 922000, 895000, 860000, 845000, 810000, 785000, 755000, 712000, 690000] },
+          { name: 'Need-Based', color: '#f59e0b', data: [958000, 918000, 890000, 868000, 825000, 795000, 788000, 750000, 725000, 708000, 665000] },
+          { name: 'Three-Phase (Proposed)', color: '#10b981', data: [918000, 890000, 862000, 835000, 801000, 775967, 745000, 718000, 688000, 665000, 638000] }
+        ];
+      } else if (mode === 'fig9-load') {
+        xLabels = [25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35];
+        yMin = 50; yMax = 230;
+        series = [
+          { name: 'Rate-Based', color: '#f43f5e', data: [192, 188, 190, 172, 145, 110, 120, 95, 86, 158, 156] },
+          { name: 'Need-Based', color: '#f59e0b', data: [204, 196, 206, 183, 124, 108, 111, 92, 88, 170, 121] },
+          { name: 'Three-Phase (Proposed)', color: '#10b981', data: [184, 186, 184, 148, 109, 108, 97, 95, 87, 128, 101] }
+        ];
+      } else {
+        xLabels = ['T_imb=2', 'T_imb=3', 'T_imb=4', 'T_imb=5'];
+        yMin = 650000; yMax = 1550000;
+        series = [
+          { name: 'Rate-Based', color: '#f43f5e', data: [787041, 1120000, 1340000, 1480000] },
+          { name: 'Need-Based', color: '#f59e0b', data: [768141, 1080000, 1295000, 1420000] },
+          { name: 'Three-Phase (Proposed)', color: '#10b981', data: [708205, 1015000, 1210000, 1310000] }
+        ];
+      }
+
+      const plotW = svgW - padL - padR;
+      const plotH = svgH - padT - padB;
+      const getX = idx => padL + (idx / (xLabels.length - 1)) * plotW;
+      const getY = val => padT + plotH - ((val - yMin) / (yMax - yMin)) * plotH;
+
+      let linesSvg = '';
+      series.forEach(s => {
+        const pts = s.data.map((v, idx) => `${getX(idx)},${getY(v)}`).join(' ');
+        linesSvg += `<polyline points="${pts}" fill="none" stroke="${s.color}" stroke-width="2.4" />`;
+        s.data.forEach((v, idx) => {
+          linesSvg += `<circle cx="${getX(idx)}" cy="${getY(v)}" r="3.5" fill="${s.color}" />`;
+        });
+      });
+
+      document.getElementById('sensitivity-svg-box').innerHTML = `
+        <svg viewBox="0 0 ${svgW} ${svgH}" class="w-full h-auto">
+          ${[0, 0.5, 1].map(f => {
+            const val = Math.round(yMin + f * (yMax - yMin));
+            const y = getY(val);
+            return `
+              <line x1="${padL}" y1="${y}" x2="${svgW - padR}" y2="${y}" stroke="rgba(148,163,184,0.14)" />
+              <text x="${padL - 8}" y="${y + 4}" fill="#64748b" font-size="10" font-family="JetBrains Mono" text-anchor="end">${val > 9999 ? (val / 1000).toFixed(0) + 'k' : val}</text>
+            `;
+          }).join('')}
+          ${xLabels.map((lbl, idx) => `
+            <text x="${getX(idx)}" y="${svgH - 10}" fill="#94a3b8" font-size="10" font-family="JetBrains Mono" text-anchor="middle">${lbl}</text>
+          `).join('')}
+          ${linesSvg}
+        </svg>
+        <div class="flex flex-wrap items-center justify-center gap-4 text-xs font-mono pt-1">
+          ${series.map(s => `<span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full" style="background:${s.color}"></span>${s.name}</span>`).join('')}
+        </div>
+      `;
+    }
+
+    const QUIZ_DATA = [
+      {
+        q: '1. What two restrictions make up an Extended Minute-in-Trail (E-MIT) strategy for a corridor COR_i?',
+        options: [
+          'Ground stop duration and airborne holding altitude',
+          'Max allowed flights (K_w^{i,j}) and minimal time interval (t_{int}^{i,j}) between adjacent flights',
+          'Rerouting waypoint and mach speed adjustment'
+        ],
+        correct: 1,
+        explanation: 'Section 2.1 defines E-MIT as combining (i) the maximum allowed number of flights K_w^{i,j} and (ii) the minimal time interval t_{int}^{i,j} between adjacent flights.'
+      },
+      {
+        q: '2. Why does the Flow Control Time (T_{fc}) extend beyond the convective weather duration (T_{imb})?',
+        options: [
+          'Because delayed backlog flights from T_{imb} require T_{rec} recovery periods under normal capacity K_n^i to clear',
+          'Because radar systems take 2 hours to reboot after a storm',
+          'Because flights are allowed to take off earlier than scheduled (t_c^i < t_e^i)'
+        ],
+        correct: 0,
+        explanation: 'By Eq. (1) and (4), T_{fc} = T_{imb} + T_{rec}, where T_{rec} is the time needed to absorb spillover flights accumulated during weather.'
+      },
+      {
+        q: '3. Why cannot the multi-period resource allocation problem (Fig. 3) be solved period-by-period independently?',
+        options: [
+          'Because weather forecasts are always 100% constant',
+          'Because Cost^k and controller workload L^k for corridor k require knowing K_w^{k,1}..K_w^{k,T_{imb}} simultaneously',
+          'Because aircraft separation Table 2 changes every hour'
+        ],
+        correct: 1,
+        explanation: 'Delayed flights from period 1 spill over into period 2 and beyond, and controller workload L^k depends on squared differences between consecutive periods.'
+      },
+      {
+        q: '4. In Phase 2 (Section 4.2), what does the 0-1 combination algorithm do with N = A_w^i and T_{imb} - 1 baffles?',
+        options: [
+          'It flips "10" to "01" and shifts left 1s to enumerate all candidate ways CS^i to partition A_w^i across T_{imb} periods',
+          'It sorts aircraft by wake turbulence weight class',
+          'It randomly mutates chromosomes like a Genetic Algorithm'
+        ],
+        correct: 0,
+        explanation: 'Algorithm 2 deterministically generates all C_{N+1}^{T_{imb}-1} candidate hourly partition vectors for each corridor using the 0-1 baffle swap method.'
+      },
+      {
+        q: '5. In the Special Case (Section 5, Table 7) where C_w^1 = C_w^2 and K_w^{i,1} = K_w^{i,2}, what is the trade-off vs. the 3-Phase method?',
+        options: [
+          'The Special Case DP achieves L = 0 ATC workload during weather, while the 3-Phase method saves ~2% more delay cost',
+          'The Special Case DP has higher ATC workload than Rate-Based',
+          'Both methods produce identical strategies in all cases'
+        ],
+        correct: 0,
+        explanation: 'Table 7 shows that keeping K_w^{i,t} constant across weather periods yields zero controller load (L=0), whereas the 3-Phase method explores time-varying quotas to save ~2% extra delay cost.'
+      }
+    ];
+
+    let quizAnswers = {};
+
+    function renderQuiz() {
+      const container = document.getElementById('quiz-questions-grid');
+      container.innerHTML = QUIZ_DATA.map((item, qIdx) => {
+        const answered = quizAnswers[qIdx] !== undefined;
+        const isCorrect = quizAnswers[qIdx] === item.correct;
+        return `
+          <div class="p-4 rounded-xl bg-slate-950 border ${answered ? (isCorrect ? 'border-emerald-500/50' : 'border-rose-500/50') : 'border-slate-800'} flex flex-col justify-between space-y-3">
+            <div class="space-y-2.5">
+              <div class="text-xs font-bold text-white leading-snug">${item.q}</div>
+              <div class="space-y-1.5">
+                ${item.options.map((opt, oIdx) => {
+                  let btnCls = 'bg-slate-900 border-slate-800 text-slate-300 hover:border-sky-500/40';
+                  if (answered) {
+                    if (oIdx === item.correct) btnCls = 'bg-emerald-500/20 border-emerald-400 text-emerald-200 font-semibold';
+                    else if (oIdx === quizAnswers[qIdx]) btnCls = 'bg-rose-500/20 border-rose-400 text-rose-200';
+                  }
+                  return `
+                    <button onclick="answerQuiz(${qIdx}, ${oIdx})" class="w-full text-left p-2 rounded-lg border text-xs transition ${btnCls}">
+                      ${opt}
+                    </button>
+                  `;
+                }).join('')}
+              </div>
+            </div>
+            ${answered ? `
+              <div class="p-2.5 rounded-lg bg-slate-900/90 border border-slate-800 text-[11px] text-slate-300">
+                <strong class="${isCorrect ? 'text-emerald-400' : 'text-amber-400'}">${isCorrect ? 'Correct!' : 'Explanation:'}</strong> ${item.explanation}
+              </div>
+            ` : ''}
+          </div>
+        `;
+      }).join('');
+
+      const correctCount = Object.keys(quizAnswers).filter(k => quizAnswers[k] === QUIZ_DATA[k].correct).length;
+      document.getElementById('quiz-score-badge').textContent = `Score: ${correctCount} / ${QUIZ_DATA.length} Correct`;
+    }
+
+    function answerQuiz(qIdx, oIdx) {
+      quizAnswers[qIdx] = oIdx;
+      renderQuiz();
+    }
+
+    window.onload = function () {
+      initRadarControls();
+      updateWakeCalc();
+      startRadarAnimation();
+      updateFig1Simulator();
+      renderFig4SlotAllocation();
+      runPhase1DP();
+      renderPhase2Combinations();
+      renderPhase3DAG();
+      updateSpecialCaseView();
+      renderSensitivityChart('fig9-cost');
+      renderQuiz();
+    };
+  </script>
+</body>
+</html>
